@@ -96,6 +96,22 @@ export function mergeImport(current: DictionaryWord[], incoming: ImportWord[]): 
   return { changed: [...changed.values()], added };
 }
 
+/**
+ * Синхронізація з розширенням. `seen` — ключі, які були в розширенні минулого разу (null — перший запуск).
+ * Нове в розширенні → додати. Було, але в додатку вже немає → видалено тут, не повертати.
+ * Було в розширенні й зникло → видалено там: прибираємо й тут, якщо слово ще не тренували (вивчене не губимо).
+ */
+export function syncPlan(current: DictionaryWord[], incoming: ImportWord[], seen: string[] | null): { add: ImportWord[]; remove: string[]; seen: string[] } {
+  const here = new Set(current.map((w) => w.key));
+  const before = new Set(seen ?? []);
+  const now = new Set(incoming.map((w) => wordKey(w.en)));
+  return {
+    add: incoming.filter((w) => { const k = wordKey(w.en); return here.has(k) || !before.has(k); }),
+    remove: current.filter((w) => w.sessionId === REZKA && !w.lastReviewAt && before.has(w.key) && !now.has(w.key)).map((w) => w.key),
+    seen: [...now],
+  };
+}
+
 /* ---------- Групи: серіал → серії ---------- */
 
 function hash(s: string) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }

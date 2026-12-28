@@ -3,7 +3,7 @@ import { useProgress } from "@/features/progress/ProgressProvider";
 import { Button } from "@/shared/ui";
 import { navigate } from "@/shared/lib/hashRouter";
 import { inReview } from "@/features/review/srs";
-import { groupBySeries, parseText } from "./rezka";
+import { REZKA, groupBySeries, parseText } from "./rezka";
 import { useRezka } from "./useRezkaSync";
 
 const Chevron = ({ open }) => (
@@ -17,9 +17,12 @@ const count = (words) => {
 };
 
 /** Слова з фільмів: серіал → серії → слова. Тренувати можна весь серіал або одну серію. */
-export function SeriesView({ words, total, row }) {
+export function SeriesView({ words, total, row, searching }) {
   const [open, setOpen] = useState(() => new Set());
   const toggle = (id) => setOpen((o) => { const n = new Set(o); if (!n.delete(id)) n.add(id); return n; });
+  const { removeWords } = useProgress();
+  const [asking, setAsking] = useState(null);
+  const own = (list) => list.filter((w) => w.sessionId === REZKA).map((w) => w.key);
   const series = groupBySeries(words);
   return (
     <div className="mt-5">
@@ -37,11 +40,20 @@ export function SeriesView({ words, total, row }) {
             </button>
             {open.has(s.id) && (
               <div className="border-t border-line">
-                {s.words.some(inReview) && (
-                  <div className="px-4 py-3">
+                <div className="flex flex-wrap items-center gap-x-4 gap-y-1 px-4 py-3">
+                  {s.words.some(inReview) && (
                     <Button onClick={() => navigate({ name: "train", topic: s.id })}>{s.episodes.length > 1 ? "Тренувати весь серіал" : "Тренувати слова"}</Button>
-                  </div>
-                )}
+                  )}
+                  {own(s.words).length > 0 && (asking === s.id ? (
+                    <span className="flex flex-wrap items-center gap-3 text-sm">
+                      Видалити слів: {own(s.words).length}? Прогрес теж зникне.
+                      <Button size="sm" variant="danger" className="min-h-[44px]" onClick={() => { removeWords(own(s.words)); setAsking(null); }}>Видалити</Button>
+                      <Button size="sm" variant="ghost" className="min-h-[44px]" onClick={() => setAsking(null)}>Ні</Button>
+                    </span>
+                  ) : (
+                    <button type="button" className="min-h-[44px] text-sm text-muted underline hover:text-ink" onClick={() => setAsking(s.id)}>{searching ? "Видалити знайдені" : "Видалити всі слова"}</button>
+                  ))}
+                </div>
                 {s.episodes.length === 1 && s.episodes[0].title === "Без серії"
                   ? <ul className="divide-y divide-line border-t border-line">{s.words.map((w) => row(w))}</ul>
                   : s.episodes.map((e) => (

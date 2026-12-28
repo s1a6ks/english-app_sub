@@ -30,7 +30,7 @@ export let openTopics = new Set();
 export let lastView = "topics";
 
 export function DictionaryPage() {
-  const { words, ready, setWordStatus } = useProgress(),
+  const { words, ready, setWordStatus, removeWord } = useProgress(),
     { program } = useProgram(),
     s = useVocabTopics(),
     [l, a] = useState(""),
@@ -69,7 +69,7 @@ export function DictionaryPage() {
   const m = dueWords(daily(words)).length,
     g = c === "topics" && s.length > 0,
     S = (v) => `min-h-[40px] rounded-lg px-3 text-sm font-semibold ${v ? "bg-ink text-sheet" : "text-muted"}`,
-    _ = (v, C) => <WordRow key={v.key} w={v} label={C} onStatus={(R) => setWordStatus(v.key, R)} />;
+    _ = (v, C) => <WordRow key={v.key} w={v} label={C} onStatus={(R) => (R === "delete" ? removeWord(v.key) : setWordStatus(v.key, R))} />;
   return (
     <div className="mx-auto max-w-[860px] px-4 pb-20 pt-6 sm:px-6">
       <button
@@ -137,7 +137,7 @@ export function DictionaryPage() {
         )}
       </div>
       {c === "series" ? (
-        <SeriesView words={N} total={words.filter((v) => v.series).length} row={_} />
+        <SeriesView words={N} total={words.filter((v) => v.series).length} searching={!!k || o !== "all"} row={_} />
       ) : N.length === 0 ? (
         <p className="mt-10 text-center text-muted">
           {words.length ? "Нічого не знайдено." : "Поки порожньо — пройди перший урок, і слова з'являться тут."}
@@ -282,6 +282,7 @@ export function WordRow({ w, label, onStatus }) {
             {r.t}
           </option>
         ))}
+        {w.sessionId === "rezka" && <option value="delete">Видалити</option>}
       </select>
     </li>
   );

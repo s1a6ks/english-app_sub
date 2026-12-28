@@ -107,6 +107,21 @@ export function ProgressProvider({ children }) {
       },
       [t, y],
     ),
+    /** Прибирає кілька слів разом. */
+    removeWords = useCallback(
+      (keys) => {
+        if (!keys.length) return;
+        const gone = new Set(keys);
+        current.current = current.current.filter((x) => !gone.has(x.key));
+        a(current.current);
+        y(
+          (async () => {
+            for (let i = 0; i < keys.length; i += 5) await Promise.all(keys.slice(i, i + 5).map((k) => t?.deleteWord(k)));
+          })(),
+        );
+      },
+      [t, y],
+    ),
     N = useCallback(
       (v, C) => {
         a((R) =>
@@ -175,6 +190,7 @@ export function ProgressProvider({ children }) {
         saveSession: w,
         addWords: k,
         importWords,
+        removeWords,
         setWordStatus: N,
         updateWord: h,
         removeWord: d,

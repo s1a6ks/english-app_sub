@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { DictionaryWord } from "@/entities/progress/model";
-import { findSeries, groupBySeries, mergeImport, parseText, splitSource } from "../rezka";
+import { findSeries, groupBySeries, mergeImport, parseEntries, parseText, splitSource, syncPlan } from "../rezka";
 
 const entry = (word: string, translation: string, title: string, episode: string, o = {}) =>
   ({ key: word, word, translation, ipa: "", level: "B1", meaning: "", contexts: [{ sentence: `I ${word} it.`, sentenceUk: "…", title, episode, time: 5, url: "x" }], addedAt: 5, ...o });
@@ -19,6 +19,23 @@ describe("rezka", () => {
   it("splits source", () => {
     expect(splitSource("Дюна")).toEqual({ title: "Дюна", episode: "" });
     expect(splitSource("Люди, Х, 2 сезон, 3 серія")).toEqual({ title: "Люди, Х", episode: "2 сезон, 3 серія" });
+  });
+  it("syncs deletions both ways", () => {
+    const inc = (...n: string[]) => parseEntries(n.map((x) => entry(x, `${x}-ua`, "Друзі", ""))).words;
+    const app = mergeImport([], inc("aa", "bb", "cc")).changed;
+    // перший запуск нічого не видаляє
+    expect(syncPlan(app, [], null)).toMatchObject({ remove: [], seen: [] });
+    // aa прибрали в розширенні; bb потренували — лишається; dd нове
+    const trained = app.map((w) => (w.key === "bb" ? { ...w, lastReviewAt: 1 } : w));
+    const p = syncPlan(trained, inc("cc", "dd"), ["aa", "bb", "cc"]);
+    expect(p.remove).toEqual(["aa"]);
+    expect(p.add.map((w) => w.en)).toEqual(["cc", "dd"]);
+    // cc прибрали в додатку, у розширенні воно ще є — не повертається; після видалення й нового збереження — повертається
+    const less = trained.filter((w) => w.key !== "cc");
+    expect(syncPlan(less, inc("cc"), ["cc"]).add).toEqual([]);
+    expect(syncPlan(less, inc("cc"), syncPlan(less, [], ["cc"]).seen).add).toHaveLength(1);
+    // слова з уроків не чіпаємо
+    expect(syncPlan([{ ...app[0], sessionId: "A2-02" }], [], ["aa"]).remove).toEqual([]);
   });
   it("keeps progress of existing words and imports only once", () => {
     const own: DictionaryWord = { key: "hold-on", en: "hold on", ua: "зачекати", sessionId: "A2-06", status: "learning", addedAt: 1, box: 3 };
