@@ -1,0 +1,659 @@
+{
+  "id": "A2-16",
+  "schemaVersion": 1,
+  "title": "Твій телефон",
+  "goal": "Тема слів: Твій телефон.",
+  "minutes": 35,
+  "texts": {
+    "apps": [
+      {
+        "text": "How many apps do you have on your phone? An average smartphone user has about eighty apps, but uses only ten of them every day."
+      },
+      {
+        "text": "The most popular apps are for messages, music and maps. Many people also have an app for the bank, a weather app and a camera app for photos and videos."
+      },
+      {
+        "text": "Some apps are very useful. With a good map app, you never get lost in a new city. With a language app, you can learn a few words every day on the bus."
+      },
+      {
+        "text": "But apps can also be a problem. Many people check their phone more than a hundred times a day! A good idea is to switch off notifications and have an hour without your phone every evening."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай займенники й 's.",
+            "items": [
+              {
+                "q": "She took ___ bag.",
+                "options": [
+                  "her",
+                  "his"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Is this phone ___?",
+                "options": [
+                  "yours",
+                  "your"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ tired today.",
+                "options": [
+                  "feel",
+                  "feel myself"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "This is my ___ house.",
+                "options": [
+                  "parents'",
+                  "parent's"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: твій телефон",
+          "source": "English Vocabulary in Use: Elementary — Unit 17 Your phone",
+          "groups": [
+            {
+              "title": "Телефон",
+              "words": [
+                {
+                  "en": "smartphone / mobile (phone)",
+                  "ua": "смартфон / мобільний",
+                  "example": "I got a new smartphone.",
+                  "exampleUa": "Я купив новий смартфон."
+                },
+                {
+                  "en": "screen",
+                  "ua": "екран",
+                  "collocation": "a broken screen",
+                  "example": "I dropped my phone and broke the screen.",
+                  "exampleUa": "Я впустив телефон і розбив екран.",
+                  "core": true
+                },
+                {
+                  "en": "battery / charger",
+                  "ua": "батарея / зарядка",
+                  "collocation": "the battery is low / dead",
+                  "example": "My battery is dead. Have you got a charger?",
+                  "exampleUa": "Батарея сіла. Є зарядка?"
+                },
+                {
+                  "en": "case",
+                  "ua": "чохол",
+                  "example": "I need a new phone case.",
+                  "exampleUa": "Мені потрібен новий чохол.",
+                  "core": true
+                },
+                {
+                  "en": "camera",
+                  "ua": "камера",
+                  "example": "This phone has a great camera.",
+                  "exampleUa": "У цьому телефоні чудова камера."
+                },
+                {
+                  "en": "ringtone",
+                  "ua": "мелодія дзвінка",
+                  "example": "I don't like my ringtone.",
+                  "exampleUa": "Мені не подобається мій рингтон."
+                }
+              ]
+            },
+            {
+              "title": "Застосунки й налаштування",
+              "words": [
+                {
+                  "en": "an app",
+                  "ua": "застосунок",
+                  "collocation": "download an app",
+                  "example": "I use an app to learn English.",
+                  "exampleUa": "Я вчу англійську в застосунку."
+                },
+                {
+                  "en": "notification",
+                  "ua": "сповіщення",
+                  "collocation": "switch off notifications",
+                  "example": "I switched off all notifications.",
+                  "exampleUa": "Я вимкнув усі сповіщення.",
+                  "core": true
+                },
+                {
+                  "en": "settings",
+                  "ua": "налаштування",
+                  "example": "Go to Settings and change the language.",
+                  "exampleUa": "Зайди в налаштування й зміни мову.",
+                  "core": true
+                },
+                {
+                  "en": "update",
+                  "ua": "оновлення; оновити",
+                  "example": "My phone needs an update.",
+                  "exampleUa": "Телефону потрібне оновлення.",
+                  "core": true
+                },
+                {
+                  "en": "storage",
+                  "ua": "пам'ять (сховище)",
+                  "collocation": "the storage is full",
+                  "example": "My phone's storage is full.",
+                  "exampleUa": "Пам'ять телефону заповнена.",
+                  "core": true
+                },
+                {
+                  "en": "mobile data / Wi-Fi",
+                  "ua": "мобільний інтернет / вайфай",
+                  "example": "I don't have mobile data. Is there Wi-Fi?",
+                  "exampleUa": "У мене нема мобільного інтернету. Тут є вайфай?",
+                  "core": true
+                },
+                {
+                  "en": "contacts",
+                  "ua": "контакти",
+                  "example": "Add me to your contacts.",
+                  "exampleUa": "Додай мене в контакти."
+                }
+              ]
+            },
+            {
+              "title": "Що робимо з телефоном",
+              "words": [
+                {
+                  "en": "tap / swipe / scroll",
+                  "ua": "торкнутися / провести / гортати",
+                  "example": "Swipe left to see the next photo.",
+                  "exampleUa": "Проведи вліво, щоб побачити наступне фото."
+                },
+                {
+                  "en": "take a photo / a selfie",
+                  "ua": "сфотографувати / зробити селфі",
+                  "collocation": "take, не make!",
+                  "example": "Let's take a selfie!",
+                  "exampleUa": "Зробімо селфі!",
+                  "core": true
+                },
+                {
+                  "en": "take a screenshot",
+                  "ua": "зробити скріншот",
+                  "example": "Take a screenshot and send it to me.",
+                  "exampleUa": "Зроби скріншот і надішли мені."
+                },
+                {
+                  "en": "make a video call",
+                  "ua": "зробити відеодзвінок",
+                  "example": "I make a video call to my parents every week.",
+                  "exampleUa": "Я щотижня дзвоню батькам по відео."
+                },
+                {
+                  "en": "switch to silent / mute",
+                  "ua": "увімкнути беззвучний режим",
+                  "example": "Please switch your phones to silent.",
+                  "exampleUa": "Будь ласка, увімкніть беззвучний режим.",
+                  "core": true
+                },
+                {
+                  "en": "restart / turn off",
+                  "ua": "перезавантажити / вимкнути",
+                  "example": "Try to restart your phone.",
+                  "exampleUa": "Спробуй перезавантажити телефон.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "My phone is dead.",
+                  "ua": "У мене сів телефон.",
+                  "example": "Sorry I didn't call — my phone was dead.",
+                  "exampleUa": "Вибач, що не подзвонив — телефон сів.",
+                  "core": true
+                },
+                {
+                  "en": "Can I borrow your charger?",
+                  "ua": "Можна позичити твою зарядку?",
+                  "example": "Can I borrow your charger for an hour?",
+                  "exampleUa": "Можна позичити зарядку на годину?",
+                  "core": true
+                },
+                {
+                  "en": "What's the Wi-Fi password?",
+                  "ua": "Який пароль від вайфаю?",
+                  "example": "Excuse me, what's the Wi-Fi password?",
+                  "exampleUa": "Перепрошую, який пароль від вайфаю?",
+                  "core": true
+                },
+                {
+                  "en": "I'll send you a link.",
+                  "ua": "Я скину тобі посилання.",
+                  "example": "I'll send you a link to the website.",
+                  "exampleUa": "Скину тобі посилання на сайт."
+                },
+                {
+                  "en": "I'm always on my phone.",
+                  "ua": "Я постійно в телефоні.",
+                  "example": "My wife says I'm always on my phone.",
+                  "exampleUa": "Дружина каже, що я постійно в телефоні."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "There's no more ___ on my phone, so I have to delete some photos. (місце)",
+                "answers": [
+                  "storage"
+                ]
+              },
+              {
+                "text": "I dropped it, but the ___ saved it. (чохол)",
+                "answers": [
+                  "case"
+                ]
+              },
+              {
+                "text": "Switch your phone to ___ before the film starts.",
+                "answers": [
+                  "silent"
+                ]
+              },
+              {
+                "text": "The app keeps closing. Try to ___ your phone. (перезапустити)",
+                "answers": [
+                  "restart"
+                ]
+              },
+              {
+                "text": "I turned off all ___, because they never stop. (сповіщення)",
+                "answers": [
+                  "notifications"
+                ]
+              },
+              {
+                "text": "My phone is ___. Can I borrow your charger?",
+                "answers": [
+                  "dead"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Телефон",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "screen",
+                "right": "екран"
+              },
+              {
+                "left": "charger",
+                "right": "зарядка"
+              },
+              {
+                "left": "case",
+                "right": "чохол"
+              },
+              {
+                "left": "notification",
+                "right": "сповіщення"
+              },
+              {
+                "left": "settings",
+                "right": "налаштування"
+              },
+              {
+                "left": "storage",
+                "right": "пам'ять"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Що робимо з телефоном",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне дієслово.",
+            "items": [
+              {
+                "q": "Let's ___ a selfie!",
+                "options": [
+                  "take",
+                  "make",
+                  "do"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ a screenshot and send it to me.",
+                "options": [
+                  "Take",
+                  "Make",
+                  "Do"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Please ___ your phones to silent.",
+                "options": [
+                  "switch",
+                  "turn up",
+                  "put"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My phone is slow. Try to ___ it.",
+                "options": [
+                  "restart",
+                  "update up",
+                  "charge"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "My phone is ___. I need to charge it.",
+                "answers": [
+                  "dead"
+                ]
+              },
+              {
+                "text": "Can I ___ your charger?",
+                "answers": [
+                  "borrow"
+                ]
+              },
+              {
+                "text": "What's the Wi-Fi ___?",
+                "answers": [
+                  "password"
+                ]
+              },
+              {
+                "text": "I'll send you a ___ to the website.",
+                "answers": [
+                  "link"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "У мене сів телефон.",
+                "answers": [
+                  "My phone is dead.",
+                  "My phone died."
+                ]
+              },
+              {
+                "ua": "Який пароль від вайфаю?",
+                "answers": [
+                  "What's the Wi-Fi password?",
+                  "What is the Wi-Fi password?"
+                ]
+              },
+              {
+                "ua": "Я вимкнув сповіщення.",
+                "answers": [
+                  "I switched off notifications.",
+                  "I turned off notifications.",
+                  "I switched off the notifications.",
+                  "I turned off the notifications."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Ти і твій телефон",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: який у тебе телефон, які застосунки ти використовуєш щодня і скільки часу ти в телефоні.",
+            "target": "Phone vocabulary; a/an; present simple.",
+            "count": 4,
+            "examples": [
+              "I have an iPhone with a big screen.",
+              "I use a map app every day."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Що в моєму телефоні",
+          "task": "Розкажи, що є у твоєму телефоні: які застосунки (an app for…), яка камера, що ти робиш з телефоном щодня. Чи забагато часу ти в телефоні?",
+          "duration": "1–2 хв",
+          "questions": [
+            "What phone do you have?",
+            "What apps do you use every day?",
+            "Do you have an app for learning English?",
+            "How many hours a day are you on your phone?",
+            "What do you do when your battery is dead?"
+          ],
+          "useGrammar": [
+            "a / an",
+            "There is / There are"
+          ],
+          "useWords": [
+            "app",
+            "notification",
+            "take a photo",
+            "battery"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my phone and the apps I use.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What phone do you have? What apps do you use every day? Do you have an app for learning English? How many hours a day are you on your phone? What do you do when your battery is dead?\n- Encourage me to use: a / an, There is / There are, and the words: app, notification, take a photo, battery.\n- Also try to make me use these phrases: My phone is dead. | Can I borrow your charger? | What's the Wi-Fi password? | I'll send you a link. | I'm always on my phone.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (a / an, There is / There are)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Скільки в тебе застосунків?",
+          "mode": "read",
+          "task": "Прочитай статтю. Яка головна думка?",
+          "textId": "apps",
+          "showTranscript": true,
+          "before": "Скільки застосунків у твоєму телефоні?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Головне",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери відповідь.",
+            "items": [
+              {
+                "q": "What is the main idea?",
+                "options": [
+                  "Apps are useful, but we use our phones too much.",
+                  "Everybody needs eighty apps.",
+                  "Map apps are the best."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Деталі",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "How many apps does a smartphone user use every day?",
+                "options": [
+                  "about eighty",
+                  "about ten",
+                  "more than a hundred"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Which apps are the most popular?",
+                "options": [
+                  "games",
+                  "messages, music and maps",
+                  "bank apps"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How can a language app help you?",
+                "options": [
+                  "You can learn words every day.",
+                  "You never get lost.",
+                  "You can take photos."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What is the writer's advice?",
+                "options": [
+                  "Buy a new phone.",
+                  "Switch off notifications and have an hour without your phone.",
+                  "Download more apps."
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r4",
+          "title": "a чи an у тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши a або an, як у тексті.",
+            "items": [
+              {
+                "text": "___ app for the bank",
+                "answers": [
+                  "an"
+                ]
+              },
+              {
+                "text": "___ weather app",
+                "answers": [
+                  "a"
+                ]
+              },
+              {
+                "text": "___ good map app",
+                "answers": [
+                  "a"
+                ]
+              },
+              {
+                "text": "___ hour without your phone",
+                "answers": [
+                  "an"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "говорити про телефон і застосунки"
+          ]
+        }
+      ]
+    }
+  ]
+}

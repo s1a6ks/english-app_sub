@@ -1,0 +1,648 @@
+{
+  "id": "A2-57",
+  "schemaVersion": 1,
+  "title": "Місця",
+  "goal": "Тема слів: Місця.",
+  "minutes": 40,
+  "texts": {
+    "directions57": [
+      {
+        "speaker": "Visitor",
+        "voice": "airy",
+        "text": "Excuse me, I'm new here. Is there a pharmacy near here?"
+      },
+      {
+        "speaker": "Local",
+        "voice": "rounded",
+        "text": "Yes, there's one on Station Road. It's on the corner, next to the bank."
+      },
+      {
+        "speaker": "Visitor",
+        "voice": "airy",
+        "text": "Great. And where can I buy a SIM card?"
+      },
+      {
+        "speaker": "Local",
+        "voice": "rounded",
+        "text": "There's a phone shop in the shopping centre. It's on the second floor, opposite the café."
+      },
+      {
+        "speaker": "Visitor",
+        "voice": "airy",
+        "text": "Thanks! One more thing — I'm meeting a friend at the bus station. Is it far?"
+      },
+      {
+        "speaker": "Local",
+        "voice": "rounded",
+        "text": "Not at all. Go to the end of this street, and it's on the left. The buses wait at the back of the building."
+      },
+      {
+        "speaker": "Visitor",
+        "voice": "airy",
+        "text": "Perfect. Thank you so much!"
+      },
+      {
+        "speaker": "Local",
+        "voice": "rounded",
+        "text": "No problem. Enjoy your stay in Lund!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай during/while.",
+            "items": [
+              {
+                "q": "I fell asleep ___ the film.",
+                "options": [
+                  "during",
+                  "while"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He called ___ I was out.",
+                "options": [
+                  "while",
+                  "during"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I moved here two years ___.",
+                "options": [
+                  "ago",
+                  "before"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The train was ___ time.",
+                "options": [
+                  "on",
+                  "at"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: місця",
+          "source": "English Vocabulary in Use: Elementary — Unit 53 Places",
+          "groups": [
+            {
+              "title": "Місто й район",
+              "words": [
+                {
+                  "en": "area / district",
+                  "ua": "район, місцевість / район (міста)",
+                  "example": "It's a quiet area.",
+                  "exampleUa": "Це тихий район.",
+                  "core": true
+                },
+                {
+                  "en": "neighbourhood",
+                  "ua": "район, околиця",
+                  "example": "I love my neighbourhood.",
+                  "exampleUa": "Я люблю свій район.",
+                  "core": true
+                },
+                {
+                  "en": "the centre / the outskirts",
+                  "ua": "центр / околиці",
+                  "example": "We live on the outskirts of Kyiv.",
+                  "exampleUa": "Ми живемо на околиці Києва.",
+                  "core": true
+                },
+                {
+                  "en": "square / corner",
+                  "ua": "площа / ріг (вулиці)",
+                  "example": "The shop is on the corner.",
+                  "exampleUa": "Магазин на розі.",
+                  "core": true
+                },
+                {
+                  "en": "building / block of flats",
+                  "ua": "будівля / багатоквартирний будинок",
+                  "example": "We live in a big block of flats.",
+                  "exampleUa": "Ми живемо у великому багатоквартирному будинку.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Країна й світ",
+              "words": [
+                {
+                  "en": "region",
+                  "ua": "регіон, область",
+                  "example": "Lviv region is famous for its mountains.",
+                  "exampleUa": "Львівщина відома горами.",
+                  "core": true
+                },
+                {
+                  "en": "capital city",
+                  "ua": "столиця",
+                  "example": "Stockholm is the capital city of Sweden.",
+                  "exampleUa": "Стокгольм — столиця Швеції."
+                },
+                {
+                  "en": "abroad",
+                  "ua": "за кордоном",
+                  "example": "She lives abroad.",
+                  "exampleUa": "Вона живе за кордоном."
+                },
+                {
+                  "en": "the countryside / the coast",
+                  "ua": "сільська місцевість / узбережжя",
+                  "example": "We have a house on the coast.",
+                  "exampleUa": "У нас будинок на узбережжі.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Близько й далеко",
+              "words": [
+                {
+                  "en": "near / nearby",
+                  "ua": "поблизу / неподалік",
+                  "example": "Is there a bank nearby?",
+                  "exampleUa": "Тут поблизу є банк?",
+                  "core": true
+                },
+                {
+                  "en": "far (from)",
+                  "ua": "далеко (від)",
+                  "example": "Is it far from here?",
+                  "exampleUa": "Це далеко звідси?",
+                  "core": true
+                },
+                {
+                  "en": "a short walk / a long way",
+                  "ua": "недалеко пішки / далеко",
+                  "example": "It's a long way from the centre.",
+                  "exampleUa": "Це далеко від центру.",
+                  "core": true
+                },
+                {
+                  "en": "everywhere / somewhere / nowhere",
+                  "ua": "скрізь / десь / ніде",
+                  "example": "I looked everywhere.",
+                  "exampleUa": "Я шукав скрізь.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Будівлі й місця",
+              "words": [
+                {
+                  "en": "shopping centre / mall",
+                  "ua": "торговий центр",
+                  "example": "The phone shop is in the shopping centre.",
+                  "exampleUa": "Магазин телефонів у торговому центрі."
+                },
+                {
+                  "en": "pharmacy / chemist's",
+                  "ua": "аптека",
+                  "example": "The pharmacy is next to the bank.",
+                  "exampleUa": "Аптека поруч із банком.",
+                  "core": true
+                },
+                {
+                  "en": "bus station / train station",
+                  "ua": "автовокзал / залізничний вокзал",
+                  "example": "I'll meet you at the bus station.",
+                  "exampleUa": "Зустрінемося на автовокзалі."
+                },
+                {
+                  "en": "floor",
+                  "ua": "поверх",
+                  "collocation": "on the second floor",
+                  "example": "It's on the second floor.",
+                  "exampleUa": "Це на другому поверсі.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Is there a … near here?",
+                  "ua": "Тут поблизу є…?",
+                  "example": "Is there a pharmacy near here?",
+                  "exampleUa": "Тут поблизу є аптека?"
+                },
+                {
+                  "en": "Is it far?",
+                  "ua": "Це далеко?",
+                  "example": "The station? Is it far?",
+                  "exampleUa": "Вокзал? Далеко?",
+                  "core": true
+                },
+                {
+                  "en": "You can't miss it.",
+                  "ua": "Ви не пропустите.",
+                  "example": "It's a big red building — you can't miss it.",
+                  "exampleUa": "Це велика червона будівля — не пропустите.",
+                  "core": true
+                },
+                {
+                  "en": "I'm new here.",
+                  "ua": "Я тут новенький.",
+                  "example": "Sorry, I'm new here too.",
+                  "exampleUa": "Вибачте, я тут теж новенький.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "It's a big yellow building. You can't ___ it!",
+                "answers": [
+                  "miss"
+                ]
+              },
+              {
+                "text": "Sorry, I can't help you. I'm ___ here too.",
+                "answers": [
+                  "new"
+                ]
+              },
+              {
+                "text": "We don't live in the centre. Our flat is on the ___. (околиці)",
+                "answers": [
+                  "outskirts"
+                ]
+              },
+              {
+                "text": "There's a ___ on the corner. You can buy painkillers there.",
+                "answers": [
+                  "pharmacy"
+                ]
+              },
+              {
+                "text": "The school is a short ___ from our house.",
+                "answers": [
+                  "walk"
+                ]
+              },
+              {
+                "text": "They're building a new block of ___ behind the park.",
+                "answers": [
+                  "flats"
+                ]
+              },
+              {
+                "text": "I've looked ___ for my wallet, but it isn't here. (скрізь)",
+                "answers": [
+                  "everywhere"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Місця",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "The area at the edge of a city is the ___.",
+                "options": [
+                  "outskirts",
+                  "centre",
+                  "district"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A building with many flats is a ___ of flats.",
+                "options": [
+                  "block",
+                  "house",
+                  "group"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Is there a bank ___? — Yes, round the corner.",
+                "options": [
+                  "nearby",
+                  "near",
+                  "far"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Місця",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "neighbourhood",
+                "right": "район, околиця"
+              },
+              {
+                "left": "square",
+                "right": "площа"
+              },
+              {
+                "left": "region",
+                "right": "регіон"
+              },
+              {
+                "left": "coast",
+                "right": "узбережжя"
+              },
+              {
+                "left": "floor",
+                "right": "поверх"
+              },
+              {
+                "left": "pharmacy",
+                "right": "аптека"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Is there a pharmacy near ___?",
+                "answers": [
+                  "here"
+                ]
+              },
+              {
+                "text": "Is it ___? — No, it's a short walk.",
+                "answers": [
+                  "far"
+                ]
+              },
+              {
+                "text": "It's a big red building — you can't ___ it.",
+                "answers": [
+                  "miss"
+                ]
+              },
+              {
+                "text": "Sorry, I'm ___ here too.",
+                "answers": [
+                  "new"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Тут поблизу є аптека?",
+                "answers": [
+                  "Is there a pharmacy near here?",
+                  "Is there a chemist's near here?",
+                  "Is there a pharmacy nearby?"
+                ]
+              },
+              {
+                "ua": "Ми живемо на околиці міста.",
+                "answers": [
+                  "We live on the outskirts of the city.",
+                  "We live on the outskirts of town.",
+                  "We live on the outskirts of the town."
+                ]
+              },
+              {
+                "ua": "Вона живе за кордоном.",
+                "answers": [
+                  "She lives abroad."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твій район",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про свій район: де він, що є поблизу, що далеко, що на розі.",
+            "target": "Places vocabulary; in/at/on.",
+            "count": 4,
+            "examples": [
+              "I live in a quiet area on the outskirts.",
+              "There's a supermarket nearby."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Де що в моєму районі",
+          "task": "Розкажи, де що знаходиться у твоєму районі: магазин, аптека, зупинка (on the corner, at the end of the street, in the shopping centre, on the second floor). Потім рольова гра: турист питає дорогу.",
+          "duration": "1–2 хв",
+          "questions": [
+            "Where do you live?",
+            "Is there a pharmacy near your home?",
+            "Where is the nearest bus stop?",
+            "What's on the corner of your street?",
+            "Is your work far from home?"
+          ],
+          "useGrammar": [
+            "in / at / on (place)"
+          ],
+          "useWords": [
+            "area",
+            "nearby",
+            "on the corner",
+            "Is it far?"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: where things are in my neighbourhood.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Where do you live? Is there a pharmacy near your home? Where is the nearest bus stop? What's on the corner of your street? Is your work far from home?\n- Encourage me to use: in / at / on (place), and the words: area, nearby, on the corner, Is it far?.\n- Also try to make me use these phrases: Is there a … near here? | Is it far? | You can't miss it. | I'm new here.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (in / at / on (place))?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Де що в місті: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Що шукає турист?",
+          "textId": "directions57",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Where is the pharmacy?",
+                "options": [
+                  "on the corner, next to the bank",
+                  "in the shopping centre",
+                  "at the bus station"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where is the phone shop?",
+                "options": [
+                  "on the first floor",
+                  "on the second floor",
+                  "on the ground floor"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is opposite the phone shop?",
+                "options": [
+                  "a bank",
+                  "a café",
+                  "a pharmacy"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where is the bus station?",
+                "options": [
+                  "at the end of the street, on the left",
+                  "next to the café",
+                  "on the corner"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where do the buses wait?",
+                "options": [
+                  "at the front of the building",
+                  "at the back of the building",
+                  "in the square"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі in, at, on.",
+          "textId": "directions57",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "Is there a pharmacy near here?"
+            },
+            {
+              "text": "It's on the corner, next to the bank."
+            },
+            {
+              "text": "It's on the second floor, opposite the café."
+            },
+            {
+              "text": "Go to the end of this street, and it's on the left."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "місця в місті й районі"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,661 @@
+{
+  "id": "A2-26",
+  "schemaVersion": 1,
+  "title": "Музика й інструменти",
+  "goal": "Тема слів: Музика й інструменти.",
+  "minutes": 35,
+  "texts": {
+    "musictext": [
+      {
+        "text": "We asked four people about their musical tastes."
+      },
+      {
+        "speaker": "Sara, 24",
+        "voice": "airy",
+        "text": "I listen to pop music, mostly on my phone. I like happy songs that I can dance to. Sad ones make me cry! I go to a concert about twice a year."
+      },
+      {
+        "speaker": "Daniel, 41",
+        "voice": "rounded",
+        "text": "I play the drums in a rock band. We play in small clubs at the weekend. I prefer the old bands from the 70s to the new ones."
+      },
+      {
+        "speaker": "Lena, 17",
+        "voice": "glassy",
+        "text": "I'm learning the piano. It's difficult, but I practise every day. I like classical music — Chopin is my favourite composer."
+      },
+      {
+        "speaker": "Bohdan, 33",
+        "voice": "buttery",
+        "text": "I'm not very musical — I can't sing! But I always have music on when I work. Usually jazz or something quiet. Loud music gives me a headache."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай this/that і вільний час.",
+            "items": [
+              {
+                "q": "___ shoes are new. (на мені)",
+                "options": [
+                  "These",
+                  "This"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— I've got the job! — ___ great!",
+                "options": [
+                  "That's",
+                  "This is"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm really ___ board games.",
+                "options": [
+                  "into",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's ___ a takeaway.",
+                "options": [
+                  "order",
+                  "do"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: музика й інструменти",
+          "source": "English Vocabulary in Use: Elementary — Unit 26 Music and musical instruments",
+          "groups": [
+            {
+              "title": "Жанри",
+              "words": [
+                {
+                  "en": "pop / rock / jazz",
+                  "ua": "поп / рок / джаз",
+                  "example": "I like pop and rock.",
+                  "exampleUa": "Мені подобається поп і рок."
+                },
+                {
+                  "en": "classical music",
+                  "ua": "класична музика",
+                  "example": "She listens to classical music when she studies.",
+                  "exampleUa": "Вона слухає класику, коли вчиться."
+                },
+                {
+                  "en": "hip-hop / rap",
+                  "ua": "хіп-хоп / реп",
+                  "example": "My son loves hip-hop.",
+                  "exampleUa": "Мій син обожнює хіп-хоп."
+                },
+                {
+                  "en": "folk music",
+                  "ua": "народна музика",
+                  "example": "Ukrainian folk music is beautiful.",
+                  "exampleUa": "Українська народна музика прекрасна."
+                },
+                {
+                  "en": "electronic / dance music",
+                  "ua": "електронна / танцювальна музика",
+                  "example": "They play dance music in the club.",
+                  "exampleUa": "У клубі грає танцювальна музика."
+                }
+              ]
+            },
+            {
+              "title": "Інструменти",
+              "words": [
+                {
+                  "en": "play the guitar / piano / drums / violin",
+                  "ua": "грати на гітарі / піаніно / барабанах / скрипці",
+                  "collocation": "play + the",
+                  "example": "He plays the guitar in a band.",
+                  "exampleUa": "Він грає на гітарі в гурті.",
+                  "note": "Інструменти — з the: play the piano.",
+                  "core": true
+                },
+                {
+                  "en": "keyboard",
+                  "ua": "синтезатор, клавішні",
+                  "example": "She plays keyboard in a band.",
+                  "exampleUa": "Вона грає на клавішних у гурті."
+                },
+                {
+                  "en": "practise",
+                  "ua": "займатися, тренуватися",
+                  "example": "I practise the piano every day.",
+                  "exampleUa": "Я щодня займаюся на піаніно.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Люди й події",
+              "words": [
+                {
+                  "en": "singer / musician",
+                  "ua": "співак / музикант",
+                  "example": "She's a famous singer.",
+                  "exampleUa": "Вона відома співачка.",
+                  "core": true
+                },
+                {
+                  "en": "band",
+                  "ua": "гурт",
+                  "example": "What's your favourite band?",
+                  "exampleUa": "Який твій улюблений гурт?",
+                  "core": true
+                },
+                {
+                  "en": "composer",
+                  "ua": "композитор",
+                  "example": "Mozart is my favourite composer.",
+                  "exampleUa": "Моцарт — мій улюблений композитор."
+                },
+                {
+                  "en": "concert / gig",
+                  "ua": "концерт",
+                  "example": "We went to a gig last night.",
+                  "exampleUa": "Учора ми були на концерті.",
+                  "core": true
+                },
+                {
+                  "en": "festival",
+                  "ua": "фестиваль",
+                  "example": "We go to a music festival every summer.",
+                  "exampleUa": "Щоліта ми їздимо на музичний фестиваль."
+                },
+                {
+                  "en": "fan",
+                  "ua": "фанат",
+                  "example": "I'm a big fan of Okean Elzy.",
+                  "exampleUa": "Я великий фанат «Океану Ельзи»."
+                }
+              ]
+            },
+            {
+              "title": "Пісні й прослуховування",
+              "words": [
+                {
+                  "en": "song / album",
+                  "ua": "пісня / альбом",
+                  "example": "Their new album is great.",
+                  "exampleUa": "Їхній новий альбом чудовий.",
+                  "core": true
+                },
+                {
+                  "en": "lyrics",
+                  "ua": "слова пісні",
+                  "example": "I don't understand the lyrics.",
+                  "exampleUa": "Я не розумію слів пісні.",
+                  "core": true
+                },
+                {
+                  "en": "sing / sing along",
+                  "ua": "співати / підспівувати",
+                  "example": "Everybody sang along.",
+                  "exampleUa": "Усі підспівували.",
+                  "core": true
+                },
+                {
+                  "en": "download / stream",
+                  "ua": "завантажити / слухати онлайн",
+                  "example": "I stream music on my phone.",
+                  "exampleUa": "Я слухаю музику онлайн на телефоні.",
+                  "core": true
+                },
+                {
+                  "en": "playlist",
+                  "ua": "плейлист",
+                  "example": "I made a playlist for the party.",
+                  "exampleUa": "Я зробив плейлист для вечірки.",
+                  "core": true
+                },
+                {
+                  "en": "turn up / turn down",
+                  "ua": "зробити гучніше / тихіше",
+                  "example": "Can you turn the music down?",
+                  "exampleUa": "Можеш зробити музику тихіше?",
+                  "core": true
+                },
+                {
+                  "en": "loud / quiet",
+                  "ua": "гучний / тихий",
+                  "example": "The music was too loud.",
+                  "exampleUa": "Музика була занадто гучна.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "What kind of music do you like?",
+                  "ua": "Яку музику ти любиш?",
+                  "example": "What kind of music do you like?",
+                  "exampleUa": "Яку музику ти любиш?"
+                },
+                {
+                  "en": "I'm not very musical.",
+                  "ua": "У мене немає музичного слуху / таланту.",
+                  "example": "I'm not very musical — I can't sing!",
+                  "exampleUa": "Я не музикальний — не вмію співати!"
+                },
+                {
+                  "en": "It's my favourite song.",
+                  "ua": "Це моя улюблена пісня.",
+                  "example": "Turn it up! It's my favourite song!",
+                  "exampleUa": "Зроби гучніше! Це моя улюблена пісня!"
+                },
+                {
+                  "en": "It's stuck in my head.",
+                  "ua": "Вона застрягла в мене в голові.",
+                  "example": "That song is stuck in my head.",
+                  "exampleUa": "Ця пісня застрягла в мене в голові.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I love this song, but I don't understand the ___. (слова)",
+                "answers": [
+                  "lyrics"
+                ]
+              },
+              {
+                "text": "Turn it ___! This is my favourite part! (гучніше)",
+                "answers": [
+                  "up"
+                ]
+              },
+              {
+                "text": "That song has been stuck in my ___ all day.",
+                "answers": [
+                  "head"
+                ]
+              },
+              {
+                "text": "You won't play well if you don't ___ every day.",
+                "answers": [
+                  "practise"
+                ]
+              },
+              {
+                "text": "I've made a ___ for the party: three hours of dance music.",
+                "answers": [
+                  "playlist"
+                ]
+              },
+              {
+                "text": "The music was so ___ that the neighbours called the police.",
+                "answers": [
+                  "loud"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Інструменти й люди",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "He plays ___ guitar in a band.",
+                "options": [
+                  "the",
+                  "a",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ the piano for an hour every day.",
+                "options": [
+                  "practise",
+                  "play on",
+                  "train"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Okean Elzy is a Ukrainian rock ___.",
+                "options": [
+                  "band",
+                  "group music",
+                  "orchestra"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Пісні й прослуховування",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "lyrics",
+                "right": "слова пісні"
+              },
+              {
+                "left": "playlist",
+                "right": "плейлист"
+              },
+              {
+                "left": "gig",
+                "right": "концерт"
+              },
+              {
+                "left": "sing along",
+                "right": "підспівувати"
+              },
+              {
+                "left": "stream",
+                "right": "слухати онлайн"
+              },
+              {
+                "left": "turn down",
+                "right": "зробити тихіше"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "What ___ of music do you like?",
+                "answers": [
+                  "kind",
+                  "type",
+                  "sort"
+                ]
+              },
+              {
+                "text": "I'm not very ___ — I can't sing at all!",
+                "answers": [
+                  "musical"
+                ]
+              },
+              {
+                "text": "Can you turn the music ___? It's too loud.",
+                "answers": [
+                  "down"
+                ]
+              },
+              {
+                "text": "That song is ___ in my head!",
+                "answers": [
+                  "stuck"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Яку музику ти любиш?",
+                "answers": [
+                  "What kind of music do you like?",
+                  "What music do you like?",
+                  "What type of music do you like?"
+                ]
+              },
+              {
+                "ua": "Він грає на барабанах.",
+                "answers": [
+                  "He plays the drums."
+                ]
+              },
+              {
+                "ua": "Зроби гучніше, це моя улюблена пісня!",
+                "answers": [
+                  "Turn it up, it's my favourite song!",
+                  "Turn it up! It's my favourite song!",
+                  "Turn the music up, it's my favourite song!"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Ти і музика",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: яку музику ти любиш, чи граєш на чомусь, коли слухаєш музику, на яких концертах був.",
+            "target": "Music vocabulary; one/ones.",
+            "count": 4,
+            "examples": [
+              "I like rock music, especially the old bands.",
+              "I can't play any instruments."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Музика й магазин",
+          "task": "Розкажи про свої музичні смаки. Потім зіграй сценку в музичному магазині: обираєш навушники чи гітару (the black one, a cheaper one, the ones on the left).",
+          "duration": "1–2 хв",
+          "questions": [
+            "What kind of music do you like?",
+            "Can you play an instrument?",
+            "Do you prefer old songs or new ones?",
+            "When did you last go to a concert?",
+            "Which headphones would you like — these or those?"
+          ],
+          "useGrammar": [
+            "one / ones",
+            "this / that / these / those"
+          ],
+          "useWords": [
+            "band",
+            "play the guitar",
+            "playlist",
+            "concert"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my taste in music; then shopping for headphones (roleplay).\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What kind of music do you like? Can you play an instrument? Do you prefer old songs or new ones? When did you last go to a concert? Which headphones would you like — these or those?\n- Encourage me to use: one / ones, this / that / these / those, and the words: band, play the guitar, playlist, concert.\n- In the second half, play a shop assistant in a music shop. Make me choose between products so I use 'one' and 'ones'.\n- Also try to make me use these phrases: What kind of music do you like? | I'm not very musical. | It's my favourite song. | It's stuck in my head.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (one / ones, this / that / these / those)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Музичні смаки",
+          "mode": "read",
+          "task": "Прочитай, що розповідають четверо людей. Хто з них грає на інструменті?",
+          "textId": "musictext",
+          "showTranscript": true,
+          "before": "Яку музику ти слухаєш найчастіше?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Хто це?",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери людину.",
+            "items": [
+              {
+                "q": "Who doesn't like sad songs?",
+                "options": [
+                  "Sara",
+                  "Daniel",
+                  "Lena",
+                  "Bohdan"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who is in a band?",
+                "options": [
+                  "Sara",
+                  "Daniel",
+                  "Lena",
+                  "Bohdan"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who practises every day?",
+                "options": [
+                  "Sara",
+                  "Daniel",
+                  "Lena",
+                  "Bohdan"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "Who can't sing?",
+                "options": [
+                  "Sara",
+                  "Daniel",
+                  "Lena",
+                  "Bohdan"
+                ],
+                "answer": 3
+              },
+              {
+                "q": "Who prefers old music?",
+                "options": [
+                  "Sara",
+                  "Daniel",
+                  "Lena",
+                  "Bohdan"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who listens to music while working?",
+                "options": [
+                  "Sara",
+                  "Daniel",
+                  "Lena",
+                  "Bohdan"
+                ],
+                "answer": 3
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "one / ones у тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "Sad ___ make me cry!",
+                "answers": [
+                  "ones"
+                ]
+              },
+              {
+                "text": "I prefer the old bands to the new ___.",
+                "answers": [
+                  "ones"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "говорити про музику й інструменти (play the guitar)"
+          ]
+        }
+      ]
+    }
+  ]
+}

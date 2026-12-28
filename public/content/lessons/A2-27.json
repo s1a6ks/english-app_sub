@@ -1,0 +1,668 @@
+{
+  "id": "A2-27",
+  "schemaVersion": 1,
+  "title": "Країни, національності, мови",
+  "goal": "Тема слів: Країни, національності, мови.",
+  "minutes": 40,
+  "texts": {
+    "people27": [
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "Welcome to our podcast! Today we're talking to three people about where they're from. First, Ana."
+      },
+      {
+        "speaker": "Ana",
+        "voice": "rounded",
+        "text": "Hi! I'm from Portugal, from Porto. I speak Portuguese, of course, and some English and Spanish. Portuguese and Spanish are quite similar."
+      },
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "Thanks, Ana. And you, Kenji?"
+      },
+      {
+        "speaker": "Kenji",
+        "voice": "glassy",
+        "text": "I'm Japanese. I grew up in Osaka, but now I live in Canada. I speak Japanese and English. I don't speak any French — and in Montreal that's a problem!"
+      },
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "And finally, Oksana."
+      },
+      {
+        "speaker": "Oksana",
+        "voice": "buttery",
+        "text": "I'm Ukrainian, from Kharkiv. I speak Ukrainian and Russian, and now I'm learning Swedish because I live in Malmö. Swedish is hard, but I have some Swedish friends who help me."
+      },
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "Do you have any tips for learning languages?"
+      },
+      {
+        "speaker": "Oksana",
+        "voice": "buttery",
+        "text": "Yes — speak every day, and don't be afraid of mistakes!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай one/ones і музику.",
+            "items": [
+              {
+                "q": "I need a new ___.",
+                "options": [
+                  "one",
+                  "ones"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I prefer the old ___. (songs)",
+                "options": [
+                  "ones",
+                  "one"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He plays ___ piano.",
+                "options": [
+                  "the",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can you turn the music ___? It's too loud.",
+                "options": [
+                  "down",
+                  "up"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: країни, національності, мови",
+          "source": "English Vocabulary in Use: Elementary — Unit 27 Countries and nationalities",
+          "groups": [
+            {
+              "title": "Країни Європи",
+              "words": [
+                {
+                  "en": "Ukraine — Ukrainian",
+                  "ua": "Україна — український, українець, українська мова",
+                  "example": "She's Ukrainian. She speaks Ukrainian.",
+                  "exampleUa": "Вона українка. Вона говорить українською."
+                },
+                {
+                  "en": "Poland — Polish — a Pole",
+                  "ua": "Польща — польський — поляк",
+                  "example": "My neighbour is Polish.",
+                  "exampleUa": "Мій сусід — поляк.",
+                  "core": true
+                },
+                {
+                  "en": "Sweden — Swedish — a Swede",
+                  "ua": "Швеція — шведський — швед",
+                  "example": "He speaks Swedish.",
+                  "exampleUa": "Він говорить шведською.",
+                  "core": true
+                },
+                {
+                  "en": "Germany — German",
+                  "ua": "Німеччина — німецький, німець",
+                  "example": "German cars are popular.",
+                  "exampleUa": "Німецькі машини популярні.",
+                  "core": true
+                },
+                {
+                  "en": "France — French",
+                  "ua": "Франція — французький",
+                  "example": "I love French food.",
+                  "exampleUa": "Я люблю французьку кухню.",
+                  "core": true
+                },
+                {
+                  "en": "Spain — Spanish — a Spaniard",
+                  "ua": "Іспанія — іспанський — іспанець",
+                  "example": "Spanish is spoken in many countries.",
+                  "exampleUa": "Іспанською говорять у багатьох країнах.",
+                  "core": true
+                },
+                {
+                  "en": "Italy — Italian",
+                  "ua": "Італія — італійський",
+                  "example": "Italian pizza is the best.",
+                  "exampleUa": "Італійська піца — найкраща."
+                },
+                {
+                  "en": "the UK — British",
+                  "ua": "Велика Британія — британський",
+                  "example": "He's British, from Manchester.",
+                  "exampleUa": "Він британець, з Манчестера.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Інші країни",
+              "words": [
+                {
+                  "en": "the USA — American",
+                  "ua": "США — американський",
+                  "example": "My cousin is American.",
+                  "exampleUa": "Мій двоюрідний брат — американець."
+                },
+                {
+                  "en": "Canada — Canadian",
+                  "ua": "Канада — канадський",
+                  "example": "Canadian winters are cold.",
+                  "exampleUa": "Канадські зими холодні."
+                },
+                {
+                  "en": "Japan — Japanese",
+                  "ua": "Японія — японський",
+                  "example": "Japanese is difficult to learn.",
+                  "exampleUa": "Японську важко вчити."
+                },
+                {
+                  "en": "China — Chinese",
+                  "ua": "Китай — китайський",
+                  "example": "Chinese food is very popular.",
+                  "exampleUa": "Китайська кухня дуже популярна.",
+                  "core": true
+                },
+                {
+                  "en": "Turkey — Turkish",
+                  "ua": "Туреччина — турецький",
+                  "example": "We went to Turkey on holiday.",
+                  "exampleUa": "Ми відпочивали в Туреччині.",
+                  "core": true
+                },
+                {
+                  "en": "Brazil — Brazilian",
+                  "ua": "Бразилія — бразильський",
+                  "example": "They speak Portuguese in Brazil.",
+                  "exampleUa": "У Бразилії говорять португальською."
+                }
+              ]
+            },
+            {
+              "title": "Як говорити про походження",
+              "words": [
+                {
+                  "en": "be from…",
+                  "ua": "бути з…",
+                  "example": "I'm from Kharkiv.",
+                  "exampleUa": "Я з Харкова."
+                },
+                {
+                  "en": "grow up in…",
+                  "ua": "вирости в…",
+                  "example": "I grew up in a small town.",
+                  "exampleUa": "Я виріс у маленькому місті."
+                },
+                {
+                  "en": "nationality",
+                  "ua": "громадянство, національність",
+                  "example": "What's your nationality?",
+                  "exampleUa": "Яке твоє громадянство?",
+                  "core": true
+                },
+                {
+                  "en": "native language / mother tongue",
+                  "ua": "рідна мова",
+                  "example": "My native language is Ukrainian.",
+                  "exampleUa": "Моя рідна мова — українська.",
+                  "core": true
+                },
+                {
+                  "en": "foreign language",
+                  "ua": "іноземна мова",
+                  "example": "How many foreign languages do you speak?",
+                  "exampleUa": "Скількома іноземними мовами ти володієш?",
+                  "core": true
+                },
+                {
+                  "en": "bilingual",
+                  "ua": "двомовний",
+                  "example": "Their children are bilingual.",
+                  "exampleUa": "Їхні діти двомовні.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Where are you from?",
+                  "ua": "Звідки ти?",
+                  "example": "— Where are you from? — I'm from Ukraine.",
+                  "exampleUa": "— Звідки ти? — З України."
+                },
+                {
+                  "en": "Which part of…?",
+                  "ua": "З якої частини…?",
+                  "example": "Which part of Ukraine are you from?",
+                  "exampleUa": "З якої частини України ти?"
+                },
+                {
+                  "en": "What languages do you speak?",
+                  "ua": "Якими мовами ти говориш?",
+                  "example": "What languages do you speak?",
+                  "exampleUa": "Якими мовами ти розмовляєш?",
+                  "core": true
+                },
+                {
+                  "en": "I speak a bit of…",
+                  "ua": "Я трохи говорю…",
+                  "example": "I speak a bit of German.",
+                  "exampleUa": "Я трохи говорю німецькою.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Marta is from Warsaw, but she doesn't speak ___ at home. (польською)",
+                "answers": [
+                  "Polish"
+                ]
+              },
+              {
+                "text": "Her mum is French and her dad is English, so she's ___.",
+                "answers": [
+                  "bilingual"
+                ]
+              },
+              {
+                "text": "Which part of ___ are you from, Berlin or the south? (Німеччина)",
+                "answers": [
+                  "Germany"
+                ]
+              },
+              {
+                "text": "My ___ language is Ukrainian, but I use English every day. (рідна)",
+                "answers": [
+                  "native"
+                ]
+              },
+              {
+                "text": "I speak a ___ of Spanish, but only enough to order food.",
+                "answers": [
+                  "bit"
+                ]
+              },
+              {
+                "text": "He was born in London, so he has a ___ passport. (британський)",
+                "answers": [
+                  "British"
+                ]
+              },
+              {
+                "text": "How many ___ languages did you learn at school? (іноземних)",
+                "answers": [
+                  "foreign"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Національності",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "She's from Poland. She's ___.",
+                "options": [
+                  "Polish",
+                  "Polski",
+                  "Polander"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He's from Sweden. He speaks ___.",
+                "options": [
+                  "Swedish",
+                  "Swedian",
+                  "Swiss"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "They're from the USA. They're ___.",
+                "options": [
+                  "American",
+                  "USAian",
+                  "America"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Kenji is from Japan. He's ___.",
+                "options": [
+                  "Japanese",
+                  "Japanish",
+                  "Japan"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Країна — національність",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай країну з прикметником.",
+            "pairs": [
+              {
+                "left": "Germany",
+                "right": "German"
+              },
+              {
+                "left": "France",
+                "right": "French"
+              },
+              {
+                "left": "Spain",
+                "right": "Spanish"
+              },
+              {
+                "left": "the UK",
+                "right": "British"
+              },
+              {
+                "left": "Turkey",
+                "right": "Turkish"
+              },
+              {
+                "left": "Brazil",
+                "right": "Brazilian"
+              },
+              {
+                "left": "China",
+                "right": "Chinese"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Which ___ of Ukraine are you from?",
+                "answers": [
+                  "part"
+                ]
+              },
+              {
+                "text": "I ___ up in a small village.",
+                "answers": [
+                  "grew"
+                ]
+              },
+              {
+                "text": "My native ___ is Ukrainian.",
+                "answers": [
+                  "language"
+                ]
+              },
+              {
+                "text": "I speak a ___ of German.",
+                "answers": [
+                  "bit"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Звідки ти?",
+                "answers": [
+                  "Where are you from?"
+                ]
+              },
+              {
+                "ua": "Якими мовами ти говориш?",
+                "answers": [
+                  "What languages do you speak?",
+                  "Which languages do you speak?"
+                ]
+              },
+              {
+                "ua": "Я виріс у Харкові.",
+                "answers": [
+                  "I grew up in Kharkiv."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Ти й мови",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: звідки ти, де виріс, якими мовами говориш і яку хочеш вивчити.",
+            "target": "Countries, nationalities, languages; some/any.",
+            "count": 4,
+            "examples": [
+              "I'm Ukrainian, from Dnipro.",
+              "I speak Ukrainian, Russian and some English."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Що є й чого немає в моїй країні",
+          "task": "Розкажи, звідки ти й якими мовами говориш. Потім розкажи про свою країну: що там є (some…) і чого немає (there aren't any…).",
+          "duration": "1–2 хв",
+          "questions": [
+            "Where are you from exactly?",
+            "What languages do you speak?",
+            "Are there any mountains in your country?",
+            "Are there any famous foods from your country?",
+            "Have you got any friends from other countries?"
+          ],
+          "useGrammar": [
+            "some / any"
+          ],
+          "useWords": [
+            "nationality",
+            "grow up",
+            "native language",
+            "foreign language"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: where I'm from, languages I speak, and what there is in my country.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Where are you from exactly? What languages do you speak? Are there any mountains in your country? Are there any famous foods from your country? Have you got any friends from other countries?\n- Encourage me to use: some / any, and the words: nationality, grow up, native language, foreign language.\n- Also try to make me use these phrases: Where are you from? | Which part of…? | What languages do you speak? | I speak a bit of…\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (some / any)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Подкаст: звідки ви? Прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Звідки ці троє людей?",
+          "textId": "people27",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Which city is Ana from?",
+                "options": [
+                  "Lisbon",
+                  "Porto",
+                  "Madrid"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where does Kenji live now?",
+                "options": [
+                  "Japan",
+                  "Canada",
+                  "the USA"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What's Kenji's problem in Montreal?",
+                "options": [
+                  "He doesn't speak French.",
+                  "He doesn't speak English.",
+                  "It's too cold."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Why is Oksana learning Swedish?",
+                "options": [
+                  "for work",
+                  "because she lives in Malmö",
+                  "for fun"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is Oksana's tip?",
+                "options": [
+                  "Watch films.",
+                  "Speak every day and don't be afraid of mistakes.",
+                  "Get a teacher."
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди some і any — і поясни собі вибір.",
+          "textId": "people27",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "I speak some English and Spanish."
+            },
+            {
+              "text": "I don't speak any French."
+            },
+            {
+              "text": "Do you have any tips?"
+            },
+            {
+              "text": "Don't be afraid of mistakes!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "називати країни, національності й мови"
+          ]
+        }
+      ]
+    }
+  ]
+}

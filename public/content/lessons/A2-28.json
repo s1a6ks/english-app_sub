@@ -1,0 +1,642 @@
+{
+  "id": "A2-28",
+  "schemaVersion": 1,
+  "title": "Погода",
+  "goal": "Тема слів: Погода.",
+  "minutes": 35,
+  "texts": {
+    "forecast": [
+      {
+        "text": "Here's the weather forecast for the weekend."
+      },
+      {
+        "text": "On Saturday the north of the country will be cold and cloudy, with some snow in the mountains. In the south there'll be no snow, but there will be strong winds and some rain in the afternoon. Temperatures will be between minus two and four degrees."
+      },
+      {
+        "text": "On Sunday the weather will be much better. There won't be any rain anywhere, and there'll be no wind. It will be sunny and dry all day, but cold in the morning — there may be ice on the roads, so drive carefully."
+      },
+      {
+        "text": "Next week it will get warmer, with temperatures up to ten degrees. Spring is coming!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай some/any і країни.",
+            "items": [
+              {
+                "q": "I don't speak ___ French.",
+                "options": [
+                  "any",
+                  "some"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Would you like ___ tea?",
+                "options": [
+                  "some",
+                  "any"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He's from Poland. He's ___.",
+                "options": [
+                  "Polish",
+                  "Polander"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ up in Kharkiv.",
+                "options": [
+                  "grew",
+                  "grow"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: погода",
+          "source": "English Vocabulary in Use: Elementary — Unit 28 Weather",
+          "groups": [
+            {
+              "title": "Яка погода",
+              "words": [
+                {
+                  "en": "sunny / cloudy",
+                  "ua": "сонячно / хмарно",
+                  "example": "It's sunny today.",
+                  "exampleUa": "Сьогодні сонячно."
+                },
+                {
+                  "en": "rainy / windy / foggy",
+                  "ua": "дощить / вітряно / туманно",
+                  "example": "It was windy and rainy all day.",
+                  "exampleUa": "Увесь день було вітряно й дощило.",
+                  "core": true
+                },
+                {
+                  "en": "snowy / icy",
+                  "ua": "сніжно / ожеледиця",
+                  "example": "The roads are icy.",
+                  "exampleUa": "На дорогах ожеледиця.",
+                  "core": true
+                },
+                {
+                  "en": "hot / warm / cool / cold",
+                  "ua": "спекотно / тепло / прохолодно / холодно",
+                  "example": "It's warm but not hot.",
+                  "exampleUa": "Тепло, але не спекотно."
+                },
+                {
+                  "en": "wet / dry",
+                  "ua": "мокро, дощово / сухо",
+                  "example": "It was a wet summer.",
+                  "exampleUa": "Літо було дощове."
+                },
+                {
+                  "en": "It's freezing!",
+                  "ua": "Страшенно холодно!",
+                  "example": "Close the window — it's freezing!",
+                  "exampleUa": "Зачини вікно — страшенно холодно!",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Явища",
+              "words": [
+                {
+                  "en": "rain / it's raining",
+                  "ua": "дощ / іде дощ",
+                  "example": "It's raining again.",
+                  "exampleUa": "Знову йде дощ.",
+                  "core": true
+                },
+                {
+                  "en": "snow / it's snowing",
+                  "ua": "сніг / іде сніг",
+                  "example": "It snowed all night.",
+                  "exampleUa": "Сніг ішов усю ніч."
+                },
+                {
+                  "en": "wind / strong wind",
+                  "ua": "вітер / сильний вітер",
+                  "example": "There's a strong wind today.",
+                  "exampleUa": "Сьогодні сильний вітер."
+                },
+                {
+                  "en": "storm / thunder / lightning",
+                  "ua": "гроза / грім / блискавка",
+                  "example": "There was a storm last night.",
+                  "exampleUa": "Учора ввечері була гроза.",
+                  "core": true
+                },
+                {
+                  "en": "shower",
+                  "ua": "короткий дощ, злива",
+                  "example": "There'll be some showers in the afternoon.",
+                  "exampleUa": "Удень будуть короткі дощі.",
+                  "core": true
+                },
+                {
+                  "en": "fog / ice",
+                  "ua": "туман / лід",
+                  "example": "There's ice on the roads.",
+                  "exampleUa": "На дорогах лід."
+                }
+              ]
+            },
+            {
+              "title": "Температура й прогноз",
+              "words": [
+                {
+                  "en": "temperature",
+                  "ua": "температура",
+                  "example": "The temperature is ten degrees.",
+                  "exampleUa": "Температура — десять градусів."
+                },
+                {
+                  "en": "degrees / minus",
+                  "ua": "градуси / мінус",
+                  "example": "It's minus five outside.",
+                  "exampleUa": "Надворі мінус п'ять."
+                },
+                {
+                  "en": "weather forecast",
+                  "ua": "прогноз погоди",
+                  "example": "Did you see the weather forecast?",
+                  "exampleUa": "Ти бачив прогноз погоди?",
+                  "core": true
+                },
+                {
+                  "en": "get warmer / colder",
+                  "ua": "теплішати / холоднішати",
+                  "example": "It's getting colder.",
+                  "exampleUa": "Холоднішає.",
+                  "core": true
+                },
+                {
+                  "en": "climate",
+                  "ua": "клімат",
+                  "example": "Sweden has a cold climate.",
+                  "exampleUa": "У Швеції холодний клімат.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Пори року",
+              "words": [
+                {
+                  "en": "spring / summer / autumn / winter",
+                  "ua": "весна / літо / осінь / зима",
+                  "collocation": "in spring, in winter",
+                  "example": "In winter it gets dark at three.",
+                  "exampleUa": "Взимку темніє о третій."
+                },
+                {
+                  "en": "season",
+                  "ua": "пора року",
+                  "example": "Which season do you like best?",
+                  "exampleUa": "Яка пора року тобі найбільше подобається?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "What's the weather like?",
+                  "ua": "Яка погода?",
+                  "example": "What's the weather like in Kyiv today?",
+                  "exampleUa": "Яка сьогодні погода в Києві?",
+                  "core": true
+                },
+                {
+                  "en": "It's going to rain.",
+                  "ua": "Збирається дощ.",
+                  "example": "Take an umbrella — it's going to rain.",
+                  "exampleUa": "Візьми парасольку — буде дощ.",
+                  "core": true
+                },
+                {
+                  "en": "What a lovely day!",
+                  "ua": "Який чудовий день!",
+                  "example": "What a lovely day! Let's go out.",
+                  "exampleUa": "Який чудовий день! Ходімо надвір."
+                },
+                {
+                  "en": "I hope it stays dry.",
+                  "ua": "Сподіваюся, не буде дощу.",
+                  "example": "We're having a barbecue. I hope it stays dry.",
+                  "exampleUa": "У нас барбекю. Сподіваюся, дощу не буде.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Drive slowly. The roads are ___ this morning.",
+                "answers": [
+                  "icy"
+                ]
+              },
+              {
+                "text": "It was so ___ that we couldn't see the other side of the street.",
+                "answers": [
+                  "foggy"
+                ]
+              },
+              {
+                "text": "The weather ___ says it'll snow all week.",
+                "answers": [
+                  "forecast"
+                ]
+              },
+              {
+                "text": "Take a hat. It's ___ outside! Minus fifteen.",
+                "answers": [
+                  "freezing"
+                ]
+              },
+              {
+                "text": "What's your favourite ___? I love autumn.",
+                "answers": [
+                  "season"
+                ]
+              },
+              {
+                "text": "It wasn't real rain, just a short ___. (короткий дощ)",
+                "answers": [
+                  "shower"
+                ]
+              },
+              {
+                "text": "We're having a barbecue tomorrow, so I hope it stays ___.",
+                "answers": [
+                  "dry"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Погода",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "There's a lot of wind today. It's very ___.",
+                "options": [
+                  "windy",
+                  "winder",
+                  "wind"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Drive carefully. The roads are ___.",
+                "options": [
+                  "icy",
+                  "ice",
+                  "icing"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's minus fifteen. It's ___!",
+                "options": [
+                  "freezing",
+                  "warm",
+                  "cool"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Did you see the weather ___?",
+                "options": [
+                  "forecast",
+                  "report time",
+                  "news"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Явища",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "storm",
+                "right": "гроза"
+              },
+              {
+                "left": "thunder",
+                "right": "грім"
+              },
+              {
+                "left": "lightning",
+                "right": "блискавка"
+              },
+              {
+                "left": "shower",
+                "right": "короткий дощ"
+              },
+              {
+                "left": "climate",
+                "right": "клімат"
+              },
+              {
+                "left": "season",
+                "right": "пора року"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "What's the weather ___ in Lviv today?",
+                "answers": [
+                  "like"
+                ]
+              },
+              {
+                "text": "Take an umbrella. It's ___ to rain.",
+                "answers": [
+                  "going"
+                ]
+              },
+              {
+                "text": "What a ___ day! Let's go to the park.",
+                "answers": [
+                  "lovely",
+                  "beautiful",
+                  "nice"
+                ]
+              },
+              {
+                "text": "It's getting ___. Put on a jumper.",
+                "answers": [
+                  "colder",
+                  "cold"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Яка погода?",
+                "answers": [
+                  "What's the weather like?",
+                  "What is the weather like?"
+                ]
+              },
+              {
+                "ua": "Надворі мінус п'ять.",
+                "answers": [
+                  "It's minus five outside.",
+                  "It is minus five outside."
+                ]
+              },
+              {
+                "ua": "Холоднішає.",
+                "answers": [
+                  "It's getting colder.",
+                  "It is getting colder.",
+                  "It's getting cold."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твій клімат",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про погоду у твоєму місті: яка зима й літо, яку пору року ти любиш і чому.",
+            "target": "Weather vocabulary; no / not any.",
+            "count": 4,
+            "examples": [
+              "In my town winters are cold and snowy.",
+              "My favourite season is autumn."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Прогноз погоди",
+          "task": "Будь синоптиком: розкажи прогноз погоди на вихідні (there isn't any snow, there will be no wind…). Потім поговоріть про клімат твоєї країни.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What's the weather like today?",
+            "What's the weather going to be like at the weekend?",
+            "What's winter like in your country?",
+            "Which season do you like best?",
+            "What do you do when it rains all day?"
+          ],
+          "useGrammar": [
+            "not any / no / none"
+          ],
+          "useWords": [
+            "windy",
+            "temperature",
+            "forecast",
+            "get warmer"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: a weather forecast and the climate in my country.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What's the weather like today? What's the weather going to be like at the weekend? What's winter like in your country? Which season do you like best? What do you do when it rains all day?\n- Encourage me to use: not any / no / none, and the words: windy, temperature, forecast, get warmer.\n- Also try to make me use these phrases: What's the weather like? | It's going to rain. | What a lovely day! | I hope it stays dry.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (not any / no / none)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Прогноз на вихідні",
+          "mode": "read",
+          "task": "Прочитай прогноз. Коли краще поїхати за місто — у суботу чи неділю?",
+          "textId": "forecast",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Where will there be snow on Saturday?",
+                "options": [
+                  "in the south",
+                  "in the mountains in the north",
+                  "everywhere"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What will the south have on Saturday?",
+                "options": [
+                  "snow",
+                  "strong winds and some rain",
+                  "sun"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What will Sunday be like?",
+                "options": [
+                  "sunny and dry",
+                  "rainy",
+                  "windy"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Why should people drive carefully on Sunday morning?",
+                "options": [
+                  "fog",
+                  "ice on the roads",
+                  "snow"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What will happen next week?",
+                "options": [
+                  "It will get colder.",
+                  "It will get warmer.",
+                  "It will snow."
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Заперечення в тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "In the south there'll be ___ snow.",
+                "answers": [
+                  "no"
+                ]
+              },
+              {
+                "text": "There won't be ___ rain anywhere.",
+                "answers": [
+                  "any"
+                ]
+              },
+              {
+                "text": "There'll be ___ wind.",
+                "answers": [
+                  "no"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "говорити про погоду й клімат"
+          ]
+        }
+      ]
+    }
+  ]
+}

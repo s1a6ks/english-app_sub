@@ -1,0 +1,1046 @@
+{
+  "id": "A2-03",
+  "schemaVersion": 1,
+  "title": "Здоров'я й хвороби",
+  "goal": "Тема слів: Здоров'я й хвороби.",
+  "minutes": 50,
+  "texts": {
+    "doctor": [
+      {
+        "speaker": "Doctor",
+        "voice": "airy",
+        "text": "Good morning. Come in and sit down. What's the problem?"
+      },
+      {
+        "speaker": "Andriy",
+        "voice": "rounded",
+        "text": "Good morning. I've got a terrible headache and a sore throat."
+      },
+      {
+        "speaker": "Doctor",
+        "voice": "airy",
+        "text": "When did it start?"
+      },
+      {
+        "speaker": "Andriy",
+        "voice": "rounded",
+        "text": "Three days ago. I feel very tired, and I don't want to eat."
+      },
+      {
+        "speaker": "Doctor",
+        "voice": "airy",
+        "text": "Have you got a temperature?"
+      },
+      {
+        "speaker": "Andriy",
+        "voice": "rounded",
+        "text": "Yes. It was thirty-eight this morning."
+      },
+      {
+        "speaker": "Doctor",
+        "voice": "airy",
+        "text": "Let me look at your throat. Hmm… It's not serious. I think it's flu. You need to stay in bed for a few days."
+      },
+      {
+        "speaker": "Andriy",
+        "voice": "rounded",
+        "text": "Can I go to work? I have an important meeting on Thursday."
+      },
+      {
+        "speaker": "Doctor",
+        "voice": "airy",
+        "text": "No, you should stay at home. Try to drink a lot of water, and take these tablets twice a day."
+      },
+      {
+        "speaker": "Andriy",
+        "voice": "rounded",
+        "text": "Do I need to stop going to the gym?"
+      },
+      {
+        "speaker": "Doctor",
+        "voice": "airy",
+        "text": "Yes, no sport this week. And please stop working on your laptop late at night. You need to sleep."
+      },
+      {
+        "speaker": "Andriy",
+        "voice": "rounded",
+        "text": "All right. I'll try. Thank you, doctor."
+      },
+      {
+        "speaker": "Doctor",
+        "voice": "airy",
+        "text": "You're welcome. If you don't feel better in five days, make another appointment."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай форми дієслова й опис людей.",
+            "items": [
+              {
+                "q": "I can ___ the guitar.",
+                "options": [
+                  "play",
+                  "to play",
+                  "playing"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We're going ___ a new flat.",
+                "options": [
+                  "rent",
+                  "to rent",
+                  "renting"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "— What is she ___? — She's very friendly.",
+                "options": [
+                  "like",
+                  "look like"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He doesn't do anything all day. He's so ___.",
+                "options": [
+                  "lazy",
+                  "shy",
+                  "slim"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: здоров'я й хвороби",
+          "source": "English Vocabulary in Use: Elementary — Unit 6 Health and illness",
+          "groups": [
+            {
+              "title": "Симптоми",
+              "words": [
+                {
+                  "en": "a headache",
+                  "ua": "головний біль",
+                  "collocation": "stomach ache, toothache, backache",
+                  "example": "I have a terrible headache.",
+                  "exampleUa": "У мене жахливо болить голова.",
+                  "core": true
+                },
+                {
+                  "en": "a sore throat",
+                  "ua": "біль у горлі",
+                  "example": "I can't talk much — I have a sore throat.",
+                  "exampleUa": "Не можу багато говорити — болить горло.",
+                  "core": true
+                },
+                {
+                  "en": "a temperature",
+                  "ua": "температура (підвищена)",
+                  "collocation": "have a temperature of 38",
+                  "example": "He has a high temperature.",
+                  "exampleUa": "У нього висока температура.",
+                  "core": true
+                },
+                {
+                  "en": "a cough / cough",
+                  "ua": "кашель / кашляти",
+                  "example": "She's coughing all night.",
+                  "exampleUa": "Вона кашляє всю ніч.",
+                  "note": "/kɒf/",
+                  "core": true
+                },
+                {
+                  "en": "sneeze",
+                  "ua": "чхати",
+                  "example": "I can't stop sneezing.",
+                  "exampleUa": "Не можу перестати чхати."
+                },
+                {
+                  "en": "a runny nose",
+                  "ua": "нежить",
+                  "example": "I have a runny nose and a cough.",
+                  "exampleUa": "У мене нежить і кашель."
+                },
+                {
+                  "en": "feel sick",
+                  "ua": "нудити",
+                  "example": "I feel sick — I think it was the fish.",
+                  "exampleUa": "Мене нудить — мабуть, через рибу.",
+                  "core": true
+                },
+                {
+                  "en": "feel dizzy",
+                  "ua": "паморочиться голова",
+                  "example": "I feel dizzy when I stand up.",
+                  "exampleUa": "Коли встаю, паморочиться голова."
+                },
+                {
+                  "en": "… hurts",
+                  "ua": "… болить",
+                  "collocation": "my back hurts, it hurts here",
+                  "example": "My knee hurts when I run.",
+                  "exampleUa": "Коли бігаю, болить коліно.",
+                  "note": "hurt – hurt – hurt",
+                  "core": true
+                },
+                {
+                  "en": "a pain (in…)",
+                  "ua": "біль (у…)",
+                  "collocation": "a pain in my chest",
+                  "example": "I have a pain in my back.",
+                  "exampleUa": "У мене біль у спині."
+                }
+              ]
+            },
+            {
+              "title": "Хвороби й травми",
+              "words": [
+                {
+                  "en": "ill / sick",
+                  "ua": "хворий",
+                  "collocation": "be ill, feel ill",
+                  "example": "I was ill last week.",
+                  "exampleUa": "Я хворів минулого тижня."
+                },
+                {
+                  "en": "a cold",
+                  "ua": "застуда",
+                  "collocation": "have / catch a cold",
+                  "example": "I've got a cold.",
+                  "exampleUa": "Я застудився.",
+                  "core": true
+                },
+                {
+                  "en": "flu",
+                  "ua": "грип",
+                  "collocation": "have flu",
+                  "example": "Half the office has flu.",
+                  "exampleUa": "Половина офісу хворіє на грип."
+                },
+                {
+                  "en": "be allergic to",
+                  "ua": "мати алергію на",
+                  "collocation": "allergic to cats / nuts",
+                  "example": "I'm allergic to cats.",
+                  "exampleUa": "У мене алергія на котів."
+                },
+                {
+                  "en": "break your arm / leg",
+                  "ua": "зламати руку / ногу",
+                  "example": "He broke his leg skiing.",
+                  "exampleUa": "Він зламав ногу, катаючись на лижах."
+                },
+                {
+                  "en": "cut your finger",
+                  "ua": "порізати палець",
+                  "example": "I cut my finger with a knife.",
+                  "exampleUa": "Я порізав палець ножем."
+                },
+                {
+                  "en": "have an accident",
+                  "ua": "потрапити в аварію / нещасний випадок",
+                  "example": "She had an accident on her bike.",
+                  "exampleUa": "Вона впала з велосипеда."
+                }
+              ]
+            },
+            {
+              "title": "У лікаря",
+              "words": [
+                {
+                  "en": "see a doctor",
+                  "ua": "звернутися до лікаря",
+                  "collocation": "go to the doctor's",
+                  "example": "You should see a doctor.",
+                  "exampleUa": "Тобі варто звернутися до лікаря."
+                },
+                {
+                  "en": "make an appointment",
+                  "ua": "записатися на прийом",
+                  "collocation": "an appointment with the dentist",
+                  "example": "I need to make an appointment.",
+                  "exampleUa": "Мені треба записатися на прийом.",
+                  "core": true
+                },
+                {
+                  "en": "a check-up",
+                  "ua": "огляд",
+                  "collocation": "have a check-up",
+                  "example": "I have a check-up every year.",
+                  "exampleUa": "Я щороку проходжу огляд."
+                },
+                {
+                  "en": "examine",
+                  "ua": "оглядати",
+                  "example": "The doctor examined my throat.",
+                  "exampleUa": "Лікар оглянув моє горло."
+                },
+                {
+                  "en": "a prescription",
+                  "ua": "рецепт (на ліки)",
+                  "collocation": "get a prescription",
+                  "example": "The doctor gave me a prescription.",
+                  "exampleUa": "Лікар дав мені рецепт.",
+                  "note": "Рецепт страви — recipe.",
+                  "core": true
+                },
+                {
+                  "en": "a sick note",
+                  "ua": "лікарняний (довідка)",
+                  "example": "I need a sick note for my boss.",
+                  "exampleUa": "Мені потрібен лікарняний для начальника.",
+                  "core": true
+                },
+                {
+                  "en": "nurse / dentist",
+                  "ua": "медсестра / стоматолог",
+                  "example": "The nurse took my temperature.",
+                  "exampleUa": "Медсестра поміряла мені температуру."
+                },
+                {
+                  "en": "hospital / ambulance",
+                  "ua": "лікарня / швидка",
+                  "collocation": "call an ambulance",
+                  "example": "Call an ambulance!",
+                  "exampleUa": "Викличте швидку!"
+                }
+              ]
+            },
+            {
+              "title": "Лікування й аптека",
+              "words": [
+                {
+                  "en": "take medicine / tablets",
+                  "ua": "приймати ліки / таблетки",
+                  "collocation": "take two tablets a day",
+                  "example": "Take these tablets twice a day.",
+                  "exampleUa": "Приймайте ці таблетки двічі на день.",
+                  "note": "take tablets, не drink",
+                  "core": true
+                },
+                {
+                  "en": "painkillers",
+                  "ua": "знеболювальне",
+                  "example": "Take a painkiller for your headache.",
+                  "exampleUa": "Випий знеболювальне від голови.",
+                  "core": true
+                },
+                {
+                  "en": "antibiotics",
+                  "ua": "антибіотики",
+                  "example": "The doctor gave me antibiotics.",
+                  "exampleUa": "Лікар призначив антибіотики."
+                },
+                {
+                  "en": "the chemist's / pharmacy",
+                  "ua": "аптека",
+                  "example": "I need to go to the chemist's.",
+                  "exampleUa": "Мені треба в аптеку.",
+                  "core": true
+                },
+                {
+                  "en": "rest / stay in bed",
+                  "ua": "відпочивати / лежати в ліжку",
+                  "example": "You need to rest for a few days.",
+                  "exampleUa": "Вам треба кілька днів відпочити."
+                },
+                {
+                  "en": "get better",
+                  "ua": "одужувати",
+                  "example": "I hope you get better soon!",
+                  "exampleUa": "Сподіваюся, ти скоро одужаєш!",
+                  "core": true
+                },
+                {
+                  "en": "healthy / unhealthy",
+                  "ua": "здоровий / шкідливий",
+                  "example": "I try to eat healthy food.",
+                  "exampleUa": "Я намагаюся їсти здорову їжу."
+                },
+                {
+                  "en": "keep fit",
+                  "ua": "підтримувати форму",
+                  "example": "I go swimming to keep fit.",
+                  "exampleUa": "Я плаваю, щоб тримати форму."
+                }
+              ]
+            },
+            {
+              "title": "Фрази для розмови",
+              "words": [
+                {
+                  "en": "I'm not feeling very well.",
+                  "ua": "Я не дуже добре почуваюся.",
+                  "example": "Sorry, I can't come — I'm not feeling very well.",
+                  "exampleUa": "Вибач, не прийду — погано почуваюся."
+                },
+                {
+                  "en": "What's the matter?",
+                  "ua": "Що з тобою?",
+                  "example": "You look pale. What's the matter?",
+                  "exampleUa": "Ти блідий. Що з тобою?",
+                  "core": true
+                },
+                {
+                  "en": "It hurts here.",
+                  "ua": "Болить ось тут.",
+                  "example": "— Where does it hurt? — It hurts here.",
+                  "exampleUa": "— Де болить? — Ось тут."
+                },
+                {
+                  "en": "I've had a cough since Monday.",
+                  "ua": "У мене кашель з понеділка.",
+                  "collocation": "since Monday / for three days",
+                  "example": "I've had a headache for two days.",
+                  "exampleUa": "Голова болить уже два дні."
+                },
+                {
+                  "en": "Get well soon!",
+                  "ua": "Одужуй швидше!",
+                  "example": "I heard you're ill. Get well soon!",
+                  "exampleUa": "Чув, що ти хворієш. Одужуй!"
+                },
+                {
+                  "en": "Take care of yourself.",
+                  "ua": "Бережи себе.",
+                  "example": "Drink lots of water and take care of yourself.",
+                  "exampleUa": "Пий багато води й бережи себе."
+                },
+                {
+                  "en": "I'm feeling much better now.",
+                  "ua": "Мені вже набагато краще.",
+                  "example": "Thanks, I'm feeling much better now.",
+                  "exampleUa": "Дякую, мені вже набагато краще."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I shouted at the match all evening and now I've got a sore ___.",
+                "answers": [
+                  "throat"
+                ]
+              },
+              {
+                "text": "You need to show your boss a sick ___ if you're off for a week.",
+                "answers": [
+                  "note"
+                ]
+              },
+              {
+                "text": "— What's the ___? You look terrible.",
+                "answers": [
+                  "matter"
+                ]
+              },
+              {
+                "text": "I called the clinic and made an ___ for Tuesday.",
+                "answers": [
+                  "appointment"
+                ]
+              },
+              {
+                "text": "You can't buy this medicine without a ___. (рецепт)",
+                "answers": [
+                  "prescription"
+                ]
+              },
+              {
+                "text": "Her back ___ when she sits for too long. (болить)",
+                "answers": [
+                  "hurts"
+                ]
+              },
+              {
+                "text": "He's really hot. I think he's got a ___.",
+                "answers": [
+                  "temperature"
+                ]
+              },
+              {
+                "text": "Don't come too close. I've caught a ___. (застуда)",
+                "answers": [
+                  "cold"
+                ]
+              },
+              {
+                "text": "I was ill for two weeks, but I'm getting ___ now. (одужую)",
+                "answers": [
+                  "better"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Симптоми",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "I ate too much and now I feel ___.",
+                "options": [
+                  "sick",
+                  "dizzy",
+                  "hurt"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I have a ___ — I can't stop sneezing.",
+                "options": [
+                  "runny nose",
+                  "sore throat",
+                  "headache"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My back ___ after work.",
+                "options": [
+                  "hurts",
+                  "pains",
+                  "aches me"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I have a terrible ___ — I ate too much.",
+                "options": [
+                  "stomach ache",
+                  "sore throat",
+                  "cough"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "When I stand up quickly, I feel ___.",
+                "options": [
+                  "dizzy",
+                  "sick note",
+                  "allergic"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Хвороби й травми",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "I've got a ___, so I'm staying at home.",
+                "answers": [
+                  "cold"
+                ]
+              },
+              {
+                "text": "I'm ___ to nuts, so I can't eat this cake.",
+                "answers": [
+                  "allergic"
+                ]
+              },
+              {
+                "text": "He fell off his bike and ___ his arm.",
+                "answers": [
+                  "broke"
+                ]
+              },
+              {
+                "text": "Be careful with that knife — don't ___ your finger.",
+                "answers": [
+                  "cut"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "У лікаря",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "make an appointment",
+                "right": "записатися на прийом"
+              },
+              {
+                "left": "a prescription",
+                "right": "рецепт на ліки"
+              },
+              {
+                "left": "a sick note",
+                "right": "лікарняний"
+              },
+              {
+                "left": "ambulance",
+                "right": "швидка"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Лікування",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "You should ___ these tablets after meals.",
+                "options": [
+                  "take",
+                  "drink",
+                  "eat"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Take a ___ — it will help with the pain.",
+                "options": [
+                  "painkiller",
+                  "prescription",
+                  "check-up"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I hope you get ___ soon!",
+                "options": [
+                  "better",
+                  "well",
+                  "good"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I go swimming to keep ___.",
+                "options": [
+                  "fit",
+                  "healthy",
+                  "good"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери фразу, яка підходить.",
+            "items": [
+              {
+                "q": "— You look pale. ___ — I have a headache.",
+                "options": [
+                  "What's the matter?",
+                  "Get well soon!",
+                  "Take care."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I've had a cough ___ Monday.",
+                "options": [
+                  "since",
+                  "for",
+                  "from"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx6",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "У мене болить голова.",
+                "answers": [
+                  "I have a headache.",
+                  "I've got a headache."
+                ]
+              },
+              {
+                "ua": "Мені треба записатися до лікаря.",
+                "answers": [
+                  "I need to make an appointment with the doctor.",
+                  "I need to make an appointment with a doctor.",
+                  "I need to make a doctor's appointment."
+                ]
+              },
+              {
+                "ua": "Приймай ці таблетки двічі на день.",
+                "answers": [
+                  "Take these tablets twice a day."
+                ]
+              },
+              {
+                "ua": "У мене алергія на котів.",
+                "answers": [
+                  "I'm allergic to cats.",
+                  "I am allergic to cats."
+                ]
+              },
+              {
+                "ua": "Мені вже набагато краще.",
+                "answers": [
+                  "I'm feeling much better now.",
+                  "I feel much better now.",
+                  "I'm much better now."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx7",
+          "title": "Про твоє здоров'я",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: коли ти востаннє хворів, які були симптоми, що сказав лікар і що ти робиш, щоб тримати форму.",
+            "target": "Health vocabulary + past simple: symptoms, illnesses, see a doctor, take medicine, keep fit.",
+            "count": 4,
+            "examples": [
+              "Last winter I had flu and a high temperature.",
+              "The doctor told me to stay in bed."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Здоров'я й звички",
+          "task": "Розкажи про свої звички й здоров'я: що любиш робити, що хочеш змінити, що перестав робити і як ти лікуєшся, коли хворієш.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What do you enjoy doing in your free time?",
+            "What healthy habits do you have?",
+            "Is there anything you stopped doing? Why?",
+            "What do you want to change in your life?",
+            "What do you do when you have a cold?",
+            "When did you last see a doctor?"
+          ],
+          "useGrammar": [
+            "enjoy / stop + -ing",
+            "want / need / decide + to",
+            "would like to"
+          ],
+          "useWords": [
+            "have a cold",
+            "headache",
+            "take medicine",
+            "see a doctor",
+            "get better",
+            "I'm not feeling very well.",
+            "What's the matter?",
+            "It hurts here."
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: health and habits: what I enjoy doing, what I stopped doing, what I want to change, what I do when I'm ill.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What do you enjoy doing in your free time? What healthy habits do you have? Is there anything you stopped doing? Why? What do you want to change in your life? What do you do when you have a cold? When did you last see a doctor?\n- Encourage me to use: enjoy / stop + -ing, want / need / decide + to, would like to, and the words: have a cold, headache, take medicine, see a doctor, get better.\n- Sometimes play a doctor for 2–3 questions: ask me what the problem is.\n- Also try to make me use these phrases: I'm not feeling very well. | What's the matter? | It hurts here. | I've had a cough since Monday. | Get well soon! | Take care of yourself. | I'm feeling much better now.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (enjoy / stop + -ing, want / need / decide + to, would like to)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "У лікаря: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай один раз, не читаючи. Що трапилося з пацієнтом і що каже лікар?",
+          "textId": "doctor",
+          "showTranscript": false,
+          "before": "Які питання зазвичай ставить лікар?"
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Головне",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Дай відповідь після першого прослуховування.",
+            "items": [
+              {
+                "q": "What's wrong with Andriy?",
+                "options": [
+                  "He broke his leg.",
+                  "He has flu.",
+                  "He has toothache."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Can he go to work this week?",
+                "options": [
+                  "Yes",
+                  "No"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування 2: деталі",
+          "mode": "listen",
+          "task": "Послухай ще раз. Зверни увагу на симптоми, температуру й поради лікаря.",
+          "textId": "doctor",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l4",
+          "title": "Деталі",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "When did the problem start?",
+                "options": [
+                  "yesterday",
+                  "three days ago",
+                  "last week"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What was his temperature this morning?",
+                "options": [
+                  "37",
+                  "38",
+                  "39"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How often should he take the tablets?",
+                "options": [
+                  "once a day",
+                  "twice a day",
+                  "three times a day"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What should he stop doing?",
+                "options": [
+                  "working on his laptop late at night",
+                  "drinking coffee",
+                  "eating meat"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What should he do if he doesn't feel better in five days?",
+                "options": [
+                  "go to hospital",
+                  "make another appointment",
+                  "go back to work"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l5",
+          "title": "Прослухування 3: з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі дієслова, після яких іде to або -ing.",
+          "textId": "doctor",
+          "showTranscript": true
+        },
+        {
+          "type": "words",
+          "id": "l6",
+          "title": "Корисні фрази з розмови",
+          "words": [
+            {
+              "en": "What's the problem?",
+              "ua": "Що турбує?",
+              "example": "Come in and sit down. What's the problem?",
+              "exampleUa": "Заходьте, сідайте. Що вас турбує?"
+            },
+            {
+              "en": "It's not serious.",
+              "ua": "Нічого серйозного.",
+              "example": "It's not serious. I think it's flu.",
+              "exampleUa": "Нічого серйозного. Думаю, це грип."
+            },
+            {
+              "en": "stay in bed",
+              "ua": "лежати в ліжку",
+              "example": "You need to stay in bed for a few days.",
+              "exampleUa": "Вам треба кілька днів полежати в ліжку."
+            },
+            {
+              "en": "twice a day",
+              "ua": "двічі на день",
+              "collocation": "once a day, three times a day",
+              "example": "Take these tablets twice a day.",
+              "exampleUa": "Приймайте ці таблетки двічі на день."
+            },
+            {
+              "en": "I'll try.",
+              "ua": "Я спробую.",
+              "example": "All right. I'll try.",
+              "exampleUa": "Гаразд. Я спробую."
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "l7",
+          "title": "Перекажи пораду лікаря",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши дієслово у правильній формі: to … або …ing.",
+            "items": [
+              {
+                "text": "Andriy doesn't want ___ (eat).",
+                "answers": [
+                  "to eat"
+                ]
+              },
+              {
+                "text": "He needs ___ (stay) in bed for a few days.",
+                "answers": [
+                  "to stay"
+                ]
+              },
+              {
+                "text": "He should try ___ (drink) a lot of water.",
+                "answers": [
+                  "to drink",
+                  "drinking"
+                ],
+                "explain": "try to drink і try drinking — обидва правильні."
+              },
+              {
+                "text": "He has to stop ___ (go) to the gym this week.",
+                "answers": [
+                  "going"
+                ]
+              },
+              {
+                "text": "He should stop ___ (work) on his laptop late at night.",
+                "answers": [
+                  "working"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "shadowing",
+          "id": "l8",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "I've got a terrible headache and a sore throat."
+            },
+            {
+              "text": "I don't want to eat."
+            },
+            {
+              "text": "You need to stay in bed for a few days."
+            },
+            {
+              "text": "Try to drink a lot of water."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "розповісти лікарю про симптоми: headache, sore throat, temperature",
+            "зрозуміти пораду лікаря на слух"
+          ]
+        }
+      ]
+    }
+  ]
+}

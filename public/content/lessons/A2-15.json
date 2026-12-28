@@ -1,0 +1,624 @@
+{
+  "id": "A2-15",
+  "schemaVersion": 1,
+  "title": "Люди навколо — друзі, знайомі, сусіди",
+  "goal": "Тема слів: Люди навколо — друзі, знайомі, сусіди.",
+  "minutes": 40,
+  "texts": {
+    "people": [
+      {
+        "speaker": "Ira",
+        "voice": "airy",
+        "text": "Look at this photo from Max's birthday party. Do you know everyone?"
+      },
+      {
+        "speaker": "Ben",
+        "voice": "rounded",
+        "text": "Not really. Who's the tall man with the beard?"
+      },
+      {
+        "speaker": "Ira",
+        "voice": "airy",
+        "text": "That's Max's brother, Leo. He's a doctor. And the woman next to him is Leo's wife, Anna. She's my best friend's sister!"
+      },
+      {
+        "speaker": "Ben",
+        "voice": "rounded",
+        "text": "Small world! And who are the two kids?"
+      },
+      {
+        "speaker": "Ira",
+        "voice": "airy",
+        "text": "They're Leo and Anna's children. The boy's name is Tim, and the girl is Mia."
+      },
+      {
+        "speaker": "Ben",
+        "voice": "rounded",
+        "text": "And whose dog is that?"
+      },
+      {
+        "speaker": "Ira",
+        "voice": "airy",
+        "text": "That's my parents' dog, Bruno. My parents' house is next to Max's, so Bruno goes to all his parties!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай зворотні займенники й телефон.",
+            "items": [
+              {
+                "q": "I fixed it ___.",
+                "options": [
+                  "myself",
+                  "me"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I usually ___ at seven.",
+                "options": [
+                  "get dressed",
+                  "dress myself"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm busy. I'll call you ___.",
+                "options": [
+                  "back",
+                  "again back"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Hold ___, please.",
+                "options": [
+                  "on",
+                  "up"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: люди навколо — друзі, знайомі, сусіди",
+          "source": "Тема уроку: родина, друзі й знайомі",
+          "groups": [
+            {
+              "title": "Хто є хто",
+              "words": [
+                {
+                  "en": "friend / best friend / close friend",
+                  "ua": "друг / найкращий друг / близький друг",
+                  "example": "Maria is my best friend.",
+                  "exampleUa": "Марія — моя найкраща подруга.",
+                  "core": true
+                },
+                {
+                  "en": "boyfriend / girlfriend / partner",
+                  "ua": "хлопець / дівчина / партнер",
+                  "example": "This is my partner, Alex.",
+                  "exampleUa": "Це мій партнер Алекс."
+                },
+                {
+                  "en": "neighbour",
+                  "ua": "сусід",
+                  "example": "Our neighbours are very friendly.",
+                  "exampleUa": "Наші сусіди дуже привітні.",
+                  "core": true
+                },
+                {
+                  "en": "flatmate",
+                  "ua": "сусід по квартирі",
+                  "example": "I live with two flatmates.",
+                  "exampleUa": "Я живу з двома сусідами по квартирі.",
+                  "core": true
+                },
+                {
+                  "en": "colleague / classmate",
+                  "ua": "колега / однокласник",
+                  "example": "I had lunch with my colleagues.",
+                  "exampleUa": "Я обідав з колегами."
+                },
+                {
+                  "en": "an old friend of mine",
+                  "ua": "мій давній друг",
+                  "example": "Tom is an old friend of mine.",
+                  "exampleUa": "Том — мій давній друг.",
+                  "core": true
+                },
+                {
+                  "en": "someone I know",
+                  "ua": "знайомий",
+                  "example": "He's just someone I know from work.",
+                  "exampleUa": "Він просто знайомий з роботи."
+                }
+              ]
+            },
+            {
+              "title": "Стосунки",
+              "words": [
+                {
+                  "en": "get on well (with)",
+                  "ua": "добре ладнати (з)",
+                  "example": "I get on well with my brother.",
+                  "exampleUa": "Я добре ладнаю з братом.",
+                  "core": true
+                },
+                {
+                  "en": "make friends",
+                  "ua": "заводити друзів",
+                  "example": "It's hard to make friends in a new city.",
+                  "exampleUa": "У новому місті важко заводити друзів.",
+                  "core": true
+                },
+                {
+                  "en": "keep in touch",
+                  "ua": "підтримувати зв'язок",
+                  "example": "We keep in touch on WhatsApp.",
+                  "exampleUa": "Ми на зв'язку у WhatsApp.",
+                  "core": true
+                },
+                {
+                  "en": "meet up (with)",
+                  "ua": "зустрітися (з)",
+                  "example": "Let's meet up next week.",
+                  "exampleUa": "Зустріньмося наступного тижня.",
+                  "core": true
+                },
+                {
+                  "en": "fall out (with)",
+                  "ua": "посваритися (з)",
+                  "example": "I fell out with my best friend.",
+                  "exampleUa": "Я посварився з найкращим другом.",
+                  "core": true
+                },
+                {
+                  "en": "have a lot in common",
+                  "ua": "мати багато спільного",
+                  "example": "We have a lot in common.",
+                  "exampleUa": "У нас багато спільного.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Чий? Форма -'s",
+              "words": [
+                {
+                  "en": "Max's party",
+                  "ua": "вечірка Макса",
+                  "collocation": "ім'я + 's",
+                  "example": "We went to Max's party.",
+                  "exampleUa": "Ми ходили на вечірку Макса."
+                },
+                {
+                  "en": "my parents' house",
+                  "ua": "будинок моїх батьків",
+                  "collocation": "множина на -s → тільки '",
+                  "example": "My parents' house is near the sea.",
+                  "exampleUa": "Будинок моїх батьків біля моря."
+                },
+                {
+                  "en": "the children's room",
+                  "ua": "кімната дітей",
+                  "collocation": "children, men, women → 's",
+                  "example": "The children's room is upstairs.",
+                  "exampleUa": "Дитяча кімната нагорі."
+                },
+                {
+                  "en": "at my sister's",
+                  "ua": "у сестри (вдома)",
+                  "collocation": "at the doctor's, at Tom's",
+                  "example": "I'm staying at my sister's.",
+                  "exampleUa": "Я зупинився в сестри.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Small world!",
+                  "ua": "Світ тісний!",
+                  "example": "You know my cousin? Small world!",
+                  "exampleUa": "Ти знаєш мою двоюрідну сестру? Світ тісний!"
+                },
+                {
+                  "en": "How do you know each other?",
+                  "ua": "Звідки ви знайомі?",
+                  "example": "How do you know each other? — From university.",
+                  "exampleUa": "Звідки ви знайомі? — З університету.",
+                  "core": true
+                },
+                {
+                  "en": "We go back a long way.",
+                  "ua": "Ми давно знайомі.",
+                  "example": "Ivan and I go back a long way.",
+                  "exampleUa": "Ми з Іваном давно знайомі."
+                },
+                {
+                  "en": "Say hello to… for me.",
+                  "ua": "Передай привіт…",
+                  "example": "Say hello to your mum for me!",
+                  "exampleUa": "Передай привіт мамі!",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "We still ___ in touch, although he lives in Australia.",
+                "answers": [
+                  "keep"
+                ]
+              },
+              {
+                "text": "They had an argument about money and fell ___.",
+                "answers": [
+                  "out"
+                ]
+              },
+              {
+                "text": "It isn't easy to ___ friends in a new city.",
+                "answers": [
+                  "make"
+                ]
+              },
+              {
+                "text": "Shall we ___ up on Friday after work?",
+                "answers": [
+                  "meet"
+                ]
+              },
+              {
+                "text": "My ___ never washes his dishes! I need my own flat.",
+                "answers": [
+                  "flatmate"
+                ]
+              },
+              {
+                "text": "We both love fishing and old films. We've got a lot in ___.",
+                "answers": [
+                  "common"
+                ]
+              },
+              {
+                "text": "We're staying ___ my sister's while they paint our flat. (у сестри)",
+                "answers": [
+                  "at"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Хто є хто",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "She lives next door. She's my ___.",
+                "options": [
+                  "neighbour",
+                  "flatmate",
+                  "colleague"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We share a flat. He's my ___.",
+                "options": [
+                  "flatmate",
+                  "neighbour",
+                  "classmate"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I've known Tom for 20 years. He's an old friend of ___.",
+                "options": [
+                  "mine",
+                  "my",
+                  "me"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Стосунки",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне.",
+            "items": [
+              {
+                "q": "I get ___ well with my sister.",
+                "options": [
+                  "on",
+                  "up",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We live in different countries, but we keep in ___.",
+                "options": [
+                  "touch",
+                  "contact on",
+                  "call"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's hard to make ___ when you move to a new country.",
+                "options": [
+                  "friends",
+                  "friendship",
+                  "friend"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ out with my flatmate about the cleaning.",
+                "options": [
+                  "fell",
+                  "got",
+                  "made"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Світ тісний!",
+                "answers": [
+                  "Small world!",
+                  "It's a small world!"
+                ]
+              },
+              {
+                "ua": "Звідки ви знайомі?",
+                "answers": [
+                  "How do you know each other?"
+                ]
+              },
+              {
+                "ua": "Ми підтримуємо зв'язок.",
+                "answers": [
+                  "We keep in touch.",
+                  "We stay in touch."
+                ]
+              },
+              {
+                "ua": "Передай привіт мамі.",
+                "answers": [
+                  "Say hello to your mum for me.",
+                  "Say hello to your mum.",
+                  "Say hi to your mum for me.",
+                  "Say hi to your mum."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Люди навколо тебе",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про людей навколо тебе: найкращий друг, сусіди, колеги — з ким ладнаєш, з ким на зв'язку.",
+            "target": "People vocabulary; get on well, keep in touch, make friends; 's.",
+            "count": 4,
+            "examples": [
+              "My best friend's name is Ira.",
+              "I get on well with my neighbours."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Моя родина й знайомі",
+          "task": "Опиши свою родину й знайомих через 's: my brother's wife, Anna's job, my parents' house. Розкажи, з ким ти ладнаєш і з ким на зв'язку.",
+          "duration": "1–2 хв",
+          "questions": [
+            "Tell me about your brother's or sister's family.",
+            "Where is your parents' house?",
+            "Who is your best friend? How do you know each other?",
+            "Do you get on well with your neighbours?",
+            "Who do you keep in touch with from your old life?"
+          ],
+          "useGrammar": [
+            "'s / s'",
+            "my / his / her / their",
+            "mine / yours"
+          ],
+          "useWords": [
+            "best friend",
+            "neighbour",
+            "get on well",
+            "keep in touch"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my family, friends and people I know, using possessive 's.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Tell me about your brother's or sister's family. Where is your parents' house? Who is your best friend? How do you know each other? Do you get on well with your neighbours? Who do you keep in touch with from your old life?\n- Encourage me to use: 's / s', my / his / her / their, mine / yours, and the words: best friend, neighbour, get on well, keep in touch.\n- Also try to make me use these phrases: Small world! | How do you know each other? | We go back a long way. | Say hello to… for me.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly ('s / s', my / his / her / their, mine / yours)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Фото з вечірки: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Хто є на фото?",
+          "textId": "people",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Whose birthday party was it?",
+                "options": [
+                  "Ira's",
+                  "Max's",
+                  "Leo's"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who is the tall man with the beard?",
+                "options": [
+                  "Max",
+                  "Max's brother Leo",
+                  "Ben"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who is Anna?",
+                "options": [
+                  "Leo's wife",
+                  "Max's sister",
+                  "Ira's sister"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Whose children are Tim and Mia?",
+                "options": [
+                  "Max's",
+                  "Leo and Anna's",
+                  "Ira's"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Whose dog is Bruno?",
+                "options": [
+                  "Max's",
+                  "Ira's parents'",
+                  "Anna's"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі форми з 's і s'.",
+          "textId": "people",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "That's Max's brother, Leo."
+            },
+            {
+              "text": "She's my best friend's sister!"
+            },
+            {
+              "text": "They're Leo and Anna's children."
+            },
+            {
+              "text": "That's my parents' dog."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "розповісти про родину, друзів і знайомих"
+          ]
+        }
+      ]
+    }
+  ]
+}

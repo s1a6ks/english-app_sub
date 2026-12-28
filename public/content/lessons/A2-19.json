@@ -1,0 +1,718 @@
+{
+  "id": "A2-19",
+  "schemaVersion": 1,
+  "title": "Покупки онлайн",
+  "goal": "Тема слів: Покупки онлайн.",
+  "minutes": 40,
+  "texts": {
+    "call": [
+      {
+        "speaker": "Agent",
+        "voice": "airy",
+        "text": "Good morning, ShopOnline customer service. My name is Jack. How can I help you?"
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "Hi. I ordered a pair of trainers and some books last week, but there's a problem with my order."
+      },
+      {
+        "speaker": "Agent",
+        "voice": "airy",
+        "text": "I'm sorry to hear that. Could you give me the order number, please?"
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "Yes, it's 4-5-7-2-9."
+      },
+      {
+        "speaker": "Agent",
+        "voice": "airy",
+        "text": "Thank you. What's the problem?"
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "The books arrived yesterday, but the trainers didn't come. And one of the books is damaged — the cover is broken."
+      },
+      {
+        "speaker": "Agent",
+        "voice": "airy",
+        "text": "I'm sorry about that. Let me check… The trainers are out of stock at the moment. We can send them next week, or you can get a refund."
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "I'd like a refund for the trainers, please. And can I exchange the damaged book?"
+      },
+      {
+        "speaker": "Agent",
+        "voice": "airy",
+        "text": "Of course. I'll send you some information by email about how to return it. Delivery is free."
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "Great. Thanks for your help."
+      },
+      {
+        "speaker": "Agent",
+        "voice": "airy",
+        "text": "You're welcome. Have a nice day!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай злічувані й незлічувані.",
+            "items": [
+              {
+                "q": "Can I have ___ water?",
+                "options": [
+                  "some",
+                  "a"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Money ___ important.",
+                "options": [
+                  "is",
+                  "are"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "a ___ of bread",
+                "options": [
+                  "loaf",
+                  "bottle"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— Can I help you? — No thanks, I'm just ___.",
+                "options": [
+                  "looking",
+                  "watching"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: покупки онлайн",
+          "source": "English Vocabulary in Use: Elementary — Unit 20 Online shopping",
+          "groups": [
+            {
+              "title": "Замовлення",
+              "words": [
+                {
+                  "en": "an online shop",
+                  "ua": "інтернет-магазин",
+                  "example": "I buy most clothes from online shops.",
+                  "exampleUa": "Більшість одягу купую в інтернет-магазинах."
+                },
+                {
+                  "en": "order",
+                  "ua": "замовлення; замовити",
+                  "collocation": "place an order",
+                  "example": "I ordered a new phone online.",
+                  "exampleUa": "Я замовив новий телефон онлайн.",
+                  "core": true
+                },
+                {
+                  "en": "basket / cart",
+                  "ua": "кошик",
+                  "example": "Add it to your basket.",
+                  "exampleUa": "Додай у кошик.",
+                  "core": true
+                },
+                {
+                  "en": "checkout",
+                  "ua": "оформлення замовлення",
+                  "example": "Go to checkout and pay.",
+                  "exampleUa": "Перейди до оформлення й оплати.",
+                  "core": true
+                },
+                {
+                  "en": "pay online",
+                  "ua": "оплатити онлайн",
+                  "example": "You can pay online or by cash on delivery.",
+                  "exampleUa": "Можна оплатити онлайн або готівкою при отриманні."
+                },
+                {
+                  "en": "a discount code",
+                  "ua": "промокод",
+                  "example": "I have a discount code for 10% off.",
+                  "exampleUa": "У мене промокод на 10% знижки."
+                }
+              ]
+            },
+            {
+              "title": "Доставка",
+              "words": [
+                {
+                  "en": "delivery / deliver",
+                  "ua": "доставка / доставляти",
+                  "collocation": "free delivery",
+                  "example": "Delivery is free for orders over €50.",
+                  "exampleUa": "Доставка безкоштовна від €50.",
+                  "core": true
+                },
+                {
+                  "en": "delivery address",
+                  "ua": "адреса доставки",
+                  "example": "Please check your delivery address.",
+                  "exampleUa": "Перевірте адресу доставки."
+                },
+                {
+                  "en": "track a parcel",
+                  "ua": "відстежувати посилку",
+                  "example": "You can track your parcel online.",
+                  "exampleUa": "Посилку можна відстежувати онлайн.",
+                  "core": true
+                },
+                {
+                  "en": "arrive",
+                  "ua": "прибути, прийти",
+                  "example": "My order arrived two days later.",
+                  "exampleUa": "Моє замовлення прийшло через два дні.",
+                  "core": true
+                },
+                {
+                  "en": "out of stock / in stock",
+                  "ua": "немає в наявності / є в наявності",
+                  "example": "Sorry, this item is out of stock.",
+                  "exampleUa": "Вибачте, цього товару немає в наявності.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Проблеми й повернення",
+              "words": [
+                {
+                  "en": "damaged / broken",
+                  "ua": "пошкоджений / зламаний",
+                  "example": "The box arrived damaged.",
+                  "exampleUa": "Коробка прийшла пошкоджена.",
+                  "core": true
+                },
+                {
+                  "en": "the wrong size / colour",
+                  "ua": "не той розмір / колір",
+                  "example": "They sent me the wrong size.",
+                  "exampleUa": "Мені надіслали не той розмір."
+                },
+                {
+                  "en": "return",
+                  "ua": "повернути (товар)",
+                  "example": "I want to return these shoes.",
+                  "exampleUa": "Я хочу повернути це взуття.",
+                  "core": true
+                },
+                {
+                  "en": "a refund / get a refund",
+                  "ua": "повернення грошей / отримати гроші назад",
+                  "example": "Can I get a refund?",
+                  "exampleUa": "Можна отримати гроші назад?",
+                  "core": true
+                },
+                {
+                  "en": "exchange",
+                  "ua": "обміняти",
+                  "example": "Can I exchange it for a bigger size?",
+                  "exampleUa": "Можна обміняти на більший розмір?",
+                  "core": true
+                },
+                {
+                  "en": "customer service",
+                  "ua": "служба підтримки",
+                  "example": "I called customer service.",
+                  "exampleUa": "Я подзвонив у службу підтримки.",
+                  "core": true
+                },
+                {
+                  "en": "a review",
+                  "ua": "відгук",
+                  "collocation": "read / write a review",
+                  "example": "I always read reviews before I buy.",
+                  "exampleUa": "Я завжди читаю відгуки, перш ніж купити.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Незлічувані, які легко сплутати",
+              "words": [
+                {
+                  "en": "information",
+                  "ua": "інформація (незлічуване)",
+                  "collocation": "some information, a piece of information",
+                  "example": "Can you give me some information?",
+                  "exampleUa": "Можете дати трохи інформації?",
+                  "note": "~~an information~~, ~~informations~~ ✗",
+                  "core": true
+                },
+                {
+                  "en": "advice",
+                  "ua": "порада, поради (незлічуване)",
+                  "collocation": "some advice, a piece of advice",
+                  "example": "Can I give you some advice?",
+                  "exampleUa": "Можна дам тобі пораду?",
+                  "note": "~~an advice~~ ✗",
+                  "core": true
+                },
+                {
+                  "en": "news",
+                  "ua": "новини (незлічуване, однина)",
+                  "collocation": "the news is",
+                  "example": "The news is good!",
+                  "exampleUa": "Новини гарні!",
+                  "note": "news is, не are"
+                },
+                {
+                  "en": "furniture",
+                  "ua": "меблі (незлічуване)",
+                  "example": "We ordered some new furniture online.",
+                  "exampleUa": "Ми замовили нові меблі онлайн.",
+                  "core": true
+                },
+                {
+                  "en": "luggage / baggage",
+                  "ua": "багаж (незлічуване)",
+                  "example": "How much luggage do you have?",
+                  "exampleUa": "Скільки у вас багажу?"
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "My order hasn't arrived.",
+                  "ua": "Моє замовлення не прийшло.",
+                  "example": "I ordered it a week ago, but my order hasn't arrived.",
+                  "exampleUa": "Я замовив тиждень тому, а замовлення не прийшло."
+                },
+                {
+                  "en": "I'd like to return this.",
+                  "ua": "Я хочу це повернути.",
+                  "example": "It's the wrong size. I'd like to return it.",
+                  "exampleUa": "Не той розмір. Хочу повернути."
+                },
+                {
+                  "en": "Could you give me the order number?",
+                  "ua": "Назвіть номер замовлення.",
+                  "example": "Could you give me the order number, please?",
+                  "exampleUa": "Назвіть, будь ласка, номер замовлення."
+                },
+                {
+                  "en": "It arrived damaged.",
+                  "ua": "Воно прийшло пошкоджене.",
+                  "example": "The lamp arrived damaged.",
+                  "exampleUa": "Лампа прийшла пошкоджена."
+                },
+                {
+                  "en": "Thanks for your help.",
+                  "ua": "Дякую за допомогу.",
+                  "example": "Great. Thanks for your help.",
+                  "exampleUa": "Чудово. Дякую за допомогу."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "This size is out of ___. They'll have it again next week.",
+                "answers": [
+                  "stock"
+                ]
+              },
+              {
+                "text": "My parcel has been in Hamburg for five days. I ___ it every morning. (відстежую)",
+                "answers": [
+                  "track"
+                ]
+              },
+              {
+                "text": "The cup was ___ when I opened the box. (пошкоджена)",
+                "answers": [
+                  "damaged"
+                ]
+              },
+              {
+                "text": "I'd like to ___ these shoes for a bigger size. (обміняти)",
+                "answers": [
+                  "exchange"
+                ]
+              },
+              {
+                "text": "They gave me my money back. I got a full ___.",
+                "answers": [
+                  "refund"
+                ]
+              },
+              {
+                "text": "Before you buy it, read a few ___. (відгуки)",
+                "answers": [
+                  "reviews"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Замовлення й доставка",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Add the shoes to your ___ and go to checkout.",
+                "options": [
+                  "basket",
+                  "receipt",
+                  "refund"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Delivery is ___ for orders over €50.",
+                "options": [
+                  "free",
+                  "cheap off",
+                  "out of stock"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You can ___ your parcel online.",
+                "options": [
+                  "track",
+                  "deliver",
+                  "exchange"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Sorry, this item is out of ___.",
+                "options": [
+                  "stock",
+                  "order",
+                  "delivery"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Проблеми й повернення",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "damaged",
+                "right": "пошкоджений"
+              },
+              {
+                "left": "refund",
+                "right": "повернення грошей"
+              },
+              {
+                "left": "exchange",
+                "right": "обміняти"
+              },
+              {
+                "left": "return",
+                "right": "повернути товар"
+              },
+              {
+                "left": "review",
+                "right": "відгук"
+              },
+              {
+                "left": "customer service",
+                "right": "служба підтримки"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "My order hasn't ___ yet.",
+                "answers": [
+                  "arrived"
+                ]
+              },
+              {
+                "text": "I'd like to ___ these jeans — they're too small.",
+                "answers": [
+                  "return",
+                  "exchange"
+                ]
+              },
+              {
+                "text": "Could you give me the order ___, please?",
+                "answers": [
+                  "number"
+                ]
+              },
+              {
+                "text": "They sent me the wrong ___ — I ordered medium.",
+                "answers": [
+                  "size"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Моє замовлення не прийшло.",
+                "answers": [
+                  "My order hasn't arrived.",
+                  "My order has not arrived.",
+                  "My order didn't arrive."
+                ]
+              },
+              {
+                "ua": "Можна отримати гроші назад?",
+                "answers": [
+                  "Can I get a refund?",
+                  "Could I get a refund?",
+                  "Can I have a refund?"
+                ]
+              },
+              {
+                "ua": "Посилка прийшла пошкоджена.",
+                "answers": [
+                  "The parcel arrived damaged."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твій досвід",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: що ти купуєш онлайн, чи були проблеми із замовленням і що ти робив.",
+            "target": "Online shopping vocabulary; past simple.",
+            "count": 4,
+            "examples": [
+              "I often order clothes online.",
+              "Last month my parcel arrived damaged, so I got a refund."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Проблема із замовленням",
+          "task": "Розкажи, що ти замовляєш онлайн. Потім зіграй дзвінок у службу підтримки: замовлення не прийшло або прийшло пошкоджене.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What do you usually buy online?",
+            "Do you read reviews before you buy?",
+            "Have you ever had a problem with an order?",
+            "What did you do?",
+            "Do you prefer online shops or real shops? Why?"
+          ],
+          "useGrammar": [
+            "a / some",
+            "uncountable: information, advice"
+          ],
+          "useWords": [
+            "order",
+            "delivery",
+            "refund",
+            "return"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: online shopping and a problem with an order (roleplay with customer service).\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What do you usually buy online? Do you read reviews before you buy? Have you ever had a problem with an order? What did you do? Do you prefer online shops or real shops? Why?\n- Encourage me to use: a / some, uncountable: information, advice, and the words: order, delivery, refund, return.\n- In the second half, play a customer service agent and let me complain about an order.\n- Also try to make me use these phrases: My order hasn't arrived. | I'd like to return this. | Could you give me the order number? | It arrived damaged. | Thanks for your help.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (a / some, uncountable: information, advice)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Дзвінок у службу підтримки: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Яка проблема в клієнта?",
+          "textId": "call",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What did the customer order?",
+                "options": [
+                  "trainers and books",
+                  "a phone and books",
+                  "shoes and a bag"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What's the order number?",
+                "options": [
+                  "45729",
+                  "47529",
+                  "45279"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What's wrong with the book?",
+                "options": [
+                  "It's the wrong book.",
+                  "The cover is broken.",
+                  "It didn't arrive."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why didn't the trainers come?",
+                "options": [
+                  "They're out of stock.",
+                  "The address was wrong.",
+                  "They're damaged."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What does the customer want for the trainers?",
+                "options": [
+                  "an exchange",
+                  "a refund",
+                  "to wait a week"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди a / an / some з іменниками.",
+          "textId": "call",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "There's a problem with my order."
+            },
+            {
+              "text": "One of the books is damaged."
+            },
+            {
+              "text": "I'd like a refund, please."
+            },
+            {
+              "text": "Thanks for your help."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "розв'язати проблему із замовленням по телефону"
+          ]
+        }
+      ]
+    }
+  ]
+}

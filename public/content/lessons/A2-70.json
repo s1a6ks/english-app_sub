@@ -1,0 +1,483 @@
+{
+  "id": "A2-70",
+  "schemaVersion": 1,
+  "title": "Повторення слів: етапи 10–15",
+  "goal": "Тема слів: Повторення слів: етапи 10–15.",
+  "minutes": 40,
+  "texts": {
+    "part2s": [
+      {
+        "text": "A2 Key Speaking Part 2 — що це таке"
+      },
+      {
+        "text": "In Part 2 the examiner shows you and your partner some pictures on one topic — for example, different ways to spend a holiday: at the beach, in a big city, camping in the mountains, at home, visiting family."
+      },
+      {
+        "text": "First you and your partner talk together: Do you like these activities? Which one do you like best? Why? Then the examiner asks you some more questions about the topic."
+      },
+      {
+        "text": "Tip: don't just say 'yes' or 'no'. Give reasons with because, and ask your partner: What about you? Do you agree?"
+      }
+    ],
+    "plans70": [
+      {
+        "text": "New year, new plans"
+      },
+      {
+        "text": "My name is Daria, and this year is going to be a big one for me. In September I'm starting a nursing course in Malmö, so I'm going to move there in August. I've already found a room in a shared flat."
+      },
+      {
+        "text": "Before that, I have to pass a Swedish exam in June. My teacher says I should practise speaking every day, so I'm going to join a conversation group at the library."
+      },
+      {
+        "text": "I'm also going to save money — I mustn't spend everything on clothes like last year! I don't have to work in the summer, but I think I'll take a part-time job anyway."
+      },
+      {
+        "text": "Will it be easy? Probably not. But I'm sure it will be worth it."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай perfect і пасив.",
+            "items": [
+              {
+                "q": "Have you ever ___ to Japan?",
+                "options": [
+                  "been",
+                  "gone"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ him yesterday.",
+                "options": [
+                  "saw",
+                  "have seen"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The castle ___ in 1500.",
+                "options": [
+                  "was built",
+                  "built"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I've been waiting ___ an hour.",
+                "options": [
+                  "for",
+                  "since"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "examtask",
+      "kind": "test",
+      "title": "A2 Key Speaking Part 2",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "e0",
+          "title": "A2 Key Speaking Part 2",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "На іспиті A2 Key **Speaking Part 2** ти й партнер **разом обговорюєте** тему за картинками, а потім екзаменатор ставить додаткові запитання. Тут твій партнер — **ChatGPT**."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Секрет хорошої відповіді: **причина** (because…), **приклад** (for example…) і **запитання партнеру** (What about you?)."
+            }
+          ],
+          "source": "Формат іспиту"
+        },
+        {
+          "type": "text",
+          "id": "e1",
+          "title": "Як проходить Part 2",
+          "mode": "read",
+          "task": "Прочитай опис формату.",
+          "textId": "part2s",
+          "showTranscript": true
+        },
+        {
+          "type": "speaking",
+          "id": "e2",
+          "title": "A2 Key Speaking Part 2 з ChatGPT",
+          "task": "Скопіюй промпт і поговори з ChatGPT голосом. Він зіграє партнера й екзаменатора.",
+          "duration": "5 хв",
+          "questions": [
+            "Do you like going to the beach on holiday?",
+            "Which holiday do you like best? Why?",
+            "Do you prefer holidays with family or friends?",
+            "What did you do on your last holiday?",
+            "Where are you going to go next?"
+          ],
+          "useGrammar": [
+            "comparatives / superlatives",
+            "because",
+            "I prefer…",
+            "going to"
+          ],
+          "useWords": [
+            "What about you?",
+            "I agree / I don't agree",
+            "for example",
+            "I'd rather…"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: A2 Key Speaking Part 2: different holidays (beach, big city, camping in the mountains, staying at home, visiting family)\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Do you like going to the beach on holiday? Which holiday do you like best? Why? Do you prefer holidays with family or friends? What did you do on your last holiday? Where are you going to go next?\n- Encourage me to use: comparatives / superlatives, because, I prefer…, going to, and the words: What about you?, I agree / I don't agree, for example, I'd rather….\n- Act like a Cambridge A2 Key Speaking Part 2: first you are my partner and we discuss five holiday options (describe them in words since there are no pictures). Then you are the examiner and ask me 2–3 follow-up questions. At the end, give me a short score (1–5) for grammar, vocabulary and interaction, and 3 corrections.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (comparatives / superlatives, because, I prefer…, going to)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "e2r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "vr0",
+          "title": "Повторення лексики",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Нових слів немає — повторюємо лексику етапів 10–15. Якщо щось не пам'ятаєш, відкрий **Словник** або **Журнал помилок**."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Помилки з цього кроку автоматично потрапляють у журнал — переглянь їх перед фінальною перевіркою."
+            }
+          ],
+          "source": "Units 46–60"
+        },
+        {
+          "type": "exercise",
+          "id": "vr1",
+          "title": "Повторення: get, фразові дієслова, речі",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "I'm getting ___ to the cold.",
+                "options": [
+                  "used",
+                  "use",
+                  "using"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Put ___ your coat — it's cold.",
+                "options": [
+                  "on",
+                  "off",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Take an umbrella, just in ___.",
+                "options": [
+                  "case",
+                  "time",
+                  "way"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can you lend me your ___? My phone is dead. (зарядка)",
+                "options": [
+                  "charger",
+                  "plug",
+                  "socket"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We move ___ on Saturday — our first night in the new flat.",
+                "options": [
+                  "in",
+                  "on",
+                  "to"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr2",
+          "title": "Повторення: час, місця, слова-пари",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "fortnight",
+                "right": "два тижні"
+              },
+              {
+                "left": "on purpose",
+                "right": "навмисно"
+              },
+              {
+                "left": "although",
+                "right": "хоча"
+              },
+              {
+                "left": "outskirts",
+                "right": "околиці"
+              },
+              {
+                "left": "remind",
+                "right": "нагадувати"
+              },
+              {
+                "left": "borrow",
+                "right": "позичати (у когось)"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr3",
+          "title": "Повторення: суфікси й префікси",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Утвори слово.",
+            "items": [
+              {
+                "text": "Not possible = ___.",
+                "answers": [
+                  "impossible"
+                ]
+              },
+              {
+                "text": "A person who plays music = a ___.",
+                "answers": [
+                  "musician"
+                ]
+              },
+              {
+                "text": "Without care = ___.",
+                "answers": [
+                  "careless"
+                ]
+              },
+              {
+                "text": "The noun from 'decide' = ___.",
+                "answers": [
+                  "decision"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr4",
+          "title": "Твоє речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з повторення.",
+            "task": "Напиши 4 речення про свої плани (going to / will) зі словами з етапів 10–15: переїзд, фразові дієслова, час.",
+            "target": "Review vocabulary.",
+            "count": 4,
+            "examples": [
+              "Next month I'm going to move house.",
+              "I'll pack everything a fortnight before."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Плани, правила й поради",
+          "task": "Розкажи про свої плани (going to), домовленості (I'm meeting…), рішення (I'll…). Потім розкажи про правила на роботі чи вдома (must, have to, mustn't, don't have to) і дай поради другу (should).",
+          "duration": "1–2 хв",
+          "questions": [
+            "What are you going to do this year?",
+            "What are you doing this weekend?",
+            "What do you have to do at work?",
+            "What mustn't you do at work?",
+            "What advice would you give to someone learning English?"
+          ],
+          "useGrammar": [
+            "going to / will / present continuous",
+            "must / have to / mustn't / don't have to / should"
+          ],
+          "useWords": [
+            "I'm going to…",
+            "I'll…",
+            "You should…",
+            "You don't have to…"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my plans, rules and advice.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What are you going to do this year? What are you doing this weekend? What do you have to do at work? What mustn't you do at work? What advice would you give to someone learning English?\n- Encourage me to use: going to / will / present continuous, must / have to / mustn't / don't have to / should, and the words: I'm going to…, I'll…, You should…, You don't have to….\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (going to / will / present continuous, must / have to / mustn't / don't have to / should)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Нові плани Дарії",
+          "mode": "read",
+          "task": "Прочитай текст. Що Дарія збирається зробити цього року?",
+          "textId": "plans70",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What is Daria going to study?",
+                "options": [
+                  "nursing",
+                  "Swedish only",
+                  "medicine"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "When is she going to move?",
+                "options": [
+                  "in June",
+                  "in August",
+                  "in September"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does she have to do before that?",
+                "options": [
+                  "find a room",
+                  "pass a Swedish exam",
+                  "get a job"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does her teacher advise?",
+                "options": [
+                  "practise speaking every day",
+                  "read more books",
+                  "move earlier"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Does she have to work in the summer?",
+                "options": [
+                  "yes",
+                  "no"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Майбутнє й модальні в тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "this year is ___ to be a big one",
+                "answers": [
+                  "going"
+                ]
+              },
+              {
+                "text": "I ___ to pass a Swedish exam",
+                "answers": [
+                  "have"
+                ]
+              },
+              {
+                "text": "I ___ practise speaking every day",
+                "answers": [
+                  "should"
+                ]
+              },
+              {
+                "text": "I ___ spend everything on clothes",
+                "answers": [
+                  "mustn't"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "A2 Key Speaking Part 2 з ChatGPT"
+          ]
+        }
+      ]
+    }
+  ]
+}

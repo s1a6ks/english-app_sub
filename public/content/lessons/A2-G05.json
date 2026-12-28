@@ -1,0 +1,2313 @@
+{
+  "id": "A2-G05",
+  "schemaVersion": 1,
+  "title": "the чи без the",
+  "goal": "Коли потрібен the, а коли артикля немає.",
+  "minutes": 70,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u20",
+      "kind": "grammar",
+      "title": "a чи the",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Головна ідея: «якийсь» чи «той самий»",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**a / an** — «якийсь, один з багатьох». Слухач не знає, який саме, або нам це неважливо.\n\n**the** — «той самий, конкретний». І ти, і слухач **розумієте, про що саме** йдеться.\n\nУкраїнською цю різницю ми передаємо інтонацією або словами «якийсь / той». Англійською — артиклем."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I stayed in **a** hotel near the beach.",
+                  "ua": "Я жив в (якомусь) готелі біля пляжу."
+                },
+                {
+                  "en": "**The** hotel was very nice.",
+                  "ua": "Готель (той, про який я кажу) був дуже гарний."
+                },
+                {
+                  "en": "Can I ask **a** question?",
+                  "ua": "Можна запитання? (якесь)"
+                },
+                {
+                  "en": "**The** question was difficult.",
+                  "ua": "Запитання (те саме) було складне."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Порівняй: **the** походить від **that** (той), а **a** — від **one** (один). Якщо можна подумки підставити «той самий» — швидше за все, **the**."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 69"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Перша й друга згадка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Типова схема в розповіді: коли щось **згадуємо вперше** — **a / an**. Далі, коли слухач уже знає, про що мова, — **the**."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "We have **a** dog and **a** cat.",
+                  "ua": "У нас є собака й кіт."
+                },
+                {
+                  "en": "**The** dog is old, but **the** cat is young.",
+                  "ua": "Собака старий, а кіт молодий."
+                },
+                {
+                  "en": "I ordered **a** pizza and **a** salad.",
+                  "ua": "Я замовив піцу й салат."
+                },
+                {
+                  "en": "**The** pizza was cold.",
+                  "ua": "Піца була холодна."
+                },
+                {
+                  "en": "A man and a woman came in. **The** man was very tall.",
+                  "ua": "Зайшли чоловік і жінка. Чоловік був дуже високий."
+                }
+              ],
+              "title": "Розповідь"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "the — коли зрозуміло з ситуації",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**the** ставимо не тільки після першої згадки, а й коли **з ситуації зрозуміло**, яка саме річ мається на увазі — бо вона **одна** в цьому місці."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "a / an — будь-яка з багатьох",
+                "the — та, що тут одна / ми обоє знаємо"
+              ],
+              "rows": [
+                [
+                  "Is there **a** bank near here?",
+                  "Where's **the** bank? (той банк, куди ти ходиш)"
+                ],
+                [
+                  "Can I open **a** window? (якесь)",
+                  "Can you close **the** window? (оте, відчинене)"
+                ],
+                [
+                  "I need **a** doctor!",
+                  "I went to **the** doctor. (свого лікаря)"
+                ],
+                [
+                  "There's **a** café in our street.",
+                  "Let's meet at **the** café. (ми знаємо яке)"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Where's **the** bathroom?",
+                  "ua": "Де ванна? (у квартирі вона одна)"
+                },
+                {
+                  "en": "I'm in **the** kitchen.",
+                  "ua": "Я на кухні."
+                },
+                {
+                  "en": "Turn off **the** light, please.",
+                  "ua": "Вимкни світло, будь ласка."
+                },
+                {
+                  "en": "Excuse me, where's **the** reception?",
+                  "ua": "Перепрошую, де рецепція?"
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "У домі, на роботі, у готелі: **the** kitchen, **the** door, **the** boss, **the** lift, **the** pool — бо їх там одна/один."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Найчастіша помилка українців — **взагалі пропустити артикль**. Англійська майже не допускає «голий» злічуваний іменник в однині. Якщо бачиш такий у своєму реченні — зупинись і вибери: **a** чи **the**?"
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I stayed in hotel.",
+                  "right": "I stayed in **a** hotel.",
+                  "why": "Однина злічуваного — потрібен артикль."
+                },
+                {
+                  "wrong": "We have a car. A car is red.",
+                  "right": "We have a car. **The** car is red.",
+                  "why": "Друга згадка → the."
+                },
+                {
+                  "wrong": "I live in a flat. A kitchen is small.",
+                  "right": "…**The** kitchen is small.",
+                  "why": "Кухня в квартирі одна → the."
+                },
+                {
+                  "wrong": "Can you close a door?",
+                  "right": "Can you close **the** door?",
+                  "why": "Ми обоє знаємо, які двері."
+                },
+                {
+                  "wrong": "My sister is the nurse.",
+                  "right": "My sister is **a** nurse.",
+                  "why": "Професія → a."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**a / an** — якийсь, один з багатьох, перша згадка",
+                "**the** — конкретний, вже згаданий, або один у цьому місці",
+                "the kitchen, the door, the lift, the boss",
+                "Однина злічуваного **без артикля — майже завжди помилка**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "a чи the",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний артикль.",
+            "items": [
+              {
+                "q": "I booked ___ room for two nights.",
+                "options": [
+                  "a",
+                  "the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ room was very small.",
+                "options": [
+                  "The",
+                  "A"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Is there ___ gym in this hotel?",
+                "options": [
+                  "a",
+                  "the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where's ___ lift? I can't find it.",
+                "options": [
+                  "the",
+                  "a"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We have ___ dog and two cats. ___ dog is old.",
+                "options": [
+                  "a / The",
+                  "the / A",
+                  "a / A"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can you close ___ door, please?",
+                "options": [
+                  "the",
+                  "a"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I saw ___ interesting film yesterday.",
+                "options": [
+                  "an",
+                  "the"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Ніч у готелі",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "Last month we stayed in ___ small hotel by the sea.",
+                "answers": [
+                  "a"
+                ]
+              },
+              {
+                "text": "___ hotel was old, but very clean.",
+                "answers": [
+                  "The"
+                ]
+              },
+              {
+                "text": "We asked for ___ room with a view.",
+                "answers": [
+                  "a"
+                ]
+              },
+              {
+                "text": "___ room we got had no windows at all!",
+                "answers": [
+                  "The"
+                ]
+              },
+              {
+                "text": "I went back down and spoke to ___ receptionist who had given us the key.",
+                "answers": [
+                  "the"
+                ]
+              },
+              {
+                "text": "He was ___ nicest person I've met this year: he gave us the best room for free.",
+                "answers": [
+                  "the"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Can you close a window? I'm cold. (вікно одне)",
+                "answers": [
+                  "Can you close the window? I'm cold."
+                ],
+                "explain": "обоє знаємо яке — the"
+              },
+              {
+                "wrong": "I saw the good film last night. I'll tell you about it.",
+                "answers": [
+                  "I saw a good film last night. I'll tell you about it."
+                ],
+                "explain": "згадуємо вперше — a"
+              },
+              {
+                "wrong": "She's bought a car. A car is ten years old, but it works.",
+                "answers": [
+                  "She's bought a car. The car is ten years old, but it works."
+                ],
+                "explain": "уже згадали — the"
+              },
+              {
+                "wrong": "Where's a nearest cash machine?",
+                "answers": [
+                  "Where's the nearest cash machine?"
+                ],
+                "explain": "nearest — the"
+              },
+              {
+                "wrong": "He has been the driver for five years. (професія)",
+                "answers": [
+                  "He has been a driver for five years."
+                ],
+                "explain": "професія — a"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Ти замкнув двері, коли виходив?",
+                "answers": [
+                  "Did you lock the door when you left?",
+                  "Did you lock the door when you were leaving?"
+                ]
+              },
+              {
+                "ua": "Нам потрібен номер на дві ночі. Номер має бути тихий.",
+                "answers": [
+                  "We need a room for two nights. The room should be quiet.",
+                  "We need a room for two nights. The room must be quiet."
+                ]
+              },
+              {
+                "ua": "На вечірці я познайомився з дівчиною, а дівчина виявилася моєю сусідкою.",
+                "answers": [
+                  "I met a girl at the party, and the girl was my neighbour.",
+                  "At the party I met a girl, and the girl turned out to be my neighbour.",
+                  "I met a girl at a party, and the girl was my neighbour."
+                ]
+              },
+              {
+                "ua": "Якщо побачиш вільний столик, сідай.",
+                "answers": [
+                  "If you see a free table, sit down.",
+                  "If you see a free table, take a seat."
+                ]
+              },
+              {
+                "ua": "Сонце сідало, коли ми дійшли до пляжу.",
+                "answers": [
+                  "The sun was going down when we got to the beach.",
+                  "The sun was setting when we got to the beach.",
+                  "The sun was setting when we reached the beach."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Опиши готель.",
+            "task": "Напиши 4 речення про готель, де ти зупинявся (або уяви): спочатку з a/an, потім з the про те саме.",
+            "target": "a/an for first mention, the for second mention or unique things.",
+            "count": 4,
+            "examples": [
+              "Last year I stayed in a small hotel in Lviv.",
+              "The hotel had a beautiful garden."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u21",
+      "kind": "grammar",
+      "title": "the",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "the з речами, які єдині",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Деякі речі існують **в одному екземплярі** — для всіх. Тому з ними завжди **the**: усім зрозуміло, про що мова."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**The** sun is very hot today.",
+                  "ua": "Сьогодні дуже пече сонце."
+                },
+                {
+                  "en": "Look at **the** moon!",
+                  "ua": "Подивись на місяць!"
+                },
+                {
+                  "en": "**The** sky is blue.",
+                  "ua": "Небо блакитне."
+                },
+                {
+                  "en": "I love swimming in **the** sea.",
+                  "ua": "Я люблю плавати в морі."
+                },
+                {
+                  "en": "It's the biggest city in **the** world.",
+                  "ua": "Це найбільше місто у світі."
+                },
+                {
+                  "en": "I found it on **the** internet.",
+                  "ua": "Я знайшов це в інтернеті."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Так само: **the** capital (столиця країни), **the** government, **the** police, **the** environment."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 70"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "the з «єдиними за змістом»",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Є слова, які за змістом роблять річ єдиною — і тому вимагають **the**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Слово",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "**найвищий ступінь** (the best, the biggest…)",
+                  "It's **the best** pizza in town. **The most** beautiful city."
+                ],
+                [
+                  "**the same** (той самий)",
+                  "We live in **the same** street."
+                ],
+                [
+                  "**the first / the second / the last**",
+                  "It's **the first** time I've been here. **The last** bus is at 11."
+                ],
+                [
+                  "**the only** (єдиний)",
+                  "She's **the only** child in the family."
+                ],
+                [
+                  "**the next / the following** (у розповіді)",
+                  "**The next** day we went to the beach."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "He's **the best** player in the team.",
+                  "ua": "Він найкращий гравець команди."
+                },
+                {
+                  "en": "We were born on **the same** day.",
+                  "ua": "Ми народилися в один день."
+                },
+                {
+                  "en": "This is **the last** question.",
+                  "ua": "Це останнє запитання."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "the: напрямок, розваги, ЗМІ",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Ситуація",
+                "З the"
+              ],
+              "rows": [
+                [
+                  "напрямок і місце",
+                  "on **the** left, on **the** right, in **the** middle, at **the** top, at **the** end"
+                ],
+                [
+                  "розваги",
+                  "go to **the** cinema, **the** theatre"
+                ],
+                [
+                  "радіо, газети",
+                  "listen to **the** radio, read it in **the** newspaper"
+                ],
+                [
+                  "музичні інструменти",
+                  "play **the** guitar, **the** piano"
+                ],
+                [
+                  "сторони світу",
+                  "in **the** north, **the** south, **the** east, **the** west"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "The toilets are on **the** left.",
+                  "ua": "Туалети ліворуч."
+                },
+                {
+                  "en": "Let's go to **the** cinema.",
+                  "ua": "Ходімо в кіно."
+                },
+                {
+                  "en": "I listen to **the** radio in the car.",
+                  "ua": "Я слухаю радіо в машині."
+                },
+                {
+                  "en": "She plays **the** piano.",
+                  "ua": "Вона грає на піаніно."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Коли the НЕ ставимо + шпаргалка",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Без the",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "**TV** (дивитися)",
+                  "watch **TV** — але turn off **the** TV (апарат)"
+                ],
+                [
+                  "**прийоми їжі**",
+                  "have **breakfast / lunch / dinner**, What's for dinner?"
+                ],
+                [
+                  "**дні, місяці, свята**",
+                  "on **Monday**, in **June**, at **Christmas**"
+                ],
+                [
+                  "**next / last + час** (від сьогодні)",
+                  "**next** week, **last** year, **next** Monday"
+                ],
+                [
+                  "**спорт**",
+                  "play **football**, play **tennis**"
+                ]
+              ]
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I watched the TV all evening.",
+                  "right": "I watched **TV** all evening.",
+                  "why": "watch TV — без the."
+                },
+                {
+                  "wrong": "Sun is shining.",
+                  "right": "**The** sun is shining.",
+                  "why": "Сонце одне — the."
+                },
+                {
+                  "wrong": "It's best restaurant in town.",
+                  "right": "It's **the** best restaurant in town.",
+                  "why": "Найвищий ступінь — the."
+                },
+                {
+                  "wrong": "We had the lunch at one.",
+                  "right": "We had **lunch** at one.",
+                  "why": "Прийоми їжі — без the."
+                },
+                {
+                  "wrong": "See you the next week!",
+                  "right": "See you **next** week!",
+                  "why": "next week — без the."
+                },
+                {
+                  "wrong": "The toilets are on left.",
+                  "right": "…on **the** left.",
+                  "why": "on the left."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**the** sun / moon / sky / sea / world / internet",
+                "**the** best, **the** same, **the** first / last / only",
+                "on **the** left, go to **the** cinema, listen to **the** radio, play **the** guitar",
+                "**без the**: watch TV, have lunch, on Monday, next week, play football"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "the чи без нього",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "___ sun is very hot today.",
+                "options": [
+                  "The",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I usually watch ___ TV in the evening.",
+                "options": [
+                  "—",
+                  "the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We have ___ breakfast at seven.",
+                "options": [
+                  "—",
+                  "the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's ___ best restaurant in town.",
+                "options": [
+                  "the",
+                  "a"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The toilets are on ___ left.",
+                "options": [
+                  "the",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's go to ___ cinema tonight.",
+                "options": [
+                  "the",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "See you ___ next week!",
+                "options": [
+                  "—",
+                  "the"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Ресторан на даху",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "It's on ___ top floor of a tall building.",
+                "answers": [
+                  "the"
+                ]
+              },
+              {
+                "text": "You can see ___ moon and half the city from there.",
+                "answers": [
+                  "the"
+                ]
+              },
+              {
+                "text": "We went there for ___ first time in May.",
+                "answers": [
+                  "the"
+                ]
+              },
+              {
+                "text": "We were sitting outside when ___ sky went dark.",
+                "answers": [
+                  "the"
+                ]
+              },
+              {
+                "text": "We moved inside and had ___ same soup as last time.",
+                "answers": [
+                  "the"
+                ]
+              },
+              {
+                "text": "We'd planned to stay late, but at ___ end of the evening we were freezing.",
+                "answers": [
+                  "the"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Turn off radio, I'm trying to sleep.",
+                "answers": [
+                  "Turn off the radio, I'm trying to sleep."
+                ],
+                "explain": "the radio"
+              },
+              {
+                "wrong": "She lives on second floor, next to the lift.",
+                "answers": [
+                  "She lives on the second floor, next to the lift."
+                ],
+                "explain": "порядковий — the"
+              },
+              {
+                "wrong": "We've had the lunch at that place many times.",
+                "answers": [
+                  "We've had lunch at that place many times."
+                ],
+                "explain": "їжа протягом дня — без the"
+              },
+              {
+                "wrong": "He was the only person who had read a same book.",
+                "answers": [
+                  "He was the only person who had read the same book."
+                ],
+                "explain": "the same"
+              },
+              {
+                "wrong": "What's on the TV tonight?",
+                "answers": [
+                  "What's on TV tonight?"
+                ],
+                "explain": "on TV — без the"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Ми повечеряли, а потім подивилися на зорі в небі.",
+                "answers": [
+                  "We had dinner and then looked at the stars in the sky.",
+                  "We had dinner and then we looked at the stars in the sky."
+                ]
+              },
+              {
+                "ua": "Туалет наприкінці коридору, ліворуч.",
+                "answers": [
+                  "The toilet is at the end of the corridor, on the left.",
+                  "The toilet is at the end of the hall, on the left."
+                ]
+              },
+              {
+                "ua": "Це найкраща піца, яку я коли-небудь їв.",
+                "answers": [
+                  "This is the best pizza I've ever eaten.",
+                  "It's the best pizza I've ever had.",
+                  "This is the best pizza I've ever had."
+                ]
+              },
+              {
+                "ua": "Я шукав інформацію в інтернеті, але нічого не знайшов.",
+                "answers": [
+                  "I looked for information on the internet, but I didn't find anything.",
+                  "I was looking for information on the internet, but I didn't find anything.",
+                  "I looked for information on the internet but found nothing."
+                ]
+              },
+              {
+                "ua": "Ми сиділи в тій самій кімнаті, але не розмовляли.",
+                "answers": [
+                  "We were sitting in the same room, but we weren't talking.",
+                  "We were in the same room, but we didn't talk.",
+                  "We sat in the same room, but we didn't talk."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Твій улюблений ресторан.",
+            "task": "Напиши 4 речення про улюблене кафе чи ресторан з the і без: the best…, the first time…, have lunch, on the left…",
+            "target": "the with unique things, superlatives, the same/first/only; no the with meals, TV, next/last.",
+            "count": 4,
+            "examples": [
+              "It's the best café in my town.",
+              "We usually have lunch there on Saturdays."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u22",
+      "kind": "grammar",
+      "title": "go to…",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Місця без артикля",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Деякі місця вживаємо **без артикля**, коли маємо на увазі не будівлю, а **діяльність, для якої туди ходимо**: до школи — вчитися, на роботу — працювати, у ліжко — спати."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Місце",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "**work**",
+                  "go to **work**, be at **work**, start / finish **work**, leave **work**"
+                ],
+                [
+                  "**school, university, college**",
+                  "go to **school**, be at **university**, leave **school** (закінчити)"
+                ],
+                [
+                  "**home**",
+                  "go **home**, come **home**, get **home** — **без to!**; be at **home**, stay at **home**"
+                ],
+                [
+                  "**bed**",
+                  "go to **bed**, be in **bed**, stay in **bed**"
+                ],
+                [
+                  "**hospital** (як пацієнт)",
+                  "be in **hospital**, go to **hospital**"
+                ],
+                [
+                  "**prison, church**",
+                  "be in **prison**, go to **church** (на службу)"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I go to **work** by bus.",
+                  "ua": "Я їжджу на роботу автобусом."
+                },
+                {
+                  "en": "The kids are at **school** until three.",
+                  "ua": "Діти в школі до третьої."
+                },
+                {
+                  "en": "It's late. Let's go **home**.",
+                  "ua": "Вже пізно. Ходімо додому."
+                },
+                {
+                  "en": "I stayed at **home** all weekend.",
+                  "ua": "Я всі вихідні був удома."
+                },
+                {
+                  "en": "I'm tired. I'm going to **bed**.",
+                  "ua": "Я втомився. Йду спати."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 71"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "home — окремий випадок",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**home** — найчастіша пастка. Після дієслів руху (**go, come, get, arrive, walk, drive**) — **без to**. А коли кажемо «бути вдома» — **at home**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Рух (куди?)",
+                "Місце (де?)"
+              ],
+              "rows": [
+                [
+                  "go **home**",
+                  "be **at home**"
+                ],
+                [
+                  "come **home** late",
+                  "stay **at home**"
+                ],
+                [
+                  "get **home** at six",
+                  "work **at home** / from home"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "What time did you get **home**?",
+                  "ua": "О котрій ти дістався додому?"
+                },
+                {
+                  "en": "I walk **home** from work.",
+                  "ua": "Я йду з роботи додому пішки."
+                },
+                {
+                  "en": "Is anyone **at home**?",
+                  "ua": "Хтось є вдома?"
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "~~go to home~~ ✗ — найпоширеніша помилка. Запам'ятай як одне ціле: **go home**."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Місця з the",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Інші міські місця — з **the**. Ми маємо на увазі «той банк / та пошта, куди ходять усі», і контекст робить їх конкретними."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "З the",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "розваги",
+                  "go to **the** cinema / **the** theatre / **the** park"
+                ],
+                [
+                  "послуги",
+                  "go to **the** bank / **the** post office / **the** supermarket"
+                ],
+                [
+                  "транспорт",
+                  "go to **the** station / **the** airport / **the** bus stop"
+                ],
+                [
+                  "лікарі",
+                  "go to **the** doctor / **the** dentist"
+                ],
+                [
+                  "спорт",
+                  "go to **the** gym"
+                ],
+                [
+                  "місто",
+                  "in **the** city centre"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I need to go to **the** bank.",
+                  "ua": "Мені треба в банк."
+                },
+                {
+                  "en": "We went to **the** cinema on Friday.",
+                  "ua": "У п'ятницю ми ходили в кіно."
+                },
+                {
+                  "en": "I have to go to **the** dentist.",
+                  "ua": "Мені треба до стоматолога."
+                },
+                {
+                  "en": "I go to **the** gym after work.",
+                  "ua": "Я ходжу в спортзал після роботи."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Будівля чи діяльність + шпаргалка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Якщо маємо на увазі **саму будівлю**, а не діяльність — з'являється артикль."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "My son goes to **school**.",
+                  "ua": "Син ходить до школи. (вчиться)"
+                },
+                {
+                  "en": "I went to **the school** to talk to his teacher.",
+                  "ua": "Я ходив у школу поговорити з учителем. (як до будівлі)"
+                },
+                {
+                  "en": "My grandfather is in **hospital**.",
+                  "ua": "Дідусь у лікарні. (лікується)"
+                },
+                {
+                  "en": "I visited him in **the hospital**.",
+                  "ua": "Я провідав його в лікарні. (будівля)"
+                }
+              ]
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I go to the work at eight.",
+                  "right": "I go to **work** at eight.",
+                  "why": "work — без артикля."
+                },
+                {
+                  "wrong": "I'm going to home.",
+                  "right": "I'm going **home**.",
+                  "why": "go home — без to."
+                },
+                {
+                  "wrong": "We went to theatre.",
+                  "right": "We went to **the** theatre.",
+                  "why": "Розваги — з the."
+                },
+                {
+                  "wrong": "I'm in the bed with flu.",
+                  "right": "I'm in **bed** with flu.",
+                  "why": "in bed."
+                },
+                {
+                  "wrong": "I need to go to bank.",
+                  "right": "…to **the** bank.",
+                  "why": "Послуги — з the."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Без артикля: **work, school, university, bed, hospital**",
+                "go **home** / be **at home** — без to",
+                "З the: **the** cinema, bank, station, airport, gym, doctor, dentist",
+                "Будівля замість діяльності → з артиклем"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "the чи без нього",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I go to ___ work by bike.",
+                "options": [
+                  "—",
+                  "the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's late. Let's go ___.",
+                "options": [
+                  "home",
+                  "to home",
+                  "to the home"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We went to ___ cinema on Saturday.",
+                "options": [
+                  "the",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My grandfather is in ___ hospital.",
+                "options": [
+                  "—",
+                  "the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I need to go to ___ bank.",
+                "options": [
+                  "the",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The kids are at ___ school until three.",
+                "options": [
+                  "—",
+                  "the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I go to ___ gym after work.",
+                "options": [
+                  "the",
+                  "—"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Після матчу",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "The match finished at ten, and I went straight ___. (додому)",
+                "answers": [
+                  "home"
+                ]
+              },
+              {
+                "text": "My brother didn't come. He was still at ___. (робота)",
+                "answers": [
+                  "work"
+                ]
+              },
+              {
+                "text": "He's a nurse, and he often goes to ___ when other people get up. (спати)",
+                "answers": [
+                  "bed"
+                ]
+              },
+              {
+                "text": "Our neighbour is in ___ now, so we can't visit her after eight. (hospital — як пацієнтка)",
+                "answers": [
+                  "hospital"
+                ]
+              },
+              {
+                "text": "On Saturday I'm going to ___ cinema with my flatmates.",
+                "answers": [
+                  "the"
+                ]
+              },
+              {
+                "text": "On Sunday I'm going to stay at ___ and do nothing. (вдома)",
+                "answers": [
+                  "home"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Did you go to the bed late last night?",
+                "answers": [
+                  "Did you go to bed late last night?"
+                ],
+                "explain": "go to bed"
+              },
+              {
+                "wrong": "She has gone to bank, she'll be back soon.",
+                "answers": [
+                  "She has gone to the bank, she'll be back soon."
+                ],
+                "explain": "the bank"
+              },
+              {
+                "wrong": "When I was in the school, I hated running.",
+                "answers": [
+                  "When I was at school, I hated running."
+                ],
+                "explain": "at school"
+              },
+              {
+                "wrong": "We were at the home all weekend because of the rain.",
+                "answers": [
+                  "We were at home all weekend because of the rain."
+                ],
+                "explain": "at home"
+              },
+              {
+                "wrong": "My father had to go to doctor three times last month.",
+                "answers": [
+                  "My father had to go to the doctor three times last month."
+                ],
+                "explain": "the doctor"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Він уже пішов на роботу, тож зателефонуй пізніше.",
+                "answers": [
+                  "He's already gone to work, so call later.",
+                  "He has already gone to work, so call later.",
+                  "He has already gone to work, so call back later."
+                ]
+              },
+              {
+                "ua": "Діти були в школі, коли почався сніг.",
+                "answers": [
+                  "The children were at school when it started to snow.",
+                  "The kids were at school when it started snowing."
+                ]
+              },
+              {
+                "ua": "Я йшов на вокзал, коли зустрів її.",
+                "answers": [
+                  "I was going to the station when I met her.",
+                  "I was walking to the station when I met her."
+                ]
+              },
+              {
+                "ua": "Після роботи вона зазвичай іде в спортзал, а не додому.",
+                "answers": [
+                  "After work she usually goes to the gym, not home.",
+                  "She usually goes to the gym after work, not home."
+                ]
+              },
+              {
+                "ua": "Ми можемо піти в театр, якщо квитки не дуже дорогі.",
+                "answers": [
+                  "We can go to the theatre if the tickets aren't very expensive.",
+                  "We can go to the theatre if the tickets aren't too expensive."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твій тиждень",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Де ти буваєш?",
+            "task": "Напиши 4 речення про свій тиждень: куди ходиш (go to work / go home / go to the gym / go to the cinema) і де буваєш (at work, at home, in bed).",
+            "target": "No article: work, school, home, bed, hospital; the: cinema, bank, gym, station, doctor.",
+            "count": 4,
+            "examples": [
+              "On Monday I go to work at eight.",
+              "On Friday evening I go to the cinema."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u23",
+      "kind": "grammar",
+      "title": "music",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Загальне — без the",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Коли говоримо **про щось загалом** — про всі речі такого типу, про явище в цілому, — артикля **немає**.\n\nЗлічувані в цьому випадку — у **множині**: I like **dogs**. Незлічувані — просто без артикля: I like **music**."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I love **music**.",
+                  "ua": "Я люблю музику. (будь-яку, загалом)"
+                },
+                {
+                  "en": "I hate **exams**.",
+                  "ua": "Я ненавиджу іспити. (усі)"
+                },
+                {
+                  "en": "**Dogs** are friendly animals.",
+                  "ua": "Собаки — дружні тварини."
+                },
+                {
+                  "en": "**Life** is short.",
+                  "ua": "Життя коротке."
+                },
+                {
+                  "en": "**Children** need a lot of sleep.",
+                  "ua": "Дітям потрібно багато спати."
+                },
+                {
+                  "en": "I'm not interested in **politics**.",
+                  "ua": "Мене не цікавить політика."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Українською ми теж нічого не ставимо: «люблю музику». Тут англійська **збігається** з українською — просто не додавай the."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 72"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Конкретне — з the",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Коли йдеться про **конкретні** речі — з цього фільму, в цьому кафе, ті, що я бачив, — ставимо **the**. Часто після іменника є уточнення: **in this film, next door, I bought yesterday**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Загалом (без the)",
+                "Конкретно (the)"
+              ],
+              "rows": [
+                [
+                  "I love **films**.",
+                  "**The film** last night was boring."
+                ],
+                [
+                  "**Music** helps me relax.",
+                  "**The music** in this café is too loud."
+                ],
+                [
+                  "I don't like **coffee**.",
+                  "**The coffee** here is great."
+                ],
+                [
+                  "**People** in Sweden are polite.",
+                  "**The people** next door are noisy."
+                ],
+                [
+                  "**Children** love cartoons.",
+                  "**The children** are in the garden. (наші)"
+                ],
+                [
+                  "I'm afraid of **dogs**.",
+                  "**The dogs** next door bark all night."
+                ]
+              ],
+              "title": "Порівняння"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Як вирішити: підказки",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Запитай себе: **про всі такі речі** чи **про ці конкретні**?"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Підказка",
+                "Висновок"
+              ],
+              "rows": [
+                [
+                  "Дієслова думки: like, love, hate, prefer, be afraid of, be interested in",
+                  "часто **загальне** → без the"
+                ],
+                [
+                  "Є уточнення після іменника: **in this…, of my…, next door, that I…**",
+                  "**конкретне** → the"
+                ],
+                [
+                  "Узагальнення: in general, usually, always",
+                  "**загальне** → без the"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I like **cats**, but **the cat** next door is really aggressive.",
+                  "ua": "Я люблю котів, але сусідський кіт дуже агресивний."
+                },
+                {
+                  "en": "**Coffee** is popular in Sweden. **The coffee** in this café is the best.",
+                  "ua": "Кава популярна у Швеції. Кава в цьому кафе — найкраща."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I like the music. (будь-яку)",
+                  "right": "I like **music**.",
+                  "why": "Загальне — без the."
+                },
+                {
+                  "wrong": "I love dog.",
+                  "right": "I love **dogs**.",
+                  "why": "Загальне злічуване — множина."
+                },
+                {
+                  "wrong": "The life is beautiful.",
+                  "right": "**Life** is beautiful.",
+                  "why": "Абстрактне загальне — без the."
+                },
+                {
+                  "wrong": "Music in that café was loud.",
+                  "right": "**The** music in that café was loud.",
+                  "why": "Конкретна музика — the."
+                },
+                {
+                  "wrong": "I don't like the horror films.",
+                  "right": "I don't like **horror films**.",
+                  "why": "Загалом — без the."
+                },
+                {
+                  "wrong": "The people are strange. (усі люди)",
+                  "right": "**People** are strange.",
+                  "why": "Люди загалом — без the."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Загалом → **без the**: I like music, I hate exams, Life is short",
+                "Злічувані загалом — **множина**: I like dogs",
+                "Конкретне → **the**: the music in this film, the people next door",
+                "Уточнення після іменника (in this…, next door) — сигнал для the"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "the чи без нього",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I love ___ music.",
+                "options": [
+                  "—",
+                  "the"
+                ],
+                "answer": 0,
+                "explain": "загалом"
+              },
+              {
+                "q": "___ music in this film is fantastic.",
+                "options": [
+                  "The",
+                  "—"
+                ],
+                "answer": 0,
+                "explain": "конкретно"
+              },
+              {
+                "q": "I'm afraid of ___ dogs.",
+                "options": [
+                  "—",
+                  "the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ dogs next door bark all night.",
+                "options": [
+                  "The",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I don't like ___ horror films.",
+                "options": [
+                  "—",
+                  "the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Did you like ___ film last night?",
+                "options": [
+                  "the",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ life is too short.",
+                "options": [
+                  "—",
+                  "The"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Про що ви говорите?",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "I used to hate ___ (документальні фільми — взагалі)",
+                "answers": [
+                  "documentaries"
+                ]
+              },
+              {
+                "text": "Then I saw one about ___ life in the ocean. (без слова — напиши “-”)",
+                "answers": [
+                  "-",
+                  "—",
+                  "–"
+                ]
+              },
+              {
+                "text": "___ film was made by a woman who had lived on a boat for years.",
+                "answers": [
+                  "The"
+                ]
+              },
+              {
+                "text": "She says that ___ people don't understand how important water is. (люди взагалі — напиши “-”)",
+                "answers": [
+                  "-",
+                  "—",
+                  "–"
+                ]
+              },
+              {
+                "text": "___ people in her film are fishermen from Portugal. (саме ці)",
+                "answers": [
+                  "The"
+                ]
+              },
+              {
+                "text": "Since then I've stopped buying ___ plastic bottles. (взагалі — напиши “-”)",
+                "answers": [
+                  "-",
+                  "—",
+                  "–"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "The life is hard when you don't have friends.",
+                "answers": [
+                  "Life is hard when you don't have friends."
+                ],
+                "explain": "життя взагалі — без the"
+              },
+              {
+                "wrong": "I've never liked the horror films.",
+                "answers": [
+                  "I've never liked horror films."
+                ],
+                "explain": "взагалі — без the"
+              },
+              {
+                "wrong": "Coffee you made this morning was amazing.",
+                "answers": [
+                  "The coffee you made this morning was amazing."
+                ],
+                "explain": "конкретна — the"
+              },
+              {
+                "wrong": "Do you think the money makes people happy?",
+                "answers": [
+                  "Do you think money makes people happy?"
+                ],
+                "explain": "гроші взагалі"
+              },
+              {
+                "wrong": "The dogs need more attention than cats. (собаки взагалі)",
+                "answers": [
+                  "Dogs need more attention than cats."
+                ],
+                "explain": "взагалі — без the"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Музика в тому фільмі була занадто гучна.",
+                "answers": [
+                  "The music in that film was too loud.",
+                  "The music in the film was too loud."
+                ]
+              },
+              {
+                "ua": "Я боюся висоти, але люблю літаки.",
+                "answers": [
+                  "I'm afraid of heights, but I like planes.",
+                  "I'm scared of heights, but I love planes."
+                ]
+              },
+              {
+                "ua": "Люди, які живуть тут, дуже привітні.",
+                "answers": [
+                  "The people who live here are very friendly.",
+                  "The people that live here are very friendly."
+                ]
+              },
+              {
+                "ua": "Якщо любиш історію, цей фільм тобі сподобається.",
+                "answers": [
+                  "If you like history, you'll like this film.",
+                  "If you like history, you'll love this film.",
+                  "If you love history, you'll like this film."
+                ]
+              },
+              {
+                "ua": "Він перестав їсти м'ясо, коли йому було двадцять.",
+                "answers": [
+                  "He stopped eating meat when he was twenty."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Що ти любиш і ненавидиш?",
+            "task": "Напиши 4 речення: що ти любиш і ненавидиш загалом (без the) і що тобі сподобалося чи ні в конкретному фільмі чи місці (з the).",
+            "target": "General nouns without the; specific with the.",
+            "count": 4,
+            "examples": [
+              "I love documentaries.",
+              "The music in the last film I saw was amazing."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u24",
+      "kind": "grammar",
+      "title": "місця",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Країни й міста",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Більшість **власних назв** — без артикля: це імена, а імена й так конкретні. Але є групи назв, що завжди з **the**. Почнімо з країн."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Без the",
+                "З the"
+              ],
+              "rows": [
+                [
+                  "**більшість країн**: Ukraine, Sweden, France, Japan",
+                  "назви з **Republic, Kingdom, States**: **the** Czech Republic, **the** United Kingdom (**the** UK), **the** United States (**the** USA)"
+                ],
+                [
+                  "**міста**: Kyiv, London, Oslo",
+                  "назви у **множині**: **the** Netherlands, **the** Philippines"
+                ],
+                [
+                  "**континенти**: Europe, Asia, Africa",
+                  ""
+                ],
+                [
+                  "**штати й регіони**: Texas, Scania",
+                  ""
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I'm from **Ukraine**, but I live in **Sweden**.",
+                  "ua": "Я з України, але живу у Швеції."
+                },
+                {
+                  "en": "She works in **the USA**.",
+                  "ua": "Вона працює в США."
+                },
+                {
+                  "en": "They moved to **the Netherlands**.",
+                  "ua": "Вони переїхали до Нідерландів."
+                },
+                {
+                  "en": "**London** is the capital of **the UK**.",
+                  "ua": "Лондон — столиця Великої Британії."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Логіка: **the** United **States** — «об'єднані штати» (бо це опис, а не ім'я). Ukraine — ім'я → без the."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 73"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Вода й гори",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "З the",
+                "Без the"
+              ],
+              "rows": [
+                [
+                  "**океани**: the Atlantic, the Pacific",
+                  "**озера**: Lake Geneva, Lake Vättern"
+                ],
+                [
+                  "**моря**: the Black Sea, the Baltic",
+                  "**одна гора**: Everest, Mont Blanc, Hoverla"
+                ],
+                [
+                  "**річки**: the Dnipro, the Thames, the Nile",
+                  ""
+                ],
+                [
+                  "**канали**: the Suez Canal",
+                  ""
+                ],
+                [
+                  "**гірські хребти** (множина): the Alps, the Carpathians",
+                  ""
+                ],
+                [
+                  "**групи островів**: the Canaries, the Maldives",
+                  "**один острів**: Gotland, Crete"
+                ],
+                [
+                  "**пустелі**: the Sahara",
+                  ""
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Kyiv is on **the Dnipro**.",
+                  "ua": "Київ стоїть на Дніпрі."
+                },
+                {
+                  "en": "We went skiing in **the Alps**.",
+                  "ua": "Ми каталися на лижах в Альпах."
+                },
+                {
+                  "en": "Odesa is on **the Black Sea**.",
+                  "ua": "Одеса на Чорному морі."
+                },
+                {
+                  "en": "I climbed **Hoverla** last summer.",
+                  "ua": "Минулого літа я піднявся на Говерлу."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Місто: вулиці, будівлі, сторони світу",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Без the",
+                "З the"
+              ],
+              "rows": [
+                [
+                  "**вулиці й площі**: Oxford Street, Khreshchatyk, Main Square",
+                  "**готелі**: the Hilton, the Ritz"
+                ],
+                [
+                  "**аеропорти, вокзали** (з назвою міста): Heathrow, Kyiv Central Station",
+                  "**музеї, галереї**: the British Museum, the Louvre"
+                ],
+                [
+                  "**парки**: Hyde Park, Central Park",
+                  "**театри, кінотеатри**: the National Theatre, the Odeon"
+                ],
+                [
+                  "**університети** з назвою міста: Oxford University",
+                  "**the University of** Oxford (з of — the)"
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "**Сторони світу**: in **the north of** Ukraine, in **the south of** France — з the.\n\nАле коли це **частина назви** — без the: **North** America, **South** Africa, **Eastern** Europe."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "We stayed at **the Hilton**.",
+                  "ua": "Ми жили в «Хілтоні»."
+                },
+                {
+                  "en": "**The British Museum** is free.",
+                  "ua": "Британський музей безкоштовний."
+                },
+                {
+                  "en": "Lviv is in **the west of** Ukraine.",
+                  "ua": "Львів на заході України."
+                },
+                {
+                  "en": "The shop is on **Oxford Street**.",
+                  "ua": "Магазин на Оксфорд-стріт."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I live in the Stockholm.",
+                  "right": "I live in **Stockholm**.",
+                  "why": "Міста — без the."
+                },
+                {
+                  "wrong": "He works in USA.",
+                  "right": "He works in **the USA**.",
+                  "why": "States — з the."
+                },
+                {
+                  "wrong": "We went to Alps.",
+                  "right": "We went to **the Alps**.",
+                  "why": "Гірський хребет — the."
+                },
+                {
+                  "wrong": "London is on Thames.",
+                  "right": "London is on **the Thames**.",
+                  "why": "Річки — з the."
+                },
+                {
+                  "wrong": "Odesa is in south of Ukraine.",
+                  "right": "…in **the south of** Ukraine.",
+                  "why": "the south of."
+                },
+                {
+                  "wrong": "We swam in the Lake Geneva.",
+                  "right": "We swam in **Lake Geneva**.",
+                  "why": "Озера — без the."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**Без the**: країни, міста, континенти, вулиці, озера, одна гора, один острів, парки",
+                "**the**: the USA / UK / Netherlands / Czech Republic",
+                "**the**: океани, моря, річки, гірські хребти, групи островів",
+                "**the**: готелі, музеї, театри, кінотеатри",
+                "**the** north **of** …, але North America"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "the чи без нього",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I live in ___ Sweden.",
+                "options": [
+                  "—",
+                  "the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She's from ___ United States.",
+                "options": [
+                  "the",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We swam in ___ Black Sea.",
+                "options": [
+                  "the",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Paris is in ___ north of France.",
+                "options": [
+                  "the",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Have you been to ___ Alps?",
+                "options": [
+                  "the",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We stayed at ___ Hilton.",
+                "options": [
+                  "the",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I live on ___ Main Street.",
+                "options": [
+                  "—",
+                  "the"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Велика подорож",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "Last year I crossed ___ Atlantic Ocean for the first time.",
+                "answers": [
+                  "the"
+                ]
+              },
+              {
+                "text": "I'd always wanted to see ___ New York. (напиши “-”, якщо нічого)",
+                "answers": [
+                  "-",
+                  "—",
+                  "–"
+                ]
+              },
+              {
+                "text": "We stayed near ___ Central Park for three days. (напиши “-”, якщо нічого)",
+                "answers": [
+                  "-",
+                  "—",
+                  "–"
+                ]
+              },
+              {
+                "text": "Then we drove to ___ Rocky Mountains.",
+                "answers": [
+                  "the"
+                ]
+              },
+              {
+                "text": "My friend was born in ___ Netherlands, so she had never seen real mountains.",
+                "answers": [
+                  "the"
+                ]
+              },
+              {
+                "text": "Next time I'd like to visit ___ Canada. (напиши “-”, якщо нічого)",
+                "answers": [
+                  "-",
+                  "—",
+                  "–"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Have you ever been to the Stockholm in winter?",
+                "answers": [
+                  "Have you ever been to Stockholm in winter?"
+                ],
+                "explain": "міста — без the"
+              },
+              {
+                "wrong": "He has lived in USA since 2010.",
+                "answers": [
+                  "He has lived in the USA since 2010."
+                ],
+                "explain": "the USA"
+              },
+              {
+                "wrong": "We swam in Baltic Sea, and it was freezing.",
+                "answers": [
+                  "We swam in the Baltic Sea, and it was freezing."
+                ],
+                "explain": "моря — the"
+              },
+              {
+                "wrong": "The Mount Everest is higher than any other mountain.",
+                "answers": [
+                  "Mount Everest is higher than any other mountain."
+                ],
+                "explain": "одна гора — без the"
+              },
+              {
+                "wrong": "We stayed at Grand Hotel near the Oxford Street.",
+                "answers": [
+                  "We stayed at the Grand Hotel near Oxford Street."
+                ],
+                "explain": "готель — the, вулиця — без the"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Дніпро довший за Темзу.",
+                "answers": [
+                  "The Dnipro is longer than the Thames."
+                ]
+              },
+              {
+                "ua": "Вони збираються переїхати до Великої Британії наступного року.",
+                "answers": [
+                  "They're going to move to the UK next year.",
+                  "They are going to move to the United Kingdom next year.",
+                  "They're going to move to Great Britain next year."
+                ]
+              },
+              {
+                "ua": "Ми побували в Британському музеї, коли жили в Лондоні.",
+                "answers": [
+                  "We went to the British Museum when we lived in London.",
+                  "We visited the British Museum when we were living in London.",
+                  "We visited the British Museum when we lived in London."
+                ]
+              },
+              {
+                "ua": "Швеція більша за Україну чи менша?",
+                "answers": [
+                  "Is Sweden bigger than Ukraine or smaller?",
+                  "Is Sweden bigger or smaller than Ukraine?"
+                ]
+              },
+              {
+                "ua": "Я ніколи не бачив Карпат узимку.",
+                "answers": [
+                  "I've never seen the Carpathians in winter.",
+                  "I have never seen the Carpathian Mountains in winter."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Де ти був?",
+            "task": "Напиши 4 речення про місця, де ти був або хочеш побувати: країни, міста, річки, гори, моря (з the або без).",
+            "target": "the with countries like the USA/UK/Netherlands, seas, rivers, mountain ranges, hotels, museums; no the with most countries, cities, streets.",
+            "count": 4,
+            "examples": [
+              "I'm from Kharkiv, in the east of Ukraine.",
+              "I've always wanted to visit the USA."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "обирати a/an (вперше, якийсь) чи the (конкретний, вже згаданий)",
+            "не пропускати артикль перед одниною",
+            "вживати the з єдиними речами, найвищим ступенем, the same / first",
+            "не ставити the з TV, прийомами їжі, next/last",
+            "казати go to work / go home / go to bed без артикля",
+            "казати go to the cinema / the bank / the doctor з the",
+            "говорити про загальне без the: I like music, I hate exams",
+            "вживати the для конкретного: the music in this film",
+            "вживати the з the USA, морями, річками, горами, музеями й готелями",
+            "не ставити the з більшістю країн, міст, вулиць"
+          ]
+        }
+      ]
+    }
+  ]
+}

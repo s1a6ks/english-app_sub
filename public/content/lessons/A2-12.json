@@ -1,0 +1,681 @@
+{
+  "id": "A2-12",
+  "schemaVersion": 1,
+  "title": "Професії й робота",
+  "goal": "Тема слів: Професії й робота.",
+  "minutes": 35,
+  "texts": {
+    "lost": [
+      {
+        "speaker": "Note",
+        "voice": "airy",
+        "text": "FOUND in the meeting room on Tuesday: a black umbrella and a blue scarf. If they're yours, please come to Reception. — Lena (Reception)"
+      },
+      {
+        "speaker": "Email",
+        "voice": "rounded",
+        "text": "Hi everyone, someone left a phone charger and a red notebook in the kitchen. The notebook isn't mine, and Tom says the charger isn't his. Whose are they? Please take them before Friday. — Ola"
+      },
+      {
+        "speaker": "Reply",
+        "voice": "glassy",
+        "text": "Hi Ola, the notebook is mine — thank you! I think the charger is Anna's. She always charges her phone in the kitchen. — Pavel"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай присвійні слова й вітальню.",
+            "items": [
+              {
+                "q": "Anna lives with ___ parents.",
+                "options": [
+                  "her",
+                  "his"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The dog is eating ___ food.",
+                "options": [
+                  "its",
+                  "it's"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Have a ___ — make yourself at home.",
+                "options": [
+                  "seat",
+                  "sit"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The TV is ___ the sofa.",
+                "options": [
+                  "opposite",
+                  "in"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: професії й робота",
+          "source": "English Vocabulary in Use: Elementary — Unit 14 Jobs",
+          "groups": [
+            {
+              "title": "Професії",
+              "words": [
+                {
+                  "en": "doctor / nurse",
+                  "ua": "лікар / медсестра",
+                  "example": "My sister is a nurse.",
+                  "exampleUa": "Моя сестра медсестра."
+                },
+                {
+                  "en": "teacher",
+                  "ua": "вчитель",
+                  "example": "He's a maths teacher.",
+                  "exampleUa": "Він учитель математики."
+                },
+                {
+                  "en": "engineer",
+                  "ua": "інженер",
+                  "example": "My dad is an engineer.",
+                  "exampleUa": "Мій тато інженер."
+                },
+                {
+                  "en": "builder / electrician / plumber",
+                  "ua": "будівельник / електрик / сантехнік",
+                  "example": "We need a plumber — the shower doesn't work.",
+                  "exampleUa": "Потрібен сантехнік — душ не працює.",
+                  "core": true
+                },
+                {
+                  "en": "driver / courier",
+                  "ua": "водій / кур'єр",
+                  "collocation": "a delivery driver, a bike courier",
+                  "example": "He works as a food courier.",
+                  "exampleUa": "Він працює кур'єром з доставки їжі.",
+                  "core": true
+                },
+                {
+                  "en": "cook / chef",
+                  "ua": "кухар / шеф-кухар",
+                  "example": "She's a chef in a hotel restaurant.",
+                  "exampleUa": "Вона шеф-кухар у ресторані готелю.",
+                  "core": true
+                },
+                {
+                  "en": "waiter / waitress",
+                  "ua": "офіціант / офіціантка",
+                  "example": "The waiter brought the menu.",
+                  "exampleUa": "Офіціант приніс меню.",
+                  "core": true
+                },
+                {
+                  "en": "shop assistant / cashier",
+                  "ua": "продавець / касир",
+                  "example": "I worked as a shop assistant.",
+                  "exampleUa": "Я працював продавцем."
+                },
+                {
+                  "en": "cleaner",
+                  "ua": "прибиральник",
+                  "example": "The cleaner comes on Mondays.",
+                  "exampleUa": "Прибиральниця приходить по понеділках.",
+                  "core": true
+                },
+                {
+                  "en": "programmer / IT specialist",
+                  "ua": "програміст / айтішник",
+                  "example": "Programmers often work from home.",
+                  "exampleUa": "Програмісти часто працюють з дому."
+                },
+                {
+                  "en": "accountant",
+                  "ua": "бухгалтер",
+                  "example": "Our accountant does the taxes.",
+                  "exampleUa": "Наш бухгалтер займається податками.",
+                  "core": true
+                },
+                {
+                  "en": "manager / receptionist",
+                  "ua": "менеджер / адміністратор",
+                  "example": "Ask the receptionist.",
+                  "exampleUa": "Запитай адміністратора."
+                }
+              ]
+            },
+            {
+              "title": "Робота",
+              "words": [
+                {
+                  "en": "job / work",
+                  "ua": "робота (посада) / робота (загалом)",
+                  "collocation": "a job; work — незлічуване",
+                  "example": "I have a new job. I love my work.",
+                  "exampleUa": "У мене нова робота. Я люблю свою роботу.",
+                  "note": "a job ✓, ~~a work~~ ✗"
+                },
+                {
+                  "en": "work as / for / in",
+                  "ua": "працювати ким / на кого / де",
+                  "collocation": "work as a nurse, work for Volvo, work in a hospital",
+                  "example": "I work as a driver for a delivery company.",
+                  "exampleUa": "Я працюю водієм у компанії доставки.",
+                  "core": true
+                },
+                {
+                  "en": "boss / colleague",
+                  "ua": "начальник / колега",
+                  "example": "My colleagues are very friendly.",
+                  "exampleUa": "Мої колеги дуже привітні."
+                },
+                {
+                  "en": "full-time / part-time",
+                  "ua": "повний / неповний робочий день",
+                  "collocation": "a part-time job",
+                  "example": "I work part-time, four hours a day.",
+                  "exampleUa": "Я працюю неповний день, чотири години.",
+                  "core": true
+                },
+                {
+                  "en": "shift",
+                  "ua": "зміна",
+                  "collocation": "work the night shift",
+                  "example": "I work the evening shift.",
+                  "exampleUa": "Я працюю у вечірню зміну.",
+                  "core": true
+                },
+                {
+                  "en": "earn / salary",
+                  "ua": "заробляти / зарплата",
+                  "example": "How much do you earn?",
+                  "exampleUa": "Скільки ти заробляєш?",
+                  "core": true
+                },
+                {
+                  "en": "well-paid / badly paid",
+                  "ua": "добре / погано оплачуваний",
+                  "example": "It's a well-paid job.",
+                  "exampleUa": "Це добре оплачувана робота."
+                }
+              ]
+            },
+            {
+              "title": "Пошук роботи",
+              "words": [
+                {
+                  "en": "look for a job",
+                  "ua": "шукати роботу",
+                  "example": "I'm looking for a job in Stockholm.",
+                  "exampleUa": "Я шукаю роботу в Стокгольмі."
+                },
+                {
+                  "en": "apply for a job",
+                  "ua": "подавати заявку на роботу",
+                  "example": "I applied for three jobs this week.",
+                  "exampleUa": "Цього тижня я подав заявки на три вакансії.",
+                  "core": true
+                },
+                {
+                  "en": "CV",
+                  "ua": "резюме",
+                  "collocation": "send your CV",
+                  "example": "Send your CV by email.",
+                  "exampleUa": "Надішліть резюме поштою."
+                },
+                {
+                  "en": "job interview",
+                  "ua": "співбесіда",
+                  "collocation": "have a job interview",
+                  "example": "I have a job interview tomorrow.",
+                  "exampleUa": "Завтра в мене співбесіда.",
+                  "core": true
+                },
+                {
+                  "en": "unemployed / retired",
+                  "ua": "безробітний / на пенсії",
+                  "example": "My grandfather is retired.",
+                  "exampleUa": "Мій дідусь на пенсії.",
+                  "core": true
+                },
+                {
+                  "en": "driving licence",
+                  "ua": "водійські права",
+                  "collocation": "have a driving licence",
+                  "example": "Do you have a driving licence?",
+                  "exampleUa": "У тебе є водійські права?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази про роботу",
+              "words": [
+                {
+                  "en": "What do you do?",
+                  "ua": "Ким ти працюєш?",
+                  "example": "— What do you do? — I'm a nurse.",
+                  "exampleUa": "— Ким працюєш? — Медсестрою."
+                },
+                {
+                  "en": "I work as a…",
+                  "ua": "Я працюю…",
+                  "example": "I work as a courier.",
+                  "exampleUa": "Я працюю кур'єром."
+                },
+                {
+                  "en": "I'm looking for a job.",
+                  "ua": "Я шукаю роботу.",
+                  "example": "I'm looking for a job at the moment.",
+                  "exampleUa": "Зараз я шукаю роботу.",
+                  "core": true
+                },
+                {
+                  "en": "Is it yours?",
+                  "ua": "Це твоє?",
+                  "example": "I found a phone. Is it yours?",
+                  "exampleUa": "Я знайшов телефон. Це твій?"
+                },
+                {
+                  "en": "Whose is this?",
+                  "ua": "Чиє це?",
+                  "example": "Whose is this jacket?",
+                  "exampleUa": "Чия це куртка?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "The kitchen was full of water, so we called a ___.",
+                "answers": [
+                  "plumber"
+                ]
+              },
+              {
+                "text": "I've worked night ___ for two years and I'm tired of it.",
+                "answers": [
+                  "shifts"
+                ]
+              },
+              {
+                "text": "You can't be a taxi driver without a driving ___.",
+                "answers": [
+                  "licence"
+                ]
+              },
+              {
+                "text": "How much do you ___ a month?",
+                "answers": [
+                  "earn"
+                ]
+              },
+              {
+                "text": "I'm going to ___ for a job at the airport.",
+                "answers": [
+                  "apply"
+                ]
+              },
+              {
+                "text": "She lost her job in May and she's been ___ since then.",
+                "answers": [
+                  "unemployed"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Хто що робить?",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери професію.",
+            "items": [
+              {
+                "q": "He repairs pipes and showers. He's a ___.",
+                "options": [
+                  "plumber",
+                  "builder",
+                  "chef"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She delivers food on her bike. She's a ___.",
+                "options": [
+                  "courier",
+                  "cashier",
+                  "receptionist"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He cooks in a restaurant. He's a ___.",
+                "options": [
+                  "chef",
+                  "waiter",
+                  "cleaner"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She takes care of patients in a hospital. She's a ___.",
+                "options": [
+                  "nurse",
+                  "teacher",
+                  "accountant"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Робота",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "She works ___ a teacher.",
+                "options": [
+                  "as",
+                  "like",
+                  "for"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He works ___ a big IT company.",
+                "options": [
+                  "for",
+                  "as",
+                  "at a"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I work four hours a day. It's a ___ job.",
+                "options": [
+                  "part-time",
+                  "full-time",
+                  "well-paid"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Пошук роботи",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "I'm ___ for a job at the moment.",
+                "answers": [
+                  "looking"
+                ]
+              },
+              {
+                "text": "I applied ___ three jobs last week.",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "I have a job ___ tomorrow at ten.",
+                "answers": [
+                  "interview"
+                ]
+              },
+              {
+                "text": "My grandfather doesn't work. He's ___.",
+                "answers": [
+                  "retired"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Я працюю кур'єром.",
+                "answers": [
+                  "I work as a courier."
+                ]
+              },
+              {
+                "ua": "Я шукаю роботу.",
+                "answers": [
+                  "I'm looking for a job.",
+                  "I am looking for a job."
+                ]
+              },
+              {
+                "ua": "Завтра в мене співбесіда.",
+                "answers": [
+                  "I have a job interview tomorrow.",
+                  "I've got a job interview tomorrow.",
+                  "I have an interview tomorrow.",
+                  "I've got an interview tomorrow.",
+                  "Tomorrow I have a job interview."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Робота в твоїй родині",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: ким працюєш ти або хочеш працювати, ким працюють люди у твоїй родині, чи подобається їм робота.",
+            "target": "Jobs vocabulary; work as/for/in; full-time/part-time.",
+            "count": 4,
+            "examples": [
+              "I'd like to work as a courier in Stockholm.",
+              "My mum works as a nurse in a hospital."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Чиє це? Розмова в офісі",
+          "task": "Рольова гра: ти в офісі знаходиш речі (телефон, ключі, парасолька) і з'ясовуєш з колегою, чиї вони. Потім розкажи про свою роботу або роботу мрії.",
+          "duration": "1–2 хв",
+          "questions": [
+            "Whose is this phone?",
+            "Is this umbrella yours?",
+            "What do you do?",
+            "Do you work full-time or part-time?",
+            "What is your dream job?"
+          ],
+          "useGrammar": [
+            "whose",
+            "mine / yours / his / hers / ours / theirs"
+          ],
+          "useWords": [
+            "colleague",
+            "work as",
+            "part-time",
+            "look for a job"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: roleplay in an office: finding things and asking whose they are; then my job.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Whose is this phone? Is this umbrella yours? What do you do? Do you work full-time or part-time? What is your dream job?\n- Encourage me to use: whose, mine / yours / his / hers / ours / theirs, and the words: colleague, work as, part-time, look for a job.\n- Start with a roleplay: you are my colleague, and we find things in the office kitchen.\n- Also try to make me use these phrases: What do you do? | I work as a… | I'm looking for a job. | Is it yours? | Whose is this?\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (whose, mine / yours / his / hers / ours / theirs)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Знайдені речі",
+          "mode": "read",
+          "task": "Прочитай записку й листи. Які речі знайшли і чиї вони?",
+          "textId": "lost",
+          "showTranscript": true,
+          "before": "Що ти робиш, коли знаходиш чужу річ на роботі?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Where did Lena find the umbrella and the scarf?",
+                "options": [
+                  "in the kitchen",
+                  "in the meeting room",
+                  "at Reception"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where can you get them?",
+                "options": [
+                  "at Reception",
+                  "in the kitchen",
+                  "from Ola"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Whose is the red notebook?",
+                "options": [
+                  "Ola's",
+                  "Pavel's",
+                  "Tom's"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Whose charger is it, probably?",
+                "options": [
+                  "Tom's",
+                  "Anna's",
+                  "Pavel's"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Чиє це?",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши mine, his, hers, theirs або ім'я з 's.",
+            "items": [
+              {
+                "text": "Pavel: «The notebook is ___.»",
+                "answers": [
+                  "mine"
+                ]
+              },
+              {
+                "text": "Tom says the charger isn't ___.",
+                "answers": [
+                  "his"
+                ]
+              },
+              {
+                "text": "Pavel thinks the charger is ___. (Anna)",
+                "answers": [
+                  "Anna's",
+                  "hers"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "назвати професії й говорити про роботу"
+          ]
+        }
+      ]
+    }
+  ]
+}

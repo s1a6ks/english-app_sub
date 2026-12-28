@@ -1,0 +1,126 @@
+{
+  "id": "A2-W4",
+  "schemaVersion": 1,
+  "title": "Письмо 4: опис країни",
+  "goal": "Описати країну (80–100 слів) з правильними артиклями.",
+  "minutes": 45,
+  "texts": {
+    "model4": [
+      {
+        "text": "Norway\n\nNorway is a country in the north of Europe. The capital is Oslo, and the population is about five and a half million people.\n\nNorway is famous for its mountains, fjords and long, cold winters. In the north you can see the Northern Lights. The west coast is beautiful, but it rains a lot there.\n\nPeople in Norway love nature. At the weekend many families go skiing or walking in the mountains. Norway is very expensive, but it's worth visiting. I'd like to go there in summer."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "prep",
+      "kind": "writing",
+      "title": "Підготовка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "p1",
+          "title": "Як описати країну",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Сьогодні ти описуєш **країну** — свою або ту, де був чи хочеш побувати. Обсяг **80–100 слів**.\n\nСтруктура:\n\n**1. Де і що** — де розташована, столиця, населення.\n\n**2. Чим відома** — природа, міста, пам'ятки, погода.\n\n**3. Люди й життя** — що люди люблять робити, їжа, традиції.\n\n**4. Твоя думка** — чому варто відвідати."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Що потрібно",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "Розташування",
+                  "in the north / south of Europe, on the coast, next to…"
+                ],
+                [
+                  "Відомий",
+                  "famous for its…, the most famous place is…"
+                ],
+                [
+                  "the з назвами",
+                  "the Black Sea, the Alps, the Dnipro, the USA — але Sweden, Kyiv, Europe"
+                ],
+                [
+                  "Загальне без the",
+                  "People love nature. Winters are cold."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "У цьому тексті **окремо перевіряємо кожен артикль**. Перед відправкою пройдись текстом і для кожного іменника запитай: a, the чи нічого?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "p2",
+          "title": "Зразок",
+          "mode": "read",
+          "task": "Прочитай зразок. Знайди всі the і поясни собі, чому вони стоять або не стоять.",
+          "textId": "model4",
+          "showTranscript": true
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Письмо",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "e1",
+          "title": "Опис країни",
+          "exercise": {
+            "kind": "essay",
+            "instruction": "Напиши свій текст — про реальну країну.",
+            "task": "Опиши країну (80–100 слів):\n\n• де вона, столиця, населення;\n• чим відома (природа, міста, погода);\n• люди й життя там;\n• чому її варто відвідати.",
+            "level": "A2",
+            "words": {
+              "min": 80,
+              "max": 110
+            },
+            "checklist": [
+              "чотири частини: де, чим відома, люди, твоя думка",
+              "правильні артиклі з назвами (the USA, the Black Sea — але Sweden, Kyiv)",
+              "загальне без the (People love…, Winters are…)",
+              "щонайменше 4 слова з теми «країни й природа»",
+              "обсяг 80–100 слів"
+            ],
+            "useLanguage": [
+              "… is a country in the… of…",
+              "The capital is…",
+              "It's famous for its…",
+              "People there love…",
+              "It's worth visiting because…"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "описати країну за чіткою структурою",
+            "правильно вживати артиклі з географічними назвами",
+            "розрізняти загальне (без the) і конкретне (the)"
+          ]
+        }
+      ]
+    }
+  ]
+}

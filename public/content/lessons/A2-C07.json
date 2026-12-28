@@ -1,0 +1,348 @@
+{
+  "id": "A2-C07",
+  "schemaVersion": 1,
+  "title": "Перевірка етапів 6 і 7",
+  "goal": "Перевірка етапів 6 і 7",
+  "minutes": 10,
+  "texts": {
+    "part3": [
+      {
+        "speaker": "Marta",
+        "voice": "airy",
+        "text": "Hi, Petro! Are you coming to the town festival on Saturday?"
+      },
+      {
+        "speaker": "Petro",
+        "voice": "rounded",
+        "text": "Maybe. When does it start?"
+      },
+      {
+        "speaker": "Marta",
+        "voice": "airy",
+        "text": "At ten in the morning, but the concert isn't until seven in the evening."
+      },
+      {
+        "speaker": "Petro",
+        "voice": "rounded",
+        "text": "Where is it this year? In the main square again?"
+      },
+      {
+        "speaker": "Marta",
+        "voice": "airy",
+        "text": "No, it's in the new park by the river. There isn't enough space in the square for everyone."
+      },
+      {
+        "speaker": "Petro",
+        "voice": "rounded",
+        "text": "How are you getting there? Parking will be terrible."
+      },
+      {
+        "speaker": "Marta",
+        "voice": "airy",
+        "text": "I'm going by bike. There are a few bike racks near the entrance. You could take the bus — there's a special one every twenty minutes."
+      },
+      {
+        "speaker": "Petro",
+        "voice": "rounded",
+        "text": "Good idea. Is it expensive?"
+      },
+      {
+        "speaker": "Marta",
+        "voice": "airy",
+        "text": "The festival is free, but you pay for food. Bring a little money — the food stalls only take cash."
+      },
+      {
+        "speaker": "Petro",
+        "voice": "rounded",
+        "text": "OK. Shall we meet there?"
+      },
+      {
+        "speaker": "Marta",
+        "voice": "airy",
+        "text": "Yes — at the main gate at six, before the concert. Don't be late!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "test",
+      "kind": "test",
+      "title": "Перевірка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t0",
+          "title": "Перевірка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Змішаний тест на етапи 6 і 7: this/that, one/ones, some/any, no/none, nobody/somebody, every/all, most/some/none, both/neither, much/many, few/little. Мета — побачити, що вже легко, а що варто повторити."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Тут же — завдання у форматі **A2 Key Listening Part 3**: довша розмова двох людей і 5 запитань з трьома варіантами. Слухай двічі: перший раз — загальна картина, другий — деталі."
+            }
+          ],
+          "source": "Units 74–84 · Vocabulary Units 25–34"
+        },
+        {
+          "type": "exercise",
+          "id": "t1",
+          "title": "Тест: граматика",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "___ shoes are new. (на мені)",
+                "options": [
+                  "These",
+                  "This"
+                ],
+                "answer": 0,
+                "explain": "Unit 74"
+              },
+              {
+                "q": "I need a new ___.",
+                "options": [
+                  "one",
+                  "ones"
+                ],
+                "answer": 0,
+                "explain": "Unit 75"
+              },
+              {
+                "q": "I don't have ___ money.",
+                "options": [
+                  "any",
+                  "some"
+                ],
+                "answer": 0,
+                "explain": "Unit 76"
+              },
+              {
+                "q": "There's ___ wind today.",
+                "options": [
+                  "no",
+                  "any"
+                ],
+                "answer": 0,
+                "explain": "Unit 77"
+              },
+              {
+                "q": "Nobody ___.",
+                "options": [
+                  "came",
+                  "didn't come"
+                ],
+                "answer": 0,
+                "explain": "Unit 78"
+              },
+              {
+                "q": "Would you like ___ to drink?",
+                "options": [
+                  "something",
+                  "anything"
+                ],
+                "answer": 0,
+                "explain": "Unit 79"
+              },
+              {
+                "q": "I work ___ day — from Monday to Friday.",
+                "options": [
+                  "every",
+                  "all"
+                ],
+                "answer": 0,
+                "explain": "Unit 80"
+              },
+              {
+                "q": "___ people like music.",
+                "options": [
+                  "Most",
+                  "The most"
+                ],
+                "answer": 0,
+                "explain": "Unit 81"
+              },
+              {
+                "q": "___ restaurants are good. (обидва)",
+                "options": [
+                  "Both",
+                  "Either"
+                ],
+                "answer": 0,
+                "explain": "Unit 82"
+              },
+              {
+                "q": "How ___ people?",
+                "options": [
+                  "many",
+                  "much"
+                ],
+                "answer": 0,
+                "explain": "Unit 83"
+              },
+              {
+                "q": "I have ___ friends here.",
+                "options": [
+                  "a few",
+                  "a little"
+                ],
+                "answer": 0,
+                "explain": "Unit 84"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t2",
+          "title": "Тест: лексика Units 25–34",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "I'm really ___ board games.",
+                "answers": [
+                  "into"
+                ]
+              },
+              {
+                "text": "He plays ___ guitar. (артикль)",
+                "answers": [
+                  "the"
+                ]
+              },
+              {
+                "text": "She's from Poland. She's ___.",
+                "answers": [
+                  "Polish"
+                ]
+              },
+              {
+                "text": "Drive carefully. The roads are ___.",
+                "answers": [
+                  "icy"
+                ]
+              },
+              {
+                "text": "Excuse me, is there a chemist's ___ here?",
+                "answers": [
+                  "near"
+                ]
+              },
+              {
+                "text": "Let's get some fresh ___.",
+                "answers": [
+                  "air"
+                ]
+              },
+              {
+                "text": "I take the dog ___ a walk every day.",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "A return ___, please.",
+                "answers": [
+                  "ticket"
+                ]
+              },
+              {
+                "text": "Somebody ___ my wallet!",
+                "answers": [
+                  "stole"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "t3",
+          "title": "A2 Key Listening Part 3: фестиваль",
+          "mode": "listen",
+          "task": "Послухай розмову двічі. Потім дай відповіді.",
+          "textId": "part3",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "t4",
+          "title": "A2 Key Listening Part 3: запитання",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What time does the concert start?",
+                "options": [
+                  "10 a.m.",
+                  "6 p.m.",
+                  "7 p.m."
+                ],
+                "answer": 2
+              },
+              {
+                "q": "Where is the festival this year?",
+                "options": [
+                  "in the main square",
+                  "in the new park by the river",
+                  "near the station"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How is Marta getting there?",
+                "options": [
+                  "by bus",
+                  "by bike",
+                  "by car"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What should Petro bring?",
+                "options": [
+                  "a card",
+                  "a little cash",
+                  "a ticket"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where will they meet?",
+                "options": [
+                  "at the main gate",
+                  "at the bus stop",
+                  "at the food stalls"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "побачити, що вже легко, а що варто повторити",
+            "виконати завдання у форматі іспиту A2 Key"
+          ]
+        }
+      ]
+    }
+  ]
+}

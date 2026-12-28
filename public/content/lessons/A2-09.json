@@ -1,0 +1,673 @@
+{
+  "id": "A2-09",
+  "schemaVersion": 1,
+  "title": "Вихідні й вільний час",
+  "goal": "Тема слів: Вихідні й вільний час.",
+  "minutes": 40,
+  "texts": {
+    "sunday": [
+      {
+        "speaker": "Kate",
+        "voice": "airy",
+        "text": "My weekends are usually quite lazy. On Saturday I have a lie-in until ten. Then I have a long shower and a big breakfast with my boyfriend."
+      },
+      {
+        "speaker": "Kate",
+        "voice": "airy",
+        "text": "In the afternoon we often have friends round, or we go for a walk if the weather is nice. On Saturday evenings we sometimes have a barbecue in the garden."
+      },
+      {
+        "speaker": "Kate",
+        "voice": "airy",
+        "text": "Sunday is my favourite day. I don't do any work. I call my mum and we have a long chat. Then I have a bath, read a book and have an early night."
+      },
+      {
+        "speaker": "Kate",
+        "voice": "airy",
+        "text": "Last weekend was different, though. My sister had a party for her thirtieth birthday. We had a great time, but I didn't get home until three in the morning!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай do/make і кухню.",
+            "items": [
+              {
+                "q": "Sorry, I ___ a mistake.",
+                "options": [
+                  "made",
+                  "did"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can you ___ the shopping?",
+                "options": [
+                  "do",
+                  "make"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ the potatoes before you boil them.",
+                "options": [
+                  "Peel",
+                  "Bake"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can you lay the ___?",
+                "options": [
+                  "table",
+                  "plates"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: вихідні й вільний час",
+          "source": "Тема уроку: вихідні й вільний час",
+          "groups": [
+            {
+              "title": "have + …",
+              "words": [
+                {
+                  "en": "have breakfast / lunch / dinner",
+                  "ua": "снідати / обідати / вечеряти",
+                  "example": "We have dinner at seven.",
+                  "exampleUa": "Ми вечеряємо о сьомій.",
+                  "note": "Без артикля: have breakfast.",
+                  "core": true
+                },
+                {
+                  "en": "have a shower / a bath",
+                  "ua": "прийняти душ / ванну",
+                  "example": "I have a shower every morning.",
+                  "exampleUa": "Я щоранку приймаю душ."
+                },
+                {
+                  "en": "have a rest",
+                  "ua": "відпочити",
+                  "example": "I'm tired. I need to have a rest.",
+                  "exampleUa": "Я втомився. Мені треба відпочити.",
+                  "core": true
+                },
+                {
+                  "en": "have a party",
+                  "ua": "влаштувати вечірку",
+                  "example": "We're having a party on Saturday.",
+                  "exampleUa": "У суботу в нас вечірка."
+                },
+                {
+                  "en": "have a good / great time",
+                  "ua": "добре провести час",
+                  "example": "We had a great time in Croatia.",
+                  "exampleUa": "Ми чудово провели час у Хорватії.",
+                  "core": true
+                },
+                {
+                  "en": "have a look",
+                  "ua": "подивитися",
+                  "example": "Can I have a look at your photos?",
+                  "exampleUa": "Можна глянути твої фото?",
+                  "core": true
+                },
+                {
+                  "en": "have a chat",
+                  "ua": "поговорити, побалакати",
+                  "collocation": "have a chat with somebody",
+                  "example": "I had a long chat with my mum.",
+                  "exampleUa": "Я довго розмовляв з мамою.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Вдома",
+              "words": [
+                {
+                  "en": "have a lie-in",
+                  "ua": "поспати довше",
+                  "example": "On Saturdays I have a lie-in.",
+                  "exampleUa": "По суботах я довше сплю.",
+                  "core": true
+                },
+                {
+                  "en": "have an early night",
+                  "ua": "лягти рано",
+                  "example": "I'm tired — I'll have an early night.",
+                  "exampleUa": "Я втомився — ляжу рано.",
+                  "core": true
+                },
+                {
+                  "en": "stay in",
+                  "ua": "залишитися вдома",
+                  "example": "It's raining, so let's stay in.",
+                  "exampleUa": "Іде дощ, тож залишимося вдома.",
+                  "core": true
+                },
+                {
+                  "en": "relax / chill out",
+                  "ua": "відпочивати / розслабитися (розм.)",
+                  "example": "At the weekend I just want to chill out.",
+                  "exampleUa": "На вихідних я просто хочу розслабитися."
+                },
+                {
+                  "en": "watch a series",
+                  "ua": "дивитися серіал",
+                  "collocation": "watch a series on Netflix",
+                  "example": "We watched a new series all Sunday.",
+                  "exampleUa": "Ми всю неділю дивилися новий серіал."
+                },
+                {
+                  "en": "have friends round",
+                  "ua": "запросити друзів до себе",
+                  "example": "We often have friends round on Fridays.",
+                  "exampleUa": "По п'ятницях ми часто запрошуємо друзів."
+                }
+              ]
+            },
+            {
+              "title": "Поза домом",
+              "words": [
+                {
+                  "en": "go out",
+                  "ua": "піти кудись (розважитися)",
+                  "example": "Let's go out tonight!",
+                  "exampleUa": "Ходімо кудись сьогодні ввечері!",
+                  "core": true
+                },
+                {
+                  "en": "meet friends",
+                  "ua": "зустрітися з друзями",
+                  "example": "I meet friends in the city centre.",
+                  "exampleUa": "Я зустрічаюся з друзями в центрі."
+                },
+                {
+                  "en": "have a barbecue",
+                  "ua": "влаштувати барбекю",
+                  "example": "We had a barbecue in the garden.",
+                  "exampleUa": "Ми влаштували барбекю в саду.",
+                  "core": true
+                },
+                {
+                  "en": "go for a bike ride",
+                  "ua": "покататися на велосипеді",
+                  "example": "We went for a bike ride by the lake.",
+                  "exampleUa": "Ми покаталися на велосипедах біля озера."
+                },
+                {
+                  "en": "go to a concert / an exhibition",
+                  "ua": "піти на концерт / виставку",
+                  "example": "We went to a jazz concert.",
+                  "exampleUa": "Ми ходили на джазовий концерт."
+                }
+              ]
+            },
+            {
+              "title": "Хобі",
+              "words": [
+                {
+                  "en": "hobby",
+                  "ua": "хобі",
+                  "collocation": "My hobby is…",
+                  "example": "My hobby is photography.",
+                  "exampleUa": "Моє хобі — фотографія."
+                },
+                {
+                  "en": "take photos",
+                  "ua": "фотографувати",
+                  "collocation": "take a photo, не «do/make»",
+                  "example": "I love taking photos of nature.",
+                  "exampleUa": "Я люблю фотографувати природу."
+                },
+                {
+                  "en": "play the guitar / football",
+                  "ua": "грати на гітарі / у футбол",
+                  "collocation": "play + the + інструмент; play + спорт",
+                  "example": "He plays the guitar in a band.",
+                  "exampleUa": "Він грає на гітарі в гурті."
+                },
+                {
+                  "en": "read / draw / paint",
+                  "ua": "читати / малювати олівцем / фарбами",
+                  "example": "My daughter loves drawing.",
+                  "exampleUa": "Моя донька любить малювати."
+                },
+                {
+                  "en": "be into something",
+                  "ua": "захоплюватися чимось (розм.)",
+                  "example": "I'm really into cooking these days.",
+                  "exampleUa": "Цими днями я дуже захоплююся готуванням."
+                }
+              ]
+            },
+            {
+              "title": "Фрази про вихідні",
+              "words": [
+                {
+                  "en": "How was your weekend?",
+                  "ua": "Як пройшли вихідні?",
+                  "example": "— How was your weekend? — Great, thanks!",
+                  "exampleUa": "— Як вихідні? — Чудово, дякую!",
+                  "core": true
+                },
+                {
+                  "en": "Did you do anything nice?",
+                  "ua": "Робив щось приємне?",
+                  "example": "Did you do anything nice at the weekend?",
+                  "exampleUa": "Робив щось приємне на вихідних?"
+                },
+                {
+                  "en": "Nothing special.",
+                  "ua": "Нічого особливого.",
+                  "example": "— What did you do? — Nothing special.",
+                  "exampleUa": "— Що робив? — Нічого особливого.",
+                  "core": true
+                },
+                {
+                  "en": "Any plans for the weekend?",
+                  "ua": "Які плани на вихідні?",
+                  "example": "Any plans for the weekend?",
+                  "exampleUa": "Які плани на вихідні?",
+                  "core": true
+                },
+                {
+                  "en": "It was a lot of fun.",
+                  "ua": "Було дуже весело.",
+                  "example": "We went to a party. It was a lot of fun.",
+                  "exampleUa": "Ми ходили на вечірку. Було дуже весело."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I'm exhausted. I'm going to have an early ___.",
+                "answers": [
+                  "night"
+                ]
+              },
+              {
+                "text": "On Sundays we never set the alarm. We have a ___. (поспати довше)",
+                "answers": [
+                  "lie-in"
+                ]
+              },
+              {
+                "text": "— How was your weekend? — Nothing ___. We just watched TV.",
+                "answers": [
+                  "special"
+                ]
+              },
+              {
+                "text": "It's raining. Let's ___ in and order a pizza.",
+                "answers": [
+                  "stay"
+                ]
+              },
+              {
+                "text": "Have you got any ___ for the weekend?",
+                "answers": [
+                  "plans"
+                ]
+              },
+              {
+                "text": "Can I have a ___ at your new phone?",
+                "answers": [
+                  "look"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "have + …",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний вираз.",
+            "items": [
+              {
+                "q": "I was so tired that I ___ an early night.",
+                "options": [
+                  "had",
+                  "made",
+                  "did"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "On Saturdays I ___ a lie-in until ten.",
+                "options": [
+                  "have",
+                  "make",
+                  "get"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can I ___ a look at the menu?",
+                "options": [
+                  "have",
+                  "do",
+                  "make"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We ___ friends round for dinner.",
+                "options": [
+                  "had",
+                  "made",
+                  "went"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Вихідні й хобі",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай вираз із перекладом.",
+            "pairs": [
+              {
+                "left": "stay in",
+                "right": "залишитися вдома"
+              },
+              {
+                "left": "go out",
+                "right": "піти кудись розважитися"
+              },
+              {
+                "left": "chill out",
+                "right": "розслабитися"
+              },
+              {
+                "left": "have a lie-in",
+                "right": "поспати довше"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази про вихідні",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери відповідь.",
+            "items": [
+              {
+                "q": "— How was your weekend? — ___",
+                "options": [
+                  "Great, thanks! We went to the sea.",
+                  "Have a nice weekend!",
+                  "Any plans?"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— What did you do? — ___ I just stayed at home.",
+                "options": [
+                  "Nothing special.",
+                  "It was a lot of fun.",
+                  "How was it?"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's Friday. You ask your colleague: ___",
+                "options": [
+                  "Any plans for the weekend?",
+                  "How was your weekend?",
+                  "Nothing special?"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "У суботу я довше сплю.",
+                "answers": [
+                  "On Saturday I have a lie-in.",
+                  "I have a lie-in on Saturday.",
+                  "On Saturdays I have a lie-in.",
+                  "I have a lie-in on Saturdays."
+                ]
+              },
+              {
+                "ua": "Ходімо кудись сьогодні ввечері.",
+                "answers": [
+                  "Let's go out tonight.",
+                  "Let's go out this evening."
+                ]
+              },
+              {
+                "ua": "Я захоплююся фотографією.",
+                "answers": [
+                  "I'm into photography.",
+                  "I'm really into photography.",
+                  "I am into photography."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твої вихідні",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про свої типові вихідні: що робиш удома, куди ходиш, які в тебе хобі.",
+            "target": "Free time vocabulary; have expressions; present simple; frequency adverbs.",
+            "count": 4,
+            "examples": [
+              "On Saturdays I have a lie-in and a big breakfast.",
+              "In the evening I often go out with friends."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Мій типовий вихідний",
+          "task": "Розкажи про свій типовий вихідний: коли прокидаєшся, що робиш удома й поза домом, з ким. Потім розкажи про минулі вихідні.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What do you usually do on Saturday mornings?",
+            "Do you prefer staying in or going out?",
+            "Do you have any hobbies?",
+            "How was your last weekend?",
+            "Did you have a good time?"
+          ],
+          "useGrammar": [
+            "have + noun (have breakfast, have a rest)",
+            "go / get / do / make"
+          ],
+          "useWords": [
+            "have a lie-in",
+            "stay in",
+            "go out",
+            "hobby"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my typical weekend and my last weekend.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What do you usually do on Saturday mornings? Do you prefer staying in or going out? Do you have any hobbies? How was your last weekend? Did you have a good time?\n- Encourage me to use: have + noun (have breakfast, have a rest), go / get / do / make, and the words: have a lie-in, stay in, go out, hobby.\n- Also try to make me use these phrases: How was your weekend? | Did you do anything nice? | Nothing special. | Any plans for the weekend? | It was a lot of fun.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (have + noun (have breakfast, have a rest), go / get / do / make)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Кейт про вихідні: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Кейт любить активні чи спокійні вихідні?",
+          "textId": "sunday",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What are Kate's weekends usually like?",
+                "options": [
+                  "busy",
+                  "lazy",
+                  "boring"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does she do on Saturday mornings?",
+                "options": [
+                  "She has a lie-in.",
+                  "She goes to work.",
+                  "She goes running."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What do they sometimes do on Saturday evenings?",
+                "options": [
+                  "have a barbecue",
+                  "go to the cinema",
+                  "go dancing"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Why was last weekend different?",
+                "options": [
+                  "Her sister had a birthday party.",
+                  "She was ill.",
+                  "She went on holiday."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "When did she get home?",
+                "options": [
+                  "at midnight",
+                  "at three in the morning",
+                  "on Sunday evening"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі вирази з have.",
+          "textId": "sunday",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "On Saturday I have a lie-in until ten."
+            },
+            {
+              "text": "We often have friends round."
+            },
+            {
+              "text": "We had a great time."
+            },
+            {
+              "text": "I didn't get home until three in the morning!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "розповісти про свої вихідні"
+          ]
+        }
+      ]
+    }
+  ]
+}

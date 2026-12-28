@@ -1,0 +1,1706 @@
+{
+  "id": "A2-G11",
+  "schemaVersion": 1,
+  "title": "and, because, when, if",
+  "goal": "Зв'язувати речення, пояснювати причини й умови.",
+  "minutes": 55,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u48",
+      "kind": "grammar",
+      "title": "because",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "and, but, or",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Сполучники з'єднують два речення в одне. Так текст звучить природно, а не як список коротких фраз."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Слово",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**and**",
+                  "і, та — додаємо",
+                  "I speak Ukrainian **and** I'm learning English."
+                ],
+                [
+                  "**but**",
+                  "але — протиставляємо",
+                  "I like my job, **but** it's very stressful."
+                ],
+                [
+                  "**or**",
+                  "або, чи — вибір",
+                  "Do you want tea **or** coffee?"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "She's tired **and** hungry.",
+                  "ua": "Вона втомлена й голодна."
+                },
+                {
+                  "en": "I tried, **but** I didn't understand.",
+                  "ua": "Я намагався, але не зрозумів."
+                },
+                {
+                  "en": "We can walk **or** take a bus.",
+                  "ua": "Можемо піти пішки або сісти на автобус."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "У запереченні замість and часто кажуть **or**: I don't eat meat **or** fish. — Я не їм ні м'яса, ні риби."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 97"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "so і because: результат і причина",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**because** — **причина** (чому?).\n\n**so** — **результат** (тому, отже).\n\nЦе дві сторони одного: те саме можна сказати обома способами."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "because — причина",
+                "so — результат"
+              ],
+              "rows": [
+                [
+                  "I'm learning English **because** I want a better job.",
+                  "I want a better job, **so** I'm learning English."
+                ],
+                [
+                  "I stayed at home **because** it was raining.",
+                  "It was raining, **so** I stayed at home."
+                ],
+                [
+                  "She's tired **because** she worked late.",
+                  "She worked late, **so** she's tired."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Перед **so** зазвичай ставимо кому: It was late**, so** we went home. Перед because — без коми."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Пастки для українців",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Українське «тому що» — **because**, а «тому» (= отже) — **so**. Їх часто плутають, бо звучать схоже."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Українською",
+                "Англійською"
+              ],
+              "rows": [
+                [
+                  "Я втомився, **тому** йду спати.",
+                  "I'm tired, **so** I'm going to bed."
+                ],
+                [
+                  "Я йду спати, **тому що** втомився.",
+                  "I'm going to bed **because** I'm tired."
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "**because of** + іменник (через щось):"
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "The flight was late **because of** the snow.",
+                  "ua": "Рейс затримали через сніг."
+                },
+                {
+                  "en": "We stayed in **because of** the rain.",
+                  "ua": "Ми лишилися вдома через дощ."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "**because** + речення (because it was snowing); **because of** + іменник (because of the snow)."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I'm tired, because I'm going to bed.",
+                  "right": "I'm tired, **so** I'm going to bed.",
+                  "why": "Результат — so."
+                },
+                {
+                  "wrong": "I learn English so I want a job.",
+                  "right": "I learn English **because** I want a job.",
+                  "why": "Причина — because."
+                },
+                {
+                  "wrong": "We stayed at home because the rain.",
+                  "right": "…because **of** the rain.",
+                  "why": "Перед іменником — because of."
+                },
+                {
+                  "wrong": "I don't like tea and coffee.",
+                  "right": "I don't like tea **or** coffee.",
+                  "why": "У запереченні — or."
+                },
+                {
+                  "wrong": "Because it rained. (окреме речення в тексті)",
+                  "right": "We stayed in **because** it rained.",
+                  "why": "because — частина речення."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**and** — і; **but** — але; **or** — або",
+                "**because** — причина (тому що); **so** — результат (тому)",
+                "because **of** + іменник",
+                "У запереченні — **or**: not tea or coffee"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "and, but, or, so, because",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "I'm learning English ___ I want a better job.",
+                "options": [
+                  "because",
+                  "so",
+                  "but"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It was raining, ___ we stayed at home.",
+                "options": [
+                  "so",
+                  "because",
+                  "or"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I like my job, ___ it's very stressful.",
+                "options": [
+                  "but",
+                  "and",
+                  "so"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Do you want tea ___ coffee?",
+                "options": [
+                  "or",
+                  "and",
+                  "but"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I don't eat meat ___ fish.",
+                "options": [
+                  "or",
+                  "and"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The flight was late because ___ the snow.",
+                "options": [
+                  "of",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She worked late, ___ she's very tired.",
+                "options": [
+                  "so",
+                  "because"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Чому я не прийшов",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "I wanted to come, ___ I felt terrible.",
+                "answers": [
+                  "but"
+                ]
+              },
+              {
+                "text": "I had a temperature, ___ I stayed in bed all day.",
+                "answers": [
+                  "so"
+                ]
+              },
+              {
+                "text": "I didn't call you ___ I was sleeping.",
+                "answers": [
+                  "because"
+                ]
+              },
+              {
+                "text": "Do you want to meet on Friday ___ on Saturday?",
+                "answers": [
+                  "or"
+                ]
+              },
+              {
+                "text": "I've got two free tickets, ___ we can go for nothing.",
+                "answers": [
+                  "so",
+                  "and"
+                ]
+              },
+              {
+                "text": "The concert is outside, so take a coat ___ a hat.",
+                "answers": [
+                  "and"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Because of it was late, we took a taxi.",
+                "answers": [
+                  "Because it was late, we took a taxi."
+                ],
+                "explain": "because + речення"
+              },
+              {
+                "wrong": "He was ill, because he didn't go to school. (наслідок)",
+                "answers": [
+                  "He was ill, so he didn't go to school."
+                ],
+                "explain": "результат — so"
+              },
+              {
+                "wrong": "Although it was cold, but we went swimming.",
+                "answers": [
+                  "Although it was cold, we went swimming.",
+                  "It was cold, but we went swimming."
+                ],
+                "explain": "або although, або but"
+              },
+              {
+                "wrong": "I'd like to come, so I'm too busy.",
+                "answers": [
+                  "I'd like to come, but I'm too busy."
+                ],
+                "explain": "протиставлення — but"
+              },
+              {
+                "wrong": "We stayed at home because the bad weather.",
+                "answers": [
+                  "We stayed at home because of the bad weather."
+                ],
+                "explain": "because of + іменник"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Я не зрозумів, бо він говорив занадто швидко.",
+                "answers": [
+                  "I didn't understand because he was speaking too fast.",
+                  "I didn't understand because he spoke too fast."
+                ]
+              },
+              {
+                "ua": "Вона забула парасольку, тож промокла.",
+                "answers": [
+                  "She forgot her umbrella, so she got wet."
+                ]
+              },
+              {
+                "ua": "Можемо почекати тут або піти пішки.",
+                "answers": [
+                  "We can wait here or walk.",
+                  "We can wait here or we can walk.",
+                  "We can wait here or go on foot."
+                ]
+              },
+              {
+                "ua": "Потяг запізнився через сніг.",
+                "answers": [
+                  "The train was late because of the snow.",
+                  "The train was late because of snow."
+                ]
+              },
+              {
+                "ua": "Я дзвонив тобі тричі, але ти не відповідав.",
+                "answers": [
+                  "I called you three times, but you didn't answer.",
+                  "I called you three times, but you weren't answering."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Чому ти вчиш англійську",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Причини й наслідки.",
+            "task": "Напиши 4 речення: чому ти вчиш англійську (because), що з цього виходить (so), що важко (but).",
+            "target": "and / but / or / so / because.",
+            "count": 4,
+            "examples": [
+              "I'm learning English because I want to travel.",
+              "It's hard, but I'm getting better."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u49",
+      "kind": "grammar",
+      "title": "when",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "when: дві частини речення",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**when** (коли) з'єднує дві події. Частина з when може стояти **на початку** або **в кінці**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "when на початку (з комою)",
+                "when у кінці (без коми)"
+              ],
+              "rows": [
+                [
+                  "**When** I get home, I make dinner.",
+                  "I make dinner **when** I get home."
+                ],
+                [
+                  "**When** I was a child, I lived in Odesa.",
+                  "I lived in Odesa **when** I was a child."
+                ],
+                [
+                  "**When** it rains, I take the bus.",
+                  "I take the bus **when** it rains."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Кома — тільки коли when-частина **перша**."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 98"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "when + теперішній час про майбутнє",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Найважливіше правило уроку! Коли говоримо про **майбутнє**, після **when** ставимо **теперішній час** (present simple), а не will."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "❌",
+                "✅"
+              ],
+              "rows": [
+                [
+                  "When I **will** get home, I'll call you.",
+                  "When I **get** home, I'll call you."
+                ],
+                [
+                  "I'll tell her when she **will** come.",
+                  "I'll tell her when she **comes**."
+                ],
+                [
+                  "When you **will be** in Kyiv, visit us.",
+                  "When you **are** in Kyiv, visit us."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**When** I **finish** work, I'll go to the gym.",
+                  "ua": "Коли закінчу роботу, піду в спортзал."
+                },
+                {
+                  "en": "Call me **when** you **arrive**.",
+                  "ua": "Подзвони, коли приїдеш."
+                },
+                {
+                  "en": "**When** the film **starts**, turn off your phone.",
+                  "ua": "Коли почнеться фільм, вимкни телефон."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Українською ми кажемо «коли **приїдеш**» (майбутній). Англійською — **when you arrive** (теперішній). will — тільки в іншій частині речення."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Інші часові слова: before, after, until, as soon as",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Те саме правило — для **before, after, until, as soon as**: про майбутнє — теперішній час."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Слово",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**before**",
+                  "перед тим як",
+                  "I'll call you **before** I **leave**."
+                ],
+                [
+                  "**after**",
+                  "після того як",
+                  "**After** I **finish**, I'll relax."
+                ],
+                [
+                  "**until**",
+                  "доки не, до",
+                  "Wait here **until** I **come** back."
+                ],
+                [
+                  "**as soon as**",
+                  "щойно, як тільки",
+                  "I'll text you **as soon as** I **land**."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Don't go out **until** the rain **stops**.",
+                  "ua": "Не виходь, доки не закінчиться дощ."
+                },
+                {
+                  "en": "I always check my phone **before** I **go** to bed.",
+                  "ua": "Я завжди перевіряю телефон перед сном."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "When I will get home, I'll call you.",
+                  "right": "When I **get** home, I'll call you.",
+                  "why": "Після when — теперішній."
+                },
+                {
+                  "wrong": "I'll wait until you will come.",
+                  "right": "I'll wait until you **come**.",
+                  "why": "until — теперішній."
+                },
+                {
+                  "wrong": "As soon as I will know, I'll tell you.",
+                  "right": "As soon as I **know**, I'll tell you.",
+                  "why": "as soon as — теперішній."
+                },
+                {
+                  "wrong": "When I get home I'll call you. (when перше)",
+                  "right": "When I get home**,** I'll call you.",
+                  "why": "Кома після першої частини."
+                },
+                {
+                  "wrong": "I'll call you when I'll arrive.",
+                  "right": "I'll call you when I **arrive**.",
+                  "why": "will — тільки в іншій частині."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**When** I get home, I make dinner. = I make dinner **when** I get home.",
+                "Про майбутнє після **when / before / after / until / as soon as** — **теперішній** час",
+                "When I **get** home, I'**ll** call you.",
+                "Кома — коли when-частина перша"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "when + час",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "When I ___ home, I'll call you.",
+                "options": [
+                  "get",
+                  "will get",
+                  "got"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Call me when you ___.",
+                "options": [
+                  "arrive",
+                  "will arrive"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'll wait until you ___ back.",
+                "options": [
+                  "come",
+                  "will come"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "As soon as I ___, I'll tell you.",
+                "options": [
+                  "know",
+                  "will know"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "When I get home, I ___ you.",
+                "options": [
+                  "'ll call",
+                  "call will"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Де правильно стоїть кома?",
+                "options": [
+                  "When I get home, I make dinner.",
+                  "I make dinner, when I get home."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I always check my phone before I ___ to bed.",
+                "options": [
+                  "go",
+                  "will go"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Коли світло зникло",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "I ___ dinner when the lights went out. (cook)",
+                "answers": [
+                  "was cooking"
+                ]
+              },
+              {
+                "text": "When I ___ a candle, I saw that the cat was gone. (find)",
+                "answers": [
+                  "found"
+                ]
+              },
+              {
+                "text": "I started looking for her when I ___ a noise. (hear)",
+                "answers": [
+                  "heard"
+                ]
+              },
+              {
+                "text": "When my wife gets home, she ___ so worried! (be — майбутнє)",
+                "answers": [
+                  "will be",
+                  "'ll be"
+                ]
+              },
+              {
+                "text": "I'll call her when I ___ the cat. (find)",
+                "answers": [
+                  "find"
+                ]
+              },
+              {
+                "text": "When we were kids, we ___ this: games in the dark. (love)",
+                "answers": [
+                  "loved"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "When I will finish, I'll help you.",
+                "answers": [
+                  "When I finish, I'll help you."
+                ],
+                "explain": "після when — без will"
+              },
+              {
+                "wrong": "When I was arriving, everybody was eating. (прийшов — коротка дія)",
+                "answers": [
+                  "When I arrived, everybody was eating."
+                ],
+                "explain": "коротка дія — Past Simple"
+              },
+              {
+                "wrong": "I'll tell him when he'll come back.",
+                "answers": [
+                  "I'll tell him when he comes back."
+                ],
+                "explain": "після when — теперішній"
+              },
+              {
+                "wrong": "When he was child, he lived with his aunt.",
+                "answers": [
+                  "When he was a child, he lived with his aunt."
+                ],
+                "explain": "a child"
+              },
+              {
+                "wrong": "What were you doing when I was calling you?",
+                "answers": [
+                  "What were you doing when I called you?"
+                ],
+                "explain": "коротка дія — called"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Зателефонуй мені, коли приземлишся.",
+                "answers": [
+                  "Call me when you land."
+                ]
+              },
+              {
+                "ua": "Коли я жив у селі, я вставав о п'ятій.",
+                "answers": [
+                  "When I lived in a village, I got up at five.",
+                  "When I lived in the village, I used to get up at five.",
+                  "When I lived in a village, I used to get up at five."
+                ]
+              },
+              {
+                "ua": "Коли вона побачила рахунок, вона засміялася.",
+                "answers": [
+                  "When she saw the bill, she laughed.",
+                  "She laughed when she saw the bill."
+                ]
+              },
+              {
+                "ua": "Коли матиму досить грошей, куплю нову камеру.",
+                "answers": [
+                  "When I have enough money, I'll buy a new camera.",
+                  "When I've got enough money, I'll buy a new camera."
+                ]
+              },
+              {
+                "ua": "Ми саме збиралися вийти, коли почалася гроза.",
+                "answers": [
+                  "We were just going to leave when the storm started.",
+                  "We were just about to leave when the storm started.",
+                  "We were getting ready to go out when the storm started."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твій вечір",
+          "exercise": {
+            "kind": "free",
+            "instruction": "when, before, after.",
+            "task": "Напиши 4 речення про свій вечір: що ти робиш, коли приходиш додому, перед сном, після вечері — і що зробиш, коли прийдеш додому сьогодні.",
+            "target": "when / before / after / until; present for future after time words.",
+            "count": 4,
+            "examples": [
+              "When I get home, I take off my shoes.",
+              "When I get home today, I'll call my mum."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u50",
+      "kind": "grammar",
+      "title": "if 1",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "if = якщо: реальна умова",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**if** — **якщо**. Говоримо про **реальну, можливу** ситуацію в майбутньому і її наслідок.\n\nСхема (перший тип умовних речень):\n\n**If + теперішній час, … will + дієслово**"
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**If** the weather **is** good, we'**ll go** to the beach.",
+                  "ua": "Якщо погода буде гарна, ми підемо на пляж."
+                },
+                {
+                  "en": "**If** you **don't hurry**, you'**ll miss** the bus.",
+                  "ua": "Якщо не поспішиш, запізнишся на автобус."
+                },
+                {
+                  "en": "**If** I **have** time, I'**ll call** you.",
+                  "ua": "Якщо матиму час, подзвоню тобі."
+                },
+                {
+                  "en": "What **will** you **do** **if** it **rains**?",
+                  "ua": "Що робитимеш, якщо піде дощ?"
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Як і з when — після **if** **не ставимо will**, навіть коли говоримо про майбутнє. ~~If it will rain~~ ✗ → **If it rains**."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Якщо говоримо про те, що **буває завжди** (загальна правда, звичка), — теперішній в обох частинах: If I **drink** coffee late, I **can't** sleep. If you **heat** ice, it **melts**."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 99"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Порядок і інші варіанти",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "if на початку (кома)",
+                "if у кінці (без коми)"
+              ],
+              "rows": [
+                [
+                  "**If** you're tired, go to bed.",
+                  "Go to bed **if** you're tired."
+                ],
+                [
+                  "**If** it's sunny, we'll have a picnic.",
+                  "We'll have a picnic **if** it's sunny."
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "У другій частині — не тільки will. Можна наказ, can, might:"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Друга частина",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**will**",
+                  "If you need help, I'**ll** help you."
+                ],
+                [
+                  "**наказ**",
+                  "If you see Anna, **say** hello from me."
+                ],
+                [
+                  "**can / might**",
+                  "If you're free, we **can** go out. If it's cold, I **might** stay in."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "if чи when",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**when** — ми **впевнені**, що це станеться.\n\n**if** — **не впевнені**, можливо станеться, а можливо ні."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "when — точно буде",
+                "if — можливо"
+              ],
+              "rows": [
+                [
+                  "I'll call you **when** I get home. (я точно прийду додому)",
+                  "I'll call you **if** I have time. (може, не буде часу)"
+                ],
+                [
+                  "**When** I see Anna tomorrow, I'll tell her. (ми зустрічаємось)",
+                  "**If** I see Anna, I'll tell her. (може, не побачу)"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**If** I don't feel well tomorrow, I'll stay at home.",
+                  "ua": "Якщо завтра погано почуватимусь, лишуся вдома."
+                },
+                {
+                  "en": "**When** I wake up tomorrow, I'll make pancakes.",
+                  "ua": "Коли завтра прокинуся, зроблю млинці."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "If it will rain, we'll stay at home.",
+                  "right": "If it **rains**, we'll stay at home.",
+                  "why": "Після if — теперішній."
+                },
+                {
+                  "wrong": "If you will need help, call me.",
+                  "right": "If you **need** help, call me.",
+                  "why": "Після if — теперішній."
+                },
+                {
+                  "wrong": "If I have time, I call you. (про майбутнє)",
+                  "right": "If I have time, I'**ll** call you.",
+                  "why": "Наслідок — will."
+                },
+                {
+                  "wrong": "When I win the lottery, I'll buy a house.",
+                  "right": "**If** I win the lottery…",
+                  "why": "Не впевнені — if."
+                },
+                {
+                  "wrong": "If you're tired go to bed.",
+                  "right": "If you're tired**,** go to bed.",
+                  "why": "Кома після if-частини."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**If + теперішній, … will + дієслово**",
+                "If it **rains**, we'**ll** stay in. (не ~~if it will rain~~)",
+                "Друга частина: will / наказ / can / might",
+                "**when** — точно; **if** — можливо"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "if + will",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "If it ___ tomorrow, we'll stay at home.",
+                "options": [
+                  "rains",
+                  "will rain",
+                  "rained"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "If you don't hurry, you ___ the bus.",
+                "options": [
+                  "'ll miss",
+                  "miss will",
+                  "missed"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "If I ___ time, I'll call you.",
+                "options": [
+                  "have",
+                  "will have"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What will you do if it ___?",
+                "options": [
+                  "rains",
+                  "will rain"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "If you're tired, ___ to bed.",
+                "options": [
+                  "go",
+                  "will go to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'll call you ___ I get home. (точно прийду)",
+                "options": [
+                  "when",
+                  "if"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'll help you ___ I have time. (може, не буде)",
+                "options": [
+                  "if",
+                  "when"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Перед виїздом",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "If you ___ the train at six, you'll be here by ten. (take)",
+                "answers": [
+                  "take"
+                ]
+              },
+              {
+                "text": "If there ___ no seats, take the next one. (be)",
+                "answers": [
+                  "are"
+                ]
+              },
+              {
+                "text": "What will you do if they ___ your flight again? (cancel)",
+                "answers": [
+                  "cancel"
+                ]
+              },
+              {
+                "text": "If I ___ too tired, I'll pick you up at the station. (be — заперечення)",
+                "answers": [
+                  "'m not",
+                  "am not"
+                ]
+              },
+              {
+                "text": "You ___ find the key under the flowerpot if nobody's at home. (will)",
+                "answers": [
+                  "will",
+                  "'ll",
+                  "can"
+                ]
+              },
+              {
+                "text": "If anything ___ wrong, call me. (go)",
+                "answers": [
+                  "goes"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "If you don't will hurry, we'll miss the bus.",
+                "answers": [
+                  "If you don't hurry, we'll miss the bus."
+                ],
+                "explain": "після if — без will"
+              },
+              {
+                "wrong": "What you will do if it snows?",
+                "answers": [
+                  "What will you do if it snows?"
+                ],
+                "explain": "порядок слів у питанні"
+              },
+              {
+                "wrong": "If she calls, tell to her I'm in the shower.",
+                "answers": [
+                  "If she calls, tell her I'm in the shower."
+                ],
+                "explain": "tell her"
+              },
+              {
+                "wrong": "I'm going to stay in bed when I still feel ill tomorrow. (можливо)",
+                "answers": [
+                  "I'm going to stay in bed if I still feel ill tomorrow."
+                ],
+                "explain": "не впевнені — if"
+              },
+              {
+                "wrong": "If he will be at the party, I'm not going.",
+                "answers": [
+                  "If he's at the party, I'm not going.",
+                  "If he is at the party, I'm not going."
+                ],
+                "explain": "після if — без will"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Якщо загубиш ключі, зателефонуй господарю.",
+                "answers": [
+                  "If you lose the keys, call the landlord.",
+                  "If you lose your keys, call the landlord."
+                ]
+              },
+              {
+                "ua": "Я не піду, якщо ти не підеш зі мною.",
+                "answers": [
+                  "I won't go if you don't go with me.",
+                  "I won't go if you don't come with me."
+                ]
+              },
+              {
+                "ua": "Якщо вона вже поїхала, ми поговоримо завтра.",
+                "answers": [
+                  "If she's already left, we'll talk tomorrow.",
+                  "If she has already left, we'll talk tomorrow."
+                ]
+              },
+              {
+                "ua": "Що буде, якщо я натисну цю кнопку?",
+                "answers": [
+                  "What will happen if I press this button?",
+                  "What happens if I press this button?"
+                ]
+              },
+              {
+                "ua": "Якщо хочеш схуднути, перестань їсти вночі.",
+                "answers": [
+                  "If you want to lose weight, stop eating at night."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої вихідні",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Два плани.",
+            "task": "Напиши 4 речення про свої плани на вихідні з if: якщо буде гарна погода…, якщо піде дощ…, якщо буде час…",
+            "target": "First conditional: if + present, will.",
+            "count": 4,
+            "examples": [
+              "If the weather is good, I'll go cycling.",
+              "If it rains, I'll watch a film at home."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u51",
+      "kind": "grammar",
+      "title": "if 2",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Якби: уявна ситуація",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Тепер говоримо про **уявну, нереальну** ситуацію — те, чого **немає** зараз або що **малоймовірно**. Українською — «якби…, то б…».\n\nСхема (другий тип умовних речень):\n\n**If + минулий час, … would + дієслово**"
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**If** I **had** a million euros, I'**d buy** a house by the sea.",
+                  "ua": "Якби в мене був мільйон, я б купив будинок біля моря."
+                },
+                {
+                  "en": "**If** I **lived** in Spain, I'**d speak** Spanish.",
+                  "ua": "Якби я жив в Іспанії, я б говорив іспанською."
+                },
+                {
+                  "en": "**If** I **didn't have** to work, I'**d travel** more.",
+                  "ua": "Якби мені не треба було працювати, я б більше подорожував."
+                },
+                {
+                  "en": "What **would** you **do** **if** you **won** the lottery?",
+                  "ua": "Що б ти зробив, якби виграв у лотерею?"
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Минулий час тут **не про минуле**! **If I had** = «якби в мене був» **зараз**. Це просто форма для уявного."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 100"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "would = 'd",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**would** у розмові скорочуємо: I'd, you'd, he'd, we'd, they'd. Заперечення — **wouldn't**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Форма",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**'d** + дієслово",
+                  "I'**d go** to Japan."
+                ],
+                [
+                  "**wouldn't** + дієслово",
+                  "I **wouldn't** work in an office."
+                ],
+                [
+                  "**Would** you…?",
+                  "**Would** you **move** abroad?"
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "**If I were you** — «на твоєму місці» — для порад. Після I тут часто кажуть **were**, а не was:"
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**If I were you**, I'd take the job.",
+                  "ua": "На твоєму місці я б погодився на цю роботу."
+                },
+                {
+                  "en": "**If I were you**, I wouldn't buy that car.",
+                  "ua": "На твоєму місці я б не купував ту машину."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Реальне чи уявне: if 1 чи if 2",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "if 1 — реально, можливо",
+                "if 2 — уявно, малоймовірно"
+              ],
+              "rows": [
+                [
+                  "If I **get** the job, I'**ll move** to Kyiv. (я подав заявку)",
+                  "If I **got** a job in Japan, I'**d move** there. (мрія)"
+                ],
+                [
+                  "If it **rains** tomorrow, we'**ll stay** in.",
+                  "If it **rained** all summer, I'**d be** sad."
+                ],
+                [
+                  "If I **have** time, I'**ll help** you.",
+                  "If I **had** more time, I'**d learn** the piano. (але часу немає)"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Перевір себе: це **може** статися насправді (if 1) чи це **мрія / фантазія / пояснення, чому зараз не так** (if 2)?"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "If I would have money, I'd travel.",
+                  "right": "If I **had** money, I'd travel.",
+                  "why": "Після if — минулий, не would."
+                },
+                {
+                  "wrong": "If I had a car, I will drive to work.",
+                  "right": "If I had a car, I'**d** drive to work.",
+                  "why": "Уявне — would."
+                },
+                {
+                  "wrong": "If I am you, I'd say yes.",
+                  "right": "If I **were** you, I'd say yes.",
+                  "why": "Порада — If I were you."
+                },
+                {
+                  "wrong": "If I win a million, I'd buy a boat.",
+                  "right": "If I **won** a million, I'd buy a boat.",
+                  "why": "if 2 — минулий час."
+                },
+                {
+                  "wrong": "What you would do?",
+                  "right": "What **would you** do?",
+                  "why": "Питання: would + підмет."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**If + минулий, … would + дієслово** — уявне: If I had…, I'd…",
+                "Минулий тут — не про минуле",
+                "would → **'d**; заперечення **wouldn't**",
+                "Порада: **If I were you**, I'd…",
+                "if 1 — реально (will); if 2 — уявно (would)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Якби…",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "If I ___ a million euros, I'd buy a house.",
+                "options": [
+                  "had",
+                  "have",
+                  "would have"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "If I had more time, I ___ the piano.",
+                "options": [
+                  "'d learn",
+                  "'ll learn",
+                  "learn"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ you were rich, what would you do?",
+                "options": [
+                  "If",
+                  "When"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "If I ___ you, I'd take the job.",
+                "options": [
+                  "were",
+                  "am",
+                  "will be"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What ___ you do if you won the lottery?",
+                "options": [
+                  "would",
+                  "will",
+                  "did"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "If I lived by the sea, I ___ swim every day.",
+                "options": [
+                  "would",
+                  "will"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ tell anybody if I won.",
+                "options": [
+                  "wouldn't",
+                  "won't",
+                  "didn't"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Мрії",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "If I ___ a bigger flat, I'd get a dog. (have)",
+                "answers": [
+                  "had"
+                ]
+              },
+              {
+                "text": "I ___ walk with him every morning if I didn't start work at six. (would)",
+                "answers": [
+                  "would",
+                  "'d"
+                ]
+              },
+              {
+                "text": "What would you do if you ___ a million euros? (win)",
+                "answers": [
+                  "won"
+                ]
+              },
+              {
+                "text": "I ___ stop working. I'd be bored! (would — заперечення)",
+                "answers": [
+                  "wouldn't",
+                  "would not"
+                ]
+              },
+              {
+                "text": "If my parents lived closer, we ___ see them every week. (would / could)",
+                "answers": [
+                  "would",
+                  "could",
+                  "'d"
+                ]
+              },
+              {
+                "text": "It would be easier if I ___ speak Swedish. (can)",
+                "answers": [
+                  "could"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "If I would have more time, I'd learn to paint.",
+                "answers": [
+                  "If I had more time, I'd learn to paint."
+                ],
+                "explain": "після if — без would"
+              },
+              {
+                "wrong": "If I was you, I'll talk to him.",
+                "answers": [
+                  "If I were you, I'd talk to him.",
+                  "If I was you, I'd talk to him.",
+                  "If I were you, I would talk to him."
+                ],
+                "explain": "уявне — would"
+              },
+              {
+                "wrong": "She would be happier if she doesn't work so much.",
+                "answers": [
+                  "She would be happier if she didn't work so much."
+                ],
+                "explain": "після if — минула форма"
+              },
+              {
+                "wrong": "What will you do if you were in my place?",
+                "answers": [
+                  "What would you do if you were in my place?"
+                ],
+                "explain": "уявне — would"
+              },
+              {
+                "wrong": "We'd buy that house if it isn't so expensive.",
+                "answers": [
+                  "We'd buy that house if it wasn't so expensive.",
+                  "We'd buy that house if it weren't so expensive."
+                ],
+                "explain": "минула форма"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Якби я знав її номер, я б їй подзвонив.",
+                "answers": [
+                  "If I knew her number, I'd call her.",
+                  "If I knew her number, I would call her."
+                ]
+              },
+              {
+                "ua": "Де б ти жив, якби міг обрати будь-яке місто?",
+                "answers": [
+                  "Where would you live if you could choose any city?",
+                  "Where would you live if you could choose any town?"
+                ]
+              },
+              {
+                "ua": "На твоєму місці я б не погоджувався.",
+                "answers": [
+                  "If I were you, I wouldn't agree.",
+                  "If I was you, I wouldn't agree."
+                ]
+              },
+              {
+                "ua": "Ми б частіше гуляли, якби не було так холодно.",
+                "answers": [
+                  "We'd go for walks more often if it wasn't so cold.",
+                  "We would walk more often if it weren't so cold.",
+                  "We'd go for a walk more often if it wasn't so cold."
+                ]
+              },
+              {
+                "ua": "Він би не скаржився, якби робота була цікава.",
+                "answers": [
+                  "He wouldn't complain if the work was interesting.",
+                  "He wouldn't complain if the job were interesting.",
+                  "He wouldn't complain if the job was interesting."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твоя мрія",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Якби…",
+            "task": "Напиши 4 речення: що б ти зробив, якби мав мільйон, жив в іншій країні, не мусив працювати — і одну пораду з If I were you.",
+            "target": "Second conditional: if + past, would; If I were you.",
+            "count": 4,
+            "examples": [
+              "If I had a million, I'd buy a flat in Lviv.",
+              "If I didn't have to work, I'd travel."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "з'єднувати речення: and, but, or",
+            "розрізняти because (причина) і so (результат)",
+            "з'єднувати речення з when (кома, якщо when перше)",
+            "після when / before / until / as soon as — теперішній час про майбутнє",
+            "будувати речення з if: If it rains, we'll stay in",
+            "після if — теперішній час, не will",
+            "будувати уявні ситуації: If I had…, I'd…",
+            "минулий після if — не про минуле"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "id": "A2-C12",
+  "schemaVersion": 1,
+  "title": "Перевірка етапів 11 і 12",
+  "goal": "Перевірка етапів 11 і 12",
+  "minutes": 10,
+  "texts": {
+    "part4r": [
+      {
+        "text": "Edinburgh Zoo"
+      },
+      {
+        "text": "Edinburgh Zoo is one of the most popular places for tourists in Scotland. It (1) ___ in 1913, and today more than 600,000 people visit it every year."
+      },
+      {
+        "text": "The zoo is famous (2) ___ its penguins. Every afternoon, the penguins go for a walk around the zoo, and visitors can watch them (3) ___ free."
+      },
+      {
+        "text": "There are also many other animals, (4) ___ lions, monkeys and koalas. The zoo works hard to protect animals (5) ___ are in danger in the wild."
+      },
+      {
+        "text": "If you want to visit, buy your tickets online — it's cheaper. And don't (6) ___ to bring a camera!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "test",
+      "kind": "test",
+      "title": "Перевірка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t0",
+          "title": "Перевірка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Змішаний тест на етапи 11 і 12: сполучники, when, if (реальне й уявне), who / which / that, речення без who. Мета — побачити, що вже легко, а що варто повторити."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Тут же — завдання у форматі **A2 Key Reading Part 4**: текст із 6 пропусками, до кожного — 3 варіанти. Читай речення **повністю** — часто підказка стоїть після пропуску (наприклад, прийменник чи форма дієслова)."
+            }
+          ],
+          "source": "Units 97–102 · Vocabulary Units 45–49"
+        },
+        {
+          "type": "exercise",
+          "id": "t1",
+          "title": "Тест: граматика",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "It was raining, ___ we stayed in.",
+                "options": [
+                  "so",
+                  "because"
+                ],
+                "answer": 0,
+                "explain": "Unit 97"
+              },
+              {
+                "q": "I'm tired ___ I worked late.",
+                "options": [
+                  "because",
+                  "so"
+                ],
+                "answer": 0,
+                "explain": "Unit 97"
+              },
+              {
+                "q": "When I ___ home, I'll call you.",
+                "options": [
+                  "get",
+                  "will get"
+                ],
+                "answer": 0,
+                "explain": "Unit 98"
+              },
+              {
+                "q": "If it ___, we'll stay at home.",
+                "options": [
+                  "rains",
+                  "will rain"
+                ],
+                "answer": 0,
+                "explain": "Unit 99"
+              },
+              {
+                "q": "If I ___ a million, I'd travel.",
+                "options": [
+                  "had",
+                  "have"
+                ],
+                "answer": 0,
+                "explain": "Unit 100"
+              },
+              {
+                "q": "If I were you, I ___ go.",
+                "options": [
+                  "'d",
+                  "'ll"
+                ],
+                "answer": 0,
+                "explain": "Unit 100"
+              },
+              {
+                "q": "A person ___ teaches is a teacher.",
+                "options": [
+                  "who",
+                  "which"
+                ],
+                "answer": 0,
+                "explain": "Unit 101"
+              },
+              {
+                "q": "A thing ___ boils water is a kettle.",
+                "options": [
+                  "which",
+                  "who"
+                ],
+                "answer": 0,
+                "explain": "Unit 101"
+              },
+              {
+                "q": "The hotel we stayed ___ was nice.",
+                "options": [
+                  "at",
+                  "—"
+                ],
+                "answer": 0,
+                "explain": "Unit 102"
+              },
+              {
+                "q": "The people we met ___ friendly.",
+                "options": [
+                  "were",
+                  "them were"
+                ],
+                "answer": 0,
+                "explain": "Unit 102"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t2",
+          "title": "Тест: лексика Units 45–49",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "I'm getting ___ to the cold weather.",
+                "answers": [
+                  "used"
+                ]
+              },
+              {
+                "text": "Turn ___ the lights, please. (вимкни)",
+                "answers": [
+                  "off"
+                ]
+              },
+              {
+                "text": "Take an umbrella, just in ___.",
+                "answers": [
+                  "case"
+                ]
+              },
+              {
+                "text": "Can you ___ me the truth?",
+                "answers": [
+                  "tell"
+                ]
+              },
+              {
+                "text": "Our ___ is very nice — he fixed the heating quickly.",
+                "answers": [
+                  "landlord"
+                ]
+              },
+              {
+                "text": "We move ___ on Saturday.",
+                "answers": [
+                  "in"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "t3",
+          "title": "A2 Key Reading Part 4: зоопарк Единбурга",
+          "mode": "read",
+          "task": "Прочитай текст. Подумай, яке слово підходить у кожен пропуск.",
+          "textId": "part4r",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "t4",
+          "title": "A2 Key Reading Part 4: пропуски",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово для кожного пропуску.",
+            "items": [
+              {
+                "q": "(1) It ___ in 1913.",
+                "options": [
+                  "opened",
+                  "was opening",
+                  "opens"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "(2) famous ___ its penguins",
+                "options": [
+                  "for",
+                  "of",
+                  "with"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "(3) watch them ___ free",
+                "options": [
+                  "for",
+                  "by",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "(4) many other animals, ___ lions…",
+                "options": [
+                  "like",
+                  "as",
+                  "so"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "(5) animals ___ are in danger",
+                "options": [
+                  "which",
+                  "who",
+                  "what"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "(6) don't ___ to bring a camera",
+                "options": [
+                  "forget",
+                  "remember",
+                  "leave"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "побачити, що вже легко, а що варто повторити",
+            "виконати завдання у форматі іспиту A2 Key"
+          ]
+        }
+      ]
+    }
+  ]
+}

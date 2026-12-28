@@ -1,0 +1,1235 @@
+{
+  "id": "A2-F",
+  "schemaVersion": 1,
+  "title": "Фінальна перевірка A2",
+  "goal": "Перевірити всі навички рівня A2: граматика, лексика, читання, аудіювання, говоріння, письмо.",
+  "minutes": 90,
+  "texts": {
+    "reading": [
+      {
+        "text": "A new life on the island"
+      },
+      {
+        "text": "Three years ago, Iryna and her husband Mark lived in the centre of Gothenburg. They both had good jobs — she was an accountant and he worked for a bank — but they were tired of the city. \"We spent two hours a day in traffic,\" Iryna says. \"We hardly ever saw our children before eight in the evening.\""
+      },
+      {
+        "text": "One summer they spent their holiday on a small island in the west of Sweden. Only 300 people live there, and there are no cars — people get around by bike or on foot. \"On the last day, Mark said: 'Why don't we live here?' I laughed. I thought he was joking.\""
+      },
+      {
+        "text": "He wasn't. Six months later they sold their flat and bought an old wooden house near the harbour. Mark now works from home three days a week and takes the ferry to the office on the other two. Iryna opened a small café, which is busy in summer but very quiet in winter."
+      },
+      {
+        "text": "\"Life isn't easier than before,\" she says. \"We earn less, and in January the island is dark and empty. But the children are much happier. They play outside every day, and we have dinner together every evening. I wouldn't go back to the city now — not even for a better salary.\""
+      }
+    ],
+    "listening": [
+      {
+        "speaker": "Radio host",
+        "voice": "airy",
+        "text": "Good morning! Today on 'My Job' we're talking to Dmytro, who works as a tour guide in Stockholm. Dmytro, how long have you been doing this job?"
+      },
+      {
+        "speaker": "Dmytro",
+        "voice": "rounded",
+        "text": "For about four years now. Before that I was a teacher in Ukraine, but when I moved here I couldn't find work at a school, because my Swedish wasn't good enough."
+      },
+      {
+        "speaker": "Radio host",
+        "voice": "airy",
+        "text": "So how did you become a guide?"
+      },
+      {
+        "speaker": "Dmytro",
+        "voice": "rounded",
+        "text": "By chance, really. A friend of mine had a tour company, and one day one of his guides was ill. He asked me to help — and I loved it!"
+      },
+      {
+        "speaker": "Radio host",
+        "voice": "airy",
+        "text": "What languages do you work in?"
+      },
+      {
+        "speaker": "Dmytro",
+        "voice": "rounded",
+        "text": "Mostly English and Ukrainian. In summer I sometimes do tours in Polish too, but my Polish isn't perfect."
+      },
+      {
+        "speaker": "Radio host",
+        "voice": "airy",
+        "text": "What's the best part of the job?"
+      },
+      {
+        "speaker": "Dmytro",
+        "voice": "rounded",
+        "text": "Meeting people from all over the world. Last week I had a group from Japan, and they asked such interesting questions. The worst part is the weather — in November it gets dark at three!"
+      },
+      {
+        "speaker": "Radio host",
+        "voice": "airy",
+        "text": "Any plans for the future?"
+      },
+      {
+        "speaker": "Dmytro",
+        "voice": "rounded",
+        "text": "Yes. I'm going to take an exam to become an official city guide in March. If I pass, I'll be able to work in the museums too."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "intro",
+      "kind": "test",
+      "title": "Як проходить",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "i0",
+          "title": "Фінальна перевірка A2",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Це підсумок усього рівня A2: граматика (Units 1–115), лексика, читання, аудіювання, говоріння й письмо.\n\nПроходь **без підготовки й без підказок** — так результат буде чесним. Займе приблизно **90 хвилин**; можна розбити на два дні."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Частина",
+                "Що",
+                "Критерій"
+              ],
+              "rows": [
+                [
+                  "Граматика",
+                  "40 завдань, Units 1–115",
+                  "без систематичних помилок"
+                ],
+                [
+                  "Лексика",
+                  "30 слів і фраз з усіх тем A2",
+                  "більшість знаєш упевнено"
+                ],
+                [
+                  "Читання",
+                  "текст A2+, 9 запитань",
+                  "розумієш головне й деталі"
+                ],
+                [
+                  "Аудіювання",
+                  "інтерв'ю A2+, 9 запитань",
+                  "розумієш головне й деталі"
+                ],
+                [
+                  "Говоріння",
+                  "монолог 2 хв + рольова гра з ChatGPT",
+                  "оцінка ChatGPT 3+ з 5"
+                ],
+                [
+                  "Письмо",
+                  "історія або лист, 100–120 слів",
+                  "перевірка ШІ / ChatGPT"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Балів немає: наприкінці сам позначиш, як ішла кожна частина. Якщо все легко — рівень A2 закрито, переходь до B1. Якщо щось далося важко — побачиш, що саме повторити."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grammar",
+      "kind": "test",
+      "title": "Граматика",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "g1",
+          "title": "Граматика 1: часи (Units 1–36)",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "She ___ in a hospital.",
+                "options": [
+                  "works",
+                  "work",
+                  "is work"
+                ],
+                "answer": 0,
+                "explain": "Unit 5"
+              },
+              {
+                "q": "Look! The bus ___.",
+                "options": [
+                  "is coming",
+                  "comes",
+                  "come"
+                ],
+                "answer": 0,
+                "explain": "Unit 3"
+              },
+              {
+                "q": "I ___ what you mean.",
+                "options": [
+                  "understand",
+                  "'m understanding",
+                  "understanding"
+                ],
+                "answer": 0,
+                "explain": "Unit 8"
+              },
+              {
+                "q": "We ___ to Spain last summer.",
+                "options": [
+                  "went",
+                  "have gone",
+                  "go"
+                ],
+                "answer": 0,
+                "explain": "Unit 11"
+              },
+              {
+                "q": "I ___ a shower when you called.",
+                "options": [
+                  "was having",
+                  "had",
+                  "have"
+                ],
+                "answer": 0,
+                "explain": "Unit 14"
+              },
+              {
+                "q": "Have you ever ___ to Japan?",
+                "options": [
+                  "been",
+                  "gone",
+                  "went"
+                ],
+                "answer": 0,
+                "explain": "Unit 16"
+              },
+              {
+                "q": "I've lived here ___ 2018.",
+                "options": [
+                  "since",
+                  "for",
+                  "from"
+                ],
+                "answer": 0,
+                "explain": "Unit 19"
+              },
+              {
+                "q": "I ___ him yesterday.",
+                "options": [
+                  "saw",
+                  "have seen",
+                  "see"
+                ],
+                "answer": 0,
+                "explain": "Unit 20"
+              },
+              {
+                "q": "This bridge ___ in 1900.",
+                "options": [
+                  "was built",
+                  "built",
+                  "is building"
+                ],
+                "answer": 0,
+                "explain": "Unit 22"
+              },
+              {
+                "q": "I ___ to play the piano, but I stopped.",
+                "options": [
+                  "used",
+                  "use",
+                  "was used"
+                ],
+                "answer": 0,
+                "explain": "Unit 36"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Граматика 2: майбутнє, модальні, питання (Units 26–64)",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I'm ___ Anna at six. We arranged it yesterday.",
+                "options": [
+                  "meeting",
+                  "going meet",
+                  "will meet"
+                ],
+                "answer": 0,
+                "explain": "Unit 26"
+              },
+              {
+                "q": "— It's cold. — I ___ close the window.",
+                "options": [
+                  "'ll",
+                  "'m going",
+                  "close"
+                ],
+                "answer": 0,
+                "explain": "Unit 28"
+              },
+              {
+                "q": "You ___ smoke here. It's forbidden.",
+                "options": [
+                  "mustn't",
+                  "don't have to",
+                  "needn't to"
+                ],
+                "answer": 0,
+                "explain": "Unit 32"
+              },
+              {
+                "q": "You ___ see a doctor.",
+                "options": [
+                  "should",
+                  "should to",
+                  "ought"
+                ],
+                "answer": 0,
+                "explain": "Unit 33"
+              },
+              {
+                "q": "___ a supermarket near here?",
+                "options": [
+                  "Is there",
+                  "Is it",
+                  "Has it"
+                ],
+                "answer": 0,
+                "explain": "Unit 37"
+              },
+              {
+                "q": "Who ___ the window?",
+                "options": [
+                  "broke",
+                  "did break",
+                  "breaked"
+                ],
+                "answer": 0,
+                "explain": "Unit 47"
+              },
+              {
+                "q": "She said she ___ busy.",
+                "options": [
+                  "was",
+                  "is being",
+                  "be"
+                ],
+                "answer": 0,
+                "explain": "Unit 50"
+              },
+              {
+                "q": "I want ___ a new job.",
+                "options": [
+                  "to find",
+                  "find",
+                  "finding"
+                ],
+                "answer": 0,
+                "explain": "Unit 52"
+              },
+              {
+                "q": "My parents want ___ in Kyiv.",
+                "options": [
+                  "me to stay",
+                  "that I stay",
+                  "me stay"
+                ],
+                "answer": 0,
+                "explain": "Unit 53"
+              },
+              {
+                "q": "I went to the shop ___ some bread.",
+                "options": [
+                  "to buy",
+                  "for buy",
+                  "for to buy"
+                ],
+                "answer": 0,
+                "explain": "Unit 54"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g3",
+          "title": "Граматика 3: іменники, займенники, прикметники (Units 59–92)",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "This is my ___ car.",
+                "options": [
+                  "parents'",
+                  "parent's",
+                  "parents's"
+                ],
+                "answer": 0,
+                "explain": "Unit 64"
+              },
+              {
+                "q": "I need ___ information.",
+                "options": [
+                  "some",
+                  "an",
+                  "a"
+                ],
+                "answer": 0,
+                "explain": "Unit 68"
+              },
+              {
+                "q": "She's ___ engineer.",
+                "options": [
+                  "an",
+                  "a",
+                  "—"
+                ],
+                "answer": 0,
+                "explain": "Unit 65"
+              },
+              {
+                "q": "I love ___ music.",
+                "options": [
+                  "—",
+                  "the",
+                  "a"
+                ],
+                "answer": 0,
+                "explain": "Unit 72"
+              },
+              {
+                "q": "There isn't ___ milk.",
+                "options": [
+                  "any",
+                  "some",
+                  "no"
+                ],
+                "answer": 0,
+                "explain": "Unit 76"
+              },
+              {
+                "q": "___ people speak English here.",
+                "options": [
+                  "Most",
+                  "The most",
+                  "Most of"
+                ],
+                "answer": 0,
+                "explain": "Unit 81"
+              },
+              {
+                "q": "Both ___ are good.",
+                "options": [
+                  "restaurants",
+                  "restaurant"
+                ],
+                "answer": 0,
+                "explain": "Unit 82"
+              },
+              {
+                "q": "I'm ___. Let's go out.",
+                "options": [
+                  "bored",
+                  "boring"
+                ],
+                "answer": 0,
+                "explain": "Unit 85"
+              },
+              {
+                "q": "He's ___ older than me.",
+                "options": [
+                  "much",
+                  "very",
+                  "more"
+                ],
+                "answer": 0,
+                "explain": "Unit 88"
+              },
+              {
+                "q": "The room isn't ___.",
+                "options": [
+                  "big enough",
+                  "enough big",
+                  "too big enough"
+                ],
+                "answer": 0,
+                "explain": "Unit 91"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g4",
+          "title": "Граматика 4: порядок слів, речення, прийменники (Units 93–115)",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "She speaks English very well.",
+                  "She speaks very well English."
+                ],
+                "answer": 0,
+                "explain": "Unit 93"
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I always get up early.",
+                  "I get always up early."
+                ],
+                "answer": 0,
+                "explain": "Unit 94"
+              },
+              {
+                "q": "I haven't finished ___.",
+                "options": [
+                  "yet",
+                  "still",
+                  "already"
+                ],
+                "answer": 0,
+                "explain": "Unit 95"
+              },
+              {
+                "q": "When I ___ home, I'll call you.",
+                "options": [
+                  "get",
+                  "will get"
+                ],
+                "answer": 0,
+                "explain": "Unit 98"
+              },
+              {
+                "q": "If I ___ more money, I'd travel.",
+                "options": [
+                  "had",
+                  "have",
+                  "would have"
+                ],
+                "answer": 0,
+                "explain": "Unit 100"
+              },
+              {
+                "q": "The hotel we stayed ___ was great.",
+                "options": [
+                  "at",
+                  "—",
+                  "in it"
+                ],
+                "answer": 0,
+                "explain": "Unit 102"
+              },
+              {
+                "q": "See you ___ Monday.",
+                "options": [
+                  "on",
+                  "in",
+                  "at"
+                ],
+                "answer": 0,
+                "explain": "Unit 103"
+              },
+              {
+                "q": "We arrived ___ Rome at midnight.",
+                "options": [
+                  "in",
+                  "to",
+                  "at"
+                ],
+                "answer": 0,
+                "explain": "Unit 108"
+              },
+              {
+                "q": "I'm good ___ cooking.",
+                "options": [
+                  "at",
+                  "in",
+                  "for"
+                ],
+                "answer": 0,
+                "explain": "Unit 112"
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "Turn it off.",
+                  "Turn off it."
+                ],
+                "answer": 0,
+                "explain": "Unit 115"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Лексика",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "v1",
+          "title": "Лексика 1: обери слово",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "My mother's sister is my ___.",
+                "options": [
+                  "aunt",
+                  "niece",
+                  "cousin"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I've got a ___ — I need to stay in bed.",
+                "options": [
+                  "temperature",
+                  "heat",
+                  "warm"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's ___ a selfie!",
+                "options": [
+                  "take",
+                  "make",
+                  "do"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Is breakfast ___?",
+                "options": [
+                  "included",
+                  "including",
+                  "include"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Could we have the ___, please?",
+                "options": [
+                  "bill",
+                  "check out",
+                  "receipt bill"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ yoga twice a week.",
+                "options": [
+                  "do",
+                  "play",
+                  "go"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Drive carefully. The roads are ___.",
+                "options": [
+                  "icy",
+                  "ice",
+                  "iced"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The person who owns your rented flat is the ___.",
+                "options": [
+                  "landlord",
+                  "tenant",
+                  "neighbour"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Somebody ___ my bike!",
+                "options": [
+                  "stole",
+                  "robbed",
+                  "took off"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can I ___ your pen? (взяти на час)",
+                "options": [
+                  "borrow",
+                  "lend"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Please ___ me to buy milk.",
+                "options": [
+                  "remind",
+                  "remember"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ the bus and was late.",
+                "options": [
+                  "missed",
+                  "lost"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We stayed ___ my sister's for a week.",
+                "options": [
+                  "at",
+                  "in",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It was an ___ trip — I'll never forget it.",
+                "options": [
+                  "unforgettable",
+                  "unforgetful",
+                  "forgettable"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's expensive, but it's ___ it.",
+                "options": [
+                  "worth",
+                  "value",
+                  "cost"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "v2",
+          "title": "Лексика 2: впиши слово",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши одне слово.",
+            "items": [
+              {
+                "text": "How much ___ your trousers? — €40.",
+                "answers": [
+                  "are"
+                ]
+              },
+              {
+                "text": "I'm getting ___ to the cold weather.",
+                "answers": [
+                  "used"
+                ]
+              },
+              {
+                "text": "Not possible = ___.",
+                "answers": [
+                  "impossible"
+                ]
+              },
+              {
+                "text": "A person who repairs electricity = an ___.",
+                "answers": [
+                  "electrician"
+                ]
+              },
+              {
+                "text": "Hold ___! I'm coming.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "We get ___ well with our neighbours.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "I'll pick you ___ at the station.",
+                "answers": [
+                  "up"
+                ]
+              },
+              {
+                "text": "You look tired. What's ___?",
+                "answers": [
+                  "wrong"
+                ]
+              },
+              {
+                "text": "Two weeks = a ___.",
+                "answers": [
+                  "fortnight"
+                ]
+              },
+              {
+                "text": "I moved here five years ___.",
+                "answers": [
+                  "ago"
+                ]
+              },
+              {
+                "text": "I've had this car ___ 2019.",
+                "answers": [
+                  "since"
+                ]
+              },
+              {
+                "text": "It's raining. Take an umbrella, just in ___.",
+                "answers": [
+                  "case"
+                ]
+              },
+              {
+                "text": "Bye! Take ___!",
+                "answers": [
+                  "care"
+                ]
+              },
+              {
+                "text": "I'm afraid ___ spiders.",
+                "answers": [
+                  "of"
+                ]
+              },
+              {
+                "text": "The film was really ___. I laughed a lot.",
+                "answers": [
+                  "funny"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Читання",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Нове життя на острові",
+          "mode": "read",
+          "task": "Прочитай текст уважно. Потім відповідай на запитання.",
+          "textId": "reading",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Читання: запитання",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What was the problem with life in Gothenburg?",
+                "options": [
+                  "They didn't have good jobs.",
+                  "They spent too much time in traffic and didn't see their children.",
+                  "The flat was too small."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How do people travel on the island?",
+                "options": [
+                  "by car and bus",
+                  "by bike or on foot",
+                  "only by boat"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How did Iryna react when Mark first had the idea?",
+                "options": [
+                  "She agreed immediately.",
+                  "She laughed — she thought it was a joke.",
+                  "She was angry."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "When did they move?",
+                "options": [
+                  "the next week",
+                  "six months later",
+                  "three years later"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How often does Mark go to the office?",
+                "options": [
+                  "every day",
+                  "three days a week",
+                  "two days a week"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "What does Iryna do now?",
+                "options": [
+                  "She's an accountant on the island.",
+                  "She has a café.",
+                  "She works for a bank."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is the café like in winter?",
+                "options": [
+                  "very busy",
+                  "very quiet",
+                  "closed"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is better on the island?",
+                "options": [
+                  "They earn more.",
+                  "The children are happier and they eat together.",
+                  "The weather is warmer."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Would Iryna go back to the city for a better salary?",
+                "options": [
+                  "Yes, probably.",
+                  "No.",
+                  "She doesn't know."
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Аудіювання",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Радіоінтерв'ю: моя робота",
+          "mode": "listen",
+          "task": "Послухай інтерв'ю двічі, не читаючи текст. Потім відповідай.",
+          "textId": "listening",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Аудіювання: запитання",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What is Dmytro's job now?",
+                "options": [
+                  "teacher",
+                  "tour guide",
+                  "museum worker"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How long has he been doing it?",
+                "options": [
+                  "about two years",
+                  "about four years",
+                  "about ten years"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why couldn't he work at a school in Sweden?",
+                "options": [
+                  "His Swedish wasn't good enough.",
+                  "There were no jobs.",
+                  "He didn't want to."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How did he become a guide?",
+                "options": [
+                  "He studied tourism.",
+                  "By chance — a friend's guide was ill.",
+                  "He answered an advert."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Which languages does he mostly use?",
+                "options": [
+                  "Swedish and English",
+                  "English and Ukrainian",
+                  "Polish and Ukrainian"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does he say about his Polish?",
+                "options": [
+                  "It's perfect.",
+                  "It isn't perfect.",
+                  "He doesn't speak Polish."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does he like most about the job?",
+                "options": [
+                  "the money",
+                  "meeting people from all over the world",
+                  "the long holidays"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is the worst part?",
+                "options": [
+                  "the tourists",
+                  "the weather — it gets dark early",
+                  "the long hours"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What will he be able to do if he passes the exam?",
+                "options": [
+                  "work in the museums too",
+                  "work in Poland",
+                  "become a teacher"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Говоріння",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Монолог 2 хвилини + рольова гра",
+          "task": "Фінальна перевірка говоріння. Скопіюй промпт і поговори з ChatGPT голосом. Спочатку — монолог 2 хвилини без пауз, потім рольова гра, в кінці — оцінка.",
+          "duration": "10 хв",
+          "questions": [
+            "Talk for 2 minutes about yourself: your life now, your past and your plans.",
+            "Roleplay: you are at a hotel reception — book a room and complain about a problem.",
+            "Have you ever…?",
+            "What would you do if…?",
+            "What are you going to do next year?"
+          ],
+          "useGrammar": [
+            "all A2 tenses",
+            "comparatives",
+            "if-sentences",
+            "modals"
+          ],
+          "useWords": [
+            "because",
+            "although",
+            "for example",
+            "in the end"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: Final A2 speaking test: (1) a 2-minute monologue about my life — present, past, plans; (2) a roleplay at a hotel reception\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Talk for 2 minutes about yourself: your life now, your past and your plans. Roleplay: you are at a hotel reception — book a room and complain about a problem. Have you ever…? What would you do if…? What are you going to do next year?\n- Encourage me to use: all A2 tenses, comparatives, if-sentences, modals, and the words: because, although, for example, in the end.\n- This is a FINAL A2 SPEAKING TEST. Part 1: ask me to talk for 2 minutes about myself (life now, past, future plans). Do NOT interrupt me during these 2 minutes. Then ask 2 follow-up questions.\n- Part 2: a roleplay. You are a hotel receptionist. I book a room for two nights and then complain about a problem in the room.\n- At the end give me a score from 1 to 5 for: grammar, vocabulary, fluency, interaction. Say clearly whether I have passed A2 speaking (pass = average 3 or more).\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (all A2 tenses, comparatives, if-sentences, modals)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Письмо",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Фінальне письмо",
+          "exercise": {
+            "kind": "essay",
+            "instruction": "Напиши текст на одну з двох тем.",
+            "task": "Обери ОДНУ тему (100–120 слів):\n\n**А. Історія.** Розкажи про день, коли все пішло не так (або навпаки — дуже вдалий день).\n\n**Б. Лист.** Напиши другові: що змінилося у твоєму житті за останній рік і які в тебе плани.",
+            "level": "A2",
+            "words": {
+              "min": 100,
+              "max": 130
+            },
+            "checklist": [
+              "чітка структура (початок, основна частина, кінець)",
+              "правильні часи: Past Simple / Past Continuous або Present Perfect / going to",
+              "слова-зв'язки: because, but, so, although, then, in the end",
+              "щонайменше 8 слів з різних тем A2",
+              "обсяг 100–120 слів"
+            ],
+            "useLanguage": [
+              "Last … I…",
+              "While I was…, suddenly…",
+              "I've just… / I've started…",
+              "I'm going to… / If…, I'll…",
+              "In the end…"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "kind": "test",
+      "title": "Результат",
+      "parts": [
+        {
+          "type": "testReport",
+          "id": "rep",
+          "title": "Результат фінальної перевірки",
+          "tests": [
+            {
+              "title": "Граматика: часи",
+              "units": "1–36",
+              "parts": [
+                "grammar.g1"
+              ]
+            },
+            {
+              "title": "Граматика: майбутнє, модальні, питання, дієслівні форми",
+              "units": "26–64",
+              "parts": [
+                "grammar.g2"
+              ]
+            },
+            {
+              "title": "Граматика: іменники, займенники, прикметники",
+              "units": "59–92",
+              "parts": [
+                "grammar.g3"
+              ]
+            },
+            {
+              "title": "Граматика: порядок слів, речення, прийменники",
+              "units": "93–115",
+              "parts": [
+                "grammar.g4"
+              ]
+            },
+            {
+              "title": "Лексика",
+              "units": "Vocabulary 1–60",
+              "parts": [
+                "vocabulary.v1",
+                "vocabulary.v2"
+              ]
+            },
+            {
+              "title": "Читання",
+              "units": "Reading A2+",
+              "parts": [
+                "reading.r2"
+              ]
+            },
+            {
+              "title": "Аудіювання",
+              "units": "Listening A2+",
+              "parts": [
+                "listening.l2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "res",
+          "title": "Що далі",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Говоріння й письмо** оцінює ChatGPT або ШІ-перевірка — запиши свої оцінки в розбір.\n\n**Якщо все пройдено** (граматика без систематичних помилок, решта загалом легко, говоріння 3+) — рівень A2 закрито. Переходь до **B1**."
+            },
+            {
+              "kind": "text",
+              "text": "**Якщо якась частина далася важко** — подивись, які Units у ній, і повтори відповідні етапи. Також переглянь **Журнал помилок**: там зібрано все, що ти помилився за курс."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**Бажано:** пройди безкоштовний офіційний пробний тест A2 Key від Cambridge (Reading & Writing і Listening, онлайн): [сторінка підготовки A2 Key](https://www.cambridgeenglish.org/exams-and-tests/key/preparation/). Якщо там 80%+ — ти готовий до B1, а за бажання — і до реального іспиту A2 Key."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "граматика всього A2 (Units 1–115)",
+            "лексика всіх тем A2",
+            "читання й аудіювання A2+",
+            "монолог 2 хвилини й рольова гра",
+            "текст 100–120 слів",
+            "далі — B1 або повторення слабких блоків"
+          ]
+        }
+      ]
+    }
+  ]
+}

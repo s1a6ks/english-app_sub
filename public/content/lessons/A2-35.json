@@ -1,0 +1,556 @@
+{
+  "id": "A2-35",
+  "schemaVersion": 1,
+  "title": "Життя міста",
+  "goal": "Тема слів: Життя міста.",
+  "minutes": 35,
+  "texts": {
+    "citynews": [
+      {
+        "text": "And now the local news. The city council has decided to close the old car park in the centre and turn it into a park."
+      },
+      {
+        "text": "\"There are very few green spaces in the city centre,\" said the mayor. \"And there's a lot of traffic and pollution. We want people to walk and cycle more.\""
+      },
+      {
+        "text": "The new park will have trees, a playground and a few cafés. Work starts in March and will take about a year."
+      },
+      {
+        "text": "Not everybody is happy. \"There's already very little parking in the centre,\" said one shop owner. \"Fewer cars means fewer customers.\""
+      },
+      {
+        "text": "The council will build a new car park near the station, with space for a few hundred cars."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай much/many і злочини.",
+            "items": [
+              {
+                "q": "How ___ people?",
+                "options": [
+                  "many",
+                  "much"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There isn't ___ crime.",
+                "options": [
+                  "much",
+                  "many"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Somebody ___ my wallet.",
+                "options": [
+                  "stole",
+                  "robbed"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She talks ___.",
+                "options": [
+                  "a lot",
+                  "a lot of"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: життя міста",
+          "source": "Тема уроку: проблеми й зміни в місті",
+          "groups": [
+            {
+              "title": "Проблеми міста",
+              "words": [
+                {
+                  "en": "traffic / traffic jams",
+                  "ua": "рух / затори",
+                  "example": "There's too much traffic in the centre.",
+                  "exampleUa": "У центрі забагато машин.",
+                  "core": true
+                },
+                {
+                  "en": "pollution",
+                  "ua": "забруднення",
+                  "example": "Air pollution is a big problem.",
+                  "exampleUa": "Забруднення повітря — велика проблема.",
+                  "core": true
+                },
+                {
+                  "en": "noise",
+                  "ua": "шум",
+                  "example": "I can't sleep because of the noise.",
+                  "exampleUa": "Я не можу спати через шум.",
+                  "core": true
+                },
+                {
+                  "en": "rubbish / litter",
+                  "ua": "сміття",
+                  "example": "There's a lot of rubbish in the streets.",
+                  "exampleUa": "На вулицях багато сміття.",
+                  "core": true
+                },
+                {
+                  "en": "parking",
+                  "ua": "паркування, місця для паркування",
+                  "example": "There's very little parking here.",
+                  "exampleUa": "Тут дуже мало місць для паркування.",
+                  "core": true
+                },
+                {
+                  "en": "crowded",
+                  "ua": "переповнений людьми",
+                  "example": "The buses are always crowded.",
+                  "exampleUa": "Автобуси завжди переповнені.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Що добре в місті",
+              "words": [
+                {
+                  "en": "green spaces / parks",
+                  "ua": "зелені зони / парки",
+                  "example": "We need more green spaces.",
+                  "exampleUa": "Нам потрібно більше зелених зон.",
+                  "core": true
+                },
+                {
+                  "en": "public transport",
+                  "ua": "громадський транспорт",
+                  "example": "Public transport here is cheap.",
+                  "exampleUa": "Громадський транспорт тут дешевий.",
+                  "core": true
+                },
+                {
+                  "en": "cycle lane",
+                  "ua": "велодоріжка",
+                  "example": "There are cycle lanes everywhere.",
+                  "exampleUa": "Велодоріжки скрізь.",
+                  "core": true
+                },
+                {
+                  "en": "playground",
+                  "ua": "дитячий майданчик",
+                  "example": "There's a playground in the park.",
+                  "exampleUa": "У парку є дитячий майданчик.",
+                  "core": true
+                },
+                {
+                  "en": "pedestrian zone",
+                  "ua": "пішохідна зона",
+                  "example": "The old town is a pedestrian zone.",
+                  "exampleUa": "Старе місто — пішохідна зона."
+                }
+              ]
+            },
+            {
+              "title": "Зміни",
+              "words": [
+                {
+                  "en": "the council / the mayor",
+                  "ua": "міська рада / мер",
+                  "example": "The mayor wants to close the car park.",
+                  "exampleUa": "Мер хоче закрити парковку."
+                },
+                {
+                  "en": "build / close / open",
+                  "ua": "будувати / закривати / відкривати",
+                  "example": "They're building a new bridge.",
+                  "exampleUa": "Вони будують новий міст.",
+                  "core": true
+                },
+                {
+                  "en": "improve / get better",
+                  "ua": "покращити / покращитися",
+                  "example": "Public transport has got better.",
+                  "exampleUa": "Громадський транспорт покращився.",
+                  "core": true
+                },
+                {
+                  "en": "get worse",
+                  "ua": "погіршитися",
+                  "example": "The traffic is getting worse.",
+                  "exampleUa": "Затори стають гіршими.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "There isn't enough…",
+                  "ua": "Не вистачає…",
+                  "example": "There isn't enough parking.",
+                  "exampleUa": "Не вистачає місць для паркування.",
+                  "core": true
+                },
+                {
+                  "en": "There are too many…",
+                  "ua": "Забагато…",
+                  "example": "There are too many cars.",
+                  "exampleUa": "Забагато машин.",
+                  "core": true
+                },
+                {
+                  "en": "It's a great place to live.",
+                  "ua": "Це чудове місце для життя.",
+                  "example": "My town is a great place to live.",
+                  "exampleUa": "Моє місто — чудове місце для життя."
+                },
+                {
+                  "en": "The best thing about … is…",
+                  "ua": "Найкраще в … — це…",
+                  "example": "The best thing about Lund is the parks.",
+                  "exampleUa": "Найкраще в Лунді — парки.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "There's never any ___ here. I had to leave the car two streets away. (місце для авто)",
+                "answers": [
+                  "parking"
+                ]
+              },
+              {
+                "text": "Kids need a ___, not another car park. (майданчик)",
+                "answers": [
+                  "playground"
+                ]
+              },
+              {
+                "text": "The air is bad because of ___ from the cars.",
+                "answers": [
+                  "pollution"
+                ]
+              },
+              {
+                "text": "They've made a new cycle ___, so I can ride to work safely.",
+                "answers": [
+                  "lane"
+                ]
+              },
+              {
+                "text": "Things have ___ a lot since the new mayor came. (покращилися)",
+                "answers": [
+                  "improved"
+                ]
+              },
+              {
+                "text": "Don't leave your ___ in the park. Take it home. (сміття)",
+                "answers": [
+                  "rubbish"
+                ]
+              },
+              {
+                "text": "They're going to ___ a new school next to the park. (збудувати)",
+                "answers": [
+                  "build"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Проблеми й переваги",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Dirty air is called air ___.",
+                "options": [
+                  "pollution",
+                  "rubbish",
+                  "noise"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Buses, trams and the metro are public ___.",
+                "options": [
+                  "transport",
+                  "traffic",
+                  "travel"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A special road for bikes is a cycle ___.",
+                "options": [
+                  "lane",
+                  "street",
+                  "path way"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The buses are full of people. They're ___.",
+                "options": [
+                  "crowded",
+                  "busy people",
+                  "noisy"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Зміни",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "improve",
+                "right": "покращити"
+              },
+              {
+                "left": "get worse",
+                "right": "погіршитися"
+              },
+              {
+                "left": "green spaces",
+                "right": "зелені зони"
+              },
+              {
+                "left": "rubbish",
+                "right": "сміття"
+              },
+              {
+                "left": "playground",
+                "right": "дитячий майданчик"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Не вистачає місць для паркування.",
+                "answers": [
+                  "There isn't enough parking.",
+                  "There is not enough parking."
+                ]
+              },
+              {
+                "ua": "Забагато машин.",
+                "answers": [
+                  "There are too many cars."
+                ]
+              },
+              {
+                "ua": "Затори стають гіршими.",
+                "answers": [
+                  "The traffic is getting worse.",
+                  "Traffic is getting worse.",
+                  "The traffic jams are getting worse."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Проблеми твого міста",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: які проблеми є у твоєму місті і що змінилося на краще.",
+            "target": "City problems vocabulary; few/little; too many / not enough.",
+            "count": 4,
+            "examples": [
+              "There's too much traffic in the centre.",
+              "Public transport has got better."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Опиши місто",
+          "task": "Опиши своє місто: чого там багато, а чого мало (many, much, a few, a little, very few), які проблеми й що змінилося.",
+          "duration": "1–2 хв",
+          "questions": [
+            "Is there much traffic in your town?",
+            "Are there many green spaces?",
+            "What's the biggest problem in your town?",
+            "What has got better?",
+            "Would you like to live there all your life?"
+          ],
+          "useGrammar": [
+            "much / many / a lot of",
+            "a few / a little / few / little"
+          ],
+          "useWords": [
+            "pollution",
+            "public transport",
+            "green spaces",
+            "There isn't enough…"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my town: what there is a lot of and little of, problems and changes.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Is there much traffic in your town? Are there many green spaces? What's the biggest problem in your town? What has got better? Would you like to live there all your life?\n- Encourage me to use: much / many / a lot of, a few / a little / few / little, and the words: pollution, public transport, green spaces, There isn't enough….\n- Also try to make me use these phrases: There isn't enough… | There are too many… | It's a great place to live. | The best thing about … is…\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (much / many / a lot of, a few / a little / few / little)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Місцеві новини: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай новину, не читаючи. Що хоче зробити міська рада?",
+          "textId": "citynews",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What will the council do with the old car park?",
+                "options": [
+                  "make it bigger",
+                  "turn it into a park",
+                  "sell it"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why, according to the mayor?",
+                "options": [
+                  "too few green spaces",
+                  "too many parks",
+                  "not enough shops"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "When does the work start?",
+                "options": [
+                  "in March",
+                  "next week",
+                  "in a year"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Why is the shop owner unhappy?",
+                "options": [
+                  "fewer cars — fewer customers",
+                  "the park is too small",
+                  "the noise"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where will the new car park be?",
+                "options": [
+                  "near the station",
+                  "in the centre",
+                  "by the river"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди few, little, a few, a lot of.",
+          "textId": "citynews",
+          "showTranscript": true
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "згадати й ужити слова цієї теми"
+          ]
+        }
+      ]
+    }
+  ]
+}

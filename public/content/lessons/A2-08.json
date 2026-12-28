@@ -1,0 +1,828 @@
+{
+  "id": "A2-08",
+  "schemaVersion": 1,
+  "title": "Кухня й готування",
+  "goal": "Тема слів: Кухня й готування.",
+  "minutes": 40,
+  "texts": {
+    "recipe": [
+      {
+        "text": "Easy tomato pasta (for two people)"
+      },
+      {
+        "text": "You need: 200 grams of pasta, a tin of tomatoes, one onion, two cloves of garlic, olive oil, salt, pepper and some cheese."
+      },
+      {
+        "text": "1. Boil some water in a large saucepan and add a little salt. Cook the pasta for ten minutes."
+      },
+      {
+        "text": "2. While the pasta is cooking, peel and chop the onion and the garlic."
+      },
+      {
+        "text": "3. Heat some olive oil in a frying pan. Fry the onion and the garlic for three minutes."
+      },
+      {
+        "text": "4. Add the tomatoes, salt and pepper. Cook the sauce for five minutes and mix it from time to time."
+      },
+      {
+        "text": "5. Drain the pasta and mix it with the sauce. Put it on two plates and add some cheese on top. Enjoy!"
+      },
+      {
+        "text": "Tip: don't make the sauce too salty — the cheese is salty too."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай get і їжу.",
+            "items": [
+              {
+                "q": "It's getting ___. Let's go inside.",
+                "options": [
+                  "cold",
+                  "colder to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Get ___ the bus at the next stop.",
+                "options": [
+                  "off",
+                  "out"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm ___. Can I have some water?",
+                "options": [
+                  "thirsty",
+                  "hungry"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Could I get the ___, please?",
+                "options": [
+                  "bill",
+                  "recipe"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: кухня й готування",
+          "source": "English Vocabulary in Use: Elementary — Unit 11 In the kitchen",
+          "groups": [
+            {
+              "title": "Кухонна техніка",
+              "words": [
+                {
+                  "en": "cooker / oven",
+                  "ua": "плита / духовка",
+                  "example": "Put the cake in the oven for 40 minutes.",
+                  "exampleUa": "Постав пиріг у духовку на 40 хвилин.",
+                  "core": true
+                },
+                {
+                  "en": "fridge / freezer",
+                  "ua": "холодильник / морозилка",
+                  "example": "Put the milk in the fridge.",
+                  "exampleUa": "Постав молоко в холодильник.",
+                  "core": true
+                },
+                {
+                  "en": "microwave",
+                  "ua": "мікрохвильовка",
+                  "example": "I heat my lunch in the microwave.",
+                  "exampleUa": "Я грію обід у мікрохвильовці."
+                },
+                {
+                  "en": "dishwasher",
+                  "ua": "посудомийка",
+                  "collocation": "load / empty the dishwasher",
+                  "example": "Can you empty the dishwasher?",
+                  "exampleUa": "Можеш розвантажити посудомийку?"
+                },
+                {
+                  "en": "sink",
+                  "ua": "мийка, раковина",
+                  "example": "The dirty plates are in the sink.",
+                  "exampleUa": "Брудні тарілки в мийці.",
+                  "core": true
+                },
+                {
+                  "en": "kettle / toaster",
+                  "ua": "чайник / тостер",
+                  "collocation": "put the kettle on",
+                  "example": "I'll put the kettle on.",
+                  "exampleUa": "Поставлю чайник."
+                }
+              ]
+            },
+            {
+              "title": "Посуд і прибори",
+              "words": [
+                {
+                  "en": "saucepan / frying pan",
+                  "ua": "каструля / сковорідка",
+                  "example": "Fry the onions in a frying pan.",
+                  "exampleUa": "Посмаж цибулю на сковорідці.",
+                  "core": true
+                },
+                {
+                  "en": "plate / bowl",
+                  "ua": "тарілка / миска",
+                  "example": "I eat cereal from a bowl.",
+                  "exampleUa": "Я їм пластівці з миски.",
+                  "core": true
+                },
+                {
+                  "en": "cup / mug / glass",
+                  "ua": "чашка / кухоль / склянка",
+                  "example": "I drink coffee from a big mug.",
+                  "exampleUa": "Я п'ю каву з великого кухля."
+                },
+                {
+                  "en": "knife / fork / spoon",
+                  "ua": "ніж / виделка / ложка",
+                  "collocation": "knife → knives",
+                  "example": "Can I have a clean fork?",
+                  "exampleUa": "Можна чисту виделку?",
+                  "core": true
+                },
+                {
+                  "en": "chopping board",
+                  "ua": "обробна дошка",
+                  "example": "Cut the vegetables on a chopping board.",
+                  "exampleUa": "Ріж овочі на дошці."
+                },
+                {
+                  "en": "tin opener",
+                  "ua": "консервний ніж",
+                  "collocation": "a tin of tomatoes",
+                  "example": "Where's the tin opener?",
+                  "exampleUa": "Де консервний ніж?"
+                }
+              ]
+            },
+            {
+              "title": "Як готують",
+              "words": [
+                {
+                  "en": "boil",
+                  "ua": "варити (у воді), кип'ятити",
+                  "collocation": "boil water / eggs / pasta",
+                  "example": "Boil the eggs for eight minutes.",
+                  "exampleUa": "Вари яйця вісім хвилин.",
+                  "core": true
+                },
+                {
+                  "en": "fry",
+                  "ua": "смажити",
+                  "example": "I fry eggs for breakfast.",
+                  "exampleUa": "На сніданок я смажу яйця.",
+                  "core": true
+                },
+                {
+                  "en": "bake / roast",
+                  "ua": "пекти / запікати",
+                  "collocation": "bake a cake, roast chicken",
+                  "example": "My mum bakes bread every Sunday.",
+                  "exampleUa": "Мама щонеділі пече хліб.",
+                  "core": true
+                },
+                {
+                  "en": "chop / cut",
+                  "ua": "дрібно нарізати / різати",
+                  "collocation": "chop an onion",
+                  "example": "Chop the onion into small pieces.",
+                  "exampleUa": "Наріж цибулю дрібно.",
+                  "core": true
+                },
+                {
+                  "en": "peel",
+                  "ua": "чистити (від шкірки)",
+                  "example": "Peel the potatoes first.",
+                  "exampleUa": "Спочатку почисть картоплю.",
+                  "core": true
+                },
+                {
+                  "en": "mix / add",
+                  "ua": "змішати / додати",
+                  "example": "Mix the flour and the eggs, then add some milk.",
+                  "exampleUa": "Змішай борошно з яйцями, потім додай молока.",
+                  "core": true
+                },
+                {
+                  "en": "heat",
+                  "ua": "нагріти",
+                  "example": "Heat the oil in a frying pan.",
+                  "exampleUa": "Нагрій олію на сковорідці.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Кількість",
+              "words": [
+                {
+                  "en": "a piece of / a slice of",
+                  "ua": "шматок / скибочка",
+                  "collocation": "a slice of bread, a piece of cake",
+                  "example": "Can I have a slice of pizza?",
+                  "exampleUa": "Можна шматочок піци?"
+                },
+                {
+                  "en": "a tin of / a bottle of",
+                  "ua": "бляшанка / пляшка",
+                  "example": "Buy a tin of tomatoes and a bottle of oil.",
+                  "exampleUa": "Купи бляшанку томатів і пляшку олії."
+                },
+                {
+                  "en": "a packet of",
+                  "ua": "пачка",
+                  "collocation": "a packet of pasta / biscuits",
+                  "example": "I need a packet of rice.",
+                  "exampleUa": "Мені потрібна пачка рису."
+                },
+                {
+                  "en": "a little / a bit of",
+                  "ua": "трохи (незлічуване)",
+                  "collocation": "a little salt, a bit of cheese",
+                  "example": "Add a little salt.",
+                  "exampleUa": "Додай трохи солі."
+                },
+                {
+                  "en": "grams / a kilo",
+                  "ua": "грами / кілограм",
+                  "example": "200 grams of cheese, please.",
+                  "exampleUa": "200 грамів сиру, будь ласка."
+                }
+              ]
+            },
+            {
+              "title": "Справи на кухні",
+              "words": [
+                {
+                  "en": "do the washing-up / wash up",
+                  "ua": "мити посуд",
+                  "example": "I'll do the washing-up after dinner.",
+                  "exampleUa": "Я помию посуд після вечері.",
+                  "core": true
+                },
+                {
+                  "en": "lay the table",
+                  "ua": "накрити на стіл",
+                  "example": "Can you lay the table, please?",
+                  "exampleUa": "Накриєш на стіл?"
+                },
+                {
+                  "en": "clear the table",
+                  "ua": "прибрати зі столу",
+                  "example": "The kids clear the table after dinner.",
+                  "exampleUa": "Діти прибирають зі столу після вечері."
+                },
+                {
+                  "en": "make dinner / cook",
+                  "ua": "готувати вечерю / готувати",
+                  "example": "Who makes dinner in your house?",
+                  "exampleUa": "Хто у вас готує вечерю?"
+                },
+                {
+                  "en": "a recipe",
+                  "ua": "рецепт (страви)",
+                  "example": "Can you give me the recipe?",
+                  "exampleUa": "Даси рецепт?",
+                  "note": "Рецепт від лікаря — prescription.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази про готування",
+              "words": [
+                {
+                  "en": "How do you make…?",
+                  "ua": "Як ти готуєш…?",
+                  "example": "How do you make borscht?",
+                  "exampleUa": "Як ти готуєш борщ?"
+                },
+                {
+                  "en": "First… Then… After that… Finally…",
+                  "ua": "Спочатку… Потім… Після цього… Нарешті…",
+                  "example": "First, chop the onion. Then fry it.",
+                  "exampleUa": "Спочатку наріж цибулю. Потім посмаж."
+                },
+                {
+                  "en": "It smells good!",
+                  "ua": "Гарно пахне!",
+                  "example": "Mm, it smells good! What is it?",
+                  "exampleUa": "М-м, гарно пахне! Що це?",
+                  "core": true
+                },
+                {
+                  "en": "Help yourself!",
+                  "ua": "Пригощайся! / Бери сам!",
+                  "example": "There's more soup. Help yourself!",
+                  "exampleUa": "Там ще є суп. Пригощайся!",
+                  "core": true
+                },
+                {
+                  "en": "It's my favourite dish.",
+                  "ua": "Це моя улюблена страва.",
+                  "example": "Varenyky are my favourite dish.",
+                  "exampleUa": "Вареники — моя улюблена страва."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Don't forget to ___ the potatoes before you cook them. (почистити)",
+                "answers": [
+                  "peel"
+                ]
+              },
+              {
+                "text": "___ the water first, then add the pasta. (закип'яти)",
+                "answers": [
+                  "Boil"
+                ]
+              },
+              {
+                "text": "There are dirty plates in the ___ again. (мийка)",
+                "answers": [
+                  "sink"
+                ]
+              },
+              {
+                "text": "It's my grandma's ___. She's never told anyone how to make it.",
+                "answers": [
+                  "recipe"
+                ]
+              },
+              {
+                "text": "There's plenty of food. Help ___!",
+                "answers": [
+                  "yourself"
+                ]
+              },
+              {
+                "text": "I'm going to ___ a cake for her birthday. (у духовці)",
+                "answers": [
+                  "bake"
+                ]
+              },
+              {
+                "text": "Something ___ good! What are you cooking? (пахне)",
+                "answers": [
+                  "smells"
+                ]
+              },
+              {
+                "text": "Use a sharp ___ to cut the meat, not a spoon.",
+                "answers": [
+                  "knife"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Кухонна техніка й посуд",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "oven",
+                "right": "духовка"
+              },
+              {
+                "left": "fridge",
+                "right": "холодильник"
+              },
+              {
+                "left": "sink",
+                "right": "мийка"
+              },
+              {
+                "left": "frying pan",
+                "right": "сковорідка"
+              },
+              {
+                "left": "bowl",
+                "right": "миска"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Як готують",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери дієслово.",
+            "items": [
+              {
+                "q": "___ the potatoes before you cook them.",
+                "options": [
+                  "Peel",
+                  "Bake",
+                  "Heat"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ the eggs in water for eight minutes.",
+                "options": [
+                  "Boil",
+                  "Fry",
+                  "Chop"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My grandma ___ bread every Sunday.",
+                "options": [
+                  "bakes",
+                  "boils",
+                  "peels"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ the flour with the eggs.",
+                "options": [
+                  "Mix",
+                  "Peel",
+                  "Fry"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Кількість",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "A ___ of tomatoes, please.",
+                "options": [
+                  "tin",
+                  "slice",
+                  "glass"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can I have a ___ of bread?",
+                "options": [
+                  "slice",
+                  "tin",
+                  "bottle"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I need a ___ of pasta.",
+                "options": [
+                  "packet",
+                  "cup",
+                  "slice"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Add a ___ salt.",
+                "options": [
+                  "little",
+                  "few",
+                  "piece"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Справи на кухні",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Can you ___ the table? Dinner is ready.",
+                "answers": [
+                  "lay"
+                ]
+              },
+              {
+                "text": "I'll do the ___-up after dinner.",
+                "answers": [
+                  "washing"
+                ]
+              },
+              {
+                "text": "Can you give me the ___ for this cake?",
+                "answers": [
+                  "recipe"
+                ]
+              },
+              {
+                "text": "Mm, it ___ good! What are you cooking?",
+                "answers": [
+                  "smells"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Наріж цибулю.",
+                "answers": [
+                  "Chop the onion.",
+                  "Cut the onion."
+                ]
+              },
+              {
+                "ua": "Постав молоко в холодильник.",
+                "answers": [
+                  "Put the milk in the fridge."
+                ]
+              },
+              {
+                "ua": "Пригощайся!",
+                "answers": [
+                  "Help yourself!"
+                ]
+              },
+              {
+                "ua": "Як ти готуєш борщ?",
+                "answers": [
+                  "How do you make borscht?",
+                  "How do you cook borscht?",
+                  "How do you make borsch?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx6",
+          "title": "Твій рецепт",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Опиши свою улюблену просту страву 4 реченнями: що потрібно і що робити (First… Then… Finally…).",
+            "target": "Cooking verbs and kitchen vocabulary; imperatives; sequence words.",
+            "count": 4,
+            "examples": [
+              "First, boil some water.",
+              "Then add the pasta and cook it for ten minutes."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Як я готую",
+          "task": "Розкажи, як ти готуєш свою улюблену страву: що потрібно, які кроки, скільки часу. Хто в тебе вдома зазвичай готує і миє посуд?",
+          "duration": "1–2 хв",
+          "questions": [
+            "Can you cook?",
+            "What is your favourite dish?",
+            "How do you make it?",
+            "Who does the cooking and the washing-up in your home?",
+            "Have you ever made a mistake when cooking?"
+          ],
+          "useGrammar": [
+            "do vs make",
+            "imperatives: Chop…, Add…"
+          ],
+          "useWords": [
+            "boil",
+            "fry",
+            "chop",
+            "frying pan",
+            "recipe"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: how I cook my favourite dish and who does the housework at home.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Can you cook? What is your favourite dish? How do you make it? Who does the cooking and the washing-up in your home? Have you ever made a mistake when cooking?\n- Encourage me to use: do vs make, imperatives: Chop…, Add…, and the words: boil, fry, chop, frying pan, recipe.\n- Also try to make me use these phrases: How do you make…? | First… Then… After that… Finally… | It smells good! | Help yourself! | It's my favourite dish.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (do vs make, imperatives: Chop…, Add…)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Рецепт: томатна паста",
+          "mode": "read",
+          "task": "Прочитай рецепт. Скільки часу потрібно, щоб приготувати страву?",
+          "textId": "recipe",
+          "showTranscript": true,
+          "before": "Які слова зазвичай бувають у рецептах?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Головне",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери відповідь.",
+            "items": [
+              {
+                "q": "How many people is this recipe for?",
+                "options": [
+                  "one",
+                  "two",
+                  "four"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Деталі",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "How long do you cook the pasta?",
+                "options": [
+                  "five minutes",
+                  "ten minutes",
+                  "three minutes"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What do you do with the onion and garlic first?",
+                "options": [
+                  "peel and chop them",
+                  "boil them",
+                  "bake them"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where do you fry them?",
+                "options": [
+                  "in a saucepan",
+                  "in a frying pan",
+                  "in the oven"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why shouldn't the sauce be too salty?",
+                "options": [
+                  "The cheese is salty too.",
+                  "Salt is unhealthy.",
+                  "Children don't like it."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "words",
+          "id": "r4",
+          "title": "Корисні слова з тексту",
+          "words": [
+            {
+              "en": "a clove of garlic",
+              "ua": "зубчик часнику",
+              "example": "Add two cloves of garlic.",
+              "exampleUa": "Додай два зубчики часнику."
+            },
+            {
+              "en": "while",
+              "ua": "поки, у той час як",
+              "example": "While the pasta is cooking, chop the onion.",
+              "exampleUa": "Поки варяться макарони, наріж цибулю."
+            },
+            {
+              "en": "from time to time",
+              "ua": "час від часу",
+              "example": "Mix the sauce from time to time.",
+              "exampleUa": "Час від часу помішуй соус."
+            },
+            {
+              "en": "drain",
+              "ua": "злити воду",
+              "example": "Drain the pasta.",
+              "exampleUa": "Злий воду з макаронів."
+            },
+            {
+              "en": "on top",
+              "ua": "зверху",
+              "example": "Add some cheese on top.",
+              "exampleUa": "Посип зверху сиром."
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "r5",
+          "title": "Відповіді повними реченнями",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Відповідай повними реченнями.",
+            "task": "1) What do you need for this recipe? 2) What do you do after you fry the onion? 3) Перекажи рецепт 2 реченнями (First… Then…).",
+            "target": "Full-sentence answers; sequence words; cooking verbs.",
+            "count": 3,
+            "examples": [
+              "You need pasta, tomatoes, an onion and garlic."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "назвати кухонну техніку, посуд і дії з їжею",
+            "розповісти рецепт простої страви: First… Then… Finally…"
+          ]
+        }
+      ]
+    }
+  ]
+}

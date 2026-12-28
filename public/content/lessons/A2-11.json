@@ -1,0 +1,749 @@
+{
+  "id": "A2-11",
+  "schemaVersion": 1,
+  "title": "Вітальня й дім",
+  "goal": "Тема слів: Вітальня й дім.",
+  "minutes": 40,
+  "texts": {
+    "room": [
+      {
+        "speaker": "Emma",
+        "voice": "airy",
+        "text": "Come in! This is our living room. It's not very big, but it's cosy."
+      },
+      {
+        "speaker": "Dan",
+        "voice": "rounded",
+        "text": "It's lovely! I like your sofa. Is it new?"
+      },
+      {
+        "speaker": "Emma",
+        "voice": "airy",
+        "text": "Yes, we bought it last month. The armchair is my grandmother's old one — it's my favourite place to read."
+      },
+      {
+        "speaker": "Dan",
+        "voice": "rounded",
+        "text": "And whose are all these books?"
+      },
+      {
+        "speaker": "Emma",
+        "voice": "airy",
+        "text": "Most of them are Mark's. His bookshelf is next to the window, and my books are on the shelf above the TV."
+      },
+      {
+        "speaker": "Dan",
+        "voice": "rounded",
+        "text": "What a beautiful picture on the wall!"
+      },
+      {
+        "speaker": "Emma",
+        "voice": "airy",
+        "text": "Thanks! Our friends painted it for our wedding. Have a seat — make yourself at home. Tea or coffee?"
+      },
+      {
+        "speaker": "Dan",
+        "voice": "rounded",
+        "text": "Coffee, please. Oh, and your plants look great. How do you keep them alive?"
+      },
+      {
+        "speaker": "Emma",
+        "voice": "airy",
+        "text": "That's Mark's job, not mine! I always forget to water them."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай займенники й ранкові дії.",
+            "items": [
+              {
+                "q": "Where are my keys? I can't find ___.",
+                "options": [
+                  "them",
+                  "it"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can you help ___?",
+                "options": [
+                  "me",
+                  "I"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ and missed the bus.",
+                "options": [
+                  "overslept",
+                  "fell asleep"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Don't forget to brush your ___.",
+                "options": [
+                  "teeth",
+                  "tooth"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: вітальня й дім",
+          "source": "English Vocabulary in Use: Elementary — Unit 13 In the living room",
+          "groups": [
+            {
+              "title": "Меблі",
+              "words": [
+                {
+                  "en": "sofa / armchair",
+                  "ua": "диван / крісло",
+                  "collocation": "sit on the sofa, sit in an armchair",
+                  "example": "She's sitting in an armchair.",
+                  "exampleUa": "Вона сидить у кріслі.",
+                  "note": "on the sofa, але in an armchair.",
+                  "core": true
+                },
+                {
+                  "en": "coffee table",
+                  "ua": "журнальний столик",
+                  "example": "Put your cup on the coffee table.",
+                  "exampleUa": "Постав чашку на столик."
+                },
+                {
+                  "en": "shelf / bookshelf",
+                  "ua": "полиця / книжкова полиця",
+                  "collocation": "shelf → shelves",
+                  "example": "My books are on the bookshelf.",
+                  "exampleUa": "Книжки на полиці.",
+                  "core": true
+                },
+                {
+                  "en": "cupboard",
+                  "ua": "шафа (для речей, посуду)",
+                  "example": "The glasses are in the cupboard.",
+                  "exampleUa": "Склянки в шафці.",
+                  "core": true
+                },
+                {
+                  "en": "cushion",
+                  "ua": "декоративна подушка",
+                  "example": "There are two cushions on the sofa.",
+                  "exampleUa": "На дивані дві подушки."
+                }
+              ]
+            },
+            {
+              "title": "Що є в кімнаті",
+              "words": [
+                {
+                  "en": "carpet / rug",
+                  "ua": "килим / килимок",
+                  "example": "We have a big rug in the living room.",
+                  "exampleUa": "У вітальні великий килим.",
+                  "core": true
+                },
+                {
+                  "en": "curtains",
+                  "ua": "штори",
+                  "example": "Close the curtains, please.",
+                  "exampleUa": "Засунь штори, будь ласка.",
+                  "core": true
+                },
+                {
+                  "en": "lamp / light",
+                  "ua": "лампа / світло",
+                  "collocation": "switch on the light",
+                  "example": "Can you switch on the lamp?",
+                  "exampleUa": "Увімкнеш лампу?",
+                  "core": true
+                },
+                {
+                  "en": "picture / poster",
+                  "ua": "картина / постер",
+                  "collocation": "on the wall",
+                  "example": "There's a picture on the wall.",
+                  "exampleUa": "На стіні картина."
+                },
+                {
+                  "en": "plant",
+                  "ua": "рослина",
+                  "collocation": "water the plants",
+                  "example": "Don't forget to water the plants.",
+                  "exampleUa": "Не забудь полити квіти."
+                },
+                {
+                  "en": "radiator / heating",
+                  "ua": "батарея / опалення",
+                  "collocation": "turn on the heating",
+                  "example": "It's cold — turn on the heating.",
+                  "exampleUa": "Холодно — увімкни опалення.",
+                  "core": true
+                },
+                {
+                  "en": "TV / remote control",
+                  "ua": "телевізор / пульт",
+                  "example": "Where's the remote control?",
+                  "exampleUa": "Де пульт?"
+                }
+              ]
+            },
+            {
+              "title": "Де що стоїть",
+              "words": [
+                {
+                  "en": "next to",
+                  "ua": "поруч з",
+                  "example": "The lamp is next to the sofa.",
+                  "exampleUa": "Лампа біля дивана."
+                },
+                {
+                  "en": "opposite",
+                  "ua": "навпроти",
+                  "example": "The TV is opposite the sofa.",
+                  "exampleUa": "Телевізор навпроти дивана.",
+                  "core": true
+                },
+                {
+                  "en": "in front of / behind",
+                  "ua": "перед / за",
+                  "example": "There's a table in front of the sofa.",
+                  "exampleUa": "Перед диваном столик."
+                },
+                {
+                  "en": "in the corner",
+                  "ua": "у кутку",
+                  "example": "There's a plant in the corner.",
+                  "exampleUa": "У кутку рослина.",
+                  "core": true
+                },
+                {
+                  "en": "on the wall / on the floor",
+                  "ua": "на стіні / на підлозі",
+                  "example": "His clothes are on the floor again!",
+                  "exampleUa": "Його одяг знову на підлозі!"
+                },
+                {
+                  "en": "above / under",
+                  "ua": "над / під",
+                  "example": "The shelf is above the TV.",
+                  "exampleUa": "Полиця над телевізором.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Опис кімнати",
+              "words": [
+                {
+                  "en": "cosy",
+                  "ua": "затишний",
+                  "example": "It's a small but cosy room.",
+                  "exampleUa": "Це маленька, але затишна кімната.",
+                  "core": true
+                },
+                {
+                  "en": "light / dark",
+                  "ua": "світлий / темний",
+                  "example": "The living room is very light.",
+                  "exampleUa": "Вітальня дуже світла."
+                },
+                {
+                  "en": "comfortable",
+                  "ua": "зручний",
+                  "example": "This armchair is really comfortable.",
+                  "exampleUa": "Це крісло дуже зручне.",
+                  "core": true
+                },
+                {
+                  "en": "modern / old-fashioned",
+                  "ua": "сучасний / старомодний",
+                  "example": "The kitchen is modern.",
+                  "exampleUa": "Кухня сучасна."
+                },
+                {
+                  "en": "tidy / messy",
+                  "ua": "охайний / неприбраний",
+                  "example": "My son's room is always messy.",
+                  "exampleUa": "Кімната сина завжди в безладі.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Дії вдома",
+              "words": [
+                {
+                  "en": "switch on / switch off",
+                  "ua": "увімкнути / вимкнути",
+                  "collocation": "= turn on / turn off",
+                  "example": "Switch off the TV, please.",
+                  "exampleUa": "Вимкни телевізор, будь ласка.",
+                  "core": true
+                },
+                {
+                  "en": "tidy up",
+                  "ua": "прибрати (лад навести)",
+                  "example": "Tidy up your room!",
+                  "exampleUa": "Прибери в кімнаті!",
+                  "core": true
+                },
+                {
+                  "en": "water the plants",
+                  "ua": "поливати квіти",
+                  "example": "I water the plants twice a week.",
+                  "exampleUa": "Я поливаю квіти двічі на тиждень."
+                },
+                {
+                  "en": "relax / chat",
+                  "ua": "відпочивати / балакати",
+                  "example": "We relax and chat in the living room.",
+                  "exampleUa": "У вітальні ми відпочиваємо й балакаємо."
+                }
+              ]
+            },
+            {
+              "title": "Фрази для гостей",
+              "words": [
+                {
+                  "en": "Come in!",
+                  "ua": "Заходь!",
+                  "example": "Come in! Nice to see you.",
+                  "exampleUa": "Заходь! Рада бачити."
+                },
+                {
+                  "en": "Have a seat.",
+                  "ua": "Сідай.",
+                  "example": "Have a seat — I'll make some tea.",
+                  "exampleUa": "Сідай — зроблю чаю."
+                },
+                {
+                  "en": "Make yourself at home.",
+                  "ua": "Почувайся як удома.",
+                  "example": "Make yourself at home.",
+                  "exampleUa": "Почувайся як удома.",
+                  "core": true
+                },
+                {
+                  "en": "What a lovely flat!",
+                  "ua": "Яка гарна квартира!",
+                  "example": "Wow, what a lovely flat!",
+                  "exampleUa": "Ого, яка гарна квартира!"
+                },
+                {
+                  "en": "Can I get you anything?",
+                  "ua": "Тобі щось принести?",
+                  "example": "Can I get you anything? Tea? Water?",
+                  "exampleUa": "Тобі щось принести? Чаю? Води?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "It's cold in here. Can you turn on the ___? (опалення)",
+                "answers": [
+                  "heating"
+                ]
+              },
+              {
+                "text": "Guests are coming in an hour and the flat is a mess. Let's ___ up!",
+                "answers": [
+                  "tidy"
+                ]
+              },
+              {
+                "text": "Close the ___, please. The sun is in my eyes.",
+                "answers": [
+                  "curtains"
+                ]
+              },
+              {
+                "text": "The lamp is in the ___, behind the armchair.",
+                "answers": [
+                  "corner"
+                ]
+              },
+              {
+                "text": "Come in and make ___ at home.",
+                "answers": [
+                  "yourself"
+                ]
+              },
+              {
+                "text": "The bathroom is right ___ the bedroom. (навпроти)",
+                "answers": [
+                  "opposite"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Меблі й речі",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "armchair",
+                "right": "крісло"
+              },
+              {
+                "left": "curtains",
+                "right": "штори"
+              },
+              {
+                "left": "rug",
+                "right": "килимок"
+              },
+              {
+                "left": "cupboard",
+                "right": "шафа для речей"
+              },
+              {
+                "left": "remote control",
+                "right": "пульт"
+              },
+              {
+                "left": "shelf",
+                "right": "полиця"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Де що стоїть",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери прийменник.",
+            "items": [
+              {
+                "q": "The TV is ___ the sofa — we watch it from there.",
+                "options": [
+                  "opposite",
+                  "behind",
+                  "under"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There's a big plant ___ the corner.",
+                "options": [
+                  "in",
+                  "on",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There's a picture ___ the wall.",
+                "options": [
+                  "on",
+                  "in",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I sat ___ the armchair.",
+                "options": [
+                  "in",
+                  "on",
+                  "at"
+                ],
+                "answer": 0,
+                "explain": "in an armchair, але on the sofa"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Опис і дії",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "It's small, warm and comfortable. It's very ___.",
+                "options": [
+                  "cosy",
+                  "messy",
+                  "dark"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Clothes everywhere! Your room is so ___.",
+                "options": [
+                  "messy",
+                  "tidy",
+                  "light"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ the light — it's dark in here.",
+                "options": [
+                  "Switch on",
+                  "Switch off",
+                  "Tidy up"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Please ___ your room before dinner.",
+                "options": [
+                  "tidy up",
+                  "water",
+                  "switch on"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Сідай, почувайся як удома.",
+                "answers": [
+                  "Have a seat, make yourself at home.",
+                  "Sit down, make yourself at home.",
+                  "Have a seat and make yourself at home."
+                ]
+              },
+              {
+                "ua": "Телевізор навпроти дивана.",
+                "answers": [
+                  "The TV is opposite the sofa."
+                ]
+              },
+              {
+                "ua": "Вимкни світло, будь ласка.",
+                "answers": [
+                  "Switch off the light, please.",
+                  "Turn off the light, please.",
+                  "Please switch off the light.",
+                  "Please turn off the light."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx6",
+          "title": "Твоя кімната",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Опиши свою вітальню 4 реченнями: які там меблі, де що стоїть і яка вона.",
+            "target": "Living room vocabulary + prepositions of place + there is/are.",
+            "count": 4,
+            "examples": [
+              "There's a big sofa opposite the TV.",
+              "There are two plants in the corner."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Моя вітальня",
+          "task": "Опиши свою вітальню або кімнату: що де стоїть, чиї це речі (my sofa, his books, their toys), що ти там робиш.",
+          "duration": "1–2 хв",
+          "questions": [
+            "Can you describe your living room?",
+            "What's your favourite thing in the room?",
+            "Whose things are on the shelves?",
+            "What do you do there in the evening?",
+            "Is your room usually tidy or messy?"
+          ],
+          "useGrammar": [
+            "my / your / his / her / our / their",
+            "there is / there are"
+          ],
+          "useWords": [
+            "sofa",
+            "next to",
+            "opposite",
+            "cosy"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: describing my living room and whose things are there.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Can you describe your living room? What's your favourite thing in the room? Whose things are on the shelves? What do you do there in the evening? Is your room usually tidy or messy?\n- Encourage me to use: my / your / his / her / our / their, there is / there are, and the words: sofa, next to, opposite, cosy.\n- Also try to make me use these phrases: Come in! | Have a seat. | Make yourself at home. | What a lovely flat! | Can I get you anything?\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (my / your / his / her / our / their, there is / there are)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "У гостях: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Кімната велика чи маленька? Яка вона?",
+          "textId": "room",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "When did they buy the sofa?",
+                "options": [
+                  "last year",
+                  "last month",
+                  "last week"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Whose old armchair is it?",
+                "options": [
+                  "Emma's grandmother's",
+                  "Mark's",
+                  "Dan's"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Whose are most of the books?",
+                "options": [
+                  "Emma's",
+                  "Mark's",
+                  "Dan's"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who painted the picture?",
+                "options": [
+                  "Emma",
+                  "their friends",
+                  "Mark"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who waters the plants?",
+                "options": [
+                  "Emma",
+                  "Mark",
+                  "nobody"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі присвійні слова (my, our, his…).",
+          "textId": "room",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "This is our living room."
+            },
+            {
+              "text": "It's not very big, but it's cosy."
+            },
+            {
+              "text": "Have a seat — make yourself at home."
+            },
+            {
+              "text": "Your plants look great."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "описати кімнату й приймати гостей"
+          ]
+        }
+      ]
+    }
+  ]
+}

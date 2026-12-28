@@ -1,0 +1,684 @@
+{
+  "id": "A2-25",
+  "schemaVersion": 1,
+  "title": "Вільний час удома",
+  "goal": "Тема слів: Вільний час удома.",
+  "minutes": 40,
+  "texts": {
+    "room": [
+      {
+        "speaker": "Kate",
+        "voice": "airy",
+        "text": "Come in! So, this is my room. It's small, but I love it."
+      },
+      {
+        "speaker": "Max",
+        "voice": "rounded",
+        "text": "It's really nice! Is that your guitar?"
+      },
+      {
+        "speaker": "Kate",
+        "voice": "airy",
+        "text": "Yes, I play it in the evenings. And these are my records — my dad gave them to me."
+      },
+      {
+        "speaker": "Max",
+        "voice": "rounded",
+        "text": "Wow, you have a lot! What about those boxes on the shelf?"
+      },
+      {
+        "speaker": "Kate",
+        "voice": "airy",
+        "text": "Those are my board games. We play them at the weekend."
+      },
+      {
+        "speaker": "Max",
+        "voice": "rounded",
+        "text": "And this? Is this a sewing machine?"
+      },
+      {
+        "speaker": "Kate",
+        "voice": "airy",
+        "text": "Yes! I make some of my own clothes. This dress, for example."
+      },
+      {
+        "speaker": "Max",
+        "voice": "rounded",
+        "text": "That's amazing! I just watch TV and play video games in my free time."
+      },
+      {
+        "speaker": "Kate",
+        "voice": "airy",
+        "text": "Well, that's OK too. Do you want to play a game now?"
+      },
+      {
+        "speaker": "Max",
+        "voice": "rounded",
+        "text": "Sure! That one — with the red box."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай артиклі.",
+            "items": [
+              {
+                "q": "She's ___ engineer.",
+                "options": [
+                  "an",
+                  "a"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I love ___ music.",
+                "options": [
+                  "—",
+                  "the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She lives in ___ USA.",
+                "options": [
+                  "the",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can I give you some ___?",
+                "options": [
+                  "advice",
+                  "advices"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: вільний час удома",
+          "source": "English Vocabulary in Use: Elementary — Unit 25 Free time at home",
+          "groups": [
+            {
+              "title": "Відпочинок",
+              "words": [
+                {
+                  "en": "relax / chill out",
+                  "ua": "відпочивати / розслаблятися (розм.)",
+                  "example": "I just want to relax tonight.",
+                  "exampleUa": "Сьогодні я просто хочу відпочити."
+                },
+                {
+                  "en": "watch TV / a series",
+                  "ua": "дивитися телевізор / серіал",
+                  "example": "We watched a series all evening.",
+                  "exampleUa": "Ми весь вечір дивилися серіал."
+                },
+                {
+                  "en": "listen to music / a podcast",
+                  "ua": "слухати музику / подкаст",
+                  "example": "I listen to podcasts when I cook.",
+                  "exampleUa": "Я слухаю подкасти, коли готую."
+                },
+                {
+                  "en": "read a book / a magazine",
+                  "ua": "читати книжку / журнал",
+                  "example": "I read a book before bed.",
+                  "exampleUa": "Я читаю книжку перед сном."
+                },
+                {
+                  "en": "have a nap",
+                  "ua": "подрімати",
+                  "example": "I sometimes have a nap after lunch.",
+                  "exampleUa": "Іноді я дрімаю після обіду.",
+                  "core": true
+                },
+                {
+                  "en": "sit on the sofa",
+                  "ua": "сидіти на дивані",
+                  "example": "He sat on the sofa all day.",
+                  "exampleUa": "Він увесь день просидів на дивані."
+                }
+              ]
+            },
+            {
+              "title": "Хобі вдома",
+              "words": [
+                {
+                  "en": "play video games / board games",
+                  "ua": "грати у відеоігри / настільні ігри",
+                  "example": "We play board games on Fridays.",
+                  "exampleUa": "По п'ятницях ми граємо в настільні ігри.",
+                  "core": true
+                },
+                {
+                  "en": "play cards / chess",
+                  "ua": "грати в карти / шахи",
+                  "example": "My grandfather taught me to play chess.",
+                  "exampleUa": "Дідусь навчив мене грати в шахи.",
+                  "core": true
+                },
+                {
+                  "en": "do a puzzle / a crossword",
+                  "ua": "складати пазл / розгадувати кросворд",
+                  "example": "My mum does a crossword every day.",
+                  "exampleUa": "Мама щодня розгадує кросворд."
+                },
+                {
+                  "en": "cook / bake",
+                  "ua": "готувати / пекти",
+                  "example": "I love baking bread at the weekend.",
+                  "exampleUa": "Я люблю пекти хліб на вихідних."
+                },
+                {
+                  "en": "draw / paint",
+                  "ua": "малювати (олівцем) / фарбами",
+                  "example": "She paints in her free time.",
+                  "exampleUa": "У вільний час вона малює фарбами.",
+                  "core": true
+                },
+                {
+                  "en": "sew / knit",
+                  "ua": "шити / в'язати",
+                  "example": "My grandma knits socks for everyone.",
+                  "exampleUa": "Бабуся в'яже шкарпетки для всіх."
+                },
+                {
+                  "en": "do gardening / look after plants",
+                  "ua": "поратися в саду / доглядати рослини",
+                  "example": "I look after my plants on the balcony.",
+                  "exampleUa": "Я доглядаю рослини на балконі."
+                }
+              ]
+            },
+            {
+              "title": "Техніка й речі",
+              "words": [
+                {
+                  "en": "remote control",
+                  "ua": "пульт",
+                  "example": "Where's the remote control?",
+                  "exampleUa": "Де пульт?",
+                  "core": true
+                },
+                {
+                  "en": "headphones",
+                  "ua": "навушники",
+                  "example": "Put on your headphones, please.",
+                  "exampleUa": "Надінь навушники, будь ласка.",
+                  "core": true
+                },
+                {
+                  "en": "speaker",
+                  "ua": "колонка",
+                  "example": "I connected my phone to the speaker.",
+                  "exampleUa": "Я під'єднав телефон до колонки.",
+                  "core": true
+                },
+                {
+                  "en": "games console",
+                  "ua": "ігрова приставка",
+                  "example": "He got a new games console.",
+                  "exampleUa": "Він отримав нову приставку."
+                },
+                {
+                  "en": "shelf / bookcase",
+                  "ua": "полиця / книжкова шафа",
+                  "example": "The books are on the shelf.",
+                  "exampleUa": "Книжки на полиці."
+                }
+              ]
+            },
+            {
+              "title": "Гості й вечори",
+              "words": [
+                {
+                  "en": "invite friends round / over",
+                  "ua": "запросити друзів у гості",
+                  "example": "Let's invite some friends round on Saturday.",
+                  "exampleUa": "Запросімо друзів у суботу.",
+                  "core": true
+                },
+                {
+                  "en": "have people round",
+                  "ua": "приймати гостей",
+                  "example": "We often have people round for dinner.",
+                  "exampleUa": "Ми часто приймаємо гостей на вечерю."
+                },
+                {
+                  "en": "order a takeaway",
+                  "ua": "замовити їжу додому",
+                  "example": "We ordered a pizza takeaway.",
+                  "exampleUa": "Ми замовили піцу додому.",
+                  "core": true
+                },
+                {
+                  "en": "a night in",
+                  "ua": "вечір удома",
+                  "example": "I need a quiet night in.",
+                  "exampleUa": "Мені потрібен спокійний вечір удома."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "What do you do in your free time?",
+                  "ua": "Що ти робиш у вільний час?",
+                  "example": "What do you do in your free time?",
+                  "exampleUa": "Чим ти займаєшся у вільний час?"
+                },
+                {
+                  "en": "I'm into…",
+                  "ua": "Я захоплююся…",
+                  "example": "I'm really into board games.",
+                  "exampleUa": "Я дуже захоплююся настільними іграми."
+                },
+                {
+                  "en": "I'm not really into…",
+                  "ua": "Мене не дуже приваблює…",
+                  "example": "I'm not really into video games.",
+                  "exampleUa": "Відеоігри мене не дуже приваблюють."
+                },
+                {
+                  "en": "Do you fancy…?",
+                  "ua": "Як щодо…? / Хочеш…?",
+                  "example": "Do you fancy watching a film?",
+                  "exampleUa": "Хочеш подивитися фільм?",
+                  "core": true
+                },
+                {
+                  "en": "I'm staying in tonight.",
+                  "ua": "Сьогодні я вдома.",
+                  "example": "No, thanks — I'm staying in tonight.",
+                  "exampleUa": "Ні, дякую — сьогодні я лишаюся вдома.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Where's the remote ___? I can't find it anywhere.",
+                "answers": [
+                  "control"
+                ]
+              },
+              {
+                "text": "I always have a ___ after lunch on Sundays, just twenty minutes.",
+                "answers": [
+                  "nap"
+                ]
+              },
+              {
+                "text": "Put on your ___, please. I don't want to hear your music.",
+                "answers": [
+                  "headphones"
+                ]
+              },
+              {
+                "text": "Do you ___ a film tonight? (хочеш)",
+                "answers": [
+                  "fancy"
+                ]
+              },
+              {
+                "text": "We ___ a few friends round last night. (запросили)",
+                "answers": [
+                  "invited"
+                ]
+              },
+              {
+                "text": "I'm too tired to go out. I'm ___ in tonight.",
+                "answers": [
+                  "staying"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Чим зайнятися вдома",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "We play ___ games on Friday evenings.",
+                "options": [
+                  "board",
+                  "table",
+                  "box"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I sometimes have a ___ after lunch.",
+                "options": [
+                  "nap",
+                  "sleep",
+                  "rest time"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My grandma ___ socks for all of us.",
+                "options": [
+                  "knits",
+                  "sews",
+                  "paints"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's ___ a takeaway tonight.",
+                "options": [
+                  "order",
+                  "make",
+                  "do"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Речі вдома",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "remote control",
+                "right": "пульт"
+              },
+              {
+                "left": "headphones",
+                "right": "навушники"
+              },
+              {
+                "left": "speaker",
+                "right": "колонка"
+              },
+              {
+                "left": "crossword",
+                "right": "кросворд"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "What do you do in your ___ time?",
+                "answers": [
+                  "free"
+                ]
+              },
+              {
+                "text": "I'm really ___ board games.",
+                "answers": [
+                  "into"
+                ]
+              },
+              {
+                "text": "Do you ___ watching a film tonight?",
+                "answers": [
+                  "fancy"
+                ]
+              },
+              {
+                "text": "No, thanks. I'm staying ___ tonight.",
+                "answers": [
+                  "in"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Що ти робиш у вільний час?",
+                "answers": [
+                  "What do you do in your free time?"
+                ]
+              },
+              {
+                "ua": "Я захоплююся настільними іграми.",
+                "answers": [
+                  "I'm into board games.",
+                  "I am into board games.",
+                  "I'm really into board games."
+                ]
+              },
+              {
+                "ua": "Запросімо друзів у гості.",
+                "answers": [
+                  "Let's invite some friends round.",
+                  "Let's invite friends round.",
+                  "Let's invite some friends over.",
+                  "Let's invite friends over."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твій вечір удома",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: що ти робиш удома у вільний час, чим захоплюєшся, чого не любиш.",
+            "target": "Free time at home vocabulary.",
+            "count": 4,
+            "examples": [
+              "In the evening I usually watch a series.",
+              "I'm not really into video games."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Показую свою кімнату",
+          "task": "Уяви, що проводиш екскурсію своєю кімнатою чи квартирою: показуй речі (this is…, those are…) і розкажи, що ти робиш удома у вільний час.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What's in your room?",
+            "What's that on the wall?",
+            "What do you do at home in your free time?",
+            "Do you often have people round?",
+            "What did you do last night?"
+          ],
+          "useGrammar": [
+            "this / that / these / those"
+          ],
+          "useWords": [
+            "relax",
+            "board games",
+            "headphones",
+            "I'm into…"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my room and what I do at home in my free time.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What's in your room? What's that on the wall? What do you do at home in your free time? Do you often have people round? What did you do last night?\n- Encourage me to use: this / that / these / those, and the words: relax, board games, headphones, I'm into….\n- Also try to make me use these phrases: What do you do in your free time? | I'm into… | I'm not really into… | Do you fancy…? | I'm staying in tonight.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (this / that / these / those)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Кімната Кейт: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Що Кейт любить робити вдома?",
+          "textId": "room",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "When does Kate play the guitar?",
+                "options": [
+                  "in the mornings",
+                  "in the evenings",
+                  "at the weekend"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who gave Kate the records?",
+                "options": [
+                  "her mum",
+                  "her dad",
+                  "Max"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What's in the boxes on the shelf?",
+                "options": [
+                  "records",
+                  "board games",
+                  "clothes"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does Kate make on the sewing machine?",
+                "options": [
+                  "some of her clothes",
+                  "bags",
+                  "curtains"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What does Max do in his free time?",
+                "options": [
+                  "plays the guitar",
+                  "watches TV and plays video games",
+                  "reads books"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі this, that, these, those.",
+          "textId": "room",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "This is my room."
+            },
+            {
+              "text": "Is that your guitar?"
+            },
+            {
+              "text": "These are my records."
+            },
+            {
+              "text": "Those are my board games."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "говорити про вільний час удома"
+          ]
+        }
+      ]
+    }
+  ]
+}

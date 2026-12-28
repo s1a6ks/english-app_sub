@@ -1,0 +1,657 @@
+{
+  "id": "A2-33",
+  "schemaVersion": 1,
+  "title": "Британська культура",
+  "goal": "Тема слів: Британська культура.",
+  "minutes": 40,
+  "texts": {
+    "uk": [
+      {
+        "speaker": "Lisa",
+        "voice": "airy",
+        "text": "So, how was your first month in England?"
+      },
+      {
+        "speaker": "Yarema",
+        "voice": "rounded",
+        "text": "Good! But some things are really different. For example, people queue for everything — at the bus stop, in the shop, everywhere!"
+      },
+      {
+        "speaker": "Lisa",
+        "voice": "airy",
+        "text": "Yes, that's very British. What else?"
+      },
+      {
+        "speaker": "Yarema",
+        "voice": "rounded",
+        "text": "Tea! Everyone drinks tea with milk. In Ukraine we drink it without milk. I tried both, and honestly, I like both."
+      },
+      {
+        "speaker": "Lisa",
+        "voice": "airy",
+        "text": "And the food? Have you tried fish and chips and a Sunday roast?"
+      },
+      {
+        "speaker": "Yarema",
+        "voice": "rounded",
+        "text": "Yes, both. Fish and chips was great. The roast was OK."
+      },
+      {
+        "speaker": "Lisa",
+        "voice": "airy",
+        "text": "What about the weather?"
+      },
+      {
+        "speaker": "Yarema",
+        "voice": "rounded",
+        "text": "Well, neither England nor Ukraine has great weather in November! But here it rains more."
+      },
+      {
+        "speaker": "Lisa",
+        "voice": "airy",
+        "text": "And people always talk about the weather."
+      },
+      {
+        "speaker": "Yarema",
+        "voice": "rounded",
+        "text": "Exactly! And they say 'sorry' all the time. Yesterday a man stood on my foot, and we both said sorry!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай most/some/none і подорожі.",
+            "items": [
+              {
+                "q": "___ people like holidays.",
+                "options": [
+                  "Most",
+                  "The most"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ of my friends live here.",
+                "options": [
+                  "Most",
+                  "Most the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A ticket there and back is a ___ ticket.",
+                "options": [
+                  "return",
+                  "single"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We travelled ___ train.",
+                "options": [
+                  "by",
+                  "with the"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: британська культура",
+          "source": "English Vocabulary in Use: Elementary — Unit 33 UK culture",
+          "groups": [
+            {
+              "title": "Країна",
+              "words": [
+                {
+                  "en": "the UK / Great Britain",
+                  "ua": "Велика Британія",
+                  "example": "The UK has four countries.",
+                  "exampleUa": "Велика Британія складається з чотирьох країн.",
+                  "core": true
+                },
+                {
+                  "en": "England / Scotland / Wales / Northern Ireland",
+                  "ua": "Англія / Шотландія / Уельс / Північна Ірландія",
+                  "example": "Edinburgh is in Scotland.",
+                  "exampleUa": "Единбург у Шотландії.",
+                  "core": true
+                },
+                {
+                  "en": "British / English / Scottish / Welsh",
+                  "ua": "британський / англійський / шотландський / валлійський",
+                  "example": "She's Scottish, not English!",
+                  "exampleUa": "Вона шотландка, а не англійка!",
+                  "core": true
+                },
+                {
+                  "en": "the Royal Family / the King",
+                  "ua": "королівська родина / король",
+                  "example": "The King lives in London.",
+                  "exampleUa": "Король живе в Лондоні.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Традиції",
+              "words": [
+                {
+                  "en": "queue",
+                  "ua": "черга; стояти в черзі",
+                  "example": "British people queue for everything.",
+                  "exampleUa": "Британці стоять у черзі за всім.",
+                  "core": true
+                },
+                {
+                  "en": "a cup of tea",
+                  "ua": "чашка чаю",
+                  "example": "Would you like a cup of tea?",
+                  "exampleUa": "Хочеш чашку чаю?",
+                  "core": true
+                },
+                {
+                  "en": "fish and chips",
+                  "ua": "риба з картоплею фрі",
+                  "example": "We had fish and chips by the sea.",
+                  "exampleUa": "Ми їли рибу з картоплею біля моря."
+                },
+                {
+                  "en": "a Sunday roast",
+                  "ua": "недільна печеня",
+                  "example": "My host family makes a Sunday roast every week.",
+                  "exampleUa": "Моя приймальна сім'я щотижня готує недільну печеню."
+                },
+                {
+                  "en": "a pub",
+                  "ua": "паб",
+                  "example": "Let's meet at the pub.",
+                  "exampleUa": "Зустріньмося в пабі.",
+                  "core": true
+                },
+                {
+                  "en": "a bank holiday",
+                  "ua": "державний вихідний",
+                  "example": "Monday is a bank holiday.",
+                  "exampleUa": "Понеділок — державний вихідний.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Свята",
+              "words": [
+                {
+                  "en": "Christmas / Boxing Day",
+                  "ua": "Різдво / день після Різдва",
+                  "example": "Shops have big sales on Boxing Day.",
+                  "exampleUa": "У День подарунків великі розпродажі."
+                },
+                {
+                  "en": "Bonfire Night",
+                  "ua": "Ніч багать (5 листопада)",
+                  "example": "There are fireworks on Bonfire Night.",
+                  "exampleUa": "У Ніч багать запускають феєрверки."
+                },
+                {
+                  "en": "fireworks",
+                  "ua": "феєрверк",
+                  "example": "We watched the fireworks.",
+                  "exampleUa": "Ми дивилися на феєрверк.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Поведінка",
+              "words": [
+                {
+                  "en": "polite / rude",
+                  "ua": "ввічливий / грубий",
+                  "example": "British people are very polite.",
+                  "exampleUa": "Британці дуже ввічливі.",
+                  "core": true
+                },
+                {
+                  "en": "small talk",
+                  "ua": "світська балачка",
+                  "example": "The British love small talk about the weather.",
+                  "exampleUa": "Британці люблять поговорити про погоду.",
+                  "core": true
+                },
+                {
+                  "en": "Sorry! / Excuse me!",
+                  "ua": "Вибачте! / Перепрошую!",
+                  "example": "Excuse me, is this the right bus?",
+                  "exampleUa": "Перепрошую, це правильний автобус?"
+                },
+                {
+                  "en": "Cheers!",
+                  "ua": "Дякую! / Будьмо! (розм.)",
+                  "example": "— Here's your coffee. — Cheers!",
+                  "exampleUa": "— Ось твоя кава. — Дякую!",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Lovely weather, isn't it?",
+                  "ua": "Гарна погода, правда?",
+                  "example": "Lovely weather today, isn't it?",
+                  "exampleUa": "Гарна сьогодні погода, правда?",
+                  "core": true
+                },
+                {
+                  "en": "Fancy a cuppa?",
+                  "ua": "Чайку? (розм.)",
+                  "example": "Fancy a cuppa?",
+                  "exampleUa": "Хочеш чаю?"
+                },
+                {
+                  "en": "Mind the gap!",
+                  "ua": "Обережно, проміжок! (у метро)",
+                  "example": "Mind the gap between the train and the platform.",
+                  "exampleUa": "Обережно, проміжок між потягом і платформою.",
+                  "core": true
+                },
+                {
+                  "en": "That's very British!",
+                  "ua": "Це дуже по-британськи!",
+                  "example": "Apologising when someone stands on your foot? That's very British!",
+                  "exampleUa": "Вибачатися, коли тобі наступили на ногу? Дуже по-британськи!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "British people always ___ at the bus stop. They never push. (стоять у черзі)",
+                "answers": [
+                  "queue"
+                ]
+              },
+              {
+                "text": "Monday is a bank ___, so the shops close earlier.",
+                "answers": [
+                  "holiday"
+                ]
+              },
+              {
+                "text": "We watched the ___ from the roof at midnight. (феєрверк)",
+                "answers": [
+                  "fireworks"
+                ]
+              },
+              {
+                "text": "Before the meeting we made some small ___ about the weather.",
+                "answers": [
+                  "talk"
+                ]
+              },
+              {
+                "text": "It isn't ___ to ask people how much they earn. (ввічливо)",
+                "answers": [
+                  "polite"
+                ]
+              },
+              {
+                "text": "— Here's your tea. — ___! (дякую, розмовне)",
+                "answers": [
+                  "Cheers"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Британія",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Edinburgh is the capital of ___.",
+                "options": [
+                  "Scotland",
+                  "Wales",
+                  "England"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A person from Wales is ___.",
+                "options": [
+                  "Welsh",
+                  "Walish",
+                  "Wales"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "British people stand in a ___ at the bus stop.",
+                "options": [
+                  "queue",
+                  "line-up",
+                  "row"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A public holiday in the UK is a ___ holiday.",
+                "options": [
+                  "bank",
+                  "state",
+                  "free"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Традиції",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "Sunday roast",
+                "right": "недільна печеня"
+              },
+              {
+                "left": "fireworks",
+                "right": "феєрверк"
+              },
+              {
+                "left": "small talk",
+                "right": "світська балачка"
+              },
+              {
+                "left": "polite",
+                "right": "ввічливий"
+              },
+              {
+                "left": "rude",
+                "right": "грубий"
+              },
+              {
+                "left": "pub",
+                "right": "паб"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Lovely weather, ___ it?",
+                "answers": [
+                  "isn't"
+                ]
+              },
+              {
+                "text": "Fancy a ___? (чашка чаю, розм.)",
+                "answers": [
+                  "cuppa"
+                ]
+              },
+              {
+                "text": "Mind the ___!",
+                "answers": [
+                  "gap"
+                ]
+              },
+              {
+                "text": "— Here's your coffee. — ___! (дякую, розм.)",
+                "answers": [
+                  "Cheers"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Британці дуже ввічливі.",
+                "answers": [
+                  "British people are very polite.",
+                  "The British are very polite."
+                ]
+              },
+              {
+                "ua": "Хочеш чашку чаю?",
+                "answers": [
+                  "Would you like a cup of tea?",
+                  "Do you want a cup of tea?",
+                  "Fancy a cup of tea?"
+                ]
+              },
+              {
+                "ua": "Понеділок — державний вихідний.",
+                "answers": [
+                  "Monday is a bank holiday."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Британія і твоя країна",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: що ти знаєш про британські традиції і що схоже чи відрізняється в Україні (both / neither).",
+            "target": "UK culture vocabulary; both/neither.",
+            "count": 4,
+            "examples": [
+              "British people drink tea with milk.",
+              "Both British and Ukrainian people love tea."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Порівняй два місця",
+          "task": "Порівняй дві країни чи два міста, де ти бував (наприклад, Україну й Британію чи Швецію): що в них спільного (both…), чого немає в жодному (neither…).",
+          "duration": "1–2 хв",
+          "questions": [
+            "What do you know about British traditions?",
+            "Are British people similar to Ukrainians?",
+            "Compare two cities you know.",
+            "Which one would you choose to live in?",
+            "Is there anything neither of them has?"
+          ],
+          "useGrammar": [
+            "both / either / neither"
+          ],
+          "useWords": [
+            "queue",
+            "polite",
+            "small talk",
+            "bank holiday"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: comparing two places and British traditions.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What do you know about British traditions? Are British people similar to Ukrainians? Compare two cities you know. Which one would you choose to live in? Is there anything neither of them has?\n- Encourage me to use: both / either / neither, and the words: queue, polite, small talk, bank holiday.\n- Also try to make me use these phrases: Lovely weather, isn't it? | Fancy a cuppa? | Mind the gap! | That's very British!\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (both / either / neither)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Перший місяць в Англії: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Що здивувало Ярему в Англії?",
+          "textId": "uk",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Where do people queue?",
+                "options": [
+                  "only at the bus stop",
+                  "everywhere",
+                  "only in shops"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How does Yarema like tea now?",
+                "options": [
+                  "only with milk",
+                  "only without milk",
+                  "both ways"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "What did he think of the Sunday roast?",
+                "options": [
+                  "great",
+                  "OK",
+                  "terrible"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does he say about the weather in November?",
+                "options": [
+                  "Both countries have great weather.",
+                  "Neither country has great weather.",
+                  "England is sunnier."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What happened yesterday?",
+                "options": [
+                  "A man stood on his foot and they both said sorry.",
+                  "He got lost.",
+                  "He missed the bus."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди both і neither.",
+          "textId": "uk",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "I tried both, and I like both."
+            },
+            {
+              "text": "Neither England nor Ukraine has great weather in November."
+            },
+            {
+              "text": "We both said sorry!"
+            },
+            {
+              "text": "That's very British."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "говорити про британські традиції"
+          ]
+        }
+      ]
+    }
+  ]
+}

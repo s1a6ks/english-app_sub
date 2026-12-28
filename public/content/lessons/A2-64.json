@@ -1,0 +1,571 @@
+{
+  "id": "A2-64",
+  "schemaVersion": 1,
+  "title": "Слова, які плутають",
+  "goal": "Тема слів: Слова, які плутають.",
+  "minutes": 35,
+  "texts": {
+    "diary": [
+      {
+        "text": "My week — Tuesday to Sunday"
+      },
+      {
+        "text": "Tuesday: Waited for the bus for 25 minutes in the rain. Called the bus company to complain. Nobody answered."
+      },
+      {
+        "text": "Wednesday: Applied for a new job — a receptionist at a hotel. Talked to Mum about it on the phone. She says it depends on the salary."
+      },
+      {
+        "text": "Thursday: Looked after my neighbour's cat. He belongs to the old lady upstairs and he's very spoiled!"
+      },
+      {
+        "text": "Friday: Got an email — they want to meet me on Monday! Spent the evening looking for a nice shirt."
+      },
+      {
+        "text": "Sunday: Listened to podcasts about job interviews and asked my brother for advice. I'm nervous, but I'm ready."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай прикметник + прийменник.",
+            "items": [
+              {
+                "q": "I'm afraid ___ flying.",
+                "options": [
+                  "of",
+                  "from"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She's good ___ maths.",
+                "options": [
+                  "at",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm interested ___ art.",
+                "options": [
+                  "in",
+                  "about"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Be ___! The floor is wet.",
+                "options": [
+                  "careful",
+                  "careless"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: слова, які плутають",
+          "source": "English Vocabulary in Use: Elementary — Unit 60 Words you may confuse",
+          "groups": [
+            {
+              "title": "Позичати й красти",
+              "words": [
+                {
+                  "en": "lend / borrow",
+                  "ua": "позичати комусь / позичати в когось",
+                  "example": "Can you lend me €10? Can I borrow your pen?",
+                  "exampleUa": "Позичиш мені €10? Можна позичити ручку?",
+                  "core": true
+                },
+                {
+                  "en": "steal / rob",
+                  "ua": "красти (річ) / грабувати (людину, місце)",
+                  "example": "They stole my bike. They robbed a bank.",
+                  "exampleUa": "Вони вкрали велосипед. Вони пограбували банк.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Бачити й чути",
+              "words": [
+                {
+                  "en": "look / see / watch",
+                  "ua": "дивитися (навмисно) / бачити / дивитися (рух, ТБ)",
+                  "example": "Look at this! I can see the sea. I watch TV.",
+                  "exampleUa": "Подивись! Я бачу море. Я дивлюся ТБ.",
+                  "core": true
+                },
+                {
+                  "en": "hear / listen",
+                  "ua": "чути / слухати",
+                  "example": "I can hear music. I'm listening to music.",
+                  "exampleUa": "Я чую музику. Я слухаю музику.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Пам'ятати й губити",
+              "words": [
+                {
+                  "en": "remember / remind",
+                  "ua": "пам'ятати / нагадувати",
+                  "example": "I remember her. Remind me to call her.",
+                  "exampleUa": "Я її пам'ятаю. Нагадай мені їй подзвонити.",
+                  "core": true
+                },
+                {
+                  "en": "lose / miss",
+                  "ua": "загубити, програти / пропустити, запізнитися, сумувати",
+                  "example": "I lost my keys. I missed the bus. I miss you.",
+                  "exampleUa": "Я загубив ключі. Я запізнився на автобус. Я сумую за тобою.",
+                  "core": true
+                },
+                {
+                  "en": "forget / leave",
+                  "ua": "забути (що) / залишити (де)",
+                  "example": "I forgot my phone. I left it at home.",
+                  "exampleUa": "Я забув телефон. Залишив його вдома.",
+                  "note": "forget something at home ✗ → leave something at home"
+                }
+              ]
+            },
+            {
+              "title": "Інші пари",
+              "words": [
+                {
+                  "en": "fun / funny",
+                  "ua": "весело / смішно",
+                  "example": "The party was fun. The film was funny.",
+                  "exampleUa": "На вечірці було весело. Фільм був смішний.",
+                  "core": true
+                },
+                {
+                  "en": "bring / take",
+                  "ua": "принести (сюди) / віднести (туди)",
+                  "example": "Bring me some water. Take this to Anna.",
+                  "exampleUa": "Принеси води. Віднеси це Анні."
+                },
+                {
+                  "en": "win / earn",
+                  "ua": "виграти / заробити",
+                  "example": "He won the lottery. She earns a good salary.",
+                  "exampleUa": "Він виграв у лотерею. Вона добре заробляє.",
+                  "core": true
+                },
+                {
+                  "en": "make / do",
+                  "ua": "робити, створювати / виконувати",
+                  "example": "make a cake / do the dishes",
+                  "exampleUa": "спекти торт / помити посуд"
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Remind me to…",
+                  "ua": "Нагадай мені…",
+                  "example": "Remind me to buy milk.",
+                  "exampleUa": "Нагадай мені купити молоко.",
+                  "core": true
+                },
+                {
+                  "en": "I miss you.",
+                  "ua": "Я сумую за тобою.",
+                  "example": "Come back soon. I miss you!",
+                  "exampleUa": "Повертайся скоріше. Я сумую!",
+                  "core": true
+                },
+                {
+                  "en": "Did you have fun?",
+                  "ua": "Тобі було весело?",
+                  "example": "How was the party? Did you have fun?",
+                  "exampleUa": "Як вечірка? Було весело?"
+                },
+                {
+                  "en": "Can I borrow…?",
+                  "ua": "Можна позичити…?",
+                  "example": "Can I borrow your charger?",
+                  "exampleUa": "Можна позичити зарядку?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Can you ___ me to call the dentist? I always forget.",
+                "answers": [
+                  "remind"
+                ]
+              },
+              {
+                "text": "He told us a really ___ story. We couldn't stop laughing.",
+                "answers": [
+                  "funny"
+                ]
+              },
+              {
+                "text": "I ___ my old friends. We don't see each other any more. (сумую)",
+                "answers": [
+                  "miss"
+                ]
+              },
+              {
+                "text": "They ___ the match, but they were very lucky.",
+                "answers": [
+                  "won"
+                ]
+              },
+              {
+                "text": "Did you ___ that noise? What was it?",
+                "answers": [
+                  "hear"
+                ]
+              },
+              {
+                "text": "Two men ___ a bank in the centre yesterday. (пограбували)",
+                "answers": [
+                  "robbed"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Слова, які плутають",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Can you ___ me some money? (дати на час)",
+                "options": [
+                  "lend",
+                  "borrow"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Somebody ___ my wallet!",
+                "options": [
+                  "stole",
+                  "robbed"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Please ___ me to call Mum.",
+                "options": [
+                  "remind",
+                  "remember"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ my phone at home.",
+                "options": [
+                  "left",
+                  "forgot"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The party was great ___!",
+                "options": [
+                  "fun",
+                  "funny"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I can ___ a strange noise.",
+                "options": [
+                  "hear",
+                  "listen"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Пари слів",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "miss",
+                "right": "сумувати; пропустити"
+              },
+              {
+                "left": "lose",
+                "right": "загубити"
+              },
+              {
+                "left": "earn",
+                "right": "заробляти"
+              },
+              {
+                "left": "win",
+                "right": "вигравати"
+              },
+              {
+                "left": "watch",
+                "right": "дивитися (ТБ, матч)"
+              },
+              {
+                "left": "see",
+                "right": "бачити"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Нагадай мені купити молоко.",
+                "answers": [
+                  "Remind me to buy milk.",
+                  "Please remind me to buy milk."
+                ]
+              },
+              {
+                "ua": "Я сумую за тобою.",
+                "answers": [
+                  "I miss you."
+                ]
+              },
+              {
+                "ua": "Я залишив ключі вдома.",
+                "answers": [
+                  "I left my keys at home.",
+                  "I've left my keys at home."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Пари слів",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення з парами: lend/borrow, remember/remind, lose/miss, fun/funny.",
+            "target": "Words you may confuse.",
+            "count": 4,
+            "examples": [
+              "I often borrow books from my sister.",
+              "I miss my family in Ukraine."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Мій тиждень",
+          "task": "Розкажи про свій тиждень день за днем: на що чекав (wait for), що шукав (look for), з ким говорив (talk to), про що просив (ask for), за що платив (pay for).",
+          "duration": "1–2 хв",
+          "questions": [
+            "What did you do on Monday?",
+            "Did you wait for anything this week?",
+            "Who did you talk to?",
+            "Did you look for anything?",
+            "What are you looking forward to?"
+          ],
+          "useGrammar": [
+            "verb + preposition",
+            "at / on / in for time",
+            "in / at / on for place"
+          ],
+          "useWords": [
+            "lend / borrow",
+            "remind",
+            "miss",
+            "fun / funny"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my week, day by day.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What did you do on Monday? Did you wait for anything this week? Who did you talk to? Did you look for anything? What are you looking forward to?\n- Encourage me to use: verb + preposition, at / on / in for time, in / at / on for place, and the words: lend / borrow, remind, miss, fun / funny.\n- Also try to make me use these phrases: Remind me to… | I miss you. | Did you have fun? | Can I borrow…?\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (verb + preposition, at / on / in for time, in / at / on for place)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Щоденник тижня",
+          "mode": "read",
+          "task": "Прочитай щоденник. Що важливого сталося цього тижня?",
+          "textId": "diary",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Why did the writer call the bus company?",
+                "options": [
+                  "to complain",
+                  "to buy a ticket",
+                  "to ask for a job"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What job did the writer apply for?",
+                "options": [
+                  "bus driver",
+                  "hotel receptionist",
+                  "nurse"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Whose cat did the writer look after?",
+                "options": [
+                  "the writer's",
+                  "the old lady's upstairs",
+                  "Mum's"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What happened on Friday?",
+                "options": [
+                  "The writer got an email about an interview.",
+                  "The writer bought a car.",
+                  "The cat got lost."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who did the writer ask for advice?",
+                "options": [
+                  "Mum",
+                  "the neighbour",
+                  "the brother"
+                ],
+                "answer": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Дієслово + прийменник у тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши прийменник з тексту.",
+            "items": [
+              {
+                "text": "Waited ___ the bus",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "Applied ___ a new job",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "it depends ___ the salary",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "Looked ___ my neighbour's cat",
+                "answers": [
+                  "after"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "слова, які плутають: lend / borrow, remember / remind, lose / miss"
+          ]
+        }
+      ]
+    }
+  ]
+}

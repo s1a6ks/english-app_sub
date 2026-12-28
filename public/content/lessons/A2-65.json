@@ -1,0 +1,685 @@
+{
+  "id": "A2-65",
+  "schemaVersion": 1,
+  "title": "Фразові дієслова за частками",
+  "goal": "Тема слів: Фразові дієслова за частками.",
+  "minutes": 40,
+  "texts": {
+    "morning": [
+      {
+        "speaker": "Mum",
+        "voice": "airy",
+        "text": "Max! Wake up! It's half past seven!"
+      },
+      {
+        "speaker": "Max",
+        "voice": "rounded",
+        "text": "Mmm… five more minutes…"
+      },
+      {
+        "speaker": "Mum",
+        "voice": "airy",
+        "text": "No! Get up now, or you'll miss the bus. Come on!"
+      },
+      {
+        "speaker": "Max",
+        "voice": "rounded",
+        "text": "OK, OK, I'm up. Where's my school jumper?"
+      },
+      {
+        "speaker": "Mum",
+        "voice": "airy",
+        "text": "On the chair. Put it on and come down for breakfast."
+      },
+      {
+        "speaker": "Max",
+        "voice": "rounded",
+        "text": "I'm not hungry. I'll take an apple."
+      },
+      {
+        "speaker": "Mum",
+        "voice": "airy",
+        "text": "Sit down and eat something, please. You can't go out without breakfast."
+      },
+      {
+        "speaker": "Max",
+        "voice": "rounded",
+        "text": "Fine… Oh no, the bus! It's coming! Bye, Mum!"
+      },
+      {
+        "speaker": "Mum",
+        "voice": "airy",
+        "text": "Hurry up! And come back straight after school — Grandma's coming round tonight!"
+      },
+      {
+        "speaker": "Max",
+        "voice": "rounded",
+        "text": "OK! See you later!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай прийменники.",
+            "items": [
+              {
+                "q": "See you ___ Monday.",
+                "options": [
+                  "on",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm waiting ___ the bus.",
+                "options": [
+                  "for",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We arrived ___ Rome.",
+                "options": [
+                  "in",
+                  "to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm afraid ___ dogs.",
+                "options": [
+                  "of",
+                  "from"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: фразові дієслова за частками",
+          "source": "Повторення: фразові дієслова",
+          "groups": [
+            {
+              "title": "up",
+              "words": [
+                {
+                  "en": "wake up / get up",
+                  "ua": "прокинутися / встати",
+                  "example": "I wake up at six but get up at half past.",
+                  "exampleUa": "Прокидаюся о шостій, встаю о пів на сьому.",
+                  "core": true
+                },
+                {
+                  "en": "stand up",
+                  "ua": "встати (на ноги)",
+                  "example": "Everybody stood up.",
+                  "exampleUa": "Усі встали.",
+                  "core": true
+                },
+                {
+                  "en": "hurry up",
+                  "ua": "поспішати",
+                  "example": "Hurry up! We're late!",
+                  "exampleUa": "Швидше! Ми запізнюємося!",
+                  "core": true
+                },
+                {
+                  "en": "give up",
+                  "ua": "кинути, здатися",
+                  "example": "He gave up smoking.",
+                  "exampleUa": "Він кинув палити.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "down",
+              "words": [
+                {
+                  "en": "sit down / lie down",
+                  "ua": "сісти / прилягти",
+                  "example": "Please sit down.",
+                  "exampleUa": "Сідайте, будь ласка.",
+                  "core": true
+                },
+                {
+                  "en": "slow down",
+                  "ua": "сповільнитися",
+                  "example": "Slow down!",
+                  "exampleUa": "Повільніше!",
+                  "core": true
+                },
+                {
+                  "en": "break down",
+                  "ua": "зламатися (машина)",
+                  "example": "The car broke down on the motorway.",
+                  "exampleUa": "Машина зламалася на трасі.",
+                  "core": true
+                },
+                {
+                  "en": "calm down",
+                  "ua": "заспокоїтися",
+                  "example": "Calm down, it's OK.",
+                  "exampleUa": "Заспокойся, все гаразд.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "in / out",
+              "words": [
+                {
+                  "en": "come in / go in",
+                  "ua": "заходити",
+                  "example": "Come in!",
+                  "exampleUa": "Заходь!",
+                  "core": true
+                },
+                {
+                  "en": "go out / eat out",
+                  "ua": "виходити розважитися / їсти поза домом",
+                  "example": "We eat out on Fridays.",
+                  "exampleUa": "По п'ятницях ми їмо в ресторані.",
+                  "core": true
+                },
+                {
+                  "en": "get in / get out (of)",
+                  "ua": "сісти / вийти (машина)",
+                  "example": "Get in the car!",
+                  "exampleUa": "Сідай у машину!",
+                  "core": true
+                },
+                {
+                  "en": "check in / check out",
+                  "ua": "заселитися / виїхати",
+                  "example": "We checked out at eleven.",
+                  "exampleUa": "Ми виїхали об одинадцятій."
+                }
+              ]
+            },
+            {
+              "title": "back / away",
+              "words": [
+                {
+                  "en": "come back / go back / be back",
+                  "ua": "повертатися / бути назад",
+                  "example": "I'll be back in ten minutes.",
+                  "exampleUa": "Повернуся за десять хвилин.",
+                  "core": true
+                },
+                {
+                  "en": "go away",
+                  "ua": "поїхати; піти геть",
+                  "example": "We're going away for the weekend.",
+                  "exampleUa": "Ми їдемо на вихідні."
+                },
+                {
+                  "en": "run away",
+                  "ua": "втекти",
+                  "example": "The dog ran away.",
+                  "exampleUa": "Собака втік.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "on / off / round",
+              "words": [
+                {
+                  "en": "get on / get off",
+                  "ua": "сісти / вийти (автобус, потяг)",
+                  "example": "Get off at the next stop.",
+                  "exampleUa": "Вийди на наступній зупинці.",
+                  "core": true
+                },
+                {
+                  "en": "take off",
+                  "ua": "злетіти (літак)",
+                  "example": "The plane took off on time.",
+                  "exampleUa": "Літак злетів вчасно.",
+                  "core": true
+                },
+                {
+                  "en": "hold on / come on",
+                  "ua": "зачекай / давай",
+                  "example": "Hold on, I'm coming!",
+                  "exampleUa": "Зачекай, іду!",
+                  "core": true
+                },
+                {
+                  "en": "come round / come over",
+                  "ua": "зайти в гості",
+                  "example": "Come round tonight!",
+                  "exampleUa": "Заходь сьогодні ввечері!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "vr0",
+          "title": "Повторення лексики",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Нових лексичних тем тут немає. Натомість — **повторення** слів з попередніх етапів: телефон, відпустка, покупки, готель, ресторан, спорт, кіно, вільний час, музика, країни, погода, місто, село.\n\nЯкщо щось забув — загляни у **Словник**: усі слова з карт тем там."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Нижче — суміш завдань з різних тем. Помилки потраплять у журнал — повтори їх перед перевіркою блоку."
+            }
+          ],
+          "source": "Units 17–30 · уроки 16–30"
+        },
+        {
+          "type": "exercise",
+          "id": "vr1",
+          "title": "Повторення: телефон, подорожі, покупки",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "My phone is ___. I need to charge it.",
+                "options": [
+                  "dead",
+                  "died",
+                  "off"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Don't forget your ___ — we're flying abroad!",
+                "options": [
+                  "passport",
+                  "ticket card",
+                  "ID box"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "a ___ of bread",
+                "options": [
+                  "loaf",
+                  "bar",
+                  "jar"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'd like a ___ — the shoes don't fit.",
+                "options": [
+                  "refund",
+                  "receipt",
+                  "return money"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Is breakfast ___?",
+                "options": [
+                  "included",
+                  "including",
+                  "include"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Could we have the ___, please?",
+                "options": [
+                  "bill",
+                  "check out",
+                  "count"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr2",
+          "title": "Повторення: спорт, кіно, вільний час, музика",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "I ___ yoga twice a week.",
+                "options": [
+                  "do",
+                  "play",
+                  "go"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Stop! Don't tell me the ___!",
+                "options": [
+                  "ending",
+                  "end film",
+                  "final"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm really ___ board games.",
+                "options": [
+                  "into",
+                  "in",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He plays ___ guitar.",
+                "options": [
+                  "the",
+                  "a",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We go ___ every winter.",
+                "options": [
+                  "skiing",
+                  "ski",
+                  "to ski"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr3",
+          "title": "Повторення: країни, погода, місто, село",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "She's from Poland. She's ___.",
+                "options": [
+                  "Polish",
+                  "Polander",
+                  "Polski"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Drive carefully — the roads are ___.",
+                "options": [
+                  "icy",
+                  "ice",
+                  "icing"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Excuse me, is there a chemist's ___ here?",
+                "options": [
+                  "near",
+                  "nearby of",
+                  "close"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's get some fresh ___.",
+                "options": [
+                  "air",
+                  "wind",
+                  "weather"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The house is in the middle of ___.",
+                "options": [
+                  "nowhere",
+                  "anywhere",
+                  "somewhere"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr4",
+          "title": "Переклад: фрази з різних тем",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Який пароль від вайфаю?",
+                "answers": [
+                  "What's the Wi-Fi password?",
+                  "What is the Wi-Fi password?"
+                ]
+              },
+              {
+                "ua": "Скільки це коштує?",
+                "answers": [
+                  "How much is it?",
+                  "How much does it cost?",
+                  "How much is this?"
+                ]
+              },
+              {
+                "ua": "Яка погода?",
+                "answers": [
+                  "What's the weather like?",
+                  "What is the weather like?"
+                ]
+              },
+              {
+                "ua": "Звідки ти?",
+                "answers": [
+                  "Where are you from?",
+                  "Where do you come from?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr5",
+          "title": "Твоя розповідь",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з різних тем.",
+            "task": "Напиши 4 речення про свою останню поїздку або вихідні, використовуючи слова з різних тем (подорожі, погода, ресторан, вільний час) і 2 фразові дієслова.",
+            "target": "Review vocabulary; phrasal verbs.",
+            "count": 4,
+            "examples": [
+              "Last weekend we went away to the countryside.",
+              "The weather was lovely, so we ate out every day."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Мій ранок із фразовими дієсловами",
+          "task": "Розкажи про свій звичайний ранок і про один невдалий ранок: wake up, get up, hurry up, go out, get on / off, come back, break down…",
+          "duration": "1–2 хв",
+          "questions": [
+            "What time do you wake up?",
+            "Do you get up immediately?",
+            "How do you get to work?",
+            "Have you ever had a really bad morning?",
+            "What time do you usually come back home?"
+          ],
+          "useGrammar": [
+            "phrasal verbs without object"
+          ],
+          "useWords": [
+            "wake up",
+            "hurry up",
+            "break down",
+            "come back"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my morning routine and a bad morning.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What time do you wake up? Do you get up immediately? How do you get to work? Have you ever had a really bad morning? What time do you usually come back home?\n- Encourage me to use: phrasal verbs without object, and the words: wake up, hurry up, break down, come back.\n- Also try to make me use these phrases: get on / get off | take off | hold on / come on | come round / come over\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (phrasal verbs without object)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Ранок Макса: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Чому мама поспішає Макса?",
+          "textId": "morning",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What time is it?",
+                "options": [
+                  "7:00",
+                  "7:30",
+                  "8:00"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where is Max's jumper?",
+                "options": [
+                  "on the chair",
+                  "in the bag",
+                  "on the bed"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What does Max want to take for breakfast?",
+                "options": [
+                  "a sandwich",
+                  "an apple",
+                  "nothing"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does Mum ask Max to do after school?",
+                "options": [
+                  "go to the shop",
+                  "come back straight home",
+                  "pick up Grandma"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who is coming tonight?",
+                "options": [
+                  "Dad",
+                  "Grandma",
+                  "a friend"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі фразові дієслова.",
+          "textId": "morning",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "Wake up! It's half past seven!"
+            },
+            {
+              "text": "Get up now, or you'll miss the bus."
+            },
+            {
+              "text": "Sit down and eat something."
+            },
+            {
+              "text": "Hurry up!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "повторення лексики етапів 4–7"
+          ]
+        }
+      ]
+    }
+  ]
+}

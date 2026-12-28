@@ -1,0 +1,702 @@
+{
+  "id": "A2-21",
+  "schemaVersion": 1,
+  "title": "У ресторані",
+  "goal": "Тема слів: У ресторані.",
+  "minutes": 40,
+  "texts": {
+    "rest": [
+      {
+        "speaker": "Waiter",
+        "voice": "airy",
+        "text": "Good evening! Do you have a reservation?"
+      },
+      {
+        "speaker": "Guest",
+        "voice": "rounded",
+        "text": "Yes, a table for two. The name is Novak."
+      },
+      {
+        "speaker": "Waiter",
+        "voice": "airy",
+        "text": "This way, please. Here's the menu. Today's specials are on the board."
+      },
+      {
+        "speaker": "Waiter",
+        "voice": "airy",
+        "text": "Are you ready to order?"
+      },
+      {
+        "speaker": "Guest",
+        "voice": "rounded",
+        "text": "Yes. For a starter, I'll have the tomato soup. And for the main course, the fish, please."
+      },
+      {
+        "speaker": "Waiter",
+        "voice": "airy",
+        "text": "Would you like a side dish with that? Rice or chips?"
+      },
+      {
+        "speaker": "Guest",
+        "voice": "rounded",
+        "text": "Rice, please. And what do you recommend for dessert?"
+      },
+      {
+        "speaker": "Waiter",
+        "voice": "airy",
+        "text": "The chocolate cake is the best in town!"
+      },
+      {
+        "speaker": "Guest",
+        "voice": "rounded",
+        "text": "Then I'll have the cake. And a glass of sparkling water, please."
+      },
+      {
+        "speaker": "Guest",
+        "voice": "rounded",
+        "text": "Excuse me! Could we have the bill, please?"
+      },
+      {
+        "speaker": "Waiter",
+        "voice": "airy",
+        "text": "Of course. Was everything OK?"
+      },
+      {
+        "speaker": "Guest",
+        "voice": "rounded",
+        "text": "It was delicious, thank you. Can I pay by card?"
+      },
+      {
+        "speaker": "Waiter",
+        "voice": "airy",
+        "text": "Sure. Service isn't included, by the way."
+      },
+      {
+        "speaker": "Guest",
+        "voice": "rounded",
+        "text": "No problem. Keep the change."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай a/the і готель.",
+            "items": [
+              {
+                "q": "I booked ___ room. ___ room was big.",
+                "options": [
+                  "a / The",
+                  "the / A"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where is ___ lift?",
+                "options": [
+                  "the",
+                  "a"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Is breakfast ___?",
+                "options": [
+                  "included",
+                  "including"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I have a ___ for two nights.",
+                "options": [
+                  "reservation",
+                  "reserve"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: у ресторані",
+          "source": "English Vocabulary in Use: Elementary — Unit 22 Eating out",
+          "groups": [
+            {
+              "title": "Де поїсти",
+              "words": [
+                {
+                  "en": "restaurant / café",
+                  "ua": "ресторан / кафе",
+                  "example": "There's a nice café on the corner.",
+                  "exampleUa": "На розі гарне кафе."
+                },
+                {
+                  "en": "a fast-food place / takeaway",
+                  "ua": "фастфуд / їжа на винос",
+                  "example": "Let's get a takeaway tonight.",
+                  "exampleUa": "Замовмо сьогодні їжу на винос.",
+                  "core": true
+                },
+                {
+                  "en": "eat out",
+                  "ua": "їсти поза домом",
+                  "example": "We eat out once a week.",
+                  "exampleUa": "Ми їмо в ресторані раз на тиждень.",
+                  "core": true
+                },
+                {
+                  "en": "book a table",
+                  "ua": "забронювати столик",
+                  "example": "I booked a table for eight o'clock.",
+                  "exampleUa": "Я забронював столик на восьму.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Меню",
+              "words": [
+                {
+                  "en": "menu",
+                  "ua": "меню",
+                  "example": "Can we see the menu, please?",
+                  "exampleUa": "Можна меню?",
+                  "core": true
+                },
+                {
+                  "en": "starter / main course / dessert",
+                  "ua": "закуска / основна страва / десерт",
+                  "example": "For dessert I'll have ice cream.",
+                  "exampleUa": "На десерт візьму морозиво.",
+                  "core": true
+                },
+                {
+                  "en": "side dish",
+                  "ua": "гарнір",
+                  "example": "Chips or rice as a side dish?",
+                  "exampleUa": "Картопля фрі чи рис на гарнір?",
+                  "core": true
+                },
+                {
+                  "en": "specials",
+                  "ua": "фірмові страви дня",
+                  "example": "What are today's specials?",
+                  "exampleUa": "Які сьогодні страви дня?"
+                },
+                {
+                  "en": "vegetarian dish",
+                  "ua": "вегетаріанська страва",
+                  "example": "Do you have any vegetarian dishes?",
+                  "exampleUa": "У вас є вегетаріанські страви?"
+                },
+                {
+                  "en": "chips / fries",
+                  "ua": "картопля фрі",
+                  "collocation": "chips (UK), fries (US)",
+                  "example": "Fish and chips, please.",
+                  "exampleUa": "Рибу з картоплею фрі, будь ласка.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Обслуговування",
+              "words": [
+                {
+                  "en": "waiter / waitress",
+                  "ua": "офіціант / офіціантка",
+                  "example": "The waiter was very friendly.",
+                  "exampleUa": "Офіціант був дуже привітний."
+                },
+                {
+                  "en": "order",
+                  "ua": "замовляти; замовлення",
+                  "example": "Are you ready to order?",
+                  "exampleUa": "Ви готові замовити?",
+                  "core": true
+                },
+                {
+                  "en": "recommend",
+                  "ua": "рекомендувати",
+                  "example": "What do you recommend?",
+                  "exampleUa": "Що порадите?",
+                  "core": true
+                },
+                {
+                  "en": "the bill",
+                  "ua": "рахунок",
+                  "example": "Could we have the bill, please?",
+                  "exampleUa": "Можна рахунок?",
+                  "core": true
+                },
+                {
+                  "en": "tip / service",
+                  "ua": "чайові / обслуговування",
+                  "collocation": "leave a tip",
+                  "example": "We left a 10% tip.",
+                  "exampleUa": "Ми залишили 10% чайових.",
+                  "core": true
+                },
+                {
+                  "en": "keep the change",
+                  "ua": "решти не треба",
+                  "example": "Here you are. Keep the change.",
+                  "exampleUa": "Ось. Решти не треба.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Враження",
+              "words": [
+                {
+                  "en": "delicious / tasty",
+                  "ua": "дуже смачний / смачний",
+                  "example": "The fish was delicious.",
+                  "exampleUa": "Риба була дуже смачна."
+                },
+                {
+                  "en": "too salty / too cold",
+                  "ua": "пересолений / холодний",
+                  "example": "The soup was too salty.",
+                  "exampleUa": "Суп був пересолений."
+                },
+                {
+                  "en": "the best … in town",
+                  "ua": "найкращий … у місті",
+                  "example": "It's the best pizza in town!",
+                  "exampleUa": "Це найкраща піца в місті!"
+                },
+                {
+                  "en": "expensive / reasonable",
+                  "ua": "дорогий / прийнятний (за ціною)",
+                  "example": "The prices are reasonable.",
+                  "exampleUa": "Ціни прийнятні.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "A table for two, please.",
+                  "ua": "Столик на двох, будь ласка.",
+                  "example": "Hi. A table for two, please.",
+                  "exampleUa": "Добрий вечір. Столик на двох."
+                },
+                {
+                  "en": "Are you ready to order?",
+                  "ua": "Готові замовити?",
+                  "example": "— Are you ready to order? — Yes, please.",
+                  "exampleUa": "— Готові замовити? — Так.",
+                  "core": true
+                },
+                {
+                  "en": "For a starter, I'll have…",
+                  "ua": "На закуску я візьму…",
+                  "example": "For a starter, I'll have the soup.",
+                  "exampleUa": "На закуску візьму суп."
+                },
+                {
+                  "en": "Could we have the bill, please?",
+                  "ua": "Можна рахунок?",
+                  "example": "Excuse me, could we have the bill, please?",
+                  "exampleUa": "Перепрошую, можна рахунок?"
+                },
+                {
+                  "en": "Was everything OK?",
+                  "ua": "Усе сподобалося?",
+                  "example": "— Was everything OK? — Delicious, thanks!",
+                  "exampleUa": "— Усе сподобалося? — Дуже смачно, дякую!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I'm too tired to cook. Shall we get a ___? (їжа з собою)",
+                "answers": [
+                  "takeaway"
+                ]
+              },
+              {
+                "text": "We'd like to pay. Could we have the ___, please?",
+                "answers": [
+                  "bill"
+                ]
+              },
+              {
+                "text": "The service was great, so we left a big ___.",
+                "answers": [
+                  "tip"
+                ]
+              },
+              {
+                "text": "It isn't cheap, but the prices are ___. (помірні)",
+                "answers": [
+                  "reasonable"
+                ]
+              },
+              {
+                "text": "I'll have the soup as a ___ and then the fish.",
+                "answers": [
+                  "starter"
+                ]
+              },
+              {
+                "text": "We used to cook every day, but now we ___ out twice a week.",
+                "answers": [
+                  "eat"
+                ]
+              },
+              {
+                "text": "Could we see the ___, please? We'd like to order.",
+                "answers": [
+                  "menu"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Меню",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Soup or salad before the main course is a ___.",
+                "options": [
+                  "starter",
+                  "dessert",
+                  "side dish"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Ice cream or cake at the end is a ___.",
+                "options": [
+                  "dessert",
+                  "starter",
+                  "special"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Rice or chips with your fish? This is a ___.",
+                "options": [
+                  "side dish",
+                  "main course",
+                  "tip"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Обслуговування",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "the bill",
+                "right": "рахунок"
+              },
+              {
+                "left": "tip",
+                "right": "чайові"
+              },
+              {
+                "left": "recommend",
+                "right": "рекомендувати"
+              },
+              {
+                "left": "book a table",
+                "right": "забронювати столик"
+              },
+              {
+                "left": "eat out",
+                "right": "їсти поза домом"
+              },
+              {
+                "left": "takeaway",
+                "right": "їжа на винос"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "A table ___ two, please.",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "Are you ready to ___?",
+                "answers": [
+                  "order"
+                ]
+              },
+              {
+                "text": "Could we have the ___, please?",
+                "answers": [
+                  "bill"
+                ]
+              },
+              {
+                "text": "Here you are. Keep the ___.",
+                "answers": [
+                  "change"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Столик на двох, будь ласка.",
+                "answers": [
+                  "A table for two, please."
+                ]
+              },
+              {
+                "ua": "Що порадите на десерт?",
+                "answers": [
+                  "What do you recommend for dessert?",
+                  "What would you recommend for dessert?"
+                ]
+              },
+              {
+                "ua": "Можна рахунок?",
+                "answers": [
+                  "Could we have the bill, please?",
+                  "Can we have the bill, please?",
+                  "Could I have the bill, please?",
+                  "Can I have the bill, please?",
+                  "Could we have the bill?",
+                  "Can I have the bill?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Вечеря в ресторані",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про останню вечерю поза домом: де, що замовив (starter, main course, dessert), як було.",
+            "target": "Eating out vocabulary; the / a; past simple.",
+            "count": 4,
+            "examples": [
+              "Last Friday we ate out at an Italian restaurant.",
+              "For the main course I had pasta."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "У ресторані",
+          "task": "Рольова гра: ти приходиш у ресторан, замовляєш закуску, основну страву й десерт, питаєш пораду офіціанта і просиш рахунок.",
+          "duration": "1–2 хв",
+          "questions": [
+            "Do you have a reservation?",
+            "Are you ready to order?",
+            "What would you like for your main course?",
+            "Would you like a dessert?",
+            "Was everything OK?"
+          ],
+          "useGrammar": [
+            "the / a",
+            "I'll have…"
+          ],
+          "useWords": [
+            "starter",
+            "main course",
+            "the bill",
+            "recommend"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: ordering a meal in a restaurant (roleplay).\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Do you have a reservation? Are you ready to order? What would you like for your main course? Would you like a dessert? Was everything OK?\n- Encourage me to use: the / a, I'll have…, and the words: starter, main course, the bill, recommend.\n- Play a waiter in a restaurant from start to finish.\n- Also try to make me use these phrases: A table for two, please. | Are you ready to order? | For a starter, I'll have… | Could we have the bill, please? | Was everything OK?\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (the / a, I'll have…)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "У ресторані: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Що замовляє гість?",
+          "textId": "rest",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Does the guest have a reservation?",
+                "options": [
+                  "yes",
+                  "no"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What does the guest have as a starter?",
+                "options": [
+                  "salad",
+                  "tomato soup",
+                  "fish"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What side dish does the guest choose?",
+                "options": [
+                  "chips",
+                  "rice",
+                  "salad"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does the waiter say about the chocolate cake?",
+                "options": [
+                  "It's the best in town.",
+                  "It's very sweet.",
+                  "It's not available."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Is service included?",
+                "options": [
+                  "yes",
+                  "no"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі the — і поясни собі, чому вони там.",
+          "textId": "rest",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "A table for two, please."
+            },
+            {
+              "text": "For a starter, I'll have the tomato soup."
+            },
+            {
+              "text": "Could we have the bill, please?"
+            },
+            {
+              "text": "Keep the change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "замовити їжу в ресторані й попросити рахунок"
+          ]
+        }
+      ]
+    }
+  ]
+}

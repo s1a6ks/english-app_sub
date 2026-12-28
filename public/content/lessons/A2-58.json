@@ -1,0 +1,637 @@
+{
+  "id": "A2-58",
+  "schemaVersion": 1,
+  "title": "Як ми щось робимо",
+  "goal": "Тема слів: Як ми щось робимо.",
+  "minutes": 35,
+  "texts": {
+    "district": [
+      {
+        "text": "My neighbourhood: Södermalm, Stockholm"
+      },
+      {
+        "text": "I live on Södermalm, an island in the south of Stockholm. My flat is on the fourth floor of an old building at the end of a quiet street. From the window I can see boats on the water."
+      },
+      {
+        "text": "Life here moves at a relaxed pace. People walk slowly, sit in cafés for hours and say hello in the street. On Saturdays there's a flea market in the square, and I always find something by accident."
+      },
+      {
+        "text": "I work at a design studio in the city centre. I usually go there on foot — it takes twenty minutes. When it rains, I take the metro, but I'm always in a hurry in the mornings!"
+      },
+      {
+        "text": "The only problem? Rents are high, and in summer the streets are full of tourists. But I wouldn't live anywhere else in the world."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай in/at/on.",
+            "items": [
+              {
+                "q": "I'm ___ work.",
+                "options": [
+                  "at",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I read ___ the bus.",
+                "options": [
+                  "on",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Our flat is ___ the third floor.",
+                "options": [
+                  "on",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Is there a bank ___?",
+                "options": [
+                  "nearby",
+                  "near"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: як ми щось робимо",
+          "source": "English Vocabulary in Use: Elementary — Unit 54 Manner",
+          "groups": [
+            {
+              "title": "Швидко й повільно",
+              "words": [
+                {
+                  "en": "quickly / fast",
+                  "ua": "швидко",
+                  "example": "She works very quickly.",
+                  "exampleUa": "Вона працює дуже швидко.",
+                  "core": true
+                },
+                {
+                  "en": "slowly",
+                  "ua": "повільно",
+                  "example": "Please drive slowly here.",
+                  "exampleUa": "Будь ласка, тут їдьте повільно."
+                },
+                {
+                  "en": "in a hurry",
+                  "ua": "поспіхом, поспішаючи",
+                  "example": "Sorry, I'm in a hurry.",
+                  "exampleUa": "Вибач, я поспішаю.",
+                  "core": true
+                },
+                {
+                  "en": "at a relaxed pace",
+                  "ua": "неквапливо",
+                  "example": "We walked at a relaxed pace.",
+                  "exampleUa": "Ми неквапливо прогулювалися."
+                }
+              ]
+            },
+            {
+              "title": "Як саме",
+              "words": [
+                {
+                  "en": "carefully / carelessly",
+                  "ua": "уважно, обережно / недбало",
+                  "example": "Read the contract carefully.",
+                  "exampleUa": "Уважно прочитай договір.",
+                  "core": true
+                },
+                {
+                  "en": "quietly / loudly",
+                  "ua": "тихо / голосно",
+                  "example": "Please speak quietly.",
+                  "exampleUa": "Говоріть, будь ласка, тихо.",
+                  "core": true
+                },
+                {
+                  "en": "by hand",
+                  "ua": "вручну",
+                  "example": "The bags are made by hand.",
+                  "exampleUa": "Сумки зроблені вручну.",
+                  "core": true
+                },
+                {
+                  "en": "on foot",
+                  "ua": "пішки",
+                  "example": "I go to work on foot.",
+                  "exampleUa": "Я ходжу на роботу пішки."
+                },
+                {
+                  "en": "in English / in Ukrainian",
+                  "ua": "англійською / українською",
+                  "example": "Can you say it in English?",
+                  "exampleUa": "Можеш сказати це англійською?"
+                },
+                {
+                  "en": "in pen / in pencil",
+                  "ua": "ручкою / олівцем",
+                  "example": "Write your answers in pen.",
+                  "exampleUa": "Пишіть відповіді ручкою."
+                }
+              ]
+            },
+            {
+              "title": "Навмисно чи ні",
+              "words": [
+                {
+                  "en": "on purpose",
+                  "ua": "навмисно",
+                  "example": "Sorry, I didn't do it on purpose!",
+                  "exampleUa": "Вибач, я не навмисно!",
+                  "core": true
+                },
+                {
+                  "en": "by mistake / by accident",
+                  "ua": "помилково / випадково",
+                  "example": "I took your coffee by mistake.",
+                  "exampleUa": "Я помилково взяв твою каву.",
+                  "core": true
+                },
+                {
+                  "en": "by chance",
+                  "ua": "випадково (пощастило)",
+                  "example": "We met by chance in the street.",
+                  "exampleUa": "Ми випадково зустрілися на вулиці.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Як людина почувається",
+              "words": [
+                {
+                  "en": "in a good / bad mood",
+                  "ua": "у гарному / поганому настрої",
+                  "example": "He's in a bad mood today.",
+                  "exampleUa": "Він сьогодні в поганому настрої."
+                },
+                {
+                  "en": "in love (with)",
+                  "ua": "закоханий (у)",
+                  "example": "They're in love.",
+                  "exampleUa": "Вони закохані."
+                },
+                {
+                  "en": "in pain",
+                  "ua": "в болю, з болем",
+                  "example": "He was in a lot of pain.",
+                  "exampleUa": "Йому було дуже боляче.",
+                  "core": true
+                },
+                {
+                  "en": "on my own",
+                  "ua": "сам (без нікого)",
+                  "example": "I live on my own.",
+                  "exampleUa": "Я живу сам.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Slow down!",
+                  "ua": "Пригальмуй! Повільніше!",
+                  "example": "Slow down! You're driving too fast.",
+                  "exampleUa": "Пригальмуй! Ти їдеш зашвидко.",
+                  "core": true
+                },
+                {
+                  "en": "Hurry up!",
+                  "ua": "Швидше!",
+                  "example": "Hurry up, the bus is coming!",
+                  "exampleUa": "Швидше, автобус їде!",
+                  "core": true
+                },
+                {
+                  "en": "Do it properly.",
+                  "ua": "Зроби як слід.",
+                  "example": "Don't rush — do it properly.",
+                  "exampleUa": "Не поспішай — зроби як слід."
+                },
+                {
+                  "en": "I did it by myself.",
+                  "ua": "Я зробив це сам.",
+                  "example": "Look! I did it by myself!",
+                  "exampleUa": "Дивись! Я сам це зробив!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I took your bag ___ mistake. They look the same.",
+                "answers": [
+                  "by"
+                ]
+              },
+              {
+                "text": "It wasn't an accident. He did it on ___!",
+                "answers": [
+                  "purpose"
+                ]
+              },
+              {
+                "text": "Sorry, I can't talk. I'm in a ___.",
+                "answers": [
+                  "hurry"
+                ]
+              },
+              {
+                "text": "Write it ___, please. We don't need any mistakes. (уважно)",
+                "answers": [
+                  "carefully"
+                ]
+              },
+              {
+                "text": "Tell him to slow ___. The road is wet.",
+                "answers": [
+                  "down"
+                ]
+              },
+              {
+                "text": "We met by ___ in the middle of Warsaw. (випадково)",
+                "answers": [
+                  "chance"
+                ]
+              },
+              {
+                "text": "My grandmother made this jumper by ___.",
+                "answers": [
+                  "hand"
+                ]
+              },
+              {
+                "text": "He's in a lot of ___. We should call a doctor. (боляче)",
+                "answers": [
+                  "pain"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Як саме?",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Sorry, I didn't break it on ___!",
+                "options": [
+                  "purpose",
+                  "accident",
+                  "mistake"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I took your umbrella by ___. I thought it was mine.",
+                "options": [
+                  "mistake",
+                  "purpose",
+                  "hand"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "These bags are made by ___.",
+                "options": [
+                  "hand",
+                  "foot",
+                  "mistake"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Sorry, I'm in a ___. Can we talk later?",
+                "options": [
+                  "hurry",
+                  "rush time",
+                  "fast"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Як ми щось робимо",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "carefully",
+                "right": "уважно, обережно"
+              },
+              {
+                "left": "quietly",
+                "right": "тихо"
+              },
+              {
+                "left": "by chance",
+                "right": "випадково"
+              },
+              {
+                "left": "on my own",
+                "right": "сам"
+              },
+              {
+                "left": "in a bad mood",
+                "right": "у поганому настрої"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Slow ___! You're driving too fast.",
+                "answers": [
+                  "down"
+                ]
+              },
+              {
+                "text": "___ up, the bus is coming!",
+                "answers": [
+                  "Hurry"
+                ]
+              },
+              {
+                "text": "Can you say it ___ English?",
+                "answers": [
+                  "in"
+                ]
+              },
+              {
+                "text": "Don't rush — do it ___.",
+                "answers": [
+                  "properly"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Вибач, я не навмисно.",
+                "answers": [
+                  "Sorry, I didn't do it on purpose.",
+                  "Sorry, it wasn't on purpose."
+                ]
+              },
+              {
+                "ua": "Я живу сам.",
+                "answers": [
+                  "I live on my own.",
+                  "I live alone.",
+                  "I live by myself."
+                ]
+              },
+              {
+                "ua": "Ми випадково зустрілися.",
+                "answers": [
+                  "We met by chance.",
+                  "We met by accident."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Як ти робиш справи",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: що ти робиш швидко, а що повільно, що робиш вручну, що колись зробив помилково.",
+            "target": "Manner expressions; place phrases.",
+            "count": 4,
+            "examples": [
+              "I always eat quickly.",
+              "Once I sent a message to my boss by mistake."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Де я живу й працюю",
+          "task": "Розкажи, де ти живеш і працюєш (on the … floor, at the end of…, in the centre), як добираєшся (on foot, by bus) і як ти робиш різні речі (quickly, carefully, in a hurry).",
+          "duration": "1–2 хв",
+          "questions": [
+            "Where exactly do you live?",
+            "How do you get to work?",
+            "Are you usually in a hurry in the mornings?",
+            "What do you do by hand?",
+            "Have you ever done something by mistake?"
+          ],
+          "useGrammar": [
+            "in / at / on: fixed phrases"
+          ],
+          "useWords": [
+            "on foot",
+            "by mistake",
+            "in a hurry",
+            "on my own"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: where I live and work and how I do things.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Where exactly do you live? How do you get to work? Are you usually in a hurry in the mornings? What do you do by hand? Have you ever done something by mistake?\n- Encourage me to use: in / at / on: fixed phrases, and the words: on foot, by mistake, in a hurry, on my own.\n- Also try to make me use these phrases: Slow down! | Hurry up! | Do it properly. | I did it by myself.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (in / at / on: fixed phrases)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Мій район: Седермальм",
+          "mode": "read",
+          "task": "Прочитай опис району. Що авторові подобається, а що ні?",
+          "textId": "district",
+          "showTranscript": true,
+          "before": "Що тобі подобається у твоєму районі?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Which floor is the flat on?",
+                "options": [
+                  "second",
+                  "third",
+                  "fourth"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "What does the writer see from the window?",
+                "options": [
+                  "boats on the water",
+                  "a park",
+                  "the city centre"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What is there on Saturdays?",
+                "options": [
+                  "a concert",
+                  "a flea market",
+                  "a farmers' market"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How does the writer usually get to work?",
+                "options": [
+                  "by metro",
+                  "on foot",
+                  "by bus"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What are the problems?",
+                "options": [
+                  "high rents and tourists",
+                  "noise and traffic",
+                  "no shops"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Сталі вирази в тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши прийменник з тексту.",
+            "items": [
+              {
+                "text": "My flat is ___ the fourth floor",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "___ the end of a quiet street",
+                "answers": [
+                  "at"
+                ]
+              },
+              {
+                "text": "I usually go there ___ foot",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "I'm always ___ a hurry",
+                "answers": [
+                  "in"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "як ми щось робимо: on purpose, by mistake, by hand"
+          ]
+        }
+      ]
+    }
+  ]
+}

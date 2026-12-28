@@ -1,0 +1,125 @@
+{
+  "id": "A2-W7",
+  "schemaVersion": 1,
+  "title": "Письмо 7: звички й плани",
+  "goal": "Написати про звички й плани (близько 80 слів) з правильним порядком слів.",
+  "minutes": 40,
+  "texts": {
+    "model7": [
+      {
+        "text": "My habits and plans\n\nI usually get up at half past six and always have a big breakfast. I go to work by bike every day, even in winter. In the evenings I often read or go for a walk, but I hardly ever watch TV.\n\nI'm trying to change some habits. I've already stopped drinking coffee after lunch, but I still check my phone too much. I haven't started going to the gym yet — that's my plan for next month!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "prep",
+      "kind": "writing",
+      "title": "Підготовка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "p1",
+          "title": "Як написати про звички й плани",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Сьогодні ти пишеш про **свої звички й плани**. Обсяг **близько 80 слів** (70–90).\n\nСтруктура в 2 абзаци:\n\n**1. Звички** — що ти робиш щодня, як часто.\n\n**2. Зміни й плани** — що вже змінив, що ще ні, що плануєш."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Що потрібно",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "Прислівники частоти",
+                  "always, usually, often, sometimes, hardly ever, never — у правильному місці"
+                ],
+                [
+                  "Порядок слів",
+                  "I go to work by bike every day (місце → час)"
+                ],
+                [
+                  "still / yet / already",
+                  "I've already…, I still…, I haven't … yet"
+                ],
+                [
+                  "Сталі вирази",
+                  "take the bus, take a break, come home"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Мета — **порядок слів з етапу 10**. Перевір кожне речення: де стоїть прислівник частоти? Чи нічого немає між дієсловом і додатком? Чи yet — у кінці?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "p2",
+          "title": "Зразок",
+          "mode": "read",
+          "task": "Прочитай зразок. Знайди прислівники частоти й still / yet / already.",
+          "textId": "model7",
+          "showTranscript": true
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Письмо",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "e1",
+          "title": "Мої звички й плани",
+          "exercise": {
+            "kind": "essay",
+            "instruction": "Напиши свій текст про реальне життя.",
+            "task": "Напиши про свої звички й плани (близько 80 слів):\n\n• твій звичайний день і як часто ти щось робиш;\n• які звички ти вже змінив, а які ще ні;\n• що плануєш змінити.",
+            "level": "A2",
+            "words": {
+              "min": 70,
+              "max": 95
+            },
+            "checklist": [
+              "два абзаци: звички, зміни й плани",
+              "щонайменше 4 прислівники частоти в правильному місці",
+              "still, yet і already — по одному разу",
+              "правильний порядок слів: дієслово + додаток, місце → час",
+              "обсяг близько 80 слів"
+            ],
+            "useLanguage": [
+              "I usually… / I always…",
+              "I go to … every day.",
+              "I hardly ever…",
+              "I've already… / I still… / I haven't … yet."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "написати про звички й плани",
+            "ставити прислівники частоти в правильне місце",
+            "вживати still, yet, already"
+          ]
+        }
+      ]
+    }
+  ]
+}

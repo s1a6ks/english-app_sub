@@ -1,0 +1,693 @@
+{
+  "id": "A2-10",
+  "schemaVersion": 1,
+  "title": "Спальня, ванна й ранок",
+  "goal": "Тема слів: Спальня, ванна й ранок.",
+  "minutes": 35,
+  "texts": {
+    "morning": [
+      {
+        "text": "Martin is not a morning person. His alarm clock rings at 6:30, but he never gets up immediately. He switches it off and stays in bed for ten more minutes."
+      },
+      {
+        "text": "Then he goes to the bathroom. He has a quick shower, brushes his teeth and shaves. His towels are always on the floor — his wife hates it!"
+      },
+      {
+        "text": "He gets dressed, makes the bed and goes to the kitchen. His children are already there. He makes breakfast for them and drinks his coffee standing up."
+      },
+      {
+        "text": "At 7:45 he looks for his keys and his phone. He can never find them! Finally his daughter finds them under a cushion, and he runs to the bus."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай go, get, do/make, have.",
+            "items": [
+              {
+                "q": "Let's go ___ a coffee.",
+                "options": [
+                  "for",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Sorry, I ___ a mistake.",
+                "options": [
+                  "made",
+                  "did"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ a shower every morning.",
+                "options": [
+                  "have",
+                  "have got"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What time do you get ___ work?",
+                "options": [
+                  "to",
+                  "at"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: спальня, ванна й ранок",
+          "source": "English Vocabulary in Use: Elementary — Unit 12 In the bedroom and bathroom",
+          "groups": [
+            {
+              "title": "Спальня",
+              "words": [
+                {
+                  "en": "bed / pillow",
+                  "ua": "ліжко / подушка",
+                  "example": "My pillow is too soft.",
+                  "exampleUa": "Моя подушка надто м'яка.",
+                  "core": true
+                },
+                {
+                  "en": "duvet / blanket",
+                  "ua": "ковдра / плед",
+                  "example": "It's cold — I need a warm duvet.",
+                  "exampleUa": "Холодно — потрібна тепла ковдра.",
+                  "core": true
+                },
+                {
+                  "en": "sheet",
+                  "ua": "простирадло",
+                  "collocation": "change the sheets",
+                  "example": "I change the sheets every week.",
+                  "exampleUa": "Я щотижня міняю постіль."
+                },
+                {
+                  "en": "wardrobe",
+                  "ua": "шафа для одягу",
+                  "example": "My clothes are in the wardrobe.",
+                  "exampleUa": "Мій одяг у шафі.",
+                  "core": true
+                },
+                {
+                  "en": "chest of drawers",
+                  "ua": "комод",
+                  "example": "My socks are in the chest of drawers.",
+                  "exampleUa": "Шкарпетки в комоді."
+                },
+                {
+                  "en": "bedside table",
+                  "ua": "тумбочка біля ліжка",
+                  "example": "My phone is on the bedside table.",
+                  "exampleUa": "Телефон на тумбочці."
+                },
+                {
+                  "en": "alarm clock",
+                  "ua": "будильник",
+                  "collocation": "set the alarm",
+                  "example": "My alarm clock rings at six.",
+                  "exampleUa": "Будильник дзвонить о шостій."
+                },
+                {
+                  "en": "mirror",
+                  "ua": "дзеркало",
+                  "example": "There's a big mirror on the wall.",
+                  "exampleUa": "На стіні велике дзеркало.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Ванна кімната",
+              "words": [
+                {
+                  "en": "bath / shower",
+                  "ua": "ванна / душ",
+                  "collocation": "have a bath / a shower",
+                  "example": "I prefer a shower to a bath.",
+                  "exampleUa": "Душ я люблю більше, ніж ванну."
+                },
+                {
+                  "en": "washbasin / toilet",
+                  "ua": "умивальник / унітаз, туалет",
+                  "example": "The washbasin is next to the shower.",
+                  "exampleUa": "Умивальник біля душу."
+                },
+                {
+                  "en": "towel",
+                  "ua": "рушник",
+                  "example": "Can I have a clean towel?",
+                  "exampleUa": "Можна чистий рушник?",
+                  "core": true
+                },
+                {
+                  "en": "soap / shampoo",
+                  "ua": "мило / шампунь",
+                  "example": "We need some more shampoo.",
+                  "exampleUa": "Треба ще шампуню."
+                },
+                {
+                  "en": "toothbrush / toothpaste",
+                  "ua": "зубна щітка / паста",
+                  "example": "Don't forget your toothbrush!",
+                  "exampleUa": "Не забудь зубну щітку!"
+                },
+                {
+                  "en": "hairdryer",
+                  "ua": "фен",
+                  "example": "Where's the hairdryer?",
+                  "exampleUa": "Де фен?",
+                  "core": true
+                },
+                {
+                  "en": "razor",
+                  "ua": "бритва",
+                  "example": "He uses an electric razor.",
+                  "exampleUa": "Він користується електробритвою."
+                }
+              ]
+            },
+            {
+              "title": "Ранкові дії",
+              "words": [
+                {
+                  "en": "wake up / get up",
+                  "ua": "прокинутися / встати",
+                  "example": "I wake up at six, but I get up at half past.",
+                  "exampleUa": "Прокидаюся о шостій, але встаю о пів на сьому.",
+                  "note": "wake up — розплющити очі; get up — встати з ліжка.",
+                  "core": true
+                },
+                {
+                  "en": "set the alarm",
+                  "ua": "поставити будильник",
+                  "collocation": "set the alarm for 7",
+                  "example": "I set the alarm for seven.",
+                  "exampleUa": "Я ставлю будильник на сьому.",
+                  "core": true
+                },
+                {
+                  "en": "switch off the alarm",
+                  "ua": "вимкнути будильник",
+                  "example": "He switches it off and goes back to sleep.",
+                  "exampleUa": "Він вимикає його й знову засинає."
+                },
+                {
+                  "en": "brush your teeth",
+                  "ua": "чистити зуби",
+                  "example": "Brush your teeth twice a day.",
+                  "exampleUa": "Чисть зуби двічі на день.",
+                  "core": true
+                },
+                {
+                  "en": "wash your face",
+                  "ua": "вмиватися",
+                  "example": "I wash my face with cold water.",
+                  "exampleUa": "Я вмиваюся холодною водою."
+                },
+                {
+                  "en": "shave",
+                  "ua": "голитися",
+                  "example": "He shaves every morning.",
+                  "exampleUa": "Він голиться щоранку.",
+                  "note": "Без myself: He shaves."
+                },
+                {
+                  "en": "dry / brush your hair",
+                  "ua": "сушити / розчісувати волосся",
+                  "example": "She dries her hair with a hairdryer.",
+                  "exampleUa": "Вона сушить волосся феном."
+                },
+                {
+                  "en": "make the bed",
+                  "ua": "застелити ліжко",
+                  "example": "I always make the bed.",
+                  "exampleUa": "Я завжди застеляю ліжко.",
+                  "core": true
+                },
+                {
+                  "en": "oversleep",
+                  "ua": "проспати",
+                  "collocation": "overslept",
+                  "example": "I overslept and missed the bus.",
+                  "exampleUa": "Я проспав і запізнився на автобус.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Ввечері",
+              "words": [
+                {
+                  "en": "go to bed",
+                  "ua": "лягати спати",
+                  "example": "I go to bed at eleven.",
+                  "exampleUa": "Я лягаю спати об одинадцятій."
+                },
+                {
+                  "en": "fall asleep",
+                  "ua": "заснути",
+                  "example": "I fell asleep in front of the TV.",
+                  "exampleUa": "Я заснув перед телевізором.",
+                  "core": true
+                },
+                {
+                  "en": "have a bath",
+                  "ua": "прийняти ванну",
+                  "example": "I have a hot bath to relax.",
+                  "exampleUa": "Приймаю гарячу ванну, щоб розслабитися."
+                },
+                {
+                  "en": "get undressed",
+                  "ua": "роздягтися",
+                  "example": "He got undressed and went to bed.",
+                  "exampleUa": "Він роздягнувся й ліг спати."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "I'm not a morning person.",
+                  "ua": "Я не «жайворонок».",
+                  "example": "Don't call me before nine — I'm not a morning person.",
+                  "exampleUa": "Не дзвони до дев'ятої — я не «жайворонок»."
+                },
+                {
+                  "en": "I'll be ready in five minutes.",
+                  "ua": "Буду готовий за п'ять хвилин.",
+                  "example": "Wait for me — I'll be ready in five minutes.",
+                  "exampleUa": "Почекай — за п'ять хвилин буду готовий.",
+                  "core": true
+                },
+                {
+                  "en": "Who's in the bathroom?",
+                  "ua": "Хто у ванній?",
+                  "example": "Who's in the bathroom? I need a shower!",
+                  "exampleUa": "Хто у ванній? Мені треба в душ!"
+                },
+                {
+                  "en": "Sleep well!",
+                  "ua": "Добраніч! / Гарного сну!",
+                  "example": "Good night. Sleep well!",
+                  "exampleUa": "Добраніч. Гарного сну!"
+                },
+                {
+                  "en": "I didn't sleep well.",
+                  "ua": "Я погано спав.",
+                  "example": "I'm tired. I didn't sleep well.",
+                  "exampleUa": "Я втомився. Погано спав."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I ___ this morning and missed my train. (проспав)",
+                "answers": [
+                  "overslept"
+                ]
+              },
+              {
+                "text": "Have you got a clean ___? I want to have a shower. (рушник)",
+                "answers": [
+                  "towel"
+                ]
+              },
+              {
+                "text": "I was so tired that I fell ___ on the sofa.",
+                "answers": [
+                  "asleep"
+                ]
+              },
+              {
+                "text": "Did you ___ the alarm for six?",
+                "answers": [
+                  "set"
+                ]
+              },
+              {
+                "text": "There's no ___ in this bathroom. How do I dry my hair?",
+                "answers": [
+                  "hairdryer"
+                ]
+              },
+              {
+                "text": "My mum always told me to ___ my bed before school.",
+                "answers": [
+                  "make"
+                ]
+              },
+              {
+                "text": "I was cold last night, so I got another ___. (ковдра)",
+                "answers": [
+                  "blanket",
+                  "duvet"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Спальня й ванна",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "pillow",
+                "right": "подушка"
+              },
+              {
+                "left": "wardrobe",
+                "right": "шафа для одягу"
+              },
+              {
+                "left": "towel",
+                "right": "рушник"
+              },
+              {
+                "left": "mirror",
+                "right": "дзеркало"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Ранкові дії",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне.",
+            "items": [
+              {
+                "q": "I ___ up at six but I ___ up at half past six.",
+                "options": [
+                  "wake / get",
+                  "get / wake",
+                  "go / get"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Don't forget to ___ your teeth.",
+                "options": [
+                  "brush",
+                  "wash",
+                  "clean up"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ and missed my train.",
+                "options": [
+                  "overslept",
+                  "fell asleep",
+                  "woke"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I always ___ the bed after I get up.",
+                "options": [
+                  "make",
+                  "do",
+                  "put"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Ввечері й фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "I ___ asleep on the sofa.",
+                "answers": [
+                  "fell"
+                ]
+              },
+              {
+                "text": "I'm not a ___ person. I hate getting up early.",
+                "answers": [
+                  "morning"
+                ]
+              },
+              {
+                "text": "Good night. Sleep ___!",
+                "answers": [
+                  "well"
+                ]
+              },
+              {
+                "text": "I set the ___ for six.",
+                "answers": [
+                  "alarm"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Я застеляю ліжко щоранку.",
+                "answers": [
+                  "I make the bed every morning.",
+                  "I make my bed every morning."
+                ]
+              },
+              {
+                "ua": "Я проспав.",
+                "answers": [
+                  "I overslept."
+                ]
+              },
+              {
+                "ua": "Буду готовий за п'ять хвилин.",
+                "answers": [
+                  "I'll be ready in five minutes.",
+                  "I will be ready in five minutes."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твій ранок",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Опиши свій ранок 4 реченнями: від будильника до виходу з дому.",
+            "target": "Bedroom/bathroom vocabulary and morning routine verbs; present simple.",
+            "count": 4,
+            "examples": [
+              "My alarm clock rings at 6:30.",
+              "I have a shower and brush my teeth."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Мій ранок",
+          "task": "Розкажи про свій ранок: що робиш і з чим (it, them), хто ще є вдома і що ти робиш для них (him, her, them).",
+          "duration": "1–2 хв",
+          "questions": [
+            "What time does your alarm clock ring?",
+            "Are you a morning person?",
+            "What do you do in the bathroom?",
+            "Do you make breakfast for anyone?",
+            "What do you always forget in the morning?"
+          ],
+          "useGrammar": [
+            "me / him / her / it / us / them"
+          ],
+          "useWords": [
+            "wake up",
+            "get up",
+            "make the bed",
+            "oversleep"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my morning routine.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What time does your alarm clock ring? Are you a morning person? What do you do in the bathroom? Do you make breakfast for anyone? What do you always forget in the morning?\n- Encourage me to use: me / him / her / it / us / them, and the words: wake up, get up, make the bed, oversleep.\n- Also try to make me use these phrases: I'm not a morning person. | I'll be ready in five minutes. | Who's in the bathroom? | Sleep well! | I didn't sleep well.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (me / him / her / it / us / them)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Ранок Мартіна",
+          "mode": "read",
+          "task": "Прочитай текст. Мартін любить ранки?",
+          "textId": "morning",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What does Martin do when the alarm rings?",
+                "options": [
+                  "He gets up immediately.",
+                  "He switches it off and stays in bed.",
+                  "He has a shower."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does his wife hate?",
+                "options": [
+                  "his towels on the floor",
+                  "his coffee",
+                  "his alarm clock"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who does Martin make breakfast for?",
+                "options": [
+                  "his wife",
+                  "his children",
+                  "himself only"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who finds his keys and phone?",
+                "options": [
+                  "his wife",
+                  "his daughter",
+                  "Martin"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Займенники в тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Про що чи про кого йдеться? Впиши займенник з тексту.",
+            "items": [
+              {
+                "text": "He switches ___ off. (the alarm clock)",
+                "answers": [
+                  "it"
+                ]
+              },
+              {
+                "text": "He makes breakfast for ___. (his children)",
+                "answers": [
+                  "them"
+                ]
+              },
+              {
+                "text": "He can never find ___! (his keys and his phone)",
+                "answers": [
+                  "them"
+                ]
+              },
+              {
+                "text": "His daughter finds ___ under a cushion.",
+                "answers": [
+                  "them"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "описати свій ранок і ранкові дії"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,621 @@
+{
+  "id": "A2-36",
+  "schemaVersion": 1,
+  "title": "Медіа",
+  "goal": "Тема слів: Медіа.",
+  "minutes": 35,
+  "texts": {
+    "review": [
+      {
+        "text": "FILM REVIEW: The Long Road Home ★★★★☆"
+      },
+      {
+        "text": "The Long Road Home is a new Swedish drama about an old farmer who walks across the country to see his daughter. It sounds boring, but it isn't — it's one of the most interesting films this year."
+      },
+      {
+        "text": "The main actor is fantastic. He doesn't say much, but his face tells you everything. The landscapes are beautiful: dark forests, cold lakes and small red houses."
+      },
+      {
+        "text": "The film is quite slow, and some people in the cinema looked bored after the first hour. The ending was surprising — I was really surprised, and a bit sad."
+      },
+      {
+        "text": "If you like quiet, beautiful films, you'll love it. If you want action, choose something else."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай слова кількості.",
+            "items": [
+              {
+                "q": "How ___ people?",
+                "options": [
+                  "many",
+                  "much"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I have ___ friends here.",
+                "options": [
+                  "a few",
+                  "a little"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ people like music.",
+                "options": [
+                  "Most",
+                  "The most"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Nobody ___.",
+                "options": [
+                  "came",
+                  "didn't come"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: медіа",
+          "source": "English Vocabulary in Use: Elementary — Unit 35 The media",
+          "groups": [
+            {
+              "title": "Телебачення й радіо",
+              "words": [
+                {
+                  "en": "channel",
+                  "ua": "канал",
+                  "example": "What's on the other channel?",
+                  "exampleUa": "Що йде на іншому каналі?",
+                  "core": true
+                },
+                {
+                  "en": "programme / show",
+                  "ua": "програма / шоу",
+                  "example": "It's my favourite TV programme.",
+                  "exampleUa": "Це моя улюблена телепрограма.",
+                  "core": true
+                },
+                {
+                  "en": "the news",
+                  "ua": "новини (однина!)",
+                  "collocation": "the news is",
+                  "example": "The news is on at nine.",
+                  "exampleUa": "Новини о дев'ятій.",
+                  "core": true
+                },
+                {
+                  "en": "documentary / quiz show / soap opera",
+                  "ua": "документальний фільм / вікторина / мильна опера",
+                  "example": "My mum watches a soap opera every evening.",
+                  "exampleUa": "Мама щовечора дивиться серіал."
+                },
+                {
+                  "en": "presenter",
+                  "ua": "ведучий",
+                  "example": "The presenter is very funny.",
+                  "exampleUa": "Ведучий дуже смішний."
+                },
+                {
+                  "en": "advert / commercial",
+                  "ua": "реклама (ролик)",
+                  "example": "There are too many adverts on TV.",
+                  "exampleUa": "На ТБ забагато реклами."
+                }
+              ]
+            },
+            {
+              "title": "Газети й інтернет",
+              "words": [
+                {
+                  "en": "newspaper / magazine",
+                  "ua": "газета / журнал",
+                  "example": "I read the newspaper online.",
+                  "exampleUa": "Я читаю газету онлайн."
+                },
+                {
+                  "en": "article / headline",
+                  "ua": "стаття / заголовок",
+                  "example": "Did you read the article about it?",
+                  "exampleUa": "Ти читав статтю про це?",
+                  "core": true
+                },
+                {
+                  "en": "journalist / reporter",
+                  "ua": "журналіст / репортер",
+                  "example": "She works as a journalist.",
+                  "exampleUa": "Вона працює журналісткою.",
+                  "core": true
+                },
+                {
+                  "en": "website / social media",
+                  "ua": "сайт / соцмережі",
+                  "example": "I get most of my news from social media.",
+                  "exampleUa": "Більшість новин я дізнаюся із соцмереж."
+                },
+                {
+                  "en": "post / share / comment",
+                  "ua": "допис; публікувати / ділитися / коментувати",
+                  "example": "She shared the article on Facebook.",
+                  "exampleUa": "Вона поширила статтю у Фейсбуці."
+                },
+                {
+                  "en": "fake news",
+                  "ua": "фейкові новини",
+                  "example": "Be careful — it might be fake news.",
+                  "exampleUa": "Обережно — це можуть бути фейки.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фільми й відгуки",
+              "words": [
+                {
+                  "en": "review",
+                  "ua": "рецензія, відгук",
+                  "example": "The film got great reviews.",
+                  "exampleUa": "Фільм отримав чудові рецензії.",
+                  "core": true
+                },
+                {
+                  "en": "main character / main actor",
+                  "ua": "головний персонаж / актор",
+                  "example": "The main character is a young doctor.",
+                  "exampleUa": "Головний персонаж — молодий лікар.",
+                  "core": true
+                },
+                {
+                  "en": "plot / ending",
+                  "ua": "сюжет / кінцівка",
+                  "example": "The plot is very clever.",
+                  "exampleUa": "Сюжет дуже розумний.",
+                  "core": true
+                },
+                {
+                  "en": "based on a true story",
+                  "ua": "заснований на реальних подіях",
+                  "example": "The film is based on a true story.",
+                  "exampleUa": "Фільм заснований на реальних подіях.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Прикметники для опису",
+              "words": [
+                {
+                  "en": "boring / bored",
+                  "ua": "нудний / знуджений",
+                  "example": "The programme was boring. I was bored.",
+                  "exampleUa": "Програма була нудна. Мені було нудно."
+                },
+                {
+                  "en": "interesting / interested",
+                  "ua": "цікавий / зацікавлений",
+                  "example": "I'm interested in politics.",
+                  "exampleUa": "Я цікавлюся політикою.",
+                  "core": true
+                },
+                {
+                  "en": "exciting / excited",
+                  "ua": "захопливий / схвильований",
+                  "example": "The match was really exciting.",
+                  "exampleUa": "Матч був дуже захопливим."
+                },
+                {
+                  "en": "surprising / surprised",
+                  "ua": "дивовижний / здивований",
+                  "example": "The ending was surprising.",
+                  "exampleUa": "Кінцівка була несподіваною."
+                },
+                {
+                  "en": "funny / moving / scary",
+                  "ua": "смішний / зворушливий / страшний",
+                  "example": "It was a really moving film.",
+                  "exampleUa": "Це був дуже зворушливий фільм.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "What's on TV tonight?",
+                  "ua": "Що сьогодні по телевізору?",
+                  "example": "What's on TV tonight?",
+                  "exampleUa": "Що сьогодні йде по телевізору?"
+                },
+                {
+                  "en": "Did you hear the news?",
+                  "ua": "Ти чув новину?",
+                  "example": "Did you hear the news? Anna's getting married!",
+                  "exampleUa": "Чув новину? Анна виходить заміж!",
+                  "core": true
+                },
+                {
+                  "en": "I read it online.",
+                  "ua": "Я прочитав це в інтернеті.",
+                  "example": "— How do you know? — I read it online.",
+                  "exampleUa": "— Звідки знаєш? — Прочитав в інтернеті."
+                },
+                {
+                  "en": "It's worth watching.",
+                  "ua": "Варто подивитися.",
+                  "example": "The series is long, but it's worth watching.",
+                  "exampleUa": "Серіал довгий, але його варто подивитися.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "The series was ___ on a book that nobody had read.",
+                "answers": [
+                  "based"
+                ]
+              },
+              {
+                "text": "Change the ___, please. I don't want to watch football.",
+                "answers": [
+                  "channel"
+                ]
+              },
+              {
+                "text": "That isn't true. It's ___ news.",
+                "answers": [
+                  "fake"
+                ]
+              },
+              {
+                "text": "I read an interesting ___ about sleep this morning. (стаття)",
+                "answers": [
+                  "article"
+                ]
+              },
+              {
+                "text": "The main ___ dies in the end, but don't tell anyone!",
+                "answers": [
+                  "character"
+                ]
+              },
+              {
+                "text": "The acting was good, but the ___ was too complicated. (сюжет)",
+                "answers": [
+                  "plot"
+                ]
+              },
+              {
+                "text": "My favourite TV ___ starts at eight. Don't call me then! (передача)",
+                "answers": [
+                  "programme",
+                  "show"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Медіа",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "channel",
+                "right": "канал"
+              },
+              {
+                "left": "review",
+                "right": "рецензія"
+              },
+              {
+                "left": "plot",
+                "right": "сюжет"
+              },
+              {
+                "left": "journalist",
+                "right": "журналіст"
+              },
+              {
+                "left": "share",
+                "right": "поширити"
+              },
+              {
+                "left": "fake news",
+                "right": "фейкові новини"
+              },
+              {
+                "left": "moving",
+                "right": "зворушливий"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "What's ___ TV tonight?",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "Did you hear the ___? (новину)",
+                "answers": [
+                  "news"
+                ]
+              },
+              {
+                "text": "The film is based ___ a true story.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "It's long, but it's worth ___.",
+                "answers": [
+                  "watching"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Новини о дев'ятій.",
+                "answers": [
+                  "The news is at nine.",
+                  "The news is on at nine."
+                ]
+              },
+              {
+                "ua": "Я прочитав це в інтернеті.",
+                "answers": [
+                  "I read it online.",
+                  "I read it on the internet."
+                ]
+              },
+              {
+                "ua": "Фільм заснований на реальних подіях.",
+                "answers": [
+                  "The film is based on a true story.",
+                  "The movie is based on a true story."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Ти і медіа",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: звідки ти дізнаєшся новини, що дивишся по ТБ чи онлайн, чи довіряєш соцмережам.",
+            "target": "Media vocabulary; adjectives.",
+            "count": 4,
+            "examples": [
+              "I get most of my news from websites.",
+              "I don't watch TV, but I watch a lot of series."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Опиши фільм або новину",
+          "task": "Опиши фільм, серіал чи новину, яка тебе вразила: про що це, яке воно (interesting, boring, moving), як ти себе почував (surprised, bored, excited).",
+          "duration": "1–2 хв",
+          "questions": [
+            "What was the last film you watched?",
+            "What was it about?",
+            "How did you feel at the end?",
+            "Where do you get your news?",
+            "Did you hear any surprising news recently?"
+          ],
+          "useGrammar": [
+            "adjectives",
+            "-ed / -ing",
+            "look / sound / seem + adjective"
+          ],
+          "useWords": [
+            "review",
+            "plot",
+            "moving",
+            "the news"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: a film or a piece of news.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What was the last film you watched? What was it about? How did you feel at the end? Where do you get your news? Did you hear any surprising news recently?\n- Encourage me to use: adjectives, -ed / -ing, look / sound / seem + adjective, and the words: review, plot, moving, the news.\n- Also try to make me use these phrases: What's on TV tonight? | Did you hear the news? | I read it online. | It's worth watching.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (adjectives, -ed / -ing, look / sound / seem + adjective)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Рецензія на фільм",
+          "mode": "read",
+          "task": "Прочитай рецензію. Кому автор радить цей фільм?",
+          "textId": "review",
+          "showTranscript": true,
+          "before": "Ти читаєш рецензії перед тим, як дивитися фільм?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What is the film about?",
+                "options": [
+                  "a farmer who walks to see his daughter",
+                  "a family on holiday",
+                  "a detective"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What does the writer think of the main actor?",
+                "options": [
+                  "He's fantastic.",
+                  "He talks too much.",
+                  "He's boring."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What was the problem for some people?",
+                "options": [
+                  "The film is slow.",
+                  "The film is scary.",
+                  "The ending is happy."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How did the writer feel at the end?",
+                "options": [
+                  "bored",
+                  "surprised and a bit sad",
+                  "excited"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who should NOT watch it?",
+                "options": [
+                  "people who like quiet films",
+                  "people who want action",
+                  "Swedish people"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Прикметники в тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши прикметник з тексту.",
+            "items": [
+              {
+                "text": "It sounds ___, but it isn't",
+                "answers": [
+                  "boring"
+                ]
+              },
+              {
+                "text": "some people looked ___",
+                "answers": [
+                  "bored"
+                ]
+              },
+              {
+                "text": "The ending was ___",
+                "answers": [
+                  "surprising"
+                ]
+              },
+              {
+                "text": "I was really ___",
+                "answers": [
+                  "surprised"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "говорити про медіа й фільми"
+          ]
+        }
+      ]
+    }
+  ]
+}

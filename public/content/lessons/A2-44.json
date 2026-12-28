@@ -1,0 +1,592 @@
+{
+  "id": "A2-44",
+  "schemaVersion": 1,
+  "title": "come — вирази",
+  "goal": "Тема слів: come — вирази.",
+  "minutes": 35,
+  "texts": {
+    "routine": [
+      {
+        "text": "A day in the life of a night-shift nurse"
+      },
+      {
+        "text": "Iryna works at a hospital in Malmö. Her day starts when most people's day ends. She gets up at four in the afternoon and has breakfast with her family at five — it's their dinner!"
+      },
+      {
+        "text": "At half past six she takes the bus to the hospital. She starts work at seven in the evening and finishes at seven the next morning. During the night she checks the patients every hour and gives them their medicine."
+      },
+      {
+        "text": "\"The hardest time is at four in the morning,\" she says. \"Everything is quiet and I feel very tired. I drink a lot of coffee then!\""
+      },
+      {
+        "text": "When she comes home in the morning, her children are going to school. She has a shower, reads a little and goes to bed at nine. \"I love my job,\" she says, \"but I don't see the sun very often in winter.\""
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай порівняння.",
+            "items": [
+              {
+                "q": "He's older ___ me.",
+                "options": [
+                  "than",
+                  "that"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It was ___ day of my life.",
+                "options": [
+                  "the best",
+                  "the most good"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The room isn't ___.",
+                "options": [
+                  "big enough",
+                  "enough big"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There are ___ cars.",
+                "options": [
+                  "too many",
+                  "too much"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: come — вирази",
+          "source": "English Vocabulary in Use: Elementary — Unit 42 Come / came / come",
+          "groups": [
+            {
+              "title": "Рух",
+              "words": [
+                {
+                  "en": "come here / come in",
+                  "ua": "іди сюди / заходь",
+                  "example": "Come in and sit down!",
+                  "exampleUa": "Заходь і сідай!",
+                  "core": true
+                },
+                {
+                  "en": "come home / come back",
+                  "ua": "прийти додому / повернутися",
+                  "example": "What time do you come home?",
+                  "exampleUa": "О котрій ти приходиш додому?",
+                  "core": true
+                },
+                {
+                  "en": "come to a party / to dinner",
+                  "ua": "прийти на вечірку / на вечерю",
+                  "example": "Can you come to dinner on Friday?",
+                  "exampleUa": "Можеш прийти на вечерю в п'ятницю?",
+                  "core": true
+                },
+                {
+                  "en": "come with me / us",
+                  "ua": "ходи зі мною / з нами",
+                  "example": "We're going to the cinema. Do you want to come with us?",
+                  "exampleUa": "Ми йдемо в кіно. Підеш з нами?"
+                },
+                {
+                  "en": "come round / over",
+                  "ua": "зайти в гості",
+                  "example": "Come round tonight for a coffee.",
+                  "exampleUa": "Заходь сьогодні на каву.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "come і go",
+              "words": [
+                {
+                  "en": "come — до мовця",
+                  "ua": "йти сюди (до мене)",
+                  "example": "Come to my house at seven.",
+                  "exampleUa": "Приходь до мене о сьомій."
+                },
+                {
+                  "en": "go — від мовця",
+                  "ua": "йти туди",
+                  "example": "I'm going to the shop.",
+                  "exampleUa": "Я йду в магазин."
+                },
+                {
+                  "en": "I'm coming!",
+                  "ua": "Іду! (до тебе)",
+                  "example": "— Dinner's ready! — I'm coming!",
+                  "exampleUa": "— Вечеря готова! — Іду!",
+                  "note": "Українське «іду» до співрозмовника — I'm coming, не I'm going.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Походження й події",
+              "words": [
+                {
+                  "en": "come from",
+                  "ua": "бути родом з",
+                  "example": "Where do you come from?",
+                  "exampleUa": "Звідки ти родом?",
+                  "core": true
+                },
+                {
+                  "en": "come first / last",
+                  "ua": "прийти першим / останнім",
+                  "example": "She came first in the race.",
+                  "exampleUa": "Вона прийшла першою в забігу.",
+                  "core": true
+                },
+                {
+                  "en": "come true",
+                  "ua": "здійснитися",
+                  "example": "My dream came true!",
+                  "exampleUa": "Моя мрія здійснилася!",
+                  "core": true
+                },
+                {
+                  "en": "come out",
+                  "ua": "вийти (фільм, книжка)",
+                  "example": "Her new album comes out in May.",
+                  "exampleUa": "Її новий альбом виходить у травні.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Come on!",
+                  "ua": "Давай! Ну ж бо!",
+                  "example": "Come on, we're late!",
+                  "exampleUa": "Давай, ми запізнюємося!",
+                  "core": true
+                },
+                {
+                  "en": "How come?",
+                  "ua": "Як так? Чому?",
+                  "example": "— I can't come. — How come?",
+                  "exampleUa": "— Я не зможу прийти. — Чому?",
+                  "core": true
+                },
+                {
+                  "en": "Coming soon",
+                  "ua": "Незабаром",
+                  "example": "New shop — coming soon!",
+                  "exampleUa": "Новий магазин — незабаром!"
+                },
+                {
+                  "en": "Here comes the bus!",
+                  "ua": "Ось їде автобус!",
+                  "example": "Quick! Here comes the bus!",
+                  "exampleUa": "Швидко! Ось автобус!",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Why don't you come ___ on Sunday? We'll cook something. (в гості)",
+                "answers": [
+                  "round",
+                  "over"
+                ]
+              },
+              {
+                "text": "Her dream has come ___: she's a pilot now.",
+                "answers": [
+                  "true"
+                ]
+              },
+              {
+                "text": "— Hurry up! — I'm ___!",
+                "answers": [
+                  "coming"
+                ]
+              },
+              {
+                "text": "When does his new album come ___?",
+                "answers": [
+                  "out"
+                ]
+              },
+              {
+                "text": "___ come you're still awake? It's 3 a.m.",
+                "answers": [
+                  "How"
+                ]
+              },
+              {
+                "text": "Our team came ___ and won the cup. (перші)",
+                "answers": [
+                  "first"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "come чи go",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне дієслово.",
+            "items": [
+              {
+                "q": "— Dinner's ready! — OK, I'm ___!",
+                "options": [
+                  "coming",
+                  "going"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm ___ to the shop. Do you need anything?",
+                "options": [
+                  "going",
+                  "coming"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ in and sit down!",
+                "options": [
+                  "Come",
+                  "Go"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can you ___ to my party on Saturday? (до мене)",
+                "options": [
+                  "come",
+                  "go"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "come + …",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай вираз з перекладом.",
+            "pairs": [
+              {
+                "left": "come back",
+                "right": "повернутися"
+              },
+              {
+                "left": "come from",
+                "right": "бути родом з"
+              },
+              {
+                "left": "come true",
+                "right": "здійснитися"
+              },
+              {
+                "left": "come out",
+                "right": "вийти (про фільм)"
+              },
+              {
+                "left": "come round",
+                "right": "зайти в гості"
+              },
+              {
+                "left": "come first",
+                "right": "прийти першим"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Come ___! We're late!",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "— I can't come tonight. — How ___?",
+                "answers": [
+                  "come"
+                ]
+              },
+              {
+                "text": "Look! Here ___ the bus!",
+                "answers": [
+                  "comes"
+                ]
+              },
+              {
+                "text": "My dream came ___!",
+                "answers": [
+                  "true"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Іду! (до тебе)",
+                "answers": [
+                  "I'm coming!",
+                  "I am coming!"
+                ]
+              },
+              {
+                "ua": "Звідки ти родом?",
+                "answers": [
+                  "Where do you come from?",
+                  "Where are you from?"
+                ]
+              },
+              {
+                "ua": "О котрій ти повертаєшся додому?",
+                "answers": [
+                  "What time do you come home?",
+                  "What time do you come back home?",
+                  "What time do you get home?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Гості й поїздки",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення з виразами з come: коли ти приходиш додому, хто приходить до тебе в гості, яка мрія здійснилася.",
+            "target": "come-expressions; word order.",
+            "count": 4,
+            "examples": [
+              "I usually come home at six.",
+              "My friends often come round on Fridays."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Що я роблю щодня",
+          "task": "Розкажи про свій звичайний день — дія, місце, час у правильному порядку: I go to work by bus at eight. Потім розкажи про незвичайний день.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What time do you get up?",
+            "How do you get to work?",
+            "Where do you usually have lunch?",
+            "What time do you come home?",
+            "What did you do yesterday evening?"
+          ],
+          "useGrammar": [
+            "word order: verb + object; place → time"
+          ],
+          "useWords": [
+            "come home",
+            "come back",
+            "come round",
+            "I'm coming!"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my daily routine with place and time.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What time do you get up? How do you get to work? Where do you usually have lunch? What time do you come home? What did you do yesterday evening?\n- Encourage me to use: word order: verb + object; place → time, and the words: come home, come back, come round, I'm coming!.\n- Also try to make me use these phrases: Come on! | How come? | Coming soon | Here comes the bus!\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (word order: verb + object; place → time)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "День нічної медсестри",
+          "mode": "read",
+          "task": "Прочитай текст. Чим розпорядок Ірини відрізняється від твого?",
+          "textId": "routine",
+          "showTranscript": true,
+          "before": "О котрій ти зазвичай встаєш і лягаєш спати?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "When does Iryna get up?",
+                "options": [
+                  "at four in the morning",
+                  "at four in the afternoon",
+                  "at seven in the evening"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How does she get to the hospital?",
+                "options": [
+                  "by car",
+                  "by bus",
+                  "on foot"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How long is her shift?",
+                "options": [
+                  "8 hours",
+                  "10 hours",
+                  "12 hours"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "What is the hardest time?",
+                "options": [
+                  "four in the morning",
+                  "midnight",
+                  "seven in the morning"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What's the problem with her job in winter?",
+                "options": [
+                  "She doesn't see the sun very often.",
+                  "The buses don't run.",
+                  "It's too cold."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Порядок слів у тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "She gets up at four in the ___",
+                "answers": [
+                  "afternoon"
+                ]
+              },
+              {
+                "text": "she takes the bus to the ___",
+                "answers": [
+                  "hospital"
+                ]
+              },
+              {
+                "text": "she checks the patients every ___",
+                "answers": [
+                  "hour"
+                ]
+              },
+              {
+                "text": "I don't see the sun very ___ in winter",
+                "answers": [
+                  "often"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "come чи go; вирази з come"
+          ]
+        }
+      ]
+    }
+  ]
+}

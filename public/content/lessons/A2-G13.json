@@ -1,0 +1,1324 @@
+{
+  "id": "A2-G13",
+  "schemaVersion": 1,
+  "title": "Прийменники часу",
+  "goal": "at, on, in, since, for, until, during, while.",
+  "minutes": 45,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u54",
+      "kind": "grammar",
+      "title": "at / on / in",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "at — точний час",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Прийменники часу — одна з найчастіших помилок. Українською ми кажемо «о восьмій», «у понеділок», «у квітні» — а англійською це три **різні** прийменники.\n\nЗапам'ятай як піраміду: **at** — найменше й найточніше, **on** — день, **in** — довгий період."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "at",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "години",
+                  "**at** 8 o'clock, **at** half past six, **at** midnight"
+                ],
+                [
+                  "частини дня (деякі)",
+                  "**at** night, **at** noon, **at** lunchtime"
+                ],
+                [
+                  "свята й вихідні",
+                  "**at** Christmas, **at** Easter, **at** the weekend"
+                ],
+                [
+                  "момент",
+                  "**at** the moment, **at** the same time, **at** the end"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "The film starts **at** seven.",
+                  "ua": "Фільм починається о сьомій."
+                },
+                {
+                  "en": "I don't work **at** the weekend.",
+                  "ua": "Я не працюю на вихідних."
+                },
+                {
+                  "en": "I'm busy **at** the moment.",
+                  "ua": "Я зараз зайнятий."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 103"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "on — дні й дати",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "on",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "дні тижня",
+                  "**on** Monday, **on** Friday**s** (по п'ятницях)"
+                ],
+                [
+                  "дати",
+                  "**on** 14 June, **on** my birthday"
+                ],
+                [
+                  "день + частина дня",
+                  "**on** Monday morning, **on** Saturday evening"
+                ],
+                [
+                  "конкретні свята-дні",
+                  "**on** Christmas Day, **on** New Year's Eve"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "See you **on** Monday!",
+                  "ua": "Побачимося в понеділок!"
+                },
+                {
+                  "en": "I was born **on** 3 May 1990.",
+                  "ua": "Я народився 3 травня 1990 року."
+                },
+                {
+                  "en": "We go swimming **on** Saturday mornings.",
+                  "ua": "Ми ходимо плавати в суботу вранці."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Різниця: **at** Christmas (свята загалом) — **on** Christmas Day (сам день)."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "in — довгі періоди",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "in",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "місяці",
+                  "**in** April, **in** December"
+                ],
+                [
+                  "пори року",
+                  "**in** summer, **in** the winter"
+                ],
+                [
+                  "роки й століття",
+                  "**in** 2019, **in** the 1990s, **in** the 21st century"
+                ],
+                [
+                  "частини дня",
+                  "**in** the morning, **in** the afternoon, **in** the evening"
+                ],
+                [
+                  "через (майбутнє)",
+                  "**in** five minutes, **in** two weeks"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "My birthday is **in** April.",
+                  "ua": "Мій день народження у квітні."
+                },
+                {
+                  "en": "I get up early **in** the morning.",
+                  "ua": "Я рано встаю вранці."
+                },
+                {
+                  "en": "The train leaves **in** ten minutes.",
+                  "ua": "Потяг відправляється через десять хвилин."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "**in** the morning, але **on** Monday morning, але **at** night — запам'ятай ці три."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Без прийменника + шпаргалка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Перед **this, next, last, every** прийменник **не ставимо**:\n\n**this** morning, **next** week, **last** year, **every** day, **tomorrow**, **yesterday**."
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "in Monday",
+                  "right": "**on** Monday",
+                  "why": "Дні — on."
+                },
+                {
+                  "wrong": "on the morning",
+                  "right": "**in** the morning",
+                  "why": "Частини дня — in."
+                },
+                {
+                  "wrong": "in night",
+                  "right": "**at** night",
+                  "why": "at night — виняток."
+                },
+                {
+                  "wrong": "on next week",
+                  "right": "**next week**",
+                  "why": "Без прийменника."
+                },
+                {
+                  "wrong": "at April",
+                  "right": "**in** April",
+                  "why": "Місяці — in."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**at**: години, at night, at the weekend, at Christmas",
+                "**on**: дні, дати, on Monday morning",
+                "**in**: місяці, роки, пори року, in the morning, in 5 minutes",
+                "Без прийменника: this / next / last / every, tomorrow"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "at, on чи in",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери прийменник.",
+            "items": [
+              {
+                "q": "The concert starts ___ 8 p.m.",
+                "options": [
+                  "at",
+                  "on",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I was born ___ April.",
+                "options": [
+                  "in",
+                  "on",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "See you ___ Monday!",
+                "options": [
+                  "on",
+                  "in",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I don't work ___ the weekend.",
+                "options": [
+                  "at",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I get up early ___ the morning.",
+                "options": [
+                  "in",
+                  "on",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We met ___ 14 July.",
+                "options": [
+                  "on",
+                  "in",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'll see you ___ next week.",
+                "options": [
+                  "—",
+                  "on",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I sleep badly ___ night.",
+                "options": [
+                  "at",
+                  "in"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Зустріч, яку перенесли",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "The meeting was ___ Monday morning at first.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "Then they moved it to Monday afternoon, ___ three o'clock.",
+                "answers": [
+                  "at"
+                ]
+              },
+              {
+                "text": "I hate working ___ the evening, so I wasn't happy.",
+                "answers": [
+                  "in"
+                ]
+              },
+              {
+                "text": "We finally met ___ the 14th of May.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "I started this job ___ 2021, and nothing has ever been on time.",
+                "answers": [
+                  "in"
+                ]
+              },
+              {
+                "text": "We'll meet again ___ two weeks. (через)",
+                "answers": [
+                  "in"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "I'll see you in Friday evening.",
+                "answers": [
+                  "I'll see you on Friday evening."
+                ],
+                "explain": "день + частина дня — on"
+              },
+              {
+                "wrong": "She was born at 1998, in winter.",
+                "answers": [
+                  "She was born in 1998, in winter."
+                ],
+                "explain": "рік — in"
+              },
+              {
+                "wrong": "We're going to the coast on next weekend.",
+                "answers": [
+                  "We're going to the coast next weekend."
+                ],
+                "explain": "next — без прийменника"
+              },
+              {
+                "wrong": "He never sleeps well in night.",
+                "answers": [
+                  "He never sleeps well at night."
+                ],
+                "explain": "at night"
+              },
+              {
+                "wrong": "The party is in 31 December, so don't make other plans.",
+                "answers": [
+                  "The party is on 31 December, so don't make other plans."
+                ],
+                "explain": "дата — on"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Ми переїхали сюди взимку, у січні 2020 року.",
+                "answers": [
+                  "We moved here in winter, in January 2020.",
+                  "We moved here in the winter, in January 2020."
+                ]
+              },
+              {
+                "ua": "Я зателефоную тобі через годину, якщо не забуду.",
+                "answers": [
+                  "I'll call you in an hour if I don't forget.",
+                  "I'll call you in an hour, if I don't forget."
+                ]
+              },
+              {
+                "ua": "Вона завжди читає перед сном о десятій вечора.",
+                "answers": [
+                  "She always reads before bed at ten in the evening.",
+                  "She always reads before bed at ten p.m.",
+                  "She always reads before going to sleep at ten in the evening."
+                ]
+              },
+              {
+                "ua": "Що ти робив минулої п'ятниці ввечері?",
+                "answers": [
+                  "What did you do last Friday evening?",
+                  "What were you doing last Friday evening?"
+                ]
+              },
+              {
+                "ua": "Магазини зачинені на Різдво, але відчиняться в понеділок.",
+                "answers": [
+                  "The shops are closed at Christmas, but they'll open on Monday.",
+                  "Shops are closed at Christmas, but they'll open on Monday.",
+                  "The shops are closed for Christmas, but they will open on Monday."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твій розклад",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Час і прийменники.",
+            "task": "Напиши 4 речення про свій розклад: о котрій, у які дні, в які місяці (at 8, on Monday, in April, at the weekend).",
+            "target": "at / on / in for time.",
+            "count": 4,
+            "examples": [
+              "I start work at eight.",
+              "On Fridays I play football."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u55",
+      "kind": "grammar",
+      "title": "since / for",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "from … to / until",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**from … to / until** — від і до: початок і кінець періоду.\n\n**until (till)** — **до** (доки не): поки щось не закінчиться."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I work **from** Monday **to** Friday.",
+                  "ua": "Я працюю з понеділка по п'ятницю."
+                },
+                {
+                  "en": "The shop is open **from** 9 **until** 6.",
+                  "ua": "Магазин відчинений з 9 до 6."
+                },
+                {
+                  "en": "I'm staying **until** Sunday.",
+                  "ua": "Я буду до неділі."
+                },
+                {
+                  "en": "Wait **until** I come back.",
+                  "ua": "Зачекай, доки я повернуся."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Українське «до» про час → **until**, не to: ~~I'll wait to six~~ → I'll wait **until** six. Але «з … до …» — можна **from … to**."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 104"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "since — з (моменту)",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**since** — **з** певного моменту в минулому **до тепер**. Зазвичай з **present perfect**."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I've lived here **since** 2020.",
+                  "ua": "Я живу тут з 2020 року."
+                },
+                {
+                  "en": "She's been ill **since** Monday.",
+                  "ua": "Вона хворіє з понеділка."
+                },
+                {
+                  "en": "We've known each other **since** school.",
+                  "ua": "Ми знайомі ще зі школи."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "since + **момент** (точка): since 2020, since Monday, since 9 o'clock, since I was a child."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "for — протягом",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**for** — **протягом** (скільки часу). Після for — **тривалість**: for two hours, for ten years."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "since + момент (з якого?)",
+                "for + тривалість (скільки?)"
+              ],
+              "rows": [
+                [
+                  "since 2020",
+                  "for five years"
+                ],
+                [
+                  "since Monday",
+                  "for three days"
+                ],
+                [
+                  "since 8 o'clock",
+                  "for two hours"
+                ],
+                [
+                  "since I was a child",
+                  "for a long time"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I've lived here **for** five years.",
+                  "ua": "Я живу тут п'ять років."
+                },
+                {
+                  "en": "We stayed in Rome **for** a week.",
+                  "ua": "Ми пробули в Римі тиждень."
+                },
+                {
+                  "en": "I waited **for** an hour.",
+                  "ua": "Я чекав годину."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Українська «уже п'ять років» → **for** five years. «З 2020 року» → **since** 2020. ~~since five years~~ ✗"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I live here since 2020.",
+                  "right": "I**'ve lived** here since 2020.",
+                  "why": "since — з present perfect."
+                },
+                {
+                  "wrong": "I've worked here since five years.",
+                  "right": "…**for** five years.",
+                  "why": "Тривалість — for."
+                },
+                {
+                  "wrong": "I'll wait you to six.",
+                  "right": "I'll wait **for** you **until** six.",
+                  "why": "до — until."
+                },
+                {
+                  "wrong": "I work from Monday until to Friday.",
+                  "right": "I work from Monday **to** Friday.",
+                  "why": "from … to (або until)."
+                },
+                {
+                  "wrong": "I stayed there during three days.",
+                  "right": "I stayed there **for** three days.",
+                  "why": "Скільки — for."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**from … to / until** — з … до",
+                "**until** — до (доки не)",
+                "**since** + момент: since 2020",
+                "**for** + тривалість: for five years",
+                "since / for — часто з present perfect: I've lived…"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "from…to, until, since, for",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "I work ___ Monday to Thursday.",
+                "options": [
+                  "from",
+                  "since",
+                  "for"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I've lived here ___ 2020.",
+                "options": [
+                  "since",
+                  "for",
+                  "from"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I've worked there ___ three weeks.",
+                "options": [
+                  "for",
+                  "since",
+                  "during"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Wait here ___ I come back.",
+                "options": [
+                  "until",
+                  "for",
+                  "since"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The shop is open from nine ___ six.",
+                "options": [
+                  "until",
+                  "since",
+                  "for"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We stayed in Rome ___ a week.",
+                "options": [
+                  "for",
+                  "since",
+                  "during"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She's been ill ___ Monday.",
+                "options": [
+                  "since",
+                  "for"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Графік",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "This month I work ___ Monday to Thursday.",
+                "answers": [
+                  "from"
+                ]
+              },
+              {
+                "text": "My shift starts at two, and I stay ___ eleven. (до)",
+                "answers": [
+                  "until",
+                  "till"
+                ]
+              },
+              {
+                "text": "I've had this job ___ last October.",
+                "answers": [
+                  "since"
+                ]
+              },
+              {
+                "text": "Before that, I was unemployed ___ five months.",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "My boss has worked here ___ the restaurant opened. (відтоді, як)",
+                "answers": [
+                  "since"
+                ]
+              },
+              {
+                "text": "She says I can't have a holiday ___ July. (до липня)",
+                "answers": [
+                  "until",
+                  "till",
+                  "before"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "I've been waiting here since an hour.",
+                "answers": [
+                  "I've been waiting here for an hour."
+                ],
+                "explain": "тривалість — for"
+              },
+              {
+                "wrong": "She has lived in Umeå for 2017.",
+                "answers": [
+                  "She has lived in Umeå since 2017."
+                ],
+                "explain": "момент — since"
+              },
+              {
+                "wrong": "We stayed at the party since midnight. (аж до)",
+                "answers": [
+                  "We stayed at the party until midnight.",
+                  "We stayed at the party till midnight."
+                ],
+                "explain": "аж до — until"
+              },
+              {
+                "wrong": "How long do you know him?",
+                "answers": [
+                  "How long have you known him?"
+                ],
+                "explain": "досі триває — Present Perfect"
+              },
+              {
+                "wrong": "The museum is open from ten until to six.",
+                "answers": [
+                  "The museum is open from ten to six.",
+                  "The museum is open from ten until six."
+                ],
+                "explain": "або to, або until"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Я не бачив її з минулої весни.",
+                "answers": [
+                  "I haven't seen her since last spring."
+                ]
+              },
+              {
+                "ua": "Почекай тут, поки я не повернуся.",
+                "answers": [
+                  "Wait here until I come back.",
+                  "Wait here until I get back."
+                ]
+              },
+              {
+                "ua": "Він жив у Польщі три роки, а потім переїхав. (уже ні)",
+                "answers": [
+                  "He lived in Poland for three years and then moved.",
+                  "He lived in Poland for three years, and then he moved.",
+                  "He lived in Poland for three years, then he moved."
+                ]
+              },
+              {
+                "ua": "Скільки часу ти вже вчиш англійську?",
+                "answers": [
+                  "How long have you been learning English?",
+                  "How long have you been studying English?"
+                ]
+              },
+              {
+                "ua": "Дощ іде з самого ранку.",
+                "answers": [
+                  "It's been raining since the morning.",
+                  "It has been raining since morning.",
+                  "It's been raining since early morning."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твій тиждень і досвід",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Скільки і з якого часу.",
+            "task": "Напиши 4 речення: твій робочий тиждень (from … to), скільки часу ти щось робиш (for), з якого часу (since), до коли (until).",
+            "target": "from…to / until / since / for.",
+            "count": 4,
+            "examples": [
+              "I work from Monday to Friday.",
+              "I've lived in Sweden for two years."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u56",
+      "kind": "grammar",
+      "title": "while",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "before і after",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**before** — перед, до. **after** — після.\n\nПісля них може стояти **іменник** або **речення**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "+ іменник",
+                "+ речення"
+              ],
+              "rows": [
+                [
+                  "**before** work",
+                  "**before** I go to work"
+                ],
+                [
+                  "**after** lunch",
+                  "**after** we had lunch"
+                ],
+                [
+                  "**before** the film",
+                  "**before** the film started"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I have a coffee **before** work.",
+                  "ua": "Я п'ю каву перед роботою."
+                },
+                {
+                  "en": "**After** dinner we watched a film.",
+                  "ua": "Після вечері ми дивилися фільм."
+                },
+                {
+                  "en": "Wash your hands **before** you eat.",
+                  "ua": "Мий руки перед їжею."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 105"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "before / after + -ing",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Після **before** і **after** також можна ставити **дієслово з -ing** — коли підмет той самий."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**Before going** to bed, I read.",
+                  "ua": "Перед сном я читаю."
+                },
+                {
+                  "en": "**After finishing** work, I go to the gym.",
+                  "ua": "Після роботи я йду в спортзал."
+                },
+                {
+                  "en": "Check the address **before leaving**.",
+                  "ua": "Перевір адресу, перш ніж вийти."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "~~before to go~~ ✗, ~~after finish~~ ✗. Тільки **before going**, **after finishing** — або повне речення."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "during чи while",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Обидва — «під час, поки». Різниця в тому, **що** стоїть після них:\n\n**during** + **іменник**: during the film, during the night.\n\n**while** + **речення** (підмет + дієслово): while I was cooking, while you're out."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "during + іменник",
+                "while + речення"
+              ],
+              "rows": [
+                [
+                  "**during** the film",
+                  "**while** we were watching the film"
+                ],
+                [
+                  "**during** the meeting",
+                  "**while** she was speaking"
+                ],
+                [
+                  "**during** my holiday",
+                  "**while** I was on holiday"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I fell asleep **during** the film.",
+                  "ua": "Я заснув під час фільму."
+                },
+                {
+                  "en": "Somebody called **while** I was in the shower.",
+                  "ua": "Хтось дзвонив, поки я був у душі."
+                },
+                {
+                  "en": "I listen to podcasts **while** I'm cooking.",
+                  "ua": "Я слухаю подкасти, поки готую."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "during I was cooking",
+                  "right": "**while** I was cooking",
+                  "why": "Речення — while."
+                },
+                {
+                  "wrong": "while the film",
+                  "right": "**during** the film",
+                  "why": "Іменник — during."
+                },
+                {
+                  "wrong": "before to go to bed",
+                  "right": "before **going** to bed",
+                  "why": "before + -ing."
+                },
+                {
+                  "wrong": "after finish work",
+                  "right": "after **finishing** work",
+                  "why": "after + -ing."
+                },
+                {
+                  "wrong": "I stayed during two weeks.",
+                  "right": "I stayed **for** two weeks.",
+                  "why": "Скільки — for."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**before / after** + іменник, речення або -ing",
+                "**during** + іменник: during the film",
+                "**while** + речення: while I was cooking",
+                "Скільки часу — **for**, не during"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "before, after, during, while",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "I fell asleep ___ the film.",
+                "options": [
+                  "during",
+                  "while"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Somebody called ___ I was in the shower.",
+                "options": [
+                  "while",
+                  "during"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I have a coffee ___ work.",
+                "options": [
+                  "before",
+                  "while"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ finishing work, I pick up my daughter.",
+                "options": [
+                  "After",
+                  "During"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I listen to the radio ___ I'm driving.",
+                "options": [
+                  "while",
+                  "during"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Wash your hands before ___.",
+                "options": [
+                  "eating",
+                  "to eat",
+                  "eat"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ my break, I eat a sandwich.",
+                "options": [
+                  "During",
+                  "While"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: У кінотеатрі",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "We had dinner ___ the film started. (до)",
+                "answers": [
+                  "before"
+                ]
+              },
+              {
+                "text": "Somebody's phone rang three times ___ the film. (під час)",
+                "answers": [
+                  "during"
+                ]
+              },
+              {
+                "text": "___ I was sleeping, someone took my popcorn. (поки)",
+                "answers": [
+                  "While"
+                ]
+              },
+              {
+                "text": "My friend didn't notice, because he was texting ___ the best scene. (під час)",
+                "answers": [
+                  "during"
+                ]
+              },
+              {
+                "text": "___ leaving the cinema, we went for a walk. (після)",
+                "answers": [
+                  "After"
+                ]
+              },
+              {
+                "text": "Next time I'll have a coffee before ___ in. (go)",
+                "answers": [
+                  "going"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "I met her during I was studying in Lviv.",
+                "answers": [
+                  "I met her while I was studying in Lviv."
+                ],
+                "explain": "while + речення"
+              },
+              {
+                "wrong": "Always check the address before send a parcel.",
+                "answers": [
+                  "Always check the address before sending a parcel.",
+                  "Always check the address before you send a parcel."
+                ],
+                "explain": "before + -ing"
+              },
+              {
+                "wrong": "He didn't say a word while the dinner.",
+                "answers": [
+                  "He didn't say a word during the dinner.",
+                  "He didn't say a word during dinner."
+                ],
+                "explain": "during + іменник"
+              },
+              {
+                "wrong": "I'll call you after I will talk to him.",
+                "answers": [
+                  "I'll call you after I talk to him.",
+                  "I'll call you after I've talked to him."
+                ],
+                "explain": "after — без will"
+              },
+              {
+                "wrong": "After to finish school, she went abroad.",
+                "answers": [
+                  "After finishing school, she went abroad.",
+                  "After she finished school, she went abroad."
+                ],
+                "explain": "after + -ing"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Перед тим як купити машину, він довго порівнював ціни.",
+                "answers": [
+                  "Before buying the car, he compared prices for a long time.",
+                  "Before he bought a car, he compared prices for a long time.",
+                  "Before buying a car, he compared prices for a long time."
+                ]
+              },
+              {
+                "ua": "Поки я чекав на лікаря, я прочитав цілий журнал.",
+                "answers": [
+                  "While I was waiting for the doctor, I read a whole magazine.",
+                  "While waiting for the doctor, I read a whole magazine."
+                ]
+              },
+              {
+                "ua": "Під час відпустки я жодного разу не відкривав ноутбук.",
+                "answers": [
+                  "During my holiday I didn't open my laptop once.",
+                  "I didn't open my laptop once during my holiday.",
+                  "During the holiday I never opened my laptop."
+                ]
+              },
+              {
+                "ua": "Після того як ми поговорили, мені стало краще.",
+                "answers": [
+                  "After we talked, I felt better.",
+                  "After we had talked, I felt better.",
+                  "I felt better after we talked."
+                ]
+              },
+              {
+                "ua": "Вимкни світло, перш ніж підеш.",
+                "answers": [
+                  "Turn off the light before you go.",
+                  "Turn off the light before you leave.",
+                  "Switch off the lights before you leave."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твій день",
+          "exercise": {
+            "kind": "free",
+            "instruction": "before, after, during, while.",
+            "task": "Напиши 4 речення про свій день з before, after, during і while.",
+            "target": "before/after + noun/-ing; during + noun; while + clause.",
+            "count": 4,
+            "examples": [
+              "Before work, I have a coffee.",
+              "I listen to podcasts while I'm cooking."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "at — години, at night, at the weekend",
+            "on — дні й дати, on Monday morning",
+            "from … to / until — з … до",
+            "since + момент: since 2020",
+            "before / after + іменник, речення або -ing",
+            "during + іменник: during the film"
+          ]
+        }
+      ]
+    }
+  ]
+}

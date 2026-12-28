@@ -1,0 +1,130 @@
+{
+  "id": "A2-W8",
+  "schemaVersion": 1,
+  "title": "Письмо 8: мрії й плани",
+  "goal": "Написати про плани й мрії (близько 100 слів) з if-реченнями.",
+  "minutes": 45,
+  "texts": {
+    "model8": [
+      {
+        "text": "My dreams and plans\n\nIf everything goes well, I'll finish my English course next spring. When I get my B1 certificate, I'll look for a better job — maybe at a company which works with clients from other countries.\n\nI also have a bigger dream. If I had enough money, I'd buy a small house by the sea and I'd open a café there. I'd bake bread every morning and I'd never work in an office again!\n\nI know it's not easy. But if I work hard, I'll get closer to my dream every year. If I were younger, maybe I'd try it tomorrow!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "prep",
+      "kind": "writing",
+      "title": "Підготовка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "p1",
+          "title": "Як написати про мрії й плани",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Сьогодні ти пишеш про **свої плани й мрії**. Обсяг **близько 100 слів** (90–110).\n\nСтруктура:\n\n**1. Реальні плани** — що зробиш, якщо… / коли… (if 1, when).\n\n**2. Мрія** — що б ти зробив, якби… (if 2).\n\n**3. Висновок** — як ти до цього йдеш."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Що потрібно",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "if 1 (реально)",
+                  "If everything goes well, I'll…"
+                ],
+                [
+                  "when + теперішній",
+                  "When I get my certificate, I'll…"
+                ],
+                [
+                  "if 2 (мрія)",
+                  "If I had…, I'd… / If I were…, I'd…"
+                ],
+                [
+                  "Сполучники",
+                  "and, but, so, because"
+                ],
+                [
+                  "Relative clause",
+                  "a company which…, a person who…"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Мета — граматика **етапів 11 і 12**. Використай: 1 речення з when, 2 з if + will, 2 з if + would, і щонайменше одне з who / which."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "p2",
+          "title": "Зразок",
+          "mode": "read",
+          "task": "Прочитай зразок. Знайди реальні плани (will) і мрії (would).",
+          "textId": "model8",
+          "showTranscript": true
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Письмо",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "e1",
+          "title": "Мої мрії й плани",
+          "exercise": {
+            "kind": "essay",
+            "instruction": "Напиши свій текст про реальні плани й мрію.",
+            "task": "Напиши про свої плани й мрії (близько 100 слів):\n\n• реальні плани на найближчий час (if / when + will);\n• велика мрія (if + would);\n• що ти робиш, щоб наблизитися до неї.",
+            "level": "A2",
+            "words": {
+              "min": 90,
+              "max": 120
+            },
+            "checklist": [
+              "три частини: плани, мрія, висновок",
+              "when + теперішній час (не will після when)",
+              "if + will для реального і if + would для уявного — не плутати",
+              "одне речення з who / which / that",
+              "сполучники: so, because, but"
+            ],
+            "useLanguage": [
+              "If everything goes well, I'll…",
+              "When I…, I'll…",
+              "If I had…, I'd…",
+              "a … which / who…",
+              "…, so… / …because…"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "написати про плани й мрії",
+            "розрізняти реальне (will) й уявне (would)",
+            "вживати when і сполучники"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "id": "A2-C02",
+  "schemaVersion": 1,
+  "title": "Перевірка етапу 2",
+  "goal": "Перевірка етапу 2",
+  "minutes": 10,
+  "texts": {
+    "notices": [
+      {
+        "text": "1. NOTICE IN A SHOP: «Sorry! The café is closed today. It will open again on Monday at 8 a.m.»"
+      },
+      {
+        "text": "2. MESSAGE: «Hi Sam, I'm making dinner tonight. Can you get some bread on your way home? Thanks! Lisa»"
+      },
+      {
+        "text": "3. NOTICE AT A GYM: «Please take a towel with you. Showers are free for members.»"
+      },
+      {
+        "text": "4. EMAIL: «Dear Mr Brown, your table for four is booked for Friday at 7 p.m. Please call us if you are going to be late.»"
+      },
+      {
+        "text": "5. NOTE ON A FRIDGE: «Kids — don't eat the cake! It's for Grandma's birthday tomorrow. Mum»"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "test",
+      "kind": "test",
+      "title": "Перевірка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t0",
+          "title": "Перевірка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Змішаний тест на весь етап: go, get, do/make, have і лексика Units 8–11. Мета — побачити, що вже легко, а що варто повторити."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Тут же — завдання у форматі **A2 Key Reading Part 1**: короткі оголошення й повідомлення. Треба зрозуміти головне."
+            }
+          ],
+          "source": "Units 55–58 · Vocabulary Units 8–11"
+        },
+        {
+          "type": "exercise",
+          "id": "t1",
+          "title": "Тест: граматика",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "Let's go ___ a walk.",
+                "options": [
+                  "for",
+                  "on",
+                  "to"
+                ],
+                "answer": 0,
+                "explain": "Unit 55"
+              },
+              {
+                "q": "We're going ___ holiday in July.",
+                "options": [
+                  "on",
+                  "for",
+                  "in"
+                ],
+                "answer": 0,
+                "explain": "Unit 55"
+              },
+              {
+                "q": "I went ___ at six.",
+                "options": [
+                  "home",
+                  "to home"
+                ],
+                "answer": 0,
+                "explain": "Unit 55"
+              },
+              {
+                "q": "It's getting ___.",
+                "options": [
+                  "dark",
+                  "darkly"
+                ],
+                "answer": 0,
+                "explain": "Unit 56"
+              },
+              {
+                "q": "What time did you get ___ work?",
+                "options": [
+                  "to",
+                  "at"
+                ],
+                "answer": 0,
+                "explain": "Unit 56"
+              },
+              {
+                "q": "Sorry, I ___ a mistake.",
+                "options": [
+                  "made",
+                  "did"
+                ],
+                "answer": 0,
+                "explain": "Unit 57"
+              },
+              {
+                "q": "Have you ___ your homework?",
+                "options": [
+                  "done",
+                  "made"
+                ],
+                "answer": 0,
+                "explain": "Unit 57"
+              },
+              {
+                "q": "I ___ a shower every morning.",
+                "options": [
+                  "have",
+                  "have got"
+                ],
+                "answer": 0,
+                "explain": "Unit 58"
+              },
+              {
+                "q": "We ___ a great time at the party.",
+                "options": [
+                  "had",
+                  "got"
+                ],
+                "answer": 0,
+                "explain": "Unit 58"
+              },
+              {
+                "q": "Get ___ the bus at the station.",
+                "options": [
+                  "off",
+                  "out"
+                ],
+                "answer": 0,
+                "explain": "Unit 56"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t2",
+          "title": "Тест: лексика Units 8–11",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "— Thank you! — You're ___.",
+                "answers": [
+                  "welcome"
+                ]
+              },
+              {
+                "text": "— Achoo! — Bless ___!",
+                "answers": [
+                  "you"
+                ]
+              },
+              {
+                "text": "I'm ___. Can I have a glass of water?",
+                "answers": [
+                  "thirsty"
+                ]
+              },
+              {
+                "text": "This curry is too ___ for me. My mouth is on fire!",
+                "answers": [
+                  "spicy",
+                  "hot"
+                ]
+              },
+              {
+                "text": "Put the milk in the ___.",
+                "answers": [
+                  "fridge"
+                ]
+              },
+              {
+                "text": "Fry the eggs in a frying ___.",
+                "answers": [
+                  "pan"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "t3",
+          "title": "A2 Key Reading Part 1",
+          "mode": "read",
+          "task": "Прочитай п'ять коротких текстів. Для кожного обери, що він означає.",
+          "textId": "notices",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "t4",
+          "title": "A2 Key Reading Part 1: відповіді",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Що означає кожен текст?",
+            "items": [
+              {
+                "q": "1. The café…",
+                "options": [
+                  "is open today until 8 a.m.",
+                  "will open on Monday morning.",
+                  "is closed every Monday."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "2. Lisa wants Sam to…",
+                "options": [
+                  "make dinner.",
+                  "buy some bread.",
+                  "come home early."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "3. At the gym…",
+                "options": [
+                  "you need to bring a towel.",
+                  "towels are free.",
+                  "members must pay for showers."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "4. Mr Brown should call the restaurant if…",
+                "options": [
+                  "he wants to book a table.",
+                  "he is going to arrive late.",
+                  "he wants a table for four."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "5. The children…",
+                "options": [
+                  "can eat the cake today.",
+                  "must not eat the cake.",
+                  "need to buy a cake for Grandma."
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "побачити, що вже легко, а що варто повторити",
+            "виконати завдання у форматі іспиту A2 Key"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,826 @@
+{
+  "id": "A2-G12",
+  "schemaVersion": 1,
+  "title": "who, which, that",
+  "goal": "Пояснювати, про кого чи про що йдеться.",
+  "minutes": 30,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u52",
+      "kind": "grammar",
+      "title": "who",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "who — про людей",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Щоб **уточнити**, про кого чи про що мова, додаємо частину речення з **who / which / that** (= який, яка, яке, які). Це **відносні речення** (relative clauses).\n\n**who** — для **людей**."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "A doctor is a person **who** helps sick people.",
+                  "ua": "Лікар — це людина, яка допомагає хворим."
+                },
+                {
+                  "en": "I have a friend **who** lives in Canada.",
+                  "ua": "У мене є друг, який живе в Канаді."
+                },
+                {
+                  "en": "The woman **who** called you is my boss.",
+                  "ua": "Жінка, яка тобі дзвонила, — моя начальниця."
+                },
+                {
+                  "en": "People **who** work at night sleep in the day.",
+                  "ua": "Люди, які працюють уночі, сплять удень."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 101"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "which — про речі й тварин",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**which** — для **речей і тварин**."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "A fridge is a machine **which** keeps food cold.",
+                  "ua": "Холодильник — машина, яка зберігає їжу холодною."
+                },
+                {
+                  "en": "I lost the keys **which** were on the table.",
+                  "ua": "Я загубив ключі, які лежали на столі."
+                },
+                {
+                  "en": "We stayed in a hotel **which** had a big pool.",
+                  "ua": "Ми жили в готелі, у якому був великий басейн."
+                },
+                {
+                  "en": "It's a dog **which** loves children.",
+                  "ua": "Це собака, яка любить дітей."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Українське «який» не залежить від того, людина це чи річ. В англійській — залежить: людина → **who**, річ → **which**."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Для **місць** часто кажуть **where** (де, в якому): the town **where** I grew up, a café **where** you can work. Це те саме, що the town (that) I grew up **in**."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "that — універсальне",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**that** можна вживати **і для людей, і для речей**. У розмові це найчастіший варіант."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "who / which",
+                "that (теж правильно)"
+              ],
+              "rows": [
+                [
+                  "the man **who** lives next door",
+                  "the man **that** lives next door"
+                ],
+                [
+                  "the phone **which** I bought",
+                  "the phone **that** I bought"
+                ],
+                [
+                  "a film **which** made me cry",
+                  "a film **that** made me cry"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Не повторюй підмет після who / which / that: ~~the man who **he** lives next door~~ ✗. who вже замінює «він»."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "The man which lives next door…",
+                  "right": "The man **who** lives next door…",
+                  "why": "Людина — who (або that)."
+                },
+                {
+                  "wrong": "The car who I bought…",
+                  "right": "The car **which / that** I bought…",
+                  "why": "Річ — which / that."
+                },
+                {
+                  "wrong": "I have a friend who she lives in Rome.",
+                  "right": "I have a friend who **lives** in Rome.",
+                  "why": "Без повтору підмета."
+                },
+                {
+                  "wrong": "A cook is a person what cooks.",
+                  "right": "A cook is a person **who** cooks.",
+                  "why": "what тут не вживаємо."
+                },
+                {
+                  "wrong": "The film that I saw it was great.",
+                  "right": "The film that I saw **was** great.",
+                  "why": "Без зайвого it."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**who** — люди: a person **who** helps…",
+                "**which** — речі, тварини: a machine **which** keeps…",
+                "**that** — і люди, і речі",
+                "Місця — часто **where**: the town where I grew up",
+                "Не повторюй підмет: ~~who he lives~~"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "who, which чи that",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "A landlord is a person ___ rents a flat to you.",
+                "options": [
+                  "who",
+                  "which"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Find a flat ___ is close to your work.",
+                "options": [
+                  "which",
+                  "who"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I have a friend ___ lives in Canada.",
+                "options": [
+                  "who",
+                  "which"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "This is the phone ___ I bought last week.",
+                "options": [
+                  "that",
+                  "who"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A kettle is a thing ___ boils water.",
+                "options": [
+                  "which",
+                  "who"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The woman ___ called you is my boss.",
+                "options": [
+                  "who",
+                  "which"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I have a friend who lives in Rome.",
+                  "I have a friend who she lives in Rome."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Пошук квартири",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "I called the man ___ had put the ad online.",
+                "answers": [
+                  "who",
+                  "that"
+                ]
+              },
+              {
+                "text": "He showed me a flat ___ was smaller than in the photos.",
+                "answers": [
+                  "which",
+                  "that"
+                ]
+              },
+              {
+                "text": "The people ___ lived there before had left all their furniture.",
+                "answers": [
+                  "who",
+                  "that"
+                ]
+              },
+              {
+                "text": "There was a kitchen with a window ___ didn't open.",
+                "answers": [
+                  "which",
+                  "that"
+                ]
+              },
+              {
+                "text": "I'm looking for a place ___ I can work from home. (де)",
+                "answers": [
+                  "where"
+                ]
+              },
+              {
+                "text": "In the end I found a landlord ___ lets me keep my cat.",
+                "answers": [
+                  "who",
+                  "that"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "The woman which lives upstairs plays the piano at night.",
+                "answers": [
+                  "The woman who lives upstairs plays the piano at night.",
+                  "The woman that lives upstairs plays the piano at night."
+                ],
+                "explain": "людина — who"
+              },
+              {
+                "wrong": "I've lost the keys who were on the table.",
+                "answers": [
+                  "I've lost the keys that were on the table.",
+                  "I've lost the keys which were on the table."
+                ],
+                "explain": "річ — that / which"
+              },
+              {
+                "wrong": "The man who he sold me this car has disappeared.",
+                "answers": [
+                  "The man who sold me this car has disappeared."
+                ],
+                "explain": "без he"
+              },
+              {
+                "wrong": "What's the name of the company who made this phone? (річ)",
+                "answers": [
+                  "What's the name of the company that made this phone?",
+                  "What's the name of the company which made this phone?"
+                ],
+                "explain": "that / which"
+              },
+              {
+                "wrong": "People which work at night need more sleep.",
+                "answers": [
+                  "People who work at night need more sleep.",
+                  "People that work at night need more sleep."
+                ],
+                "explain": "люди — who"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Я шукаю когось, хто може полагодити опалення.",
+                "answers": [
+                  "I'm looking for somebody who can fix the heating.",
+                  "I'm looking for someone who can fix the heating.",
+                  "I'm looking for someone who can repair the heating."
+                ]
+              },
+              {
+                "ua": "Це той автобус, який їде до аеропорту?",
+                "answers": [
+                  "Is this the bus that goes to the airport?",
+                  "Is this the bus which goes to the airport?"
+                ]
+              },
+              {
+                "ua": "Лікар, який мене оглядав, говорив українською.",
+                "answers": [
+                  "The doctor who examined me spoke Ukrainian.",
+                  "The doctor that examined me spoke Ukrainian."
+                ]
+              },
+              {
+                "ua": "Мені не подобаються фільми, які погано закінчуються.",
+                "answers": [
+                  "I don't like films that end badly.",
+                  "I don't like films which end badly.",
+                  "I don't like films that have a sad ending."
+                ]
+              },
+              {
+                "ua": "Місто, де я виріс, дуже змінилося.",
+                "answers": [
+                  "The town where I grew up has changed a lot.",
+                  "The city where I grew up has changed a lot."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Опиши без назви",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Загадки.",
+            "task": "Напиши 4 «загадки»: опиши людину або річ з who / which / that, не називаючи її (It's a person who… / It's a thing which…).",
+            "target": "Relative clauses with who / which / that.",
+            "count": 4,
+            "examples": [
+              "It's a person who repairs cars.",
+              "It's a thing which you use to open a door."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u53",
+      "kind": "grammar",
+      "title": "без who",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Коли who / that можна пропустити",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Порівняй два речення:\n\n**1.** The man **who called** me. — who = **підмет** (він дзвонив).\n\n**2.** The man **(who) I called**. — тут є свій підмет **I**, а who = **додаток** (я дзвонив йому).\n\nКоли після who / which / that **є інший підмет**, ці слова можна **пропустити**. У розмові їх зазвичай пропускають."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Можна пропустити",
+                "Не можна пропустити"
+              ],
+              "rows": [
+                [
+                  "the book (that) **I** read",
+                  "the book **that** won the prize"
+                ],
+                [
+                  "the people (who) **we** met",
+                  "the people **who** live here"
+                ],
+                [
+                  "the hotel (which) **we** stayed at",
+                  "the hotel **which** has a pool"
+                ]
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 102"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Приклади: the people we met",
+          "blocks": [
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "The people **we met** in Rome were very friendly.",
+                  "ua": "Люди, з якими ми познайомилися в Римі, були дуже привітні."
+                },
+                {
+                  "en": "Did you like the film **you saw** yesterday?",
+                  "ua": "Тобі сподобався фільм, який ти бачив учора?"
+                },
+                {
+                  "en": "The cake **she made** was delicious.",
+                  "ua": "Торт, який вона спекла, був смачний."
+                },
+                {
+                  "en": "Is this the jacket **you bought** online?",
+                  "ua": "Це та куртка, яку ти купив онлайн?"
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Перевірка: чи стоїть одразу після іменника **новий підмет** (I, you, she, we, my friend…)? Якщо так — who / that можна прибрати."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Прийменник у кінці: the hotel we stayed at",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Українською прийменник стоїть **перед** «який»: готель, **в** якому ми жили. В англійській у розмові прийменник іде **в кінець** — і who / which пропускаємо."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Українською",
+                "Англійською (розмовно)"
+              ],
+              "rows": [
+                [
+                  "готель, **в** якому ми жили",
+                  "the hotel we stayed **at**"
+                ],
+                [
+                  "людина, **з** якою я говорив",
+                  "the man I spoke **to**"
+                ],
+                [
+                  "музика, **яку** ти слухаєш",
+                  "the music you listen **to**"
+                ],
+                [
+                  "квартира, **в** якій вони живуть",
+                  "the flat they live **in**"
+                ],
+                [
+                  "подруга, **з** якою я їздила",
+                  "the friend I travelled **with**"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "The hotel **we stayed at** was by the sea.",
+                  "ua": "Готель, у якому ми жили, був біля моря."
+                },
+                {
+                  "en": "Who's the girl **you were talking to**?",
+                  "ua": "Хто та дівчина, з якою ти розмовляв?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "The hotel we stayed was great.",
+                  "right": "The hotel we stayed **at** was great.",
+                  "why": "Прийменник — у кінці."
+                },
+                {
+                  "wrong": "The people we met them were nice.",
+                  "right": "The people we met were nice.",
+                  "why": "Без повтору them."
+                },
+                {
+                  "wrong": "The man lives next door is a doctor.",
+                  "right": "The man **who** lives next door is a doctor.",
+                  "why": "who — підмет, не пропускаємо."
+                },
+                {
+                  "wrong": "the flat in we live",
+                  "right": "the flat we live **in**",
+                  "why": "Прийменник — у кінці."
+                },
+                {
+                  "wrong": "The film I saw it was boring.",
+                  "right": "The film I saw was boring.",
+                  "why": "Без it."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "who / that / which можна пропустити, якщо далі **свій підмет**: the people (who) **we** met",
+                "Не пропускаємо, якщо who = підмет: the man **who** lives here",
+                "Прийменник — **у кінці**: the hotel we stayed **at**",
+                "Не повторюй додаток: ~~the film I saw it~~"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "the hotel we stayed at",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне речення.",
+            "items": [
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "The hotel we stayed at was small.",
+                  "The hotel we stayed was small."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "The people we met were friendly.",
+                  "The people we met them were friendly."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "The man who lives next door is a doctor.",
+                  "The man lives next door is a doctor."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "Who's the girl you were talking to?",
+                  "Who's the girl you were talking?"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "The flat they live in is big.",
+                  "The flat in they live is big."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "Did you like the film you saw?",
+                  "Did you like the film you saw it?"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "У якому реченні who / that НЕ можна пропустити?",
+                "options": [
+                  "The woman who owns the hotel cooks breakfast.",
+                  "The woman (who) we met cooks breakfast."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Фото з відпустки",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "This is the café ___ told you about. (я)",
+                "answers": [
+                  "I"
+                ]
+              },
+              {
+                "text": "The woman we met there is still ___ friend. (наш)",
+                "answers": [
+                  "our"
+                ]
+              },
+              {
+                "text": "The food ___ ate was amazing, but very spicy. (ми)",
+                "answers": [
+                  "we"
+                ]
+              },
+              {
+                "text": "That's the boat we travelled ___. (на якому)",
+                "answers": [
+                  "on",
+                  "in"
+                ]
+              },
+              {
+                "text": "And here's the hotel we stayed ___ for the last two nights.",
+                "answers": [
+                  "at",
+                  "in"
+                ]
+              },
+              {
+                "text": "Everything we ___ that week was cheap, except the drinks. (buy)",
+                "answers": [
+                  "bought"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "The film we saw it last night was too long.",
+                "answers": [
+                  "The film we saw last night was too long."
+                ],
+                "explain": "без it"
+              },
+              {
+                "wrong": "Is this the book you were looking?",
+                "answers": [
+                  "Is this the book you were looking for?"
+                ],
+                "explain": "look for"
+              },
+              {
+                "wrong": "The people I work are very friendly.",
+                "answers": [
+                  "The people I work with are very friendly."
+                ],
+                "explain": "work with"
+              },
+              {
+                "wrong": "Did you like the present I gave you it?",
+                "answers": [
+                  "Did you like the present I gave you?"
+                ],
+                "explain": "без it"
+              },
+              {
+                "wrong": "The music he was listening was terrible.",
+                "answers": [
+                  "The music he was listening to was terrible."
+                ],
+                "explain": "listen to"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Сукня, яку вона купила, завелика для неї.",
+                "answers": [
+                  "The dress she bought is too big for her.",
+                  "The dress that she bought is too big for her."
+                ]
+              },
+              {
+                "ua": "Як звати хлопця, з яким ти розмовляв?",
+                "answers": [
+                  "What's the name of the boy you were talking to?",
+                  "What's the name of the guy you were talking to?",
+                  "What's the name of the guy you talked to?"
+                ]
+              },
+              {
+                "ua": "Усе, що він сказав, було правдою.",
+                "answers": [
+                  "Everything he said was true.",
+                  "Everything that he said was true."
+                ]
+              },
+              {
+                "ua": "Пляж, на який ми їздили щоліта, закрили.",
+                "answers": [
+                  "The beach we used to go to every summer has closed.",
+                  "The beach we went to every summer has closed.",
+                  "The beach we used to go to every summer has been closed."
+                ]
+              },
+              {
+                "ua": "Я ще не прочитав листа, якого ти надіслав.",
+                "answers": [
+                  "I haven't read the email you sent yet.",
+                  "I haven't read the letter you sent yet.",
+                  "I haven't read the email you sent me yet."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твоя поїздка",
+          "exercise": {
+            "kind": "free",
+            "instruction": "the hotel we stayed at…",
+            "task": "Напиши 4 речення про поїздку: the place we stayed at, the people we met, the food we tried, the best thing we saw.",
+            "target": "Relative clauses without who/that; preposition at the end.",
+            "count": 4,
+            "examples": [
+              "The hotel we stayed at was in the old town.",
+              "The people we met were very friendly."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "вживати who для людей, which для речей, that — для обох",
+            "не повторювати підмет після who",
+            "пропускати who / that, коли далі свій підмет: the people we met",
+            "ставити прийменник у кінці: the hotel we stayed at"
+          ]
+        }
+      ]
+    }
+  ]
+}

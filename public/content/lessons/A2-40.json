@@ -1,0 +1,633 @@
+{
+  "id": "A2-40",
+  "schemaVersion": 1,
+  "title": "go — вирази",
+  "goal": "Тема слів: go — вирази.",
+  "minutes": 35,
+  "texts": {
+    "weekend40": [
+      {
+        "text": "Weekend trip: Copenhagen or Gothenburg?"
+      },
+      {
+        "text": "Both cities are about three hours from Stockholm by train or plane, and both are great for a weekend. So which should you choose?"
+      },
+      {
+        "text": "Copenhagen is bigger and busier. There are more museums, more restaurants and more nightlife. But it's also more expensive — hotels aren't as cheap as in Gothenburg, and a dinner can cost twice as much."
+      },
+      {
+        "text": "Gothenburg isn't as famous as Copenhagen, but it's friendlier and more relaxed. The seafood is just as good, and you can take a boat to the islands for the price of a bus ticket."
+      },
+      {
+        "text": "Our advice: if you love city life and shopping, go to Copenhagen. If you want something quieter and cheaper, Gothenburg is the same distance — and you won't be disappointed."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай than.",
+            "items": [
+              {
+                "q": "He's older ___ me.",
+                "options": [
+                  "than",
+                  "then"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She's ___ more confident than me.",
+                "options": [
+                  "much",
+                  "very"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We had an ___ about money.",
+                "options": [
+                  "argument",
+                  "discussion fight"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We get ___ well.",
+                "options": [
+                  "on",
+                  "in"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: go — вирази",
+          "source": "English Vocabulary in Use: Elementary — Unit 39 Go / went / gone",
+          "groups": [
+            {
+              "title": "Рух і подорожі",
+              "words": [
+                {
+                  "en": "go abroad",
+                  "ua": "їхати за кордон",
+                  "example": "We go abroad every summer.",
+                  "exampleUa": "Щоліта ми їдемо за кордон.",
+                  "core": true
+                },
+                {
+                  "en": "go away (for the weekend)",
+                  "ua": "поїхати кудись (на вихідні)",
+                  "example": "We're going away for the weekend.",
+                  "exampleUa": "Ми їдемо кудись на вихідні.",
+                  "core": true
+                },
+                {
+                  "en": "go back",
+                  "ua": "повернутися",
+                  "example": "I want to go back to Lviv one day.",
+                  "exampleUa": "Колись я хочу повернутися до Львова.",
+                  "core": true
+                },
+                {
+                  "en": "go out (with friends)",
+                  "ua": "піти розважитися (з друзями)",
+                  "example": "We go out every Friday.",
+                  "exampleUa": "Щоп'ятниці ми кудись виходимо.",
+                  "core": true
+                },
+                {
+                  "en": "go for a drive / a ride",
+                  "ua": "поїхати покататися",
+                  "example": "Let's go for a drive in the country.",
+                  "exampleUa": "Поїдьмо покатаємося за місто."
+                }
+              ]
+            },
+            {
+              "title": "go = ставати",
+              "words": [
+                {
+                  "en": "go wrong",
+                  "ua": "піти не так",
+                  "example": "Everything went wrong today!",
+                  "exampleUa": "Сьогодні все пішло не так!",
+                  "core": true
+                },
+                {
+                  "en": "go bad / go off",
+                  "ua": "зіпсуватися (про їжу)",
+                  "example": "The milk has gone off.",
+                  "exampleUa": "Молоко скисло.",
+                  "core": true
+                },
+                {
+                  "en": "go grey",
+                  "ua": "сивіти",
+                  "example": "My dad is going grey.",
+                  "exampleUa": "Тато сивіє.",
+                  "core": true
+                },
+                {
+                  "en": "go quiet",
+                  "ua": "замовкнути",
+                  "example": "The room went quiet.",
+                  "exampleUa": "У кімнаті стало тихо."
+                },
+                {
+                  "en": "go crazy",
+                  "ua": "збожеволіти",
+                  "example": "The fans went crazy.",
+                  "exampleUa": "Фанати шаленіли."
+                }
+              ]
+            },
+            {
+              "title": "Як пройшло",
+              "words": [
+                {
+                  "en": "go well / go badly",
+                  "ua": "пройти добре / погано",
+                  "example": "How did the interview go? — It went well.",
+                  "exampleUa": "Як пройшла співбесіда? — Добре.",
+                  "core": true
+                },
+                {
+                  "en": "go up / go down",
+                  "ua": "зростати / знижуватися (ціни)",
+                  "example": "Prices went up again.",
+                  "exampleUa": "Ціни знову зросли.",
+                  "core": true
+                },
+                {
+                  "en": "go on",
+                  "ua": "тривати, продовжуватися",
+                  "example": "The meeting went on for three hours.",
+                  "exampleUa": "Нарада тривала три години.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "went і gone",
+              "words": [
+                {
+                  "en": "go — went — gone",
+                  "ua": "йти — пішов — пішов (3-тя форма)",
+                  "example": "She went to Kyiv yesterday.",
+                  "exampleUa": "Вона вчора поїхала до Києва."
+                },
+                {
+                  "en": "has gone to / has been to",
+                  "ua": "поїхав і ще там / був і повернувся",
+                  "example": "Tom has gone to Spain. (він там) / I've been to Spain. (я був)",
+                  "exampleUa": "Том поїхав до Іспанії. / Я був в Іспанії.",
+                  "note": "gone — ще не повернувся; been — вже повернувся.",
+                  "core": true
+                },
+                {
+                  "en": "be gone",
+                  "ua": "зникнути, закінчитися",
+                  "example": "My wallet is gone!",
+                  "exampleUa": "Мій гаманець зник!"
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "How did it go?",
+                  "ua": "Як пройшло?",
+                  "example": "You had an exam today? How did it go?",
+                  "exampleUa": "У тебе сьогодні був іспит? Як пройшло?",
+                  "core": true
+                },
+                {
+                  "en": "Go ahead!",
+                  "ua": "Давай! Прошу!",
+                  "example": "— Can I use your phone? — Sure, go ahead.",
+                  "exampleUa": "— Можна твій телефон? — Звісно, бери.",
+                  "core": true
+                },
+                {
+                  "en": "Where shall we go?",
+                  "ua": "Куди поїдемо?",
+                  "example": "Where shall we go this weekend?",
+                  "exampleUa": "Куди поїдемо на вихідних?",
+                  "core": true
+                },
+                {
+                  "en": "It's worth going.",
+                  "ua": "Варто поїхати.",
+                  "example": "It's far, but it's worth going.",
+                  "exampleUa": "Далеко, але варто поїхати.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "— Can I use your charger? — Sure, go ___!",
+                "answers": [
+                  "ahead"
+                ]
+              },
+              {
+                "text": "Something went ___ with my computer and I lost everything.",
+                "answers": [
+                  "wrong"
+                ]
+              },
+              {
+                "text": "Don't drink that milk. It's gone ___.",
+                "answers": [
+                  "off"
+                ]
+              },
+              {
+                "text": "— How did your interview ___? — Really well!",
+                "answers": [
+                  "go"
+                ]
+              },
+              {
+                "text": "Prices have gone ___ again. Everything is more expensive.",
+                "answers": [
+                  "up"
+                ]
+              },
+              {
+                "text": "My dad went ___ when he was only thirty. (посивів)",
+                "answers": [
+                  "grey"
+                ]
+              },
+              {
+                "text": "Leo isn't here. He's ___ to Rome and he'll be back on Monday.",
+                "answers": [
+                  "gone"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "go-вирази",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "The milk smells terrible. It's gone ___.",
+                "options": [
+                  "off",
+                  "out",
+                  "away"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Prices went ___ again — everything is more expensive.",
+                "options": [
+                  "up",
+                  "down",
+                  "off"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— How did the interview go? — It went ___!",
+                "options": [
+                  "well",
+                  "good",
+                  "nice"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We're going ___ for the weekend — to the sea.",
+                "options": [
+                  "away",
+                  "off",
+                  "out to"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "go + …",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай вираз з перекладом.",
+            "pairs": [
+              {
+                "left": "go wrong",
+                "right": "піти не так"
+              },
+              {
+                "left": "go out",
+                "right": "піти розважитися"
+              },
+              {
+                "left": "go back",
+                "right": "повернутися"
+              },
+              {
+                "left": "go grey",
+                "right": "сивіти"
+              },
+              {
+                "left": "go on",
+                "right": "тривати"
+              },
+              {
+                "left": "go abroad",
+                "right": "їхати за кордон"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "You had a test today? How did it ___?",
+                "answers": [
+                  "go"
+                ]
+              },
+              {
+                "text": "— Can I sit here? — Sure, go ___.",
+                "answers": [
+                  "ahead"
+                ]
+              },
+              {
+                "text": "Tom has ___ to Spain. He's there now.",
+                "answers": [
+                  "gone"
+                ]
+              },
+              {
+                "text": "It's far, but it's worth ___.",
+                "answers": [
+                  "going"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Усе пішло не так.",
+                "answers": [
+                  "Everything went wrong."
+                ]
+              },
+              {
+                "ua": "Ціни знову зросли.",
+                "answers": [
+                  "Prices went up again.",
+                  "Prices have gone up again."
+                ]
+              },
+              {
+                "ua": "Куди поїдемо на вихідних?",
+                "answers": [
+                  "Where shall we go at the weekend?",
+                  "Where shall we go this weekend?",
+                  "Where should we go this weekend?",
+                  "Where shall we go on the weekend?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твої поїздки",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про поїздки: куди ти їздиш на вихідні, чи часто буваєш за кордоном, коли щось пішло не так.",
+            "target": "go-expressions; not as…as.",
+            "count": 4,
+            "examples": [
+              "We often go away for the weekend.",
+              "Last summer everything went wrong — our flight was cancelled."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Два місця для вихідних",
+          "task": "Порівняй два місця для вихідних (міста, парки, курорти): що краще, що дешевше, що не таке цікаве (not as … as, the same as). Обери одне й поясни чому.",
+          "duration": "1–2 хв",
+          "questions": [
+            "Where do you like to go at the weekend?",
+            "Compare two places you know.",
+            "Which one is cheaper?",
+            "Is one of them not as interesting as the other?",
+            "Where shall we go this weekend?"
+          ],
+          "useGrammar": [
+            "as … as / not as … as",
+            "the same as",
+            "comparatives"
+          ],
+          "useWords": [
+            "go away",
+            "go well",
+            "worth going",
+            "go abroad"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: comparing two places for a weekend trip.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Where do you like to go at the weekend? Compare two places you know. Which one is cheaper? Is one of them not as interesting as the other? Where shall we go this weekend?\n- Encourage me to use: as … as / not as … as, the same as, comparatives, and the words: go away, go well, worth going, go abroad.\n- Also try to make me use these phrases: How did it go? | Go ahead! | Where shall we go? | It's worth going.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (as … as / not as … as, the same as, comparatives)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Копенгаген чи Гетеборг?",
+          "mode": "read",
+          "task": "Прочитай статтю. Яке місто радять для тихого відпочинку?",
+          "textId": "weekend40",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "How far are both cities from Stockholm?",
+                "options": [
+                  "about one hour",
+                  "about three hours",
+                  "about six hours"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Which city has more nightlife?",
+                "options": [
+                  "Copenhagen",
+                  "Gothenburg"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What does the article say about hotels in Copenhagen?",
+                "options": [
+                  "They're cheaper.",
+                  "They aren't as cheap as in Gothenburg.",
+                  "They're the same price."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is just as good in Gothenburg?",
+                "options": [
+                  "the shopping",
+                  "the seafood",
+                  "the museums"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who should choose Gothenburg?",
+                "options": [
+                  "people who love shopping",
+                  "people who want something quieter and cheaper",
+                  "people who love nightlife"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Порівняння в тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "hotels aren't as ___ as in Gothenburg",
+                "answers": [
+                  "cheap"
+                ]
+              },
+              {
+                "text": "Gothenburg isn't as ___ as Copenhagen",
+                "answers": [
+                  "famous"
+                ]
+              },
+              {
+                "text": "The seafood is just as ___",
+                "answers": [
+                  "good"
+                ]
+              },
+              {
+                "text": "Gothenburg is the ___ distance",
+                "answers": [
+                  "same"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "порівнювати два місця; вирази з go"
+          ]
+        }
+      ]
+    }
+  ]
+}

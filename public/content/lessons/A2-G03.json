@@ -1,0 +1,2724 @@
+{
+  "id": "A2-G03",
+  "schemaVersion": 1,
+  "title": "Займенники: I, me, my, mine",
+  "goal": "Усі форми займенників разом і присвійне 's.",
+  "minutes": 85,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u10",
+      "kind": "grammar",
+      "title": "I / me",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Дві форми займенника",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "В українській займенник змінюється за відмінками: я — мене — мені — мною. В англійській форм усього **дві**:\n\n**підмет** — хто робить дію: **I** like coffee. **She** works here.\n\n**додаток** — на кого спрямована дія, кому, з ким: She likes **me**. Come with **me**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Підмет (хто?)",
+                "Додаток (кого? кому? з ким?)",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "I",
+                  "**me**",
+                  "She called **me**."
+                ],
+                [
+                  "you",
+                  "**you**",
+                  "I'll help **you**."
+                ],
+                [
+                  "he",
+                  "**him**",
+                  "Do you know **him**?"
+                ],
+                [
+                  "she",
+                  "**her**",
+                  "I love **her**."
+                ],
+                [
+                  "it",
+                  "**it**",
+                  "I can't find **it**."
+                ],
+                [
+                  "we",
+                  "**us**",
+                  "Wait for **us**!"
+                ],
+                [
+                  "they",
+                  "**them**",
+                  "I put **them** in my bag."
+                ]
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 59"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Де ставимо форму додатка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Форма **me / him / her / us / them** стоїть у двох місцях:"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Місце",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "**після дієслова**",
+                  "I saw **him**. Call **me**! I love **them**."
+                ],
+                [
+                  "**після прийменника** (with, for, to, about, at…)",
+                  "with **me**, for **him**, to **them**, about **us**, at **her**"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Can you help **me**?",
+                  "ua": "Можеш мені допомогти?"
+                },
+                {
+                  "en": "This present is for **you**.",
+                  "ua": "Цей подарунок для тебе."
+                },
+                {
+                  "en": "I often talk to **them**.",
+                  "ua": "Я часто з ними розмовляю."
+                },
+                {
+                  "en": "— Where's Anna? — I'm waiting for **her**.",
+                  "ua": "— Де Анна? — Я на неї чекаю."
+                },
+                {
+                  "en": "Look at **us**!",
+                  "ua": "Подивись на нас!"
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Українські «мене, мені, мною» — усе це **me**. «Йому, його, ним» — **him**. «Їм, їх, ними» — **them**."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Речі теж замінюємо: it і them",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Українською про речі кажемо «він / вона / воно» за родом: «Де телефон? Я **його** не бачу». В англійській у речей роду **немає**: одна річ — **it**, кілька — **them**."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I like this song. Can you play **it** again?",
+                  "ua": "Мені подобається ця пісня. Постав її ще раз?"
+                },
+                {
+                  "en": "Where are my keys? I can't find **them**.",
+                  "ua": "Де мої ключі? Не можу їх знайти."
+                },
+                {
+                  "en": "— Do you like the jacket? — Yes, I love **it**!",
+                  "ua": "— Тобі подобається куртка? — Так, дуже!"
+                },
+                {
+                  "en": "My parents live in Kyiv. I call **them** every Sunday.",
+                  "ua": "Батьки живуть у Києві. Я дзвоню їм щонеділі."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Не плутай з людьми: про людей — he / she / him / her. Про речі й (зазвичай) тварин — **it**."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "This is for I.",
+                  "right": "This is for **me**.",
+                  "why": "Після прийменника — me."
+                },
+                {
+                  "wrong": "Me and Tom went out.",
+                  "right": "Tom **and I** went out.",
+                  "why": "Підмет — I (і ввічливо — себе в кінці)."
+                },
+                {
+                  "wrong": "I don't know he.",
+                  "right": "I don't know **him**.",
+                  "why": "Після дієслова — him."
+                },
+                {
+                  "wrong": "Where's my phone? I can't find him.",
+                  "right": "…I can't find **it**.",
+                  "why": "Річ — it."
+                },
+                {
+                  "wrong": "Can you help I?",
+                  "right": "Can you help **me**?",
+                  "why": "Після дієслова — me."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Підмет: **I, you, he, she, it, we, they**",
+                "Додаток: **me, you, him, her, it, us, them**",
+                "Після дієслова і після прийменника — **додаток**",
+                "Речі: одна — **it**, кілька — **them**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Підмет чи додаток",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний займенник.",
+            "items": [
+              {
+                "q": "I don't know ___. Who is he?",
+                "options": [
+                  "him",
+                  "he",
+                  "his"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ are my best friends.",
+                "options": [
+                  "They",
+                  "Them",
+                  "Their"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can you help ___ with this bag?",
+                "options": [
+                  "me",
+                  "I",
+                  "my"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where are my glasses? I can't find ___.",
+                "options": [
+                  "them",
+                  "it",
+                  "they"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "This present is for ___.",
+                "options": [
+                  "you",
+                  "your",
+                  "yours"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Anna and ___ went to the cinema.",
+                "options": [
+                  "I",
+                  "me",
+                  "my"
+                ],
+                "answer": 0,
+                "explain": "Підмет — I: Anna and I went…"
+              },
+              {
+                "q": "Wait for ___! We're coming.",
+                "options": [
+                  "us",
+                  "we",
+                  "our"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Загублений рюкзак",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "Olga left her backpack on the bus. The driver found ___ later.",
+                "answers": [
+                  "it"
+                ]
+              },
+              {
+                "text": "He called ___, because her number was inside.",
+                "answers": [
+                  "her"
+                ]
+              },
+              {
+                "text": "“Can you wait for ___?” she asked. “I'm on my way.”",
+                "answers": [
+                  "me"
+                ]
+              },
+              {
+                "text": "When she arrived, he was drinking tea with his colleagues. She thanked ___ all.",
+                "answers": [
+                  "them"
+                ]
+              },
+              {
+                "text": "“You've helped ___ so much,” she said about herself and her brother.",
+                "answers": [
+                  "us"
+                ]
+              },
+              {
+                "text": "Her brother and ___ have taken that bus every day since then. (вона)",
+                "answers": [
+                  "she"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Between you and I, this restaurant isn't very good.",
+                "answers": [
+                  "Between you and me, this restaurant isn't very good."
+                ],
+                "explain": "після прийменника — me"
+              },
+              {
+                "wrong": "Where are my glasses? I can't find it anywhere.",
+                "answers": [
+                  "Where are my glasses? I can't find them anywhere."
+                ],
+                "explain": "glasses — them"
+              },
+              {
+                "wrong": "Him and his wife have just bought a house.",
+                "answers": [
+                  "He and his wife have just bought a house."
+                ],
+                "explain": "підмет — he"
+              },
+              {
+                "wrong": "The film was great. Have you seen?",
+                "answers": [
+                  "The film was great. Have you seen it?"
+                ],
+                "explain": "потрібен додаток it"
+              },
+              {
+                "wrong": "They didn't invite Anna and I to the wedding.",
+                "answers": [
+                  "They didn't invite Anna and me to the wedding."
+                ],
+                "explain": "додаток — me"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Я купив квитки вчора, але забув їх удома.",
+                "answers": [
+                  "I bought the tickets yesterday, but I left them at home.",
+                  "I bought the tickets yesterday but left them at home."
+                ]
+              },
+              {
+                "ua": "Вона знає мене краще, ніж я знаю її.",
+                "answers": [
+                  "She knows me better than I know her."
+                ]
+              },
+              {
+                "ua": "Ця куртка мені замала. Хочеш її взяти?",
+                "answers": [
+                  "This jacket is too small for me. Do you want to take it?",
+                  "This jacket is too small for me. Do you want it?",
+                  "This jacket is too small for me. Would you like to take it?"
+                ]
+              },
+              {
+                "ua": "Якщо побачиш їх, скажи їм, що ми чекаємо.",
+                "answers": [
+                  "If you see them, tell them we're waiting.",
+                  "If you see them, tell them that we are waiting."
+                ]
+              },
+              {
+                "ua": "Він нам не дзвонив відтоді, як переїхав.",
+                "answers": [
+                  "He hasn't called us since he moved."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши про свій ранок.",
+            "task": "Напиши 4 речення про свій ранок, використовуючи it і them замість речей (ключі, телефон, зуби…) і him/her/them замість людей.",
+            "target": "Object pronouns: me, him, her, it, us, them.",
+            "count": 4,
+            "examples": [
+              "I take my keys and put them in my pocket.",
+              "I make breakfast for my son and take him to school."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u11",
+      "kind": "grammar",
+      "title": "my",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Присвійні слова",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Присвійні слова відповідають на запитання **чий?** і стоять **перед іменником**: **my** phone, **her** car, **their** house."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Особа",
+                "Чий?",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "I",
+                  "**my**",
+                  "**my** flat — моя квартира"
+                ],
+                [
+                  "you",
+                  "**your**",
+                  "**your** bag — твоя / ваша сумка"
+                ],
+                [
+                  "he",
+                  "**his**",
+                  "**his** wife — його дружина"
+                ],
+                [
+                  "she",
+                  "**her**",
+                  "**her** husband — її чоловік"
+                ],
+                [
+                  "it",
+                  "**its**",
+                  "**its** food — його їжа (про тварину, річ)"
+                ],
+                [
+                  "we",
+                  "**our**",
+                  "**our** children — наші діти"
+                ],
+                [
+                  "they",
+                  "**their**",
+                  "**their** car — їхня машина"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**My** brother is a doctor.",
+                  "ua": "Мій брат — лікар."
+                },
+                {
+                  "en": "What's **your** name?",
+                  "ua": "Як тебе звати?"
+                },
+                {
+                  "en": "The dog is eating **its** food.",
+                  "ua": "Собака їсть свою їжу."
+                },
+                {
+                  "en": "**Our** flat is small.",
+                  "ua": "Наша квартира маленька."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 60"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "his чи her: за власником",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "В українській «його / її» залежить від власника — і в англійській так само. Але **рід самої речі неважливий** (в англійській його й немає)."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Українською",
+                "Англійською"
+              ],
+              "rows": [
+                [
+                  "**його** мама",
+                  "**his** mum"
+                ],
+                [
+                  "**її** тато",
+                  "**her** dad"
+                ],
+                [
+                  "**його** машина",
+                  "**his** car"
+                ],
+                [
+                  "**її** телефон",
+                  "**her** phone"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Дивись тільки на **власника**: чоловік → **his**, жінка → **her**, кілька людей → **their**. Що саме їм належить — неважливо."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Пастка: слово «свій»",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "В англійській **немає слова «свій»**. Замість нього ставимо присвійне слово **за власником**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Українською",
+                "Англійською"
+              ],
+              "rows": [
+                [
+                  "Вона взяла **свою** сумку.",
+                  "She took **her** bag."
+                ],
+                [
+                  "Він любить **свою** дружину.",
+                  "He loves **his** wife."
+                ],
+                [
+                  "Ми продали **свою** машину.",
+                  "We sold **our** car."
+                ],
+                [
+                  "Діти у **своїй** кімнаті.",
+                  "The children are in **their** room."
+                ],
+                [
+                  "Я забув **свій** телефон.",
+                  "I forgot **my** phone."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Також не пропускай присвійне слово там, де українською воно «зрозуміле»: «Я помив руки» → I washed **my** hands. «Він зламав ногу» → He broke **his** leg."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Слова, які звучать однаково, але пишуться по-різному:"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Слово",
+                "Значення"
+              ],
+              "rows": [
+                [
+                  "**its**",
+                  "його / її (про річ, тварину)"
+                ],
+                [
+                  "**it's**",
+                  "= it is / it has"
+                ],
+                [
+                  "**their**",
+                  "їхній"
+                ],
+                [
+                  "**there**",
+                  "там; there is"
+                ],
+                [
+                  "**they're**",
+                  "= they are"
+                ],
+                [
+                  "**your**",
+                  "твій"
+                ],
+                [
+                  "**you're**",
+                  "= you are"
+                ]
+              ]
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "She took his bag. (свою сумку)",
+                  "right": "She took **her** bag.",
+                  "why": "Власниця — жінка → her."
+                },
+                {
+                  "wrong": "I washed hands.",
+                  "right": "I washed **my** hands.",
+                  "why": "Частини тіла — з присвійним."
+                },
+                {
+                  "wrong": "The dog wagged it's tail.",
+                  "right": "The dog wagged **its** tail.",
+                  "why": "its без апострофа."
+                },
+                {
+                  "wrong": "Their going home.",
+                  "right": "**They're** going home.",
+                  "why": "they're = they are."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**my, your, his, her, its, our, their** + іменник",
+                "Вибір — за **власником**, а не за річчю",
+                "«свій» → **my / his / her / our / their**",
+                "its ≠ it's, their ≠ there ≠ they're"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Обери присвійне слово",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "Anna lives with ___ parents.",
+                "options": [
+                  "her",
+                  "his",
+                  "their"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Mark is washing ___ car.",
+                "options": [
+                  "his",
+                  "her",
+                  "its"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We love ___ new flat.",
+                "options": [
+                  "our",
+                  "us",
+                  "we"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The cat is playing with ___ toy.",
+                "options": [
+                  "its",
+                  "it's",
+                  "his"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My neighbours sold ___ house.",
+                "options": [
+                  "their",
+                  "there",
+                  "they're"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Is this ___ phone? — Yes, it's mine.",
+                "options": [
+                  "your",
+                  "you",
+                  "yours"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Olga often calls ___ brother.",
+                "options": [
+                  "her",
+                  "his",
+                  "she"
+                ],
+                "answer": 0,
+                "explain": "«своєму» → за власником: Olga → her"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Сусіди",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "The couple upstairs are selling ___ flat.",
+                "answers": [
+                  "their"
+                ]
+              },
+              {
+                "text": "She told me that ___ husband had found a job in Malmö.",
+                "answers": [
+                  "her"
+                ]
+              },
+              {
+                "text": "He's already left, but he forgot ___ bike here.",
+                "answers": [
+                  "his"
+                ]
+              },
+              {
+                "text": "Their dog is sad. It doesn't understand why ___ bowl isn't in the kitchen.",
+                "answers": [
+                  "its"
+                ]
+              },
+              {
+                "text": "We're going to miss them. They've always looked after ___ plants in summer. (наші)",
+                "answers": [
+                  "our"
+                ]
+              },
+              {
+                "text": "I gave them a present: a photo of ___ street. (наша)",
+                "answers": [
+                  "our"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "She was washing the hair when the phone rang.",
+                "answers": [
+                  "She was washing her hair when the phone rang."
+                ],
+                "explain": "частини тіла — з her"
+              },
+              {
+                "wrong": "My sister and his boyfriend are coming tomorrow.",
+                "answers": [
+                  "My sister and her boyfriend are coming tomorrow."
+                ],
+                "explain": "сестра → her"
+              },
+              {
+                "wrong": "The company has changed it's name.",
+                "answers": [
+                  "The company has changed its name."
+                ],
+                "explain": "its — без апострофа"
+              },
+              {
+                "wrong": "Have you done you homework yet?",
+                "answers": [
+                  "Have you done your homework yet?"
+                ],
+                "explain": "your"
+              },
+              {
+                "wrong": "People here don't lock they're doors.",
+                "answers": [
+                  "People here don't lock their doors."
+                ],
+                "explain": "their"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Він завжди губить свої ключі.",
+                "answers": [
+                  "He always loses his keys.",
+                  "He's always losing his keys."
+                ]
+              },
+              {
+                "ua": "Вона поклала свій телефон у його куртку.",
+                "answers": [
+                  "She put her phone in his jacket."
+                ]
+              },
+              {
+                "ua": "Кожен має принести свою чашку.",
+                "answers": [
+                  "Everyone should bring their own cup.",
+                  "Everybody has to bring their own cup.",
+                  "Everyone has to bring their own cup.",
+                  "Everyone should bring their cup."
+                ]
+              },
+              {
+                "ua": "Ми продали свою машину, а вони досі їздять на своїй старій.",
+                "answers": [
+                  "We sold our car, but they still drive their old one.",
+                  "We've sold our car, but they still drive their old one."
+                ]
+              },
+              {
+                "ua": "Кішка поранила лапу, коли гралася.",
+                "answers": [
+                  "The cat hurt its paw when it was playing.",
+                  "The cat hurt its paw while it was playing."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Опиши свою вітальню.",
+            "task": "Напиши 4 речення про свою вітальню чи кімнату й людей, з якими живеш: my sofa, our TV, his books, their plants…",
+            "target": "Possessive adjectives: my, your, his, her, its, our, their.",
+            "count": 4,
+            "examples": [
+              "Our living room is small but cosy.",
+              "My husband's books are on his bookshelf."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u12",
+      "kind": "grammar",
+      "title": "mine",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Whose? — Чий?",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Whose** — чий? чия? чиє? чиї? Можна ставити з іменником або без."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**Whose** bag is this?",
+                  "ua": "Чия це сумка?"
+                },
+                {
+                  "en": "**Whose** is this bag?",
+                  "ua": "Чия це сумка? (те саме)"
+                },
+                {
+                  "en": "**Whose** are these keys?",
+                  "ua": "Чиї це ключі?"
+                },
+                {
+                  "en": "**Whose** car did you take?",
+                  "ua": "Чию машину ти взяв?"
+                }
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "Відповідаємо: It's **mine**. / It's **Anna's**. / They're **ours**."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Не плутай **whose** (чий) і **who's** (= who is / who has): **Who's** that? — Хто це? **Whose** is that? — Чиє це?"
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 61"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "mine, yours, hers…",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Якщо іменник уже зрозумілий, щоб не повторювати його, вживаємо **mine, yours, his, hers, ours, theirs**. Вони стоять **без іменника**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "З іменником",
+                "Без іменника",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "my bag",
+                  "**mine**",
+                  "It's **my** bag. → It's **mine**."
+                ],
+                [
+                  "your bag",
+                  "**yours**",
+                  "Is this **yours**?"
+                ],
+                [
+                  "his bag",
+                  "**his**",
+                  "The car is **his**."
+                ],
+                [
+                  "her bag",
+                  "**hers**",
+                  "These keys are **hers**."
+                ],
+                [
+                  "our bag",
+                  "**ours**",
+                  "The house is **ours**."
+                ],
+                [
+                  "their bag",
+                  "**theirs**",
+                  "The dog is **theirs**."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "This isn't my coat. **Mine** is black.",
+                  "ua": "Це не моє пальто. Моє — чорне."
+                },
+                {
+                  "en": "Is this pen **yours** or **hers**?",
+                  "ua": "Ця ручка твоя чи її?"
+                },
+                {
+                  "en": "Your flat is bigger than **ours**.",
+                  "ua": "Ваша квартира більша за нашу."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "a friend of mine",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Щоб сказати «один з моїх друзів», англійською кажуть **a friend of mine** (не ~~a my friend~~)."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "She's **a friend of mine**.",
+                  "ua": "Вона моя подруга (одна з подруг)."
+                },
+                {
+                  "en": "I met **a colleague of his**.",
+                  "ua": "Я зустрів одного з його колег."
+                },
+                {
+                  "en": "Tom is **a friend of ours**.",
+                  "ua": "Том — наш друг."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**my friend** — конкретний друг, про якого ви обоє знаєте. **a friend of mine** — один з моїх друзів, якийсь."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "It's mine phone.",
+                  "right": "It's **my** phone. / It's **mine**.",
+                  "why": "mine — без іменника."
+                },
+                {
+                  "wrong": "Is this your's?",
+                  "right": "Is this **yours**?",
+                  "why": "Без апострофа."
+                },
+                {
+                  "wrong": "These keys are her's.",
+                  "right": "These keys are **hers**.",
+                  "why": "Без апострофа."
+                },
+                {
+                  "wrong": "She's a my friend.",
+                  "right": "She's **a friend of mine**.",
+                  "why": "a + my разом не можна."
+                },
+                {
+                  "wrong": "Who's is this?",
+                  "right": "**Whose** is this?",
+                  "why": "whose — чий."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**Whose** is this? / **Whose** bag is this?",
+                "**mine, yours, his, hers, ours, theirs** — **без іменника**",
+                "Без апострофа: yours, hers, ours, theirs",
+                "**a friend of mine**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "my чи mine",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну форму.",
+            "items": [
+              {
+                "q": "This is ___ book.",
+                "options": [
+                  "my",
+                  "mine"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "This book is ___.",
+                "options": [
+                  "mine",
+                  "my"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Is this bag ___?",
+                "options": [
+                  "yours",
+                  "your",
+                  "your's"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The red car is ___.",
+                "options": [
+                  "hers",
+                  "her",
+                  "her's"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ is this coat? — It's Tom's.",
+                "options": [
+                  "Whose",
+                  "Who",
+                  "Who's"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "They have a garden, but we don't. The garden is ___.",
+                "options": [
+                  "theirs",
+                  "their",
+                  "them"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She's an old friend of ___.",
+                "options": [
+                  "mine",
+                  "me",
+                  "my"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Чиє це все?",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "We've just cleaned the staffroom. ___ are these gloves? (чиї)",
+                "answers": [
+                  "Whose"
+                ]
+              },
+              {
+                "text": "They aren't ___. I've never seen them. (мої)",
+                "answers": [
+                  "mine"
+                ]
+              },
+              {
+                "text": "Maybe they're Ivan's. He said he had lost ___. (свої)",
+                "answers": [
+                  "his"
+                ]
+              },
+              {
+                "text": "And this umbrella? Is it ___, Kate? (твоя)",
+                "answers": [
+                  "yours"
+                ]
+              },
+              {
+                "text": "No, ___ is black. I left it at home. (моя)",
+                "answers": [
+                  "mine"
+                ]
+              },
+              {
+                "text": "The two girls from the night shift were looking for something. It could be ___. (їхнє)",
+                "answers": [
+                  "theirs"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Who's turn is it to make coffee?",
+                "answers": [
+                  "Whose turn is it to make coffee?"
+                ],
+                "explain": "whose — чий"
+              },
+              {
+                "wrong": "This isn't my jacket. My is blue.",
+                "answers": [
+                  "This isn't my jacket. Mine is blue."
+                ],
+                "explain": "без іменника — mine"
+              },
+              {
+                "wrong": "A friend of me works at that hotel.",
+                "answers": [
+                  "A friend of mine works at that hotel."
+                ],
+                "explain": "a friend of mine"
+              },
+              {
+                "wrong": "Is this car your or your brother's?",
+                "answers": [
+                  "Is this car yours or your brother's?"
+                ],
+                "explain": "yours"
+              },
+              {
+                "wrong": "Their flat is bigger than our.",
+                "answers": [
+                  "Their flat is bigger than ours."
+                ],
+                "explain": "ours"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Чия це була ідея — їхати взимку?",
+                "answers": [
+                  "Whose idea was it to go in winter?",
+                  "Whose idea was it to travel in winter?"
+                ]
+              },
+              {
+                "ua": "Мій ноутбук зламався, тож я працюю на її.",
+                "answers": [
+                  "My laptop is broken, so I'm using hers.",
+                  "My laptop has broken, so I'm working on hers.",
+                  "My laptop broke, so I'm using hers."
+                ]
+              },
+              {
+                "ua": "Наш потяг спізнився, а їхній прийшов вчасно.",
+                "answers": [
+                  "Our train was late, but theirs was on time.",
+                  "Our train was late, but theirs came on time."
+                ]
+              },
+              {
+                "ua": "Один мій друг переїхав до Норвегії.",
+                "answers": [
+                  "A friend of mine has moved to Norway.",
+                  "A friend of mine moved to Norway.",
+                  "One of my friends has moved to Norway."
+                ]
+              },
+              {
+                "ua": "Не бери цей рюкзак, він не твій.",
+                "answers": [
+                  "Don't take this backpack. It isn't yours.",
+                  "Don't take that backpack, it's not yours."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Уяви ситуацію в офісі.",
+            "task": "Напиши 4 короткі репліки-діалог в офісі: хтось знайшов речі, і ви з'ясовуєте, чиї вони (Whose…? It's mine / It's not hers…).",
+            "target": "Whose; possessive pronouns: mine, yours, his, hers, ours, theirs.",
+            "count": 4,
+            "examples": [
+              "— Whose phone is this?",
+              "— It isn't mine. I think it's Kate's."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u13",
+      "kind": "grammar",
+      "title": "разом",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Уся система разом",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Ми вивчили всі форми займенників. Тепер зводимо їх в одну таблицю: у кожної особи **чотири** форми."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Хто? (підмет)",
+                "Кого? кому?",
+                "Чий? + іменник",
+                "Чий? без іменника"
+              ],
+              "rows": [
+                [
+                  "I",
+                  "me",
+                  "my",
+                  "mine"
+                ],
+                [
+                  "you",
+                  "you",
+                  "your",
+                  "yours"
+                ],
+                [
+                  "he",
+                  "him",
+                  "his",
+                  "his"
+                ],
+                [
+                  "she",
+                  "her",
+                  "her",
+                  "hers"
+                ],
+                [
+                  "it",
+                  "it",
+                  "its",
+                  "—"
+                ],
+                [
+                  "we",
+                  "us",
+                  "our",
+                  "ours"
+                ],
+                [
+                  "they",
+                  "them",
+                  "their",
+                  "theirs"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**I** know **him**. **He** knows **me**.",
+                  "ua": "Я знаю його. Він знає мене."
+                },
+                {
+                  "en": "**My** car is old. **His** is new.",
+                  "ua": "Моя машина стара. Його — нова."
+                },
+                {
+                  "en": "**We** met **them** at **their** house.",
+                  "ua": "Ми зустріли їх у них удома."
+                },
+                {
+                  "en": "The house is **theirs**, not **ours**.",
+                  "ua": "Будинок їхній, а не наш."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 62"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Як обрати форму: 4 запитання",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Запитай себе",
+                "Форма",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "1. Це **підмет** — хто робить дію?",
+                  "**I, he, she, we, they**",
+                  "**She** lives here."
+                ],
+                [
+                  "2. Стоїть **після дієслова чи прийменника**?",
+                  "**me, him, her, us, them**",
+                  "I saw **her**. With **her**."
+                ],
+                [
+                  "3. Стоїть **перед іменником** (чий?)",
+                  "**my, his, her, our, their**",
+                  "**Her** bag is red."
+                ],
+                [
+                  "4. Чий? — **без іменника**",
+                  "**mine, his, hers, ours, theirs**",
+                  "The red bag is **hers**."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Зверни увагу: **her** працює двічі — і як «її» (кого?: I saw **her**), і як «її» (чия?: **her** bag). А **his** — і перед іменником, і без нього."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "Me and my sister live in Lund.",
+                  "right": "My sister **and I** live in Lund.",
+                  "why": "Підмет — I."
+                },
+                {
+                  "wrong": "This is her's.",
+                  "right": "This is **hers**.",
+                  "why": "Без апострофа."
+                },
+                {
+                  "wrong": "I gave the book to she.",
+                  "right": "I gave the book to **her**.",
+                  "why": "Після прийменника — her."
+                },
+                {
+                  "wrong": "Mine car is red.",
+                  "right": "**My** car is red.",
+                  "why": "Перед іменником — my."
+                },
+                {
+                  "wrong": "Is this yours bag?",
+                  "right": "Is this **your** bag?",
+                  "why": "Перед іменником — your."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Підмет: I / he / she / we / they",
+                "Після дієслова й прийменника: me / him / her / us / them",
+                "Перед іменником: my / his / her / our / their",
+                "Без іменника: mine / his / hers / ours / theirs"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Обери форму",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну форму.",
+            "items": [
+              {
+                "q": "___ name is Sofia.",
+                "options": [
+                  "My",
+                  "Me",
+                  "Mine"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Jonas helps ___ with chemistry.",
+                "options": [
+                  "me",
+                  "my",
+                  "I"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "His notes are better than ___.",
+                "options": [
+                  "mine",
+                  "my",
+                  "me"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Dr Berg is ___ favourite teacher.",
+                "options": [
+                  "our",
+                  "us",
+                  "ours"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ always answers our questions.",
+                "options": [
+                  "She",
+                  "Her",
+                  "Hers"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "These books are ___, not yours.",
+                "options": [
+                  "ours",
+                  "our",
+                  "us"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I see ___ every day in class.",
+                "options": [
+                  "them",
+                  "their",
+                  "they"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Стара фотографія",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "Look at this photo. Do you recognise ___? (мене)",
+                "answers": [
+                  "me"
+                ]
+              },
+              {
+                "text": "I'm the tall one, and that's ___ best friend Lev.",
+                "answers": [
+                  "my"
+                ]
+              },
+              {
+                "text": "We were in the same class. Everyone knew ___. (нас)",
+                "answers": [
+                  "us"
+                ]
+              },
+              {
+                "text": "That guitar was ___, but I played it more than he did. (його)",
+                "answers": [
+                  "his"
+                ]
+              },
+              {
+                "text": "The girls behind us have sent me ___ photos too. (їхні)",
+                "answers": [
+                  "their"
+                ]
+              },
+              {
+                "text": "They look happier in ___ than we do in ours. (їхні)",
+                "answers": [
+                  "theirs"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "My phone is dead. Can I use your?",
+                "answers": [
+                  "My phone is dead. Can I use yours?"
+                ],
+                "explain": "без іменника — yours"
+              },
+              {
+                "wrong": "Him told me about the job, not she.",
+                "answers": [
+                  "He told me about the job, not her."
+                ],
+                "explain": "підмет he; далі — her"
+              },
+              {
+                "wrong": "We've lost ours tickets!",
+                "answers": [
+                  "We've lost our tickets!"
+                ],
+                "explain": "перед іменником — our"
+              },
+              {
+                "wrong": "I think this seat is my, not your.",
+                "answers": [
+                  "I think this seat is mine, not yours."
+                ],
+                "explain": "mine, yours"
+              },
+              {
+                "wrong": "Her and me have known each other since school.",
+                "answers": [
+                  "She and I have known each other since school."
+                ],
+                "explain": "підмет — she and I"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Вони позичили нам свою машину, бо наша не заводилася.",
+                "answers": [
+                  "They lent us their car because ours didn't start.",
+                  "They lent us their car because ours wouldn't start."
+                ]
+              },
+              {
+                "ua": "Її відповідь була кращою за мою.",
+                "answers": [
+                  "Her answer was better than mine."
+                ]
+              },
+              {
+                "ua": "Я показав йому свої фотографії, а він показав мені свої.",
+                "answers": [
+                  "I showed him my photos, and he showed me his.",
+                  "I showed him my pictures and he showed me his."
+                ]
+              },
+              {
+                "ua": "Чому ти не сказав їм, що це твоя помилка?",
+                "answers": [
+                  "Why didn't you tell them it was your mistake?",
+                  "Why didn't you tell them that it was your mistake?",
+                  "Why didn't you tell them it was your fault?"
+                ]
+              },
+              {
+                "ua": "Ці ключі не мої. Може, це її?",
+                "answers": [
+                  "These keys aren't mine. Maybe they're hers?",
+                  "These keys aren't mine. Maybe they are hers."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши про своє навчання.",
+            "task": "Напиши 4 речення про своє навчання (школа, університет чи курси) з різними формами: I/me/my/mine, we/us/our/ours, they/them/their.",
+            "target": "All pronoun forms: subject, object, possessive adjective, possessive pronoun.",
+            "count": 4,
+            "examples": [
+              "My favourite teacher was Mrs Koval.",
+              "She always helped me and my classmates."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u14",
+      "kind": "grammar",
+      "title": "myself",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "myself: дія на себе",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Зворотні займенники показують, що дія **повертається на того, хто її робить**: I cut **myself** — я порізався (порізав себе)."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Особа",
+                "Зворотний займенник"
+              ],
+              "rows": [
+                [
+                  "I",
+                  "**myself**"
+                ],
+                [
+                  "you (одна особа)",
+                  "**yourself**"
+                ],
+                [
+                  "he",
+                  "**himself**"
+                ],
+                [
+                  "she",
+                  "**herself**"
+                ],
+                [
+                  "it",
+                  "**itself**"
+                ],
+                [
+                  "we",
+                  "**ourselves**"
+                ],
+                [
+                  "you (кілька)",
+                  "**yourselves**"
+                ],
+                [
+                  "they",
+                  "**themselves**"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I cut **myself**.",
+                  "ua": "Я порізався."
+                },
+                {
+                  "en": "Did you hurt **yourself**?",
+                  "ua": "Ти забився?"
+                },
+                {
+                  "en": "She looked at **herself** in the mirror.",
+                  "ua": "Вона подивилася на себе в дзеркало."
+                },
+                {
+                  "en": "Help **yourselves**!",
+                  "ua": "Пригощайтеся! (кільком людям)"
+                },
+                {
+                  "en": "**Enjoy yourself!**",
+                  "ua": "Гарно проведи час!"
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 63"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "myself = сам, by myself = сам-один",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Друге значення — **сам, без допомоги**. Тоді myself підкреслює, що людина зробила щось власноруч."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I fixed the bike **myself**.",
+                  "ua": "Я сам полагодив велосипед."
+                },
+                {
+                  "en": "Did you make this cake **yourself**?",
+                  "ua": "Ти сама спекла цей торт?"
+                },
+                {
+                  "en": "I taught **myself** to cook.",
+                  "ua": "Я сам навчився готувати."
+                }
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "**by myself** = **сам-один, на самоті** або без нікого. Те саме значення — **on my own**: I live **on my own** = I live **by myself**."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I live **by myself**.",
+                  "ua": "Я живу сам."
+                },
+                {
+                  "en": "The kids made breakfast **by themselves**.",
+                  "ua": "Діти самі приготували сніданок."
+                },
+                {
+                  "en": "She travelled **by herself**.",
+                  "ua": "Вона подорожувала сама."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Пастка: українське «-ся»",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "В українській «-ся» дуже часте: вмиватися, одягатися, почуватися. **Більшість таких дієслів в англійській — без myself.**"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Українською",
+                "Англійською"
+              ],
+              "rows": [
+                [
+                  "я вмиваюся",
+                  "I **wash**"
+                ],
+                [
+                  "я голюся",
+                  "I **shave**"
+                ],
+                [
+                  "я одягаюся",
+                  "I **get dressed**"
+                ],
+                [
+                  "я почуваюся",
+                  "I **feel**"
+                ],
+                [
+                  "я розслабляюся",
+                  "I **relax**"
+                ],
+                [
+                  "я зустрічаюся з…",
+                  "I **meet**…"
+                ],
+                [
+                  "я концентруюся",
+                  "I **concentrate**"
+                ],
+                [
+                  "я хвилююся",
+                  "I **worry**"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "~~I feel myself tired.~~ → **I feel tired.** ~~I relax myself.~~ → **I relax.**"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "themselves чи each other + шпаргалка",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "themselves",
+                "each other"
+              ],
+              "rows": [
+                [
+                  "кожен — на себе",
+                  "один на одного"
+                ],
+                [
+                  "They looked at **themselves** in the mirror.",
+                  "They looked at **each other**."
+                ],
+                [
+                  "(кожен дивився на себе)",
+                  "(вони подивилися один на одного)"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Anna and Tom love **each other**.",
+                  "ua": "Анна й Том кохають одне одного."
+                },
+                {
+                  "en": "We help **each other**.",
+                  "ua": "Ми допомагаємо одне одному."
+                }
+              ]
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I feel myself tired.",
+                  "right": "I **feel** tired.",
+                  "why": "feel — без myself."
+                },
+                {
+                  "wrong": "I washed myself and dressed myself.",
+                  "right": "I **washed** and **got dressed**.",
+                  "why": "Без myself."
+                },
+                {
+                  "wrong": "They love themselves. (одне одного)",
+                  "right": "They love **each other**.",
+                  "why": "Одне одного — each other."
+                },
+                {
+                  "wrong": "He did it hisself.",
+                  "right": "He did it **himself**.",
+                  "why": "himself."
+                },
+                {
+                  "wrong": "Enjoy!",
+                  "right": "**Enjoy yourself** / **Have fun**!",
+                  "why": "enjoy потребує об'єкта."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "myself, yourself, himself, herself, itself, ourselves, yourselves, themselves",
+                "Дія на себе: I cut **myself**",
+                "Сам: I did it **myself**; сам-один: **by myself**",
+                "«-ся» ≠ myself: I feel, I relax, I get dressed",
+                "Одне одного — **each other**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Обери займенник",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I cut ___ with a knife.",
+                "options": [
+                  "myself",
+                  "me",
+                  "my"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She lives by ___.",
+                "options": [
+                  "herself",
+                  "her",
+                  "hers"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We painted the flat ___.",
+                "options": [
+                  "ourselves",
+                  "us",
+                  "ourself"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Enjoy ___ at the party, guys!",
+                "options": [
+                  "yourselves",
+                  "yourself",
+                  "you"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I usually ___ at seven.",
+                "options": [
+                  "get dressed",
+                  "dress myself",
+                  "dress me"
+                ],
+                "answer": 0,
+                "explain": "«одягаюся» — get dressed"
+              },
+              {
+                "q": "He taught ___ to swim.",
+                "options": [
+                  "himself",
+                  "him",
+                  "hisself"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Anna and Tom love ___ very much.",
+                "options": [
+                  "each other",
+                  "themselves",
+                  "theirselves"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Самостійне життя",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "When I moved out, I had to do everything ___. (сам)",
+                "answers": [
+                  "myself"
+                ]
+              },
+              {
+                "text": "Nobody helped me, so I painted the flat ___ myself.",
+                "answers": [
+                  "by"
+                ]
+              },
+              {
+                "text": "My sister cut ___ when she was opening a tin.",
+                "answers": [
+                  "herself"
+                ]
+              },
+              {
+                "text": "We bought ___ a small table and two chairs. (собі)",
+                "answers": [
+                  "ourselves"
+                ]
+              },
+              {
+                "text": "My friends came on Sunday and really enjoyed ___.",
+                "answers": [
+                  "themselves"
+                ]
+              },
+              {
+                "text": "They said, “You should be proud of ___!”",
+                "answers": [
+                  "yourself"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "He taught him to play the guitar from videos. (сам себе)",
+                "answers": [
+                  "He taught himself to play the guitar from videos."
+                ],
+                "explain": "сам себе — himself"
+              },
+              {
+                "wrong": "Relax yourself! We've got lots of time.",
+                "answers": [
+                  "Relax! We've got lots of time."
+                ],
+                "explain": "relax без yourself"
+              },
+              {
+                "wrong": "They've known themselves since they were five. (один одного)",
+                "answers": [
+                  "They've known each other since they were five."
+                ],
+                "explain": "один одного — each other"
+              },
+              {
+                "wrong": "I'm going to buy me a present for my birthday.",
+                "answers": [
+                  "I'm going to buy myself a present for my birthday."
+                ],
+                "explain": "собі — myself"
+              },
+              {
+                "wrong": "Did you go on holiday by your own?",
+                "answers": [
+                  "Did you go on holiday by yourself?",
+                  "Did you go on holiday on your own?"
+                ],
+                "explain": "by yourself / on your own"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Не допомагай йому, він має зробити це сам.",
+                "answers": [
+                  "Don't help him. He has to do it himself.",
+                  "Don't help him, he has to do it by himself.",
+                  "Don't help him, he must do it himself."
+                ]
+              },
+              {
+                "ua": "Ми познайомилися, коли працювали в тому самому кафе.",
+                "answers": [
+                  "We met when we were working in the same café.",
+                  "We met when we worked in the same café."
+                ]
+              },
+              {
+                "ua": "Обережно, не обпечися!",
+                "answers": [
+                  "Be careful, don't burn yourself!",
+                  "Careful, don't burn yourself."
+                ]
+              },
+              {
+                "ua": "Вони не розмовляють одне з одним уже тиждень.",
+                "answers": [
+                  "They haven't talked to each other for a week.",
+                  "They haven't spoken to each other for a week."
+                ]
+              },
+              {
+                "ua": "Вона живе сама відтоді, як діти виросли.",
+                "answers": [
+                  "She has lived alone since the children grew up.",
+                  "She's lived by herself since her children grew up.",
+                  "She has lived on her own since the children grew up."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Що ти робиш сам?",
+            "task": "Напиши 4 речення: що ти зробив або навчився робити сам (myself), що роблять самі твої діти чи друзі (by themselves), і коли ти поранився.",
+            "target": "Reflexive pronouns: myself, himself, themselves; by myself; teach yourself.",
+            "count": 4,
+            "examples": [
+              "I taught myself to edit videos.",
+              "Last year I painted my flat myself."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u15",
+      "kind": "grammar",
+      "title": "-'s",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "'s — чиє?",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Щоб сказати, **кому щось належить**, додаємо **'s** до імені чи слова-власника. Порядок слів — **навпаки** від українського: спочатку власник, потім річ."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Українською",
+                "Англійською"
+              ],
+              "rows": [
+                [
+                  "машина **Анни**",
+                  "**Anna's** car"
+                ],
+                [
+                  "дружина **мого брата**",
+                  "**my brother's** wife"
+                ],
+                [
+                  "ім'я **собаки**",
+                  "**the dog's** name"
+                ],
+                [
+                  "кабінет **лікаря**",
+                  "**the doctor's** office"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**Anna's** car is red.",
+                  "ua": "Машина Анни червона."
+                },
+                {
+                  "en": "My **brother's** wife is a doctor.",
+                  "ua": "Дружина мого брата — лікарка."
+                },
+                {
+                  "en": "What's your **dog's** name?",
+                  "ua": "Як звати твого собаку?"
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 64"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Однина, множина, двоє людей",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Випадок",
+                "Що додаємо",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "одна людина",
+                  "**'s**",
+                  "my **sister's** husband, **Tom's** flat"
+                ],
+                [
+                  "множина на -s",
+                  "тільки **'**",
+                  "my **parents'** house, the **students'** books"
+                ],
+                [
+                  "неправильна множина",
+                  "**'s**",
+                  "the **children's** toys, **men's** clothes, **people's** opinions"
+                ],
+                [
+                  "двоє людей разом",
+                  "**'s** після другого",
+                  "**Leo and Anna's** children (спільні)"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "This is my **parents'** dog.",
+                  "ua": "Це собака моїх батьків."
+                },
+                {
+                  "en": "The **children's** room is upstairs.",
+                  "ua": "Дитяча кімната нагорі."
+                },
+                {
+                  "en": "My **sister's** friends are nice.",
+                  "ua": "Друзі моєї сестри приємні. (одна сестра)"
+                },
+                {
+                  "en": "My **sisters'** friends are nice.",
+                  "ua": "Друзі моїх сестер приємні. (кілька сестер)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "'s чи of",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**'s** — переважно для **людей і тварин**. Для **речей, місць, частин чогось** частіше вживаємо **of**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "'s (люди, тварини)",
+                "of (речі)"
+              ],
+              "rows": [
+                [
+                  "**Anna's** phone",
+                  "the name **of the street**"
+                ],
+                [
+                  "the **dog's** food",
+                  "the end **of the film**"
+                ],
+                [
+                  "my **boss's** office",
+                  "the top **of the page**"
+                ],
+                [
+                  "**Tom's** idea",
+                  "the price **of the ticket**"
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "**'s** також означає «у когось удома / в закладі»: **at my sister's** — у сестри; **at the doctor's** — у лікаря; **at the hairdresser's** — у перукарні."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Не плутай три різні **'s**:\n\n**Anna's** car — машина Анни (чия)\n\n**Anna's** tired — Анна втомлена (= Anna **is**)\n\n**Anna's** got a car — в Анни є машина (= Anna **has**)\n\nЗа змістом завжди зрозуміло."
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "the car of Anna",
+                  "right": "**Anna's** car",
+                  "why": "Для людей — 's."
+                },
+                {
+                  "wrong": "my parents's house",
+                  "right": "my **parents'** house",
+                  "why": "Множина на -s — тільки апостроф."
+                },
+                {
+                  "wrong": "the childrens' toys",
+                  "right": "the **children's** toys",
+                  "why": "children — неправильна множина → 's."
+                },
+                {
+                  "wrong": "the street's name",
+                  "right": "the name **of the street**",
+                  "why": "Для речей — of."
+                },
+                {
+                  "wrong": "I was at my sister.",
+                  "right": "I was **at my sister's**.",
+                  "why": "У когось удома — 's."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Власник + **'s** + річ: Anna's car",
+                "Множина на -s: **parents'**; неправильна: **children's**",
+                "Речі — **of**: the end of the film",
+                "at my sister's, at the doctor's"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Обери правильну форму",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "This is ___ car.",
+                "options": [
+                  "Anna's",
+                  "Annas",
+                  "Anna"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My ___ house is near the sea.",
+                "options": [
+                  "parents'",
+                  "parent's",
+                  "parents's"
+                ],
+                "answer": 0,
+                "explain": "батьків (двох) — parents'"
+              },
+              {
+                "q": "The ___ toys are everywhere!",
+                "options": [
+                  "children's",
+                  "childrens'",
+                  "childs'"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What's the ___?",
+                "options": [
+                  "name of the street",
+                  "street's of name",
+                  "name street"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm staying at my ___ this week.",
+                "options": [
+                  "sister's",
+                  "sister",
+                  "sisters"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ children are Tim and Mia.",
+                "options": [
+                  "Leo and Anna's",
+                  "Leo's and Anna's",
+                  "Leo and Annas'"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Новосілля",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "We're having dinner at ___ tonight. (Tom — у Тома вдома)",
+                "answers": [
+                  "Tom's"
+                ]
+              },
+              {
+                "text": "He's just moved into his ___ old flat. (grandparents)",
+                "answers": [
+                  "grandparents'"
+                ]
+              },
+              {
+                "text": "The ___ room is full of toys, so be careful. (children)",
+                "answers": [
+                  "children's"
+                ]
+              },
+              {
+                "text": "I'm going to bring my ___ guitar, she doesn't mind. (sister)",
+                "answers": [
+                  "sister's"
+                ]
+              },
+              {
+                "text": "Do you remember the ___ of his street? (назва)",
+                "answers": [
+                  "name"
+                ]
+              },
+              {
+                "text": "___ boyfriend is coming too, but I've never met him. (Anna — чий?)",
+                "answers": [
+                  "Anna's"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "The end of film was really sad.",
+                "answers": [
+                  "The end of the film was really sad."
+                ],
+                "explain": "the end of the film"
+              },
+              {
+                "wrong": "We went on holiday in the van of my uncle.",
+                "answers": [
+                  "We went on holiday in my uncle's van."
+                ],
+                "explain": "людина → 's"
+              },
+              {
+                "wrong": "My parents' are going to visit us in May.",
+                "answers": [
+                  "My parents are going to visit us in May."
+                ],
+                "explain": "просто множина — без апострофа"
+              },
+              {
+                "wrong": "We stayed at my friends house for two weeks. (один друг)",
+                "answers": [
+                  "We stayed at my friend's house for two weeks."
+                ],
+                "explain": "friend's"
+              },
+              {
+                "wrong": "Have you read yesterdays newspaper?",
+                "answers": [
+                  "Have you read yesterday's newspaper?"
+                ],
+                "explain": "yesterday's"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Чоловік моєї сестри працює водієм уже десять років.",
+                "answers": [
+                  "My sister's husband has worked as a driver for ten years.",
+                  "My sister's husband has been working as a driver for ten years.",
+                  "My sister's husband has been a driver for ten years."
+                ]
+              },
+              {
+                "ua": "Я залишив куртку в Марка вдома.",
+                "answers": [
+                  "I left my jacket at Mark's.",
+                  "I left my jacket at Mark's house.",
+                  "I left my jacket at Mark's place."
+                ]
+              },
+              {
+                "ua": "Дах будинку пошкодила буря. (пасив)",
+                "answers": [
+                  "The roof of the house was damaged by the storm.",
+                  "The roof of the house was damaged by a storm."
+                ]
+              },
+              {
+                "ua": "Кімната хлопців більша, ніж кімната дівчат.",
+                "answers": [
+                  "The boys' room is bigger than the girls' room.",
+                  "The boys' room is bigger than the girls'."
+                ]
+              },
+              {
+                "ua": "Сьогоднішня зустріч почнеться о десятій.",
+                "answers": [
+                  "Today's meeting starts at ten.",
+                  "Today's meeting will start at ten."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Опиши свою родину й знайомих.",
+            "task": "Напиши 4 речення з 's: my brother's wife, my parents' house, Anna's job…",
+            "target": "Possessive 's / s'; of for things.",
+            "count": 4,
+            "examples": [
+              "My sister's husband is from Poland.",
+              "My parents' flat is in the city centre."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Кінець",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "розрізняти I/me, he/him, she/her, we/us, they/them",
+            "ставити форму додатка після дієслова й прийменника",
+            "вживати my, your, his, her, its, our, their",
+            "перекладати «свій» за власником: her bag, his wife",
+            "питати Whose is this? і відповідати It's mine / It's Anna's",
+            "розрізняти my і mine, your і yours…",
+            "обирати правильну з чотирьох форм: I / me / my / mine",
+            "вживати myself, yourself, himself, ourselves, themselves",
+            "казати by myself = сам",
+            "утворювати 's і s': Anna's job, my parents' house"
+          ]
+        }
+      ]
+    }
+  ]
+}

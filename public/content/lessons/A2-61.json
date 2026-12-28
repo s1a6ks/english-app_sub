@@ -1,0 +1,656 @@
+{
+  "id": "A2-61",
+  "schemaVersion": 1,
+  "title": "Іменник + прийменник",
+  "goal": "Тема слів: Іменник + прийменник.",
+  "minutes": 40,
+  "texts": {
+    "route": [
+      {
+        "speaker": "Tourist",
+        "voice": "airy",
+        "text": "Excuse me, how do I get to the castle from here?"
+      },
+      {
+        "speaker": "Local",
+        "voice": "rounded",
+        "text": "It's easy. Go out of the station and walk along the river for about five minutes."
+      },
+      {
+        "speaker": "Tourist",
+        "voice": "airy",
+        "text": "Along the river… OK."
+      },
+      {
+        "speaker": "Local",
+        "voice": "rounded",
+        "text": "Then go across the bridge — the old stone one, not the new one. After the bridge, go through the park."
+      },
+      {
+        "speaker": "Tourist",
+        "voice": "airy",
+        "text": "Through the park. Is it big?"
+      },
+      {
+        "speaker": "Local",
+        "voice": "rounded",
+        "text": "No, it's small. When you come out of the park, you'll see some steps. Go up the steps, past a little church, and the castle is right in front of you."
+      },
+      {
+        "speaker": "Tourist",
+        "voice": "airy",
+        "text": "How long does it take?"
+      },
+      {
+        "speaker": "Local",
+        "voice": "rounded",
+        "text": "About twenty minutes on foot. Or you can take bus 3 from the station — it goes round the hill to the castle gate."
+      },
+      {
+        "speaker": "Tourist",
+        "voice": "airy",
+        "text": "I'll walk. Thanks a lot!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай прийменники місця.",
+            "items": [
+              {
+                "q": "The cat is ___ the bed. (під)",
+                "options": [
+                  "under",
+                  "above"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The shop is opposite ___ station.",
+                "options": [
+                  "the",
+                  "of the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There's a car in front ___ the house.",
+                "options": [
+                  "of",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A very small room is ___.",
+                "options": [
+                  "tiny",
+                  "narrow"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: іменник + прийменник",
+          "source": "English Vocabulary in Use: Elementary — Unit 57 Words and prepositions",
+          "groups": [
+            {
+              "title": "Причина й зв'язок",
+              "words": [
+                {
+                  "en": "a reason for",
+                  "ua": "причина (чогось)",
+                  "example": "What's the reason for the delay?",
+                  "exampleUa": "Яка причина затримки?",
+                  "core": true
+                },
+                {
+                  "en": "a problem with",
+                  "ua": "проблема з",
+                  "example": "There's a problem with my phone.",
+                  "exampleUa": "У мене проблема з телефоном.",
+                  "core": true
+                },
+                {
+                  "en": "the difference between",
+                  "ua": "різниця між",
+                  "example": "What's the difference between 'say' and 'tell'?",
+                  "exampleUa": "Яка різниця між say і tell?",
+                  "core": true
+                },
+                {
+                  "en": "an example of",
+                  "ua": "приклад (чогось)",
+                  "example": "Can you give me an example of this?",
+                  "exampleUa": "Можеш дати приклад?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Документи й гроші",
+              "words": [
+                {
+                  "en": "an answer to",
+                  "ua": "відповідь на",
+                  "example": "I don't know the answer to this question.",
+                  "exampleUa": "Я не знаю відповіді на це запитання.",
+                  "core": true
+                },
+                {
+                  "en": "an invitation to",
+                  "ua": "запрошення на",
+                  "example": "I got an invitation to their wedding.",
+                  "exampleUa": "Я отримав запрошення на їхнє весілля.",
+                  "core": true
+                },
+                {
+                  "en": "a ticket for / to",
+                  "ua": "квиток на / до",
+                  "example": "a ticket for the concert / a ticket to Lviv",
+                  "exampleUa": "квиток на концерт / до Львова",
+                  "core": true
+                },
+                {
+                  "en": "a photo / a picture of",
+                  "ua": "фото / картинка (кого / чого)",
+                  "example": "This is a photo of my grandmother.",
+                  "exampleUa": "Це фото моєї бабусі.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Зміни й шляхи",
+              "words": [
+                {
+                  "en": "an increase / a fall in",
+                  "ua": "зростання / падіння (чогось)",
+                  "example": "There's been an increase in prices.",
+                  "exampleUa": "Ціни зросли.",
+                  "core": true
+                },
+                {
+                  "en": "the way to",
+                  "ua": "дорога до",
+                  "example": "Can you tell me the way to the station?",
+                  "exampleUa": "Підкажете дорогу до вокзалу?",
+                  "core": true
+                },
+                {
+                  "en": "the key to",
+                  "ua": "ключ від / до",
+                  "example": "Where's the key to the front door?",
+                  "exampleUa": "Де ключ від вхідних дверей?"
+                },
+                {
+                  "en": "a cure for",
+                  "ua": "ліки від",
+                  "example": "There's no cure for a cold.",
+                  "exampleUa": "Ліків від застуди немає."
+                }
+              ]
+            },
+            {
+              "title": "Почуття",
+              "words": [
+                {
+                  "en": "love of / for",
+                  "ua": "любов до",
+                  "example": "his love of music",
+                  "exampleUa": "його любов до музики"
+                },
+                {
+                  "en": "interest in",
+                  "ua": "інтерес до",
+                  "example": "She has a big interest in art.",
+                  "exampleUa": "Вона дуже цікавиться мистецтвом.",
+                  "core": true
+                },
+                {
+                  "en": "a need for",
+                  "ua": "потреба в",
+                  "example": "There's a need for more doctors.",
+                  "exampleUa": "Потрібно більше лікарів."
+                },
+                {
+                  "en": "respect for",
+                  "ua": "повага до",
+                  "example": "Show some respect for others.",
+                  "exampleUa": "Поважай інших."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Can you tell me the way to…?",
+                  "ua": "Підкажете дорогу до…?",
+                  "example": "Excuse me, can you tell me the way to the castle?",
+                  "exampleUa": "Перепрошую, підкажете дорогу до замку?",
+                  "core": true
+                },
+                {
+                  "en": "Is this the right way to…?",
+                  "ua": "Це правильна дорога до…?",
+                  "example": "Is this the right way to the station?",
+                  "exampleUa": "Це правильна дорога до вокзалу?",
+                  "core": true
+                },
+                {
+                  "en": "I'm lost.",
+                  "ua": "Я заблукав.",
+                  "example": "Sorry, I'm lost. Where's the bus station?",
+                  "exampleUa": "Вибачте, я заблукав. Де автовокзал?",
+                  "core": true
+                },
+                {
+                  "en": "It's about … minutes on foot.",
+                  "ua": "Близько … хвилин пішки.",
+                  "example": "It's about ten minutes on foot.",
+                  "exampleUa": "Хвилин десять пішки."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Excuse me, is this the right ___ to the station?",
+                "answers": [
+                  "way"
+                ]
+              },
+              {
+                "text": "What's the ___ between “say” and “tell”?",
+                "answers": [
+                  "difference"
+                ]
+              },
+              {
+                "text": "Nobody knew the answer ___ his question.",
+                "answers": [
+                  "to"
+                ]
+              },
+              {
+                "text": "There's a problem ___ the washing machine again.",
+                "answers": [
+                  "with"
+                ]
+              },
+              {
+                "text": "I got an ___ to their wedding last week.",
+                "answers": [
+                  "invitation"
+                ]
+              },
+              {
+                "text": "I think we're ___. We've already seen this church twice.",
+                "answers": [
+                  "lost"
+                ]
+              },
+              {
+                "text": "There must be a ___ for his strange behaviour. (причина)",
+                "answers": [
+                  "reason"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Іменник + прийменник",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери прийменник.",
+            "items": [
+              {
+                "q": "What's the reason ___ the delay?",
+                "options": [
+                  "for",
+                  "of",
+                  "to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There's a problem ___ my laptop.",
+                "options": [
+                  "with",
+                  "in",
+                  "of"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I don't know the answer ___ this question.",
+                "options": [
+                  "to",
+                  "for",
+                  "of"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "This is a photo ___ my grandmother.",
+                "options": [
+                  "of",
+                  "from",
+                  "about"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What's the difference ___ 'say' and 'tell'?",
+                "options": [
+                  "between",
+                  "of",
+                  "from"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Іменник + прийменник",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "an invitation to",
+                "right": "запрошення на"
+              },
+              {
+                "left": "an increase in",
+                "right": "зростання (чогось)"
+              },
+              {
+                "left": "interest in",
+                "right": "інтерес до"
+              },
+              {
+                "left": "an example of",
+                "right": "приклад (чогось)"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Excuse me, can you tell me the ___ to the station?",
+                "answers": [
+                  "way"
+                ]
+              },
+              {
+                "text": "Is this the right way ___ the castle?",
+                "answers": [
+                  "to"
+                ]
+              },
+              {
+                "text": "Sorry, I'm ___. Where's the bus station?",
+                "answers": [
+                  "lost"
+                ]
+              },
+              {
+                "text": "It's about ten minutes ___ foot.",
+                "answers": [
+                  "on"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Підкажете дорогу до вокзалу?",
+                "answers": [
+                  "Can you tell me the way to the station?",
+                  "Could you tell me the way to the station?"
+                ]
+              },
+              {
+                "ua": "У мене проблема з телефоном.",
+                "answers": [
+                  "I have a problem with my phone.",
+                  "I've got a problem with my phone.",
+                  "There's a problem with my phone."
+                ]
+              },
+              {
+                "ua": "Я заблукав.",
+                "answers": [
+                  "I'm lost.",
+                  "I am lost.",
+                  "I got lost."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Іменники з прийменниками",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення з виразами: a problem with, the reason for, an invitation to, a photo of, the way to.",
+            "target": "Nouns + prepositions; directions.",
+            "count": 4,
+            "examples": [
+              "I had a problem with my car last week.",
+              "I got an invitation to a wedding."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Поясни маршрут",
+          "task": "Рольова гра: турист питає, як дістатися до різних місць у твоєму місті. Пояснюй дорогу: go out of, along, across, through, up, past, round the corner.",
+          "duration": "1–2 хв",
+          "questions": [
+            "How do I get from the station to the city centre?",
+            "Is there a park on the way?",
+            "How long does it take on foot?",
+            "Can I take a bus?",
+            "What's the best way to get to your home?"
+          ],
+          "useGrammar": [
+            "along / across / through / up / past / into / out of"
+          ],
+          "useWords": [
+            "the way to",
+            "I'm lost",
+            "on foot",
+            "Is this the right way to…?"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: giving directions in my town (roleplay).\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: How do I get from the station to the city centre? Is there a park on the way? How long does it take on foot? Can I take a bus? What's the best way to get to your home?\n- Encourage me to use: along / across / through / up / past / into / out of, and the words: the way to, I'm lost, on foot, Is this the right way to…?.\n- Play a lost tourist. Ask me how to get to 3 different places, so I give detailed directions.\n- Also try to make me use these phrases: Can you tell me the way to…? | Is this the right way to…? | I'm lost. | It's about … minutes on foot.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (along / across / through / up / past / into / out of)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Дорога до замку: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Як дійти до замку?",
+          "textId": "route",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Where does the tourist start?",
+                "options": [
+                  "at the station",
+                  "at the park",
+                  "at the castle"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Which bridge should he cross?",
+                "options": [
+                  "the new one",
+                  "the old stone one",
+                  "either"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is after the bridge?",
+                "options": [
+                  "a church",
+                  "a park",
+                  "the steps"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does he walk past?",
+                "options": [
+                  "a little church",
+                  "a school",
+                  "a café"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How long does it take on foot?",
+                "options": [
+                  "10 minutes",
+                  "20 minutes",
+                  "30 minutes"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі прийменники руху.",
+          "textId": "route",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "Walk along the river."
+            },
+            {
+              "text": "Go across the bridge."
+            },
+            {
+              "text": "Go through the park."
+            },
+            {
+              "text": "Go up the steps, past a little church."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "пояснювати дорогу",
+            "іменник + прийменник: a problem with, the reason for, the way to"
+          ]
+        }
+      ]
+    }
+  ]
+}

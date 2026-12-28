@@ -1,0 +1,287 @@
+{
+  "id": "A2-C09",
+  "schemaVersion": 1,
+  "title": "Перевірка етапів 8 і 9",
+  "goal": "Перевірка етапів 8 і 9",
+  "minutes": 10,
+  "texts": {
+    "part3r": [
+      {
+        "text": "Mila's new life"
+      },
+      {
+        "text": "Two years ago, Mila Kovalenko worked in a bank in Kyiv. She had a good salary and a nice flat, but she wasn't happy. \"I sat at a computer for ten hours a day,\" she says. \"I never had enough time for the things I loved.\""
+      },
+      {
+        "text": "The thing she loved most was baking. Every weekend she made cakes for her friends, and everyone said they were the best cakes they'd ever eaten. \"One friend asked me to make a cake for her wedding,\" Mila says. \"That's when I started to think about it seriously.\""
+      },
+      {
+        "text": "Now Mila has a small bakery in Lund, in the south of Sweden. It isn't as big as the bakeries in the city centre, but it's always busy. Her most popular cake is a honey cake from her grandmother's recipe."
+      },
+      {
+        "text": "Life isn't easier than before — Mila gets up at four every morning and works six days a week. She earns less money than at the bank, too. \"But I'm much happier,\" she says. \"I'm not too tired to smile at the end of the day.\""
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "test",
+      "kind": "test",
+      "title": "Перевірка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t0",
+          "title": "Перевірка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Змішаний тест на етапи 8 і 9: прикметники й прислівники, вищий і найвищий ступінь, as … as, enough, too. Мета — побачити, що вже легко, а що варто повторити."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Тут же — завдання у форматі **A2 Key Reading Part 3**: один довший текст і 5 запитань з трьома варіантами. Спочатку прочитай увесь текст, потім запитання — і шукай відповідь у тексті, а не в пам'яті."
+            }
+          ],
+          "source": "Units 85–92 · Vocabulary Units 35–41"
+        },
+        {
+          "type": "exercise",
+          "id": "t1",
+          "title": "Тест: граматика",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I'm ___. Let's go out.",
+                "options": [
+                  "bored",
+                  "boring"
+                ],
+                "answer": 0,
+                "explain": "Unit 85"
+              },
+              {
+                "q": "She sings very ___.",
+                "options": [
+                  "well",
+                  "good"
+                ],
+                "answer": 0,
+                "explain": "Unit 86"
+              },
+              {
+                "q": "Life is ___ now.",
+                "options": [
+                  "more expensive",
+                  "expensiver"
+                ],
+                "answer": 0,
+                "explain": "Unit 87"
+              },
+              {
+                "q": "He's older ___ me.",
+                "options": [
+                  "than",
+                  "that"
+                ],
+                "answer": 0,
+                "explain": "Unit 88"
+              },
+              {
+                "q": "Lviv isn't as big ___ Kyiv.",
+                "options": [
+                  "as",
+                  "than"
+                ],
+                "answer": 0,
+                "explain": "Unit 89"
+              },
+              {
+                "q": "It was ___ day of my life.",
+                "options": [
+                  "the best",
+                  "the most good"
+                ],
+                "answer": 0,
+                "explain": "Unit 90"
+              },
+              {
+                "q": "The room isn't ___.",
+                "options": [
+                  "big enough",
+                  "enough big"
+                ],
+                "answer": 0,
+                "explain": "Unit 91"
+              },
+              {
+                "q": "There are ___ cars.",
+                "options": [
+                  "too many",
+                  "too much"
+                ],
+                "answer": 0,
+                "explain": "Unit 92"
+              },
+              {
+                "q": "You look ___.",
+                "options": [
+                  "tired",
+                  "tiredly"
+                ],
+                "answer": 0,
+                "explain": "Unit 85"
+              },
+              {
+                "q": "He's ___ older than me.",
+                "options": [
+                  "much",
+                  "very"
+                ],
+                "answer": 0,
+                "explain": "Unit 88"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t2",
+          "title": "Тест: лексика Units 35–41",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "What's ___ TV tonight?",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "The kitchen tap is ___.",
+                "answers": [
+                  "leaking"
+                ]
+              },
+              {
+                "text": "We should ___ plastic and paper.",
+                "answers": [
+                  "recycle"
+                ]
+              },
+              {
+                "text": "We had an ___ about money.",
+                "answers": [
+                  "argument"
+                ]
+              },
+              {
+                "text": "The milk has gone ___.",
+                "answers": [
+                  "off"
+                ]
+              },
+              {
+                "text": "Could you do me a ___?",
+                "answers": [
+                  "favour"
+                ]
+              },
+              {
+                "text": "I can't make ___ my mind.",
+                "answers": [
+                  "up"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "t3",
+          "title": "A2 Key Reading Part 3: нове життя Міли",
+          "mode": "read",
+          "task": "Прочитай текст уважно.",
+          "textId": "part3r",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "t4",
+          "title": "A2 Key Reading Part 3: запитання",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Why wasn't Mila happy in her old job?",
+                "options": [
+                  "Her salary was too low.",
+                  "She didn't have time for things she loved.",
+                  "Her flat was too small."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "When did Mila start to think seriously about baking?",
+                "options": [
+                  "when a friend asked for a wedding cake",
+                  "when she lost her job",
+                  "when she moved to Sweden"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What does the text say about Mila's bakery?",
+                "options": [
+                  "It's the biggest in Lund.",
+                  "It's smaller than the city-centre bakeries but always busy.",
+                  "It's in the city centre."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where is her most popular recipe from?",
+                "options": [
+                  "a cookbook",
+                  "her grandmother",
+                  "a Swedish friend"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How does Mila feel about her life now?",
+                "options": [
+                  "It's easier and she earns more.",
+                  "It's harder, but she's much happier.",
+                  "She wants to go back to the bank."
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "побачити, що вже легко, а що варто повторити",
+            "виконати завдання у форматі іспиту A2 Key"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "id": "A2-39",
+  "schemaVersion": 1,
+  "title": "have — вирази",
+  "goal": "Тема слів: have — вирази.",
+  "minutes": 40,
+  "texts": {
+    "twins": [
+      {
+        "speaker": "Olha",
+        "voice": "airy",
+        "text": "Is that a photo of you and your sister? You look the same!"
+      },
+      {
+        "speaker": "Sofia",
+        "voice": "rounded",
+        "text": "Yes, everyone says that! We're twins, but I'm ten minutes older than her."
+      },
+      {
+        "speaker": "Olha",
+        "voice": "airy",
+        "text": "So who's who?"
+      },
+      {
+        "speaker": "Sofia",
+        "voice": "rounded",
+        "text": "I'm on the left. I'm a bit taller than Dana, and my hair is shorter."
+      },
+      {
+        "speaker": "Olha",
+        "voice": "airy",
+        "text": "Are you similar people too?"
+      },
+      {
+        "speaker": "Sofia",
+        "voice": "rounded",
+        "text": "Not at all! Dana is much more confident than me. She talks to everybody. I'm quieter."
+      },
+      {
+        "speaker": "Olha",
+        "voice": "airy",
+        "text": "And who's better at school?"
+      },
+      {
+        "speaker": "Sofia",
+        "voice": "rounded",
+        "text": "Dana's better at sport, but I had better marks in maths. She was always more interested in parties than in books!"
+      },
+      {
+        "speaker": "Olha",
+        "voice": "airy",
+        "text": "Do you get on well?"
+      },
+      {
+        "speaker": "Sofia",
+        "voice": "rounded",
+        "text": "Now, yes. When we were kids we had a lot of arguments. But she's my best friend now."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай вищий ступінь.",
+            "items": [
+              {
+                "q": "Life is ___ now.",
+                "options": [
+                  "easier",
+                  "more easy"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The traffic is ___.",
+                "options": [
+                  "worse",
+                  "badder"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Flats are ___ now.",
+                "options": [
+                  "more expensive",
+                  "expensiver"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We should ___ plastic.",
+                "options": [
+                  "reduce",
+                  "increase"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: have — вирази",
+          "source": "English Vocabulary in Use: Elementary — Unit 38 Have / had / had",
+          "groups": [
+            {
+              "title": "have = мати",
+              "words": [
+                {
+                  "en": "have a car / a flat",
+                  "ua": "мати машину / квартиру",
+                  "example": "Do you have a car?",
+                  "exampleUa": "У тебе є машина?"
+                },
+                {
+                  "en": "have brothers and sisters",
+                  "ua": "мати братів і сестер",
+                  "example": "I have two sisters.",
+                  "exampleUa": "У мене дві сестри."
+                },
+                {
+                  "en": "have long hair / blue eyes",
+                  "ua": "мати довге волосся / блакитні очі",
+                  "example": "She has long dark hair.",
+                  "exampleUa": "У неї довге темне волосся."
+                },
+                {
+                  "en": "have a good memory",
+                  "ua": "мати гарну пам'ять",
+                  "example": "My grandma has a great memory.",
+                  "exampleUa": "У бабусі чудова пам'ять.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Здоров'я",
+              "words": [
+                {
+                  "en": "have a cold / flu",
+                  "ua": "застудитися / мати грип",
+                  "example": "I've got a cold.",
+                  "exampleUa": "Я застудився.",
+                  "core": true
+                },
+                {
+                  "en": "have a headache / toothache",
+                  "ua": "мати головний / зубний біль",
+                  "example": "I have a terrible headache.",
+                  "exampleUa": "У мене страшенно болить голова."
+                },
+                {
+                  "en": "have a temperature",
+                  "ua": "мати температуру",
+                  "example": "The baby has a temperature.",
+                  "exampleUa": "У малюка температура."
+                }
+              ]
+            },
+            {
+              "title": "Стосунки й розмови",
+              "words": [
+                {
+                  "en": "have an argument",
+                  "ua": "посваритися",
+                  "example": "We had an argument about money.",
+                  "exampleUa": "Ми посварилися через гроші.",
+                  "core": true
+                },
+                {
+                  "en": "have a chat",
+                  "ua": "побалакати",
+                  "example": "We had a chat over coffee.",
+                  "exampleUa": "Ми побалакали за кавою.",
+                  "core": true
+                },
+                {
+                  "en": "have a word with",
+                  "ua": "перекинутися словом, поговорити",
+                  "example": "Can I have a word with you?",
+                  "exampleUa": "Можна з тобою поговорити?",
+                  "core": true
+                },
+                {
+                  "en": "have a lot in common",
+                  "ua": "мати багато спільного",
+                  "example": "We have a lot in common.",
+                  "exampleUa": "У нас багато спільного.",
+                  "core": true
+                },
+                {
+                  "en": "have a baby",
+                  "ua": "народити дитину",
+                  "example": "They're having a baby in May.",
+                  "exampleUa": "У травні в них народиться дитина.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Час і досвід",
+              "words": [
+                {
+                  "en": "have fun / have a good time",
+                  "ua": "розважатися / гарно провести час",
+                  "example": "Have fun at the party!",
+                  "exampleUa": "Гарно повеселися на вечірці!",
+                  "core": true
+                },
+                {
+                  "en": "have a bad day",
+                  "ua": "мати поганий день",
+                  "example": "I had a bad day at work.",
+                  "exampleUa": "У мене був поганий день на роботі.",
+                  "core": true
+                },
+                {
+                  "en": "have a go / have a try",
+                  "ua": "спробувати",
+                  "example": "Can I have a go?",
+                  "exampleUa": "Можна спробувати?",
+                  "core": true
+                },
+                {
+                  "en": "have no idea",
+                  "ua": "гадки не мати",
+                  "example": "I have no idea where he is.",
+                  "exampleUa": "Гадки не маю, де він.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "What does she look like?",
+                  "ua": "Як вона виглядає?",
+                  "example": "— What does she look like? — She's tall, with short hair.",
+                  "exampleUa": "— Як вона виглядає? — Висока, з коротким волоссям."
+                },
+                {
+                  "en": "We get on well.",
+                  "ua": "Ми добре ладнаємо.",
+                  "example": "My brother and I get on really well.",
+                  "exampleUa": "Ми з братом дуже добре ладнаємо."
+                },
+                {
+                  "en": "She takes after her mum.",
+                  "ua": "Вона вдалася в маму.",
+                  "example": "She takes after her dad — they're both tall.",
+                  "exampleUa": "Вона в тата — обоє високі."
+                },
+                {
+                  "en": "We're very different.",
+                  "ua": "Ми дуже різні.",
+                  "example": "We're sisters, but we're very different.",
+                  "exampleUa": "Ми сестри, але дуже різні.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "My parents had an ___ about money last night. (сварка)",
+                "answers": [
+                  "argument"
+                ]
+              },
+              {
+                "text": "I've ___ no idea where my keys are.",
+                "answers": [
+                  "got",
+                  "have"
+                ]
+              },
+              {
+                "text": "You've never tried snowboarding? Have a ___! It's fun.",
+                "answers": [
+                  "go"
+                ]
+              },
+              {
+                "text": "We've been friends for years, although we don't have a lot in ___.",
+                "answers": [
+                  "common"
+                ]
+              },
+              {
+                "text": "Can I have a ___ with you after the meeting? (на пару слів)",
+                "answers": [
+                  "word"
+                ]
+              },
+              {
+                "text": "Did the kids have ___ at the party?",
+                "answers": [
+                  "fun"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "have-вирази",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "We ___ an argument about money.",
+                "options": [
+                  "had",
+                  "made",
+                  "did"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I've got a ___ — I need to stay in bed.",
+                "options": [
+                  "temperature",
+                  "headache good",
+                  "cold time"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can I have a ___ with you? It's important.",
+                "options": [
+                  "word",
+                  "talk to",
+                  "speak"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I have no ___ where my keys are.",
+                "options": [
+                  "idea",
+                  "think",
+                  "know"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "have + …",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай вираз з перекладом.",
+            "pairs": [
+              {
+                "left": "have a chat",
+                "right": "побалакати"
+              },
+              {
+                "left": "have fun",
+                "right": "розважатися"
+              },
+              {
+                "left": "have a lot in common",
+                "right": "мати багато спільного"
+              },
+              {
+                "left": "have a baby",
+                "right": "народити дитину"
+              },
+              {
+                "left": "have a cold",
+                "right": "застудитися"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "— What does she look ___? — She's tall, with red hair.",
+                "answers": [
+                  "like"
+                ]
+              },
+              {
+                "text": "My sister and I get ___ well.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "He takes ___ his father — they're both very funny.",
+                "answers": [
+                  "after"
+                ]
+              },
+              {
+                "text": "We're twins, but we're very ___.",
+                "answers": [
+                  "different"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Ми посварилися.",
+                "answers": [
+                  "We had an argument."
+                ]
+              },
+              {
+                "ua": "У нас багато спільного.",
+                "answers": [
+                  "We have a lot in common.",
+                  "We've got a lot in common."
+                ]
+              },
+              {
+                "ua": "Гарно повеселися!",
+                "answers": [
+                  "Have fun!",
+                  "Have a good time!",
+                  "Have a great time!"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Ти і близька людина",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про людину, з якою ти близький: як вона виглядає, чи багато у вас спільного, чи сваритеся, як ладнаєте.",
+            "target": "have-expressions; comparatives.",
+            "count": 4,
+            "examples": [
+              "My best friend has short blond hair.",
+              "We have a lot in common, but she's more sporty than me."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Порівняй двох людей",
+          "task": "Порівняй двох людей, яких добре знаєш (себе й брата, двох друзів, батьків): вік, зовнішність, характер, хобі — older than, much more…, a bit taller…",
+          "duration": "1–2 хв",
+          "questions": [
+            "Who in your family are you most similar to?",
+            "Compare yourself with a brother, sister or friend.",
+            "Who is older? Taller? More confident?",
+            "Do you have a lot in common?",
+            "Do you ever have arguments?"
+          ],
+          "useGrammar": [
+            "comparative + than",
+            "much / a bit + comparative"
+          ],
+          "useWords": [
+            "have a lot in common",
+            "get on well",
+            "take after",
+            "have an argument"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: comparing two people I know well.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Who in your family are you most similar to? Compare yourself with a brother, sister or friend. Who is older? Taller? More confident? Do you have a lot in common? Do you ever have arguments?\n- Encourage me to use: comparative + than, much / a bit + comparative, and the words: have a lot in common, get on well, take after, have an argument.\n- Also try to make me use these phrases: What does she look like? | We get on well. | She takes after her mum. | We're very different.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (comparative + than, much / a bit + comparative)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Сестри-близнючки: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Чим відрізняються Софія й Дана?",
+          "textId": "twins",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Who is older?",
+                "options": [
+                  "Sofia",
+                  "Dana",
+                  "They're the same age exactly."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How is Sofia different in appearance?",
+                "options": [
+                  "She's taller with shorter hair.",
+                  "She's shorter with longer hair.",
+                  "She has darker hair."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who is more confident?",
+                "options": [
+                  "Sofia",
+                  "Dana"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who had better marks in maths?",
+                "options": [
+                  "Sofia",
+                  "Dana"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What was their relationship like when they were kids?",
+                "options": [
+                  "They had a lot of arguments.",
+                  "They were best friends.",
+                  "They never talked."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі порівняння з than.",
+          "textId": "twins",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "I'm ten minutes older than her."
+            },
+            {
+              "text": "I'm a bit taller than Dana."
+            },
+            {
+              "text": "Dana is much more confident than me."
+            },
+            {
+              "text": "She's my best friend now."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "описувати й порівнювати людей; have-вирази"
+          ]
+        }
+      ]
+    }
+  ]
+}

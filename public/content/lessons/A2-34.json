@@ -1,0 +1,644 @@
+{
+  "id": "A2-34",
+  "schemaVersion": 1,
+  "title": "Злочин і безпека",
+  "goal": "Тема слів: Злочин і безпека.",
+  "minutes": 35,
+  "texts": {
+    "news34": [
+      {
+        "text": "POLICE CATCH BIKE THIEVES"
+      },
+      {
+        "text": "Police in Malmö caught two men on Tuesday night after a lot of bikes went missing from the city centre."
+      },
+      {
+        "text": "In the last three months, more than sixty bikes were stolen near the central station. \"We didn't have much information at first,\" said a police officer. \"But a lot of people sent us photos and videos, and that helped us a lot.\""
+      },
+      {
+        "text": "The men, aged 23 and 31, were arrested near the harbour with twelve bikes in a van. Not many of the owners have got their bikes back yet, but the police say they will return them soon."
+      },
+      {
+        "text": "The police advise cyclists to use two locks. \"Thieves don't have much time,\" the officer said. \"Make it difficult for them.\""
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай both/neither і Британію.",
+            "items": [
+              {
+                "q": "Both cities ___ beautiful.",
+                "options": [
+                  "are",
+                  "is"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Neither of them ___.",
+                "options": [
+                  "came",
+                  "didn't come"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— Tea or coffee? — ___. I don't mind.",
+                "options": [
+                  "Either",
+                  "Neither"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "British people ___ for everything.",
+                "options": [
+                  "queue",
+                  "line"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: злочин і безпека",
+          "source": "English Vocabulary in Use: Elementary — Unit 34 Crime",
+          "groups": [
+            {
+              "title": "Злочини",
+              "words": [
+                {
+                  "en": "crime",
+                  "ua": "злочин; злочинність",
+                  "collocation": "much crime — незлічуване",
+                  "example": "There isn't much crime in my town.",
+                  "exampleUa": "У моєму місті мало злочинів.",
+                  "core": true
+                },
+                {
+                  "en": "steal (stole, stolen)",
+                  "ua": "красти",
+                  "collocation": "steal something",
+                  "example": "Somebody stole my wallet.",
+                  "exampleUa": "Хтось украв мій гаманець.",
+                  "core": true
+                },
+                {
+                  "en": "rob (a bank / a person)",
+                  "ua": "грабувати",
+                  "collocation": "rob somebody / a place",
+                  "example": "Two men robbed the bank.",
+                  "exampleUa": "Двоє чоловіків пограбували банк.",
+                  "note": "steal — річ; rob — людину чи місце.",
+                  "core": true
+                },
+                {
+                  "en": "burglary / break in",
+                  "ua": "крадіжка зі зламом / вломитися",
+                  "example": "Somebody broke into our flat.",
+                  "exampleUa": "Хтось вломився в нашу квартиру.",
+                  "core": true
+                },
+                {
+                  "en": "pickpocket",
+                  "ua": "кишеньковий злодій",
+                  "example": "Be careful of pickpockets on the metro.",
+                  "exampleUa": "Стережися кишенькових злодіїв у метро.",
+                  "core": true
+                },
+                {
+                  "en": "vandalism",
+                  "ua": "вандалізм",
+                  "example": "There's some vandalism in the park.",
+                  "exampleUa": "У парку буває вандалізм."
+                }
+              ]
+            },
+            {
+              "title": "Люди",
+              "words": [
+                {
+                  "en": "thief / thieves",
+                  "ua": "злодій / злодії",
+                  "example": "The thieves took my bike.",
+                  "exampleUa": "Злодії забрали мій велосипед.",
+                  "core": true
+                },
+                {
+                  "en": "robber / burglar",
+                  "ua": "грабіжник / квартирний злодій",
+                  "example": "The burglar came in through the window.",
+                  "exampleUa": "Злодій заліз через вікно."
+                },
+                {
+                  "en": "criminal",
+                  "ua": "злочинець",
+                  "example": "The police caught the criminal.",
+                  "exampleUa": "Поліція спіймала злочинця."
+                },
+                {
+                  "en": "police officer",
+                  "ua": "поліцейський",
+                  "example": "I asked a police officer for help.",
+                  "exampleUa": "Я звернувся по допомогу до поліцейського.",
+                  "core": true
+                },
+                {
+                  "en": "witness / victim",
+                  "ua": "свідок / жертва",
+                  "example": "Were there any witnesses?",
+                  "exampleUa": "Були якісь свідки?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Що робить поліція",
+              "words": [
+                {
+                  "en": "catch (caught)",
+                  "ua": "спіймати",
+                  "example": "The police caught the thief.",
+                  "exampleUa": "Поліція спіймала злодія."
+                },
+                {
+                  "en": "arrest",
+                  "ua": "заарештувати",
+                  "example": "They arrested two men.",
+                  "exampleUa": "Вони заарештували двох чоловіків.",
+                  "core": true
+                },
+                {
+                  "en": "report a crime",
+                  "ua": "повідомити про злочин",
+                  "example": "I reported the theft to the police.",
+                  "exampleUa": "Я повідомив про крадіжку в поліцію.",
+                  "core": true
+                },
+                {
+                  "en": "go missing",
+                  "ua": "зникнути",
+                  "example": "My bag went missing at the airport.",
+                  "exampleUa": "Моя сумка зникла в аеропорту."
+                }
+              ]
+            },
+            {
+              "title": "Безпека",
+              "words": [
+                {
+                  "en": "safe / dangerous",
+                  "ua": "безпечний / небезпечний",
+                  "example": "Is it safe to walk here at night?",
+                  "exampleUa": "Тут безпечно ходити вночі?",
+                  "core": true
+                },
+                {
+                  "en": "lock / a lock",
+                  "ua": "замикати / замок",
+                  "example": "Always lock your bike.",
+                  "exampleUa": "Завжди замикай велосипед.",
+                  "core": true
+                },
+                {
+                  "en": "wallet / purse",
+                  "ua": "гаманець",
+                  "example": "I lost my wallet.",
+                  "exampleUa": "Я загубив гаманець.",
+                  "core": true
+                },
+                {
+                  "en": "keep an eye on",
+                  "ua": "наглядати за",
+                  "example": "Keep an eye on your bag.",
+                  "exampleUa": "Наглядай за сумкою.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Help! Thief!",
+                  "ua": "Рятуйте! Злодій!",
+                  "example": "Help! Thief! He's got my bag!",
+                  "exampleUa": "Рятуйте! Злодій! Він схопив мою сумку!"
+                },
+                {
+                  "en": "I'd like to report a theft.",
+                  "ua": "Я хочу повідомити про крадіжку.",
+                  "example": "I'd like to report a theft. My bike was stolen.",
+                  "exampleUa": "Хочу повідомити про крадіжку. В мене вкрали велосипед."
+                },
+                {
+                  "en": "My … has been stolen.",
+                  "ua": "У мене вкрали…",
+                  "example": "My phone has been stolen.",
+                  "exampleUa": "У мене вкрали телефон.",
+                  "core": true
+                },
+                {
+                  "en": "Call the police!",
+                  "ua": "Викличте поліцію!",
+                  "example": "Somebody call the police!",
+                  "exampleUa": "Хтось, викличте поліцію!",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Someone ___ my bike last night. It was in front of the house. (вкрав)",
+                "answers": [
+                  "stole"
+                ]
+              },
+              {
+                "text": "Could you keep an ___ on my bag for a minute?",
+                "answers": [
+                  "eye"
+                ]
+              },
+              {
+                "text": "A woman saw everything. She's the only ___. (свідок)",
+                "answers": [
+                  "witness"
+                ]
+              },
+              {
+                "text": "The police ___ two men this morning. (заарештували)",
+                "answers": [
+                  "arrested"
+                ]
+              },
+              {
+                "text": "Did you ___ the door when you left? (замкнув)",
+                "answers": [
+                  "lock"
+                ]
+              },
+              {
+                "text": "I put my ___ in my back pocket, and now it's gone. (гаманець)",
+                "answers": [
+                  "wallet"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "steal чи rob та інші",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Somebody ___ my wallet on the bus.",
+                "options": [
+                  "stole",
+                  "robbed",
+                  "broke"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Two men ___ the bank yesterday.",
+                "options": [
+                  "robbed",
+                  "stole",
+                  "caught"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A person who steals from your pocket is a ___.",
+                "options": [
+                  "pickpocket",
+                  "burglar",
+                  "witness"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The police ___ the thief near the station.",
+                "options": [
+                  "caught",
+                  "stole",
+                  "reported"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Люди й дії",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "witness",
+                "right": "свідок"
+              },
+              {
+                "left": "victim",
+                "right": "жертва"
+              },
+              {
+                "left": "burglar",
+                "right": "квартирний злодій"
+              },
+              {
+                "left": "arrest",
+                "right": "заарештувати"
+              },
+              {
+                "left": "lock",
+                "right": "замикати"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "I'd like to ___ a theft.",
+                "answers": [
+                  "report"
+                ]
+              },
+              {
+                "text": "My phone has been ___.",
+                "answers": [
+                  "stolen"
+                ]
+              },
+              {
+                "text": "Somebody ___ into our flat last night.",
+                "answers": [
+                  "broke"
+                ]
+              },
+              {
+                "text": "Keep an ___ on your bag in the metro.",
+                "answers": [
+                  "eye"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "У мене вкрали велосипед.",
+                "answers": [
+                  "My bike has been stolen.",
+                  "Somebody stole my bike.",
+                  "My bike was stolen.",
+                  "Someone stole my bike."
+                ]
+              },
+              {
+                "ua": "Викличте поліцію!",
+                "answers": [
+                  "Call the police!"
+                ]
+              },
+              {
+                "ua": "Тут безпечно вночі?",
+                "answers": [
+                  "Is it safe here at night?",
+                  "Is it safe at night here?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Безпека в місті",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: наскільки безпечне твоє місто, чи траплялося з тобою або знайомими щось погане, як ти бережеш свої речі.",
+            "target": "Crime vocabulary; much/many.",
+            "count": 4,
+            "examples": [
+              "My town is quite safe.",
+              "Once somebody stole my bike from outside the shop."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Скільки чого в моєму місті",
+          "task": "Розкажи про своє місто з how much / how many: скільки людей, машин, парків, чи багато злочинів, чи безпечно ввечері.",
+          "duration": "1–2 хв",
+          "questions": [
+            "How many people live in your town?",
+            "Is there much crime?",
+            "Are there many parks?",
+            "Is it safe at night?",
+            "Has anything ever been stolen from you?"
+          ],
+          "useGrammar": [
+            "much / many / a lot of"
+          ],
+          "useWords": [
+            "crime",
+            "steal",
+            "safe",
+            "report a crime"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my town in numbers and how safe it is.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: How many people live in your town? Is there much crime? Are there many parks? Is it safe at night? Has anything ever been stolen from you?\n- Encourage me to use: much / many / a lot of, and the words: crime, steal, safe, report a crime.\n- Also try to make me use these phrases: Help! Thief! | I'd like to report a theft. | My … has been stolen. | Call the police!\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (much / many / a lot of)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Новина: поліція спіймала злодіїв",
+          "mode": "read",
+          "task": "Прочитай новину. Що сталося і що радить поліція?",
+          "textId": "news34",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What was stolen?",
+                "options": [
+                  "cars",
+                  "bikes",
+                  "phones"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How many bikes were stolen in three months?",
+                "options": [
+                  "more than sixty",
+                  "twelve",
+                  "about a hundred"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What helped the police?",
+                "options": [
+                  "photos and videos from people",
+                  "cameras at the station",
+                  "a witness"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where were the men arrested?",
+                "options": [
+                  "at the station",
+                  "near the harbour",
+                  "in the city centre"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What do the police advise?",
+                "options": [
+                  "Don't ride bikes.",
+                  "Use two locks.",
+                  "Park near the station."
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "much / many / a lot у тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "We didn't have ___ information",
+                "answers": [
+                  "much"
+                ]
+              },
+              {
+                "text": "___ of people sent us photos",
+                "answers": [
+                  "a lot"
+                ]
+              },
+              {
+                "text": "Not ___ of the owners have got their bikes back",
+                "answers": [
+                  "many"
+                ]
+              },
+              {
+                "text": "Thieves don't have ___ time",
+                "answers": [
+                  "much"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "говорити про злочини й безпеку (steal ≠ rob)"
+          ]
+        }
+      ]
+    }
+  ]
+}

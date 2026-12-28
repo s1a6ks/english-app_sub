@@ -1,0 +1,617 @@
+{
+  "id": "A2-C15",
+  "schemaVersion": 1,
+  "title": "Перевірка етапів 13–15",
+  "goal": "Перевірка етапів 13–15",
+  "minutes": 20,
+  "texts": {
+    "part5": [
+      {
+        "speaker": "Mum",
+        "voice": "airy",
+        "text": "Tom, have you asked everyone what they're bringing to the picnic on Sunday?"
+      },
+      {
+        "speaker": "Tom",
+        "voice": "rounded",
+        "text": "Yes. Grandma's making her famous apple cake, of course."
+      },
+      {
+        "speaker": "Mum",
+        "voice": "airy",
+        "text": "Lovely. And Uncle Ivan? Last year he forgot everything."
+      },
+      {
+        "speaker": "Tom",
+        "voice": "rounded",
+        "text": "He said he'll bring the chairs — we need about ten. He has them in his garage."
+      },
+      {
+        "speaker": "Mum",
+        "voice": "airy",
+        "text": "Good. What about Sara? She usually makes salad."
+      },
+      {
+        "speaker": "Tom",
+        "voice": "rounded",
+        "text": "Not this time. She's bringing drinks — juice and water for the kids."
+      },
+      {
+        "speaker": "Mum",
+        "voice": "airy",
+        "text": "And your dad? I hope he isn't bringing his guitar again!"
+      },
+      {
+        "speaker": "Tom",
+        "voice": "rounded",
+        "text": "Ha! No, Dad's bringing the bread from the bakery. But Lena wants to bring her speaker and play music."
+      },
+      {
+        "speaker": "Mum",
+        "voice": "airy",
+        "text": "Fine, as long as it isn't too loud. So I'll make sandwiches and a salad. Perfect!"
+      }
+    ],
+    "part5r": [
+      {
+        "text": "Hi Kate,"
+      },
+      {
+        "text": "Thanks (1) ___ your email! I'm sorry I didn't write back sooner. I've (2) ___ really busy with my new job."
+      },
+      {
+        "text": "I started (3) ___ a hotel receptionist two weeks ago. The hotel is (4) ___ the city centre, near the river. I work from Monday (5) ___ Friday, and the people are really friendly."
+      },
+      {
+        "text": "(6) ___ you free next weekend? Let's meet for a coffee!"
+      },
+      {
+        "text": "Love,\nNadia"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "test",
+      "kind": "test",
+      "title": "Прийменники",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t0",
+          "title": "Перевірка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Змішаний тест на етапи 13–15 — прийменники часу, місця, руху, сталі пари. Мета — побачити, що вже легко, а що варто повторити."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Тут же — завдання у форматі **A2 Key Listening Part 5**: розмова, в якій треба з'єднати 5 людей з тим, що вони роблять (з 8 варіантів). Три варіанти зайві! Слухай уважно: люди часто спочатку кажуть одне, а потім змінюють."
+            }
+          ],
+          "source": "Units 103–113 · Vocabulary Units 50–60"
+        },
+        {
+          "type": "exercise",
+          "id": "t1",
+          "title": "Тест: граматика",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "See you ___ Monday.",
+                "options": [
+                  "on",
+                  "in"
+                ],
+                "answer": 0,
+                "explain": "Unit 103"
+              },
+              {
+                "q": "I've lived here ___ five years.",
+                "options": [
+                  "for",
+                  "since"
+                ],
+                "answer": 0,
+                "explain": "Unit 104"
+              },
+              {
+                "q": "Somebody called ___ I was out.",
+                "options": [
+                  "while",
+                  "during"
+                ],
+                "answer": 0,
+                "explain": "Unit 105"
+              },
+              {
+                "q": "I'm ___ work.",
+                "options": [
+                  "at",
+                  "on"
+                ],
+                "answer": 0,
+                "explain": "Unit 106"
+              },
+              {
+                "q": "You look great ___ this photo.",
+                "options": [
+                  "in",
+                  "on"
+                ],
+                "answer": 0,
+                "explain": "Unit 107"
+              },
+              {
+                "q": "We arrived ___ Rome.",
+                "options": [
+                  "in",
+                  "to"
+                ],
+                "answer": 0,
+                "explain": "Unit 108"
+              },
+              {
+                "q": "The shop is opposite ___ station.",
+                "options": [
+                  "the",
+                  "of the"
+                ],
+                "answer": 0,
+                "explain": "Unit 109"
+              },
+              {
+                "q": "Go ___ the park.",
+                "options": [
+                  "through",
+                  "across"
+                ],
+                "answer": 0,
+                "explain": "Unit 110"
+              },
+              {
+                "q": "I go to work ___ bus.",
+                "options": [
+                  "by",
+                  "with the"
+                ],
+                "answer": 0,
+                "explain": "Unit 111"
+              },
+              {
+                "q": "I'm afraid ___ dogs.",
+                "options": [
+                  "of",
+                  "from"
+                ],
+                "answer": 0,
+                "explain": "Unit 112"
+              },
+              {
+                "q": "I'm waiting ___ the bus.",
+                "options": [
+                  "for",
+                  "—"
+                ],
+                "answer": 0,
+                "explain": "Unit 113"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t2",
+          "title": "Тест: лексика Units 50–60",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "___ it was raining, we went out.",
+                "answers": [
+                  "Although"
+                ]
+              },
+              {
+                "text": "Two weeks = a ___.",
+                "answers": [
+                  "fortnight"
+                ]
+              },
+              {
+                "text": "I moved here three years ___.",
+                "answers": [
+                  "ago"
+                ]
+              },
+              {
+                "text": "Sorry, I did it by ___.",
+                "answers": [
+                  "mistake"
+                ]
+              },
+              {
+                "text": "Can you give me a piece of ___?",
+                "answers": [
+                  "advice"
+                ]
+              },
+              {
+                "text": "Not possible = ___.",
+                "answers": [
+                  "impossible"
+                ]
+              },
+              {
+                "text": "Can I ___ your pen? (взяти на час)",
+                "answers": [
+                  "borrow"
+                ]
+              },
+              {
+                "text": "Oh no, I ___ the bus! (запізнився)",
+                "answers": [
+                  "missed"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "t3",
+          "title": "A2 Key Listening Part 5: пікнік",
+          "mode": "listen",
+          "task": "Послухай розмову двічі. Що принесе кожен?",
+          "textId": "part5",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "t4",
+          "title": "A2 Key Listening Part 5: хто що принесе?",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери, що принесе кожна людина. Три варіанти зайві.",
+            "items": [
+              {
+                "q": "Grandma",
+                "options": [
+                  "bread",
+                  "cake",
+                  "chairs",
+                  "drinks",
+                  "guitar",
+                  "music",
+                  "salad",
+                  "sandwiches"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Uncle Ivan",
+                "options": [
+                  "bread",
+                  "cake",
+                  "chairs",
+                  "drinks",
+                  "guitar",
+                  "music",
+                  "salad",
+                  "sandwiches"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "Sara",
+                "options": [
+                  "bread",
+                  "cake",
+                  "chairs",
+                  "drinks",
+                  "guitar",
+                  "music",
+                  "salad",
+                  "sandwiches"
+                ],
+                "answer": 3
+              },
+              {
+                "q": "Dad",
+                "options": [
+                  "bread",
+                  "cake",
+                  "chairs",
+                  "drinks",
+                  "guitar",
+                  "music",
+                  "salad",
+                  "sandwiches"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Lena",
+                "options": [
+                  "bread",
+                  "cake",
+                  "chairs",
+                  "drinks",
+                  "guitar",
+                  "music",
+                  "salad",
+                  "sandwiches"
+                ],
+                "answer": 5
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "test2",
+      "kind": "test",
+      "title": "Фразові",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t0",
+          "title": "Перевірка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Тест на фразові дієслова (обидві частини) і повторення лексики. Мета — побачити, що вже легко, а що варто повторити."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Тут же — завдання у форматі **A2 Key Reading Part 5**: текст (зазвичай лист чи email) з 6 пропусками. Варіантів **немає** — треба самому вписати **одне слово**. Найчастіше це маленькі граматичні слова: прийменники, артиклі, допоміжні дієслова (am, is, have, been), займенники."
+            }
+          ],
+          "source": "Units 114–115 · повторення лексики"
+        },
+        {
+          "type": "exercise",
+          "id": "t1",
+          "title": "Тест: фразові дієслова",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "What time do you get ___?",
+                "options": [
+                  "up",
+                  "on"
+                ],
+                "answer": 0,
+                "explain": "Unit 114"
+              },
+              {
+                "q": "Please sit ___.",
+                "options": [
+                  "down",
+                  "up"
+                ],
+                "answer": 0,
+                "explain": "Unit 114"
+              },
+              {
+                "q": "I'll be ___ in ten minutes.",
+                "options": [
+                  "back",
+                  "away"
+                ],
+                "answer": 0,
+                "explain": "Unit 114"
+              },
+              {
+                "q": "The plane took ___ late.",
+                "options": [
+                  "off",
+                  "up"
+                ],
+                "answer": 0,
+                "explain": "Unit 114"
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "Put it on.",
+                  "Put on it."
+                ],
+                "answer": 0,
+                "explain": "Unit 115"
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "Turn it off.",
+                  "Turn off it."
+                ],
+                "answer": 0,
+                "explain": "Unit 115"
+              },
+              {
+                "q": "I'll pick you ___ at six.",
+                "options": [
+                  "up",
+                  "on"
+                ],
+                "answer": 0,
+                "explain": "Unit 115"
+              },
+              {
+                "q": "Can I try these jeans ___?",
+                "options": [
+                  "on",
+                  "in"
+                ],
+                "answer": 0,
+                "explain": "Unit 115"
+              },
+              {
+                "q": "Fill ___ this form, please.",
+                "options": [
+                  "in",
+                  "on"
+                ],
+                "answer": 0,
+                "explain": "Unit 115"
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I'm looking for it.",
+                  "I'm looking it for."
+                ],
+                "answer": 0,
+                "explain": "Unit 115"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t2",
+          "title": "Тест: лексика етапів 4–15",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Let's ___ a selfie!",
+                "answers": [
+                  "take"
+                ]
+              },
+              {
+                "text": "Could we have the ___, please?",
+                "answers": [
+                  "bill"
+                ]
+              },
+              {
+                "text": "It's minus five. It's ___!",
+                "answers": [
+                  "freezing"
+                ]
+              },
+              {
+                "text": "I'm really ___ in history. (interest)",
+                "answers": [
+                  "interested"
+                ]
+              },
+              {
+                "text": "The traffic is getting ___.",
+                "answers": [
+                  "worse"
+                ]
+              },
+              {
+                "text": "We had an ___ about money.",
+                "answers": [
+                  "argument"
+                ]
+              },
+              {
+                "text": "I'm getting ___ to the cold.",
+                "answers": [
+                  "used"
+                ]
+              },
+              {
+                "text": "Can I ___ your pen? (взяти на час)",
+                "answers": [
+                  "borrow"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "t3",
+          "title": "A2 Key Reading Part 5: лист Наді",
+          "mode": "read",
+          "task": "Прочитай лист. Подумай, яке ОДНЕ слово підходить у кожен пропуск.",
+          "textId": "part5r",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "t4",
+          "title": "A2 Key Reading Part 5: впиши слово",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши одне слово в кожен пропуск.",
+            "items": [
+              {
+                "text": "(1) Thanks ___ your email!",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "(2) I've ___ really busy with my new job.",
+                "answers": [
+                  "been"
+                ]
+              },
+              {
+                "text": "(3) I started ___ a hotel receptionist.",
+                "answers": [
+                  "as",
+                  "working"
+                ]
+              },
+              {
+                "text": "(4) The hotel is ___ the city centre.",
+                "answers": [
+                  "in"
+                ]
+              },
+              {
+                "text": "(5) I work from Monday ___ Friday.",
+                "answers": [
+                  "to",
+                  "until",
+                  "till"
+                ]
+              },
+              {
+                "text": "(6) ___ you free next weekend?",
+                "answers": [
+                  "Are"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "побачити, що вже легко, а що варто повторити",
+            "виконати завдання у форматі іспиту A2 Key"
+          ]
+        }
+      ]
+    }
+  ]
+}

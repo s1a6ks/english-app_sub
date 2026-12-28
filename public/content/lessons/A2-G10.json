@@ -1,0 +1,1768 @@
+{
+  "id": "A2-G10",
+  "schemaVersion": 1,
+  "title": "Порядок слів",
+  "goal": "Природний порядок слів, місце прислівників і додатків.",
+  "minutes": 55,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u44",
+      "kind": "grammar",
+      "title": "порядок",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Головна схема речення",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "В українській порядок слів вільний: «Каву я п'ю щоранку», «Щоранку я п'ю каву» — усе правильно. В англійській порядок **майже фіксований**, бо саме він показує, хто що робить.\n\nОсновна схема:\n\n**хто (підмет) → що робить (дієслово) → що / кого (додаток)**"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Підмет",
+                "Дієслово",
+                "Додаток"
+              ],
+              "rows": [
+                [
+                  "I",
+                  "drink",
+                  "coffee."
+                ],
+                [
+                  "My sister",
+                  "speaks",
+                  "three languages."
+                ],
+                [
+                  "We",
+                  "bought",
+                  "a new car."
+                ],
+                [
+                  "She",
+                  "doesn't like",
+                  "horror films."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**I love my job.**",
+                  "ua": "Я люблю свою роботу."
+                },
+                {
+                  "en": "**Tom watched the match.**",
+                  "ua": "Том подивився матч."
+                },
+                {
+                  "en": "**My parents sold their flat.**",
+                  "ua": "Мої батьки продали квартиру."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Не можна сказати ~~Coffee I drink every morning~~ — для англійця це звучить дивно. Підмет іде **перед** дієсловом майже завжди (крім запитань)."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 93"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Дієслово й додаток — разом",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Між дієсловом і додатком **нічого не ставимо**. Прислівники типу well, very much, every day йдуть **після** додатка."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "❌ Неправильно",
+                "✅ Правильно"
+              ],
+              "rows": [
+                [
+                  "She speaks **very well** English.",
+                  "She speaks **English very well**."
+                ],
+                [
+                  "I like **very much** this song.",
+                  "I like **this song very much**."
+                ],
+                [
+                  "He drinks **every day** coffee.",
+                  "He drinks **coffee every day**."
+                ],
+                [
+                  "Did you watch **yesterday** the game?",
+                  "Did you watch **the game yesterday**?"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Українське «дуже люблю» → **I like it very much** або **I really like it** — але не ~~I very much like it~~ і не ~~I like very much it~~."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Місце й час: спочатку де, потім коли",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Після дієслова (і додатка) часто йдуть **місце** і **час**. Порядок: **місце → час**. Легко запам'ятати: **де? → коли?**"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Хто + дія",
+                "Де?",
+                "Коли?"
+              ],
+              "rows": [
+                [
+                  "I go",
+                  "to work",
+                  "every day."
+                ],
+                [
+                  "She was",
+                  "in Kyiv",
+                  "last week."
+                ],
+                [
+                  "We're going",
+                  "to the cinema",
+                  "tonight."
+                ],
+                [
+                  "I met him",
+                  "at the station",
+                  "at six."
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "Час можна поставити й **на початок** речення — це теж природно:"
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**Every morning** I go to the gym.",
+                  "ua": "Щоранку я ходжу в спортзал."
+                },
+                {
+                  "en": "I go to the gym **every morning**.",
+                  "ua": "те саме"
+                },
+                {
+                  "en": "**Last year** we moved to Lund.",
+                  "ua": "Минулого року ми переїхали до Лунда."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Порядок **місце → час**: I arrived **at the airport at 5**. Не ~~I arrived at 5 at the airport~~ (це звучить незвично)."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "She speaks very well English.",
+                  "right": "She speaks **English very well**.",
+                  "why": "Дієслово + додаток разом."
+                },
+                {
+                  "wrong": "I like very much tea.",
+                  "right": "I like **tea very much**.",
+                  "why": "very much — після додатка."
+                },
+                {
+                  "wrong": "I every day go to work.",
+                  "right": "I go to work **every day**.",
+                  "why": "Час — у кінці (або на початку)."
+                },
+                {
+                  "wrong": "We went last summer to Spain.",
+                  "right": "We went **to Spain last summer**.",
+                  "why": "Місце → час."
+                },
+                {
+                  "wrong": "Coffee I drink in the morning.",
+                  "right": "**I drink coffee** in the morning.",
+                  "why": "Підмет → дієслово → додаток."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**Підмет → дієслово → додаток**: I drink coffee",
+                "Між дієсловом і додатком — нічого",
+                "very well / very much / every day — **після** додатка",
+                "**Місце → час**: to work every day",
+                "Час можна поставити на початок"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Порядок слів",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне речення.",
+            "items": [
+              {
+                "q": "Обери правильне речення:",
+                "options": [
+                  "She speaks English very well.",
+                  "She speaks very well English."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне речення:",
+                "options": [
+                  "I like this song very much.",
+                  "I like very much this song."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне речення:",
+                "options": [
+                  "I go to work every day.",
+                  "I every day go to work."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне речення:",
+                "options": [
+                  "We went to Spain last summer.",
+                  "We went last summer to Spain."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне речення:",
+                "options": [
+                  "Every morning I drink coffee.",
+                  "I drink every morning coffee."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне речення:",
+                "options": [
+                  "Did you see the match yesterday?",
+                  "Did you see yesterday the match?"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Новина",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "My sister called me from the station ___ night. (учора ввечері)",
+                "answers": [
+                  "last"
+                ]
+              },
+              {
+                "text": "She speaks English very ___, but she was talking too fast. (good)",
+                "answers": [
+                  "well"
+                ]
+              },
+              {
+                "text": "She'd met an old friend ___ the airport that morning.",
+                "answers": [
+                  "at"
+                ]
+              },
+              {
+                "text": "He ___ works in the same hospital as my father. (також)",
+                "answers": [
+                  "also"
+                ]
+              },
+              {
+                "text": "They had both studied there ten years ___.",
+                "answers": [
+                  "ago"
+                ]
+              },
+              {
+                "text": "They're coming to ___ house tomorrow evening! (наш)",
+                "answers": [
+                  "our"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "He plays very well chess.",
+                "answers": [
+                  "He plays chess very well."
+                ],
+                "explain": "додаток одразу після дієслова"
+              },
+              {
+                "wrong": "She every day goes to the gym.",
+                "answers": [
+                  "She goes to the gym every day.",
+                  "Every day she goes to the gym."
+                ],
+                "explain": "час — у кінці або на початку"
+              },
+              {
+                "wrong": "We'll go tomorrow to the lake.",
+                "answers": [
+                  "We'll go to the lake tomorrow."
+                ],
+                "explain": "місце → час"
+              },
+              {
+                "wrong": "He speaks fluently three languages.",
+                "answers": [
+                  "He speaks three languages fluently."
+                ],
+                "explain": "дієслово + додаток"
+              },
+              {
+                "wrong": "Did you watch last night the match?",
+                "answers": [
+                  "Did you watch the match last night?"
+                ],
+                "explain": "додаток → час"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Я купив ці черевики в Осло два роки тому.",
+                "answers": [
+                  "I bought these shoes in Oslo two years ago.",
+                  "I bought these boots in Oslo two years ago."
+                ]
+              },
+              {
+                "ua": "Він теж вчиться грати на гітарі.",
+                "answers": [
+                  "He is also learning to play the guitar.",
+                  "He's also learning to play the guitar.",
+                  "He's learning to play the guitar too."
+                ]
+              },
+              {
+                "ua": "Ми дуже добре провели час у них на вечірці в суботу.",
+                "answers": [
+                  "We had a very good time at their party on Saturday.",
+                  "We had a great time at their party on Saturday."
+                ]
+              },
+              {
+                "ua": "Вона дуже любить свою роботу.",
+                "answers": [
+                  "She likes her job very much.",
+                  "She loves her job very much.",
+                  "She really likes her job.",
+                  "She likes her work very much."
+                ]
+              },
+              {
+                "ua": "Ти зможеш забрати дітей зі школи завтра?",
+                "answers": [
+                  "Can you pick up the children from school tomorrow?",
+                  "Can you pick the kids up from school tomorrow?",
+                  "Will you be able to pick up the children from school tomorrow?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твій день",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Дія, місце, час.",
+            "task": "Напиши 4 речення про свій звичайний день: що ти робиш, де і коли — з правильним порядком слів.",
+            "target": "Subject–verb–object; place before time.",
+            "count": 4,
+            "examples": [
+              "I get up at seven every day.",
+              "I have lunch at work at twelve."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u45",
+      "kind": "grammar",
+      "title": "always",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Слова частоти: шкала",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Ці прислівники показують, **як часто** щось відбувається."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Слово",
+                "Частота",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**always**",
+                  "100% — завжди",
+                  "I **always** drink coffee in the morning."
+                ],
+                [
+                  "**usually**",
+                  "≈ 80% — зазвичай",
+                  "I **usually** walk to work."
+                ],
+                [
+                  "**often**",
+                  "≈ 60% — часто",
+                  "We **often** eat out."
+                ],
+                [
+                  "**sometimes**",
+                  "≈ 40% — іноді",
+                  "I **sometimes** work at weekends."
+                ],
+                [
+                  "**rarely / hardly ever**",
+                  "≈ 10% — рідко, майже ніколи",
+                  "I **hardly ever** watch TV."
+                ],
+                [
+                  "**never**",
+                  "0% — ніколи",
+                  "I **never** smoke."
+                ]
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 94"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Де стоять: перед дієсловом, після be",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Тут англійська має чітке правило:\n\n**1. Перед звичайним дієсловом**: I **always** get up early.\n\n**2. Після be** (am, is, are, was, were): I'm **always** tired.\n\n**3. Після першого допоміжного** (can, will, have, don't…): I can **never** remember. I've **often** been there."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Тип",
+                "Схема",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "звичайне дієслово",
+                  "прислівник + дієслово",
+                  "She **usually** walks to work."
+                ],
+                [
+                  "be",
+                  "be + прислівник",
+                  "He **is often** late."
+                ],
+                [
+                  "допоміжне + дієслово",
+                  "допоміжне + прислівник + дієслово",
+                  "I **don't usually** eat meat. I **can always** help."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "We **often** go to the cinema.",
+                  "ua": "Ми часто ходимо в кіно."
+                },
+                {
+                  "en": "I'm **never** late.",
+                  "ua": "Я ніколи не запізнююся."
+                },
+                {
+                  "en": "Do you **usually** cook at home?",
+                  "ua": "Ти зазвичай готуєш удома?"
+                },
+                {
+                  "en": "I **don't often** go out.",
+                  "ua": "Я нечасто кудись виходжу."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "also, just, already, all, both",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Те саме правило діє для інших коротких прислівників: **also** (теж), **just** (щойно), **already** (вже), **all / both** (усі / обидва)."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Слово",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**also**",
+                  "I **also** speak Polish. She's **also** a teacher."
+                ],
+                [
+                  "**just**",
+                  "I've **just** finished. (щойно)"
+                ],
+                [
+                  "**already**",
+                  "We've **already** eaten."
+                ],
+                [
+                  "**all / both**",
+                  "We **all** live in Kyiv. They're **both** doctors."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "**sometimes** можна ставити й на початок: **Sometimes** I work late. А **usually / often** — теж іноді на початку. Але **always** і **never** — тільки в середині речення: ~~Always I get up early~~ ✗"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I go always to work by bus.",
+                  "right": "I **always go** to work by bus.",
+                  "why": "Перед звичайним дієсловом."
+                },
+                {
+                  "wrong": "She always is late.",
+                  "right": "She **is always** late.",
+                  "why": "Після be."
+                },
+                {
+                  "wrong": "I don't never eat meat.",
+                  "right": "I **never** eat meat.",
+                  "why": "never — вже заперечення."
+                },
+                {
+                  "wrong": "Always I drink tea.",
+                  "right": "I **always** drink tea.",
+                  "why": "always — у середині."
+                },
+                {
+                  "wrong": "I also am a student.",
+                  "right": "I'm **also** a student.",
+                  "why": "Після be."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "always → usually → often → sometimes → hardly ever → never",
+                "**Перед** звичайним дієсловом: I **usually** walk",
+                "**Після be**: I'm **always** tired",
+                "Після допоміжного: I **don't usually**…, I can **never**…",
+                "also, just, already, all, both — те саме місце"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Місце слів частоти",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне речення.",
+            "items": [
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I always go to bed at ten.",
+                  "I go always to bed at ten."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "She is often late.",
+                  "She often is late."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I never take my phone to bed.",
+                  "I don't never take my phone to bed."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "Do you usually eat breakfast?",
+                  "Do usually you eat breakfast?"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I'm also a student.",
+                  "I also am a student."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I can never remember his name.",
+                  "I never can remember his name."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "We all live in Kyiv.",
+                  "We live all in Kyiv."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Звички",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "I've ___ been afraid of flying, since I was a child. (завжди)",
+                "answers": [
+                  "always"
+                ]
+              },
+              {
+                "text": "I ___ used to take the train everywhere. (зазвичай)",
+                "answers": [
+                  "usually"
+                ]
+              },
+              {
+                "text": "My wife has ___ understood it. (ніколи)",
+                "answers": [
+                  "never"
+                ]
+              },
+              {
+                "text": "We don't ___ argue, but we did before our last holiday. (часто)",
+                "answers": [
+                  "often"
+                ]
+              },
+              {
+                "text": "Now I can ___ say that I like planes. (майже)",
+                "answers": [
+                  "almost",
+                  "nearly"
+                ]
+              },
+              {
+                "text": "I'm ___ a bit nervous before take-off, but that's normal. (іноді)",
+                "answers": [
+                  "sometimes"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "She is late always for our meetings.",
+                "answers": [
+                  "She is always late for our meetings."
+                ],
+                "explain": "після be"
+              },
+              {
+                "wrong": "I have never been there never.",
+                "answers": [
+                  "I have never been there."
+                ],
+                "explain": "одне never"
+              },
+              {
+                "wrong": "We go usually out on Fridays.",
+                "answers": [
+                  "We usually go out on Fridays."
+                ],
+                "explain": "перед дієсловом"
+              },
+              {
+                "wrong": "Do you go ever to concerts?",
+                "answers": [
+                  "Do you ever go to concerts?"
+                ],
+                "explain": "ever перед дієсловом"
+              },
+              {
+                "wrong": "They all are waiting for you downstairs.",
+                "answers": [
+                  "They are all waiting for you downstairs."
+                ],
+                "explain": "після be"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Я ніколи більше не працюватиму вночі.",
+                "answers": [
+                  "I'll never work at night again.",
+                  "I will never work nights again.",
+                  "I'm never going to work at night again."
+                ]
+              },
+              {
+                "ua": "Вони обоє народилися в Одесі.",
+                "answers": [
+                  "They were both born in Odesa.",
+                  "They were both born in Odessa.",
+                  "Both of them were born in Odesa."
+                ]
+              },
+              {
+                "ua": "Ти завжди губиш рукавички!",
+                "answers": [
+                  "You always lose your gloves!",
+                  "You're always losing your gloves!"
+                ]
+              },
+              {
+                "ua": "Він уже поїхав, але рідко виїжджає так рано.",
+                "answers": [
+                  "He's already left, but he rarely leaves so early.",
+                  "He has already left, but he rarely leaves this early."
+                ]
+              },
+              {
+                "ua": "Ми ще ніколи не їли тут, але часто проходимо повз.",
+                "answers": [
+                  "We've never eaten here, but we often walk past.",
+                  "We have never eaten here, but we often go past.",
+                  "We've never eaten here before, but we often walk past."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої звички",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Як часто?",
+            "task": "Напиши 4 речення про свої звички з always, usually, often, sometimes, hardly ever, never.",
+            "target": "Adverbs of frequency: before the main verb, after be.",
+            "count": 4,
+            "examples": [
+              "I always have coffee in the morning.",
+              "I'm never late for work."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u46",
+      "kind": "grammar",
+      "title": "yet",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "still — досі, все ще",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**still** — дія чи ситуація **триває**, ще не закінчилася (можливо, довше, ніж очікували).\n\nМісце: як у always — **перед** звичайним дієсловом, **після** be."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "It's ten o'clock and she's **still** in bed.",
+                  "ua": "Вже десята, а вона досі в ліжку."
+                },
+                {
+                  "en": "I **still** live with my parents.",
+                  "ua": "Я досі живу з батьками."
+                },
+                {
+                  "en": "Are you **still** working at the bank?",
+                  "ua": "Ти досі працюєш у банку?"
+                },
+                {
+                  "en": "It's **still** raining.",
+                  "ua": "Досі йде дощ."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "У запереченні **still** стоїть **перед** don't / haven't: I **still don't** understand. — Я досі не розумію. He **still hasn't** called. — Він досі не подзвонив."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 95"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "yet — вже? / ще не",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**yet** — коли чекаємо, що щось станеться. Тільки в **запитаннях** і **запереченнях**, і стоїть **в кінці** речення. Зазвичай з **present perfect**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Тип",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "запитання",
+                  "вже?",
+                  "Have you finished **yet**?"
+                ],
+                [
+                  "заперечення",
+                  "ще не",
+                  "I haven't finished **yet**."
+                ],
+                [
+                  "коротка відповідь",
+                  "ще ні",
+                  "— Is dinner ready? — Not **yet**."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Has the parcel arrived **yet**?",
+                  "ua": "Посилка вже прийшла?"
+                },
+                {
+                  "en": "I haven't booked the hotel **yet**.",
+                  "ua": "Я ще не забронював готель."
+                },
+                {
+                  "en": "— Are you ready? — Not **yet**!",
+                  "ua": "— Ти готовий? — Ще ні!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "already — вже (раніше, ніж думали)",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**already** — щось сталося **вже**, часто раніше, ніж очікували. У **ствердженнях**. Місце — перед основним дієсловом (після have) або в кінці."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I've **already** paid.",
+                  "ua": "Я вже заплатив."
+                },
+                {
+                  "en": "— Don't forget to call Mum. — I've **already** called her.",
+                  "ua": "— Не забудь подзвонити мамі. — Я вже подзвонив."
+                },
+                {
+                  "en": "She's **already** left.",
+                  "ua": "Вона вже пішла."
+                },
+                {
+                  "en": "It's **already** 11 o'clock!",
+                  "ua": "Вже 11-та!"
+                }
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Слово",
+                "Тип речення",
+                "Місце",
+                "Значення"
+              ],
+              "rows": [
+                [
+                  "**still**",
+                  "усі",
+                  "середина",
+                  "досі, ще (триває)"
+                ],
+                [
+                  "**yet**",
+                  "? і –",
+                  "кінець",
+                  "вже? / ще не"
+                ],
+                [
+                  "**already**",
+                  "+",
+                  "середина",
+                  "вже (раніше, ніж очікували)"
+                ]
+              ],
+              "title": "Порівняння"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I didn't finish yet.",
+                  "right": "I **haven't finished** yet.",
+                  "why": "У британській англійській yet — з present perfect."
+                },
+                {
+                  "wrong": "I haven't yet finished.",
+                  "right": "I haven't finished **yet**.",
+                  "why": "yet — у кінці."
+                },
+                {
+                  "wrong": "Have you already finished? (просто питаю)",
+                  "right": "Have you finished **yet**?",
+                  "why": "Звичайне запитання — yet."
+                },
+                {
+                  "wrong": "I yet live here.",
+                  "right": "I **still** live here.",
+                  "why": "Досі — still."
+                },
+                {
+                  "wrong": "I don't still understand.",
+                  "right": "I **still don't** understand.",
+                  "why": "still — перед don't."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**still** — досі (триває): I still live here; I **still don't** know",
+                "**yet** — вже? / ще не; в кінці: Have you finished **yet**? Not **yet**.",
+                "**already** — вже: I've **already** paid",
+                "still і already — у середині; yet — у кінці"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "still, yet чи already",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "I've ___ booked the room.",
+                "options": [
+                  "already",
+                  "yet",
+                  "still"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I haven't ordered the cake ___.",
+                "options": [
+                  "yet",
+                  "already",
+                  "still"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Dad ___ doesn't know anything.",
+                "options": [
+                  "still",
+                  "yet",
+                  "already"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Have you asked Olya ___?",
+                "options": [
+                  "yet",
+                  "still",
+                  "already"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's ten o'clock and she's ___ in bed.",
+                "options": [
+                  "still",
+                  "yet",
+                  "already"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— Is dinner ready? — Not ___.",
+                "options": [
+                  "yet",
+                  "still",
+                  "already"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's ___ 11 o'clock! We're late!",
+                "options": [
+                  "already",
+                  "yet",
+                  "still"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Ремонт",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "Have you finished the kitchen ___?",
+                "answers": [
+                  "yet"
+                ]
+              },
+              {
+                "text": "No, we haven't. We're ___ waiting for the new windows.",
+                "answers": [
+                  "still"
+                ]
+              },
+              {
+                "text": "I've ___ painted three walls, but the last one isn't ready. (вже)",
+                "answers": [
+                  "already"
+                ]
+              },
+              {
+                "text": "We've lived without a sink since May, and it ___ isn't there!",
+                "answers": [
+                  "still"
+                ]
+              },
+              {
+                "text": "The neighbours are angry. They've complained twice ___. (вже)",
+                "answers": [
+                  "already"
+                ]
+              },
+              {
+                "text": "They don't want to move, but they haven't decided ___.",
+                "answers": [
+                  "yet"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "I still haven't been to Italy yet.",
+                "answers": [
+                  "I still haven't been to Italy.",
+                  "I haven't been to Italy yet."
+                ],
+                "explain": "або still, або yet"
+              },
+              {
+                "wrong": "Is it yet raining?",
+                "answers": [
+                  "Is it still raining?"
+                ],
+                "explain": "досі триває — still"
+              },
+              {
+                "wrong": "She has yet left. I saw her car leaving.",
+                "answers": [
+                  "She has already left. I saw her car leaving."
+                ],
+                "explain": "вже — already"
+              },
+              {
+                "wrong": "Have you still eaten? There's some soup.",
+                "answers": [
+                  "Have you eaten yet? There's some soup.",
+                  "Have you already eaten? There's some soup."
+                ],
+                "explain": "питання «вже?» — yet"
+              },
+              {
+                "wrong": "He doesn't live here still. He moved in June.",
+                "answers": [
+                  "He doesn't live here any more. He moved in June.",
+                  "He doesn't live here anymore. He moved in June."
+                ],
+                "explain": "більше не — not … any more"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Вона досі злиться на мене за те, що я сказав.",
+                "answers": [
+                  "She's still angry with me for what I said.",
+                  "She is still angry with me about what I said."
+                ]
+              },
+              {
+                "ua": "Не вмикай телевізор, дитина ще не прокинулася.",
+                "answers": [
+                  "Don't turn on the TV, the baby hasn't woken up yet.",
+                  "Don't switch on the TV. The baby hasn't woken up yet."
+                ]
+              },
+              {
+                "ua": "Коли я подзвонив, вони вже їхали додому.",
+                "answers": [
+                  "When I called, they were already driving home.",
+                  "When I called, they were already on their way home.",
+                  "When I called, they were already going home."
+                ]
+              },
+              {
+                "ua": "Ти ще працюєш там чи вже знайшов щось інше?",
+                "answers": [
+                  "Do you still work there or have you already found something else?",
+                  "Are you still working there, or have you found something else?"
+                ]
+              },
+              {
+                "ua": "Ми ще не вирішили, куди поїдемо.",
+                "answers": [
+                  "We haven't decided where we're going yet.",
+                  "We haven't decided yet where to go.",
+                  "We haven't decided where to go yet."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твій список справ",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Що вже зроблено?",
+            "task": "Уяви, що готуєшся до поїздки чи свята. Напиши 4 речення: що вже зроблено (already), чого ще не зроблено (yet), що досі (still).",
+            "target": "still / yet / already; present perfect.",
+            "count": 4,
+            "examples": [
+              "I've already booked the tickets.",
+              "I haven't packed my suitcase yet."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u47",
+      "kind": "grammar",
+      "title": "give me",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Два додатки: кому і що",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Після дієслів **give, send, show, lend, pass, buy, bring, tell** часто є **два** додатки: **кому** (людина) і **що** (річ). Є два порядки — обидва правильні."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "1. кому + що",
+                "2. що + to + кому"
+              ],
+              "rows": [
+                [
+                  "Give **me** the book.",
+                  "Give the book **to me**."
+                ],
+                [
+                  "I sent **my mum** a postcard.",
+                  "I sent a postcard **to my mum**."
+                ],
+                [
+                  "Can you show **us** the photos?",
+                  "Can you show the photos **to us**?"
+                ],
+                [
+                  "Pass **me** the salt, please.",
+                  "Pass the salt **to me**, please."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Порядок **кому + що** (Give me the book) — коротший і найчастіший у розмові. Після нього **to** не потрібне."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 96"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "it і them: тільки з to",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Якщо річ — займенник **it** або **them**, можна лише один порядок: **дієслово + it / them + to + людина**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "❌",
+                "✅"
+              ],
+              "rows": [
+                [
+                  "Give ~~me it~~.",
+                  "Give **it to me**."
+                ],
+                [
+                  "I sent ~~her them~~.",
+                  "I sent **them to her**."
+                ],
+                [
+                  "Can you lend ~~me it~~?",
+                  "Can you lend **it to me**?"
+                ],
+                [
+                  "Show ~~him it~~.",
+                  "Show **it to him**."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "— Where's my phone? — I gave **it to** Anna.",
+                  "ua": "— Де мій телефон? — Я віддав його Анні."
+                },
+                {
+                  "en": "These are Tom's keys. Can you give **them to** him?",
+                  "ua": "Це ключі Тома. Можеш йому їх віддати?"
+                },
+                {
+                  "en": "I wrote a letter and sent **it to** the bank.",
+                  "ua": "Я написав листа й надіслав його в банк."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "buy / get / make — for",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "З дієсловами **buy, get, make, cook, find, bring** у другому порядку часто ставимо **for**, а не to (зробити **для** когось)."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "кому + що",
+                "що + for + кому"
+              ],
+              "rows": [
+                [
+                  "I bought **my sister** a present.",
+                  "I bought a present **for my sister**."
+                ],
+                [
+                  "Can you get **me** a coffee?",
+                  "Can you get a coffee **for me**?"
+                ],
+                [
+                  "She made **us** a cake.",
+                  "She made a cake **for us**."
+                ]
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "to (передати)",
+                "for (зробити для)"
+              ],
+              "rows": [
+                [
+                  "give, send, show, lend, pass, sell, tell, write",
+                  "buy, get, make, cook, find, book"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "Give me it.",
+                  "right": "Give **it to me**.",
+                  "why": "З it — тільки it to me."
+                },
+                {
+                  "wrong": "I gave to Anna the book.",
+                  "right": "I gave **Anna the book** / the book **to Anna**.",
+                  "why": "to — тільки після речі."
+                },
+                {
+                  "wrong": "Can you explain me this?",
+                  "right": "Can you explain **this to me**?",
+                  "why": "explain — тільки explain something to someone."
+                },
+                {
+                  "wrong": "She said me the news.",
+                  "right": "She **told me** the news.",
+                  "why": "say me ✗ → tell me."
+                },
+                {
+                  "wrong": "I bought to my mum flowers.",
+                  "right": "I bought **my mum** flowers / flowers **for my mum**.",
+                  "why": "buy — for."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**кому + що**: Give me the book",
+                "**що + to + кому**: Give the book to me",
+                "З it / them — тільки **give it to me**",
+                "buy / get / make — **for**: a present for my sister",
+                "explain / say — тільки **something to someone**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Два додатки",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне речення.",
+            "items": [
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "Give it to me.",
+                  "Give me it."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "Pass me the salt, please.",
+                  "Pass to me the salt, please."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I sent the photos to my mum.",
+                  "I sent to my mum the photos."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "Can you explain this to me?",
+                  "Can you explain me this?"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I bought a present for my sister.",
+                  "I bought a present to my sister."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I lent it to him.",
+                  "I lent him it."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "She told me the news.",
+                  "She said me the news."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Подарунок",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "My friend is leaving, so we've bought a present ___ her.",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "We asked the shop to send it ___ my address.",
+                "answers": [
+                  "to"
+                ]
+              },
+              {
+                "text": "When it came, I showed it ___ everyone.",
+                "answers": [
+                  "to"
+                ]
+              },
+              {
+                "text": "Olena wanted to give it to ___ at the party. (вона → «їй»)",
+                "answers": [
+                  "her"
+                ]
+              },
+              {
+                "text": "But I'd already told ___ the secret by accident! (вона)",
+                "answers": [
+                  "her"
+                ]
+              },
+              {
+                "text": "She said, “Don't worry. Just give ___ to me now!”",
+                "answers": [
+                  "it"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Can you explain me this word?",
+                "answers": [
+                  "Can you explain this word to me?"
+                ],
+                "explain": "explain something to somebody"
+              },
+              {
+                "wrong": "I'll send to you the photos tonight.",
+                "answers": [
+                  "I'll send you the photos tonight.",
+                  "I'll send the photos to you tonight."
+                ],
+                "explain": "send you / send … to you"
+              },
+              {
+                "wrong": "He bought to his son a bike.",
+                "answers": [
+                  "He bought his son a bike.",
+                  "He bought a bike for his son."
+                ],
+                "explain": "buy somebody / buy … for"
+              },
+              {
+                "wrong": "That's my pen. Give me it back, please.",
+                "answers": [
+                  "That's my pen. Give it back to me, please."
+                ],
+                "explain": "give it to me"
+              },
+              {
+                "wrong": "She has lent some money her brother.",
+                "answers": [
+                  "She has lent some money to her brother.",
+                  "She has lent her brother some money."
+                ],
+                "explain": "lend … to"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Я вже надіслав їм усі документи.",
+                "answers": [
+                  "I've already sent them all the documents.",
+                  "I have already sent all the documents to them."
+                ]
+              },
+              {
+                "ua": "Не показуй це фото нікому.",
+                "answers": [
+                  "Don't show this photo to anyone.",
+                  "Don't show anybody this photo.",
+                  "Don't show this photo to anybody."
+                ]
+              },
+              {
+                "ua": "Якщо знайдеш мій шарф, принеси його мені, будь ласка.",
+                "answers": [
+                  "If you find my scarf, bring it to me, please.",
+                  "If you find my scarf, please bring it to me."
+                ]
+              },
+              {
+                "ua": "Хто розповів тобі цю історію?",
+                "answers": [
+                  "Who told you this story?",
+                  "Who told you that story?"
+                ]
+              },
+              {
+                "ua": "Вона готувала нам вечерю, коли зникло світло.",
+                "answers": [
+                  "She was making us dinner when the lights went out.",
+                  "She was cooking dinner for us when the lights went out.",
+                  "She was making dinner for us when the power went out."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Прохання",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Ввічливо.",
+            "task": "Напиши 4 прохання до колеги чи друга (send me…, show me…, pass me…, lend me…), одне з них — з it / them (Can you give it to me?).",
+            "target": "Two objects; give it to me; to/for.",
+            "count": 4,
+            "examples": [
+              "Could you send me the report, please?",
+              "Can you give it to me tomorrow?"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "будувати речення: підмет → дієслово → додаток",
+            "не ставити нічого між дієсловом і додатком",
+            "ставити always / usually / never перед дієсловом",
+            "і після be: I'm always tired",
+            "still — досі: I still live here, I still don't know",
+            "yet — вже? / ще не, у кінці: Not yet.",
+            "казати give me the book і give the book to me",
+            "з it — тільки give it to me"
+          ]
+        }
+      ]
+    }
+  ]
+}

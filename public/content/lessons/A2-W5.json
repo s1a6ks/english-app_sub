@@ -1,0 +1,126 @@
+{
+  "id": "A2-W5",
+  "schemaVersion": 1,
+  "title": "Письмо 5: моє місто",
+  "goal": "Описати своє місто (близько 100 слів) зі словами кількості.",
+  "minutes": 45,
+  "texts": {
+    "model5": [
+      {
+        "text": "My town: Lund\n\nI live in Lund, a small university city in the south of Sweden. About 90,000 people live here, and a lot of them are students.\n\nThe old town is beautiful. There's a big cathedral, a few museums and many small cafés. There isn't much traffic in the centre because most people cycle — there are cycle lanes everywhere.\n\nThere are some problems, too. Flats are very expensive, and there's very little parking. In winter there are few things to do in the evenings.\n\nBut all in all, Lund is a great place to live. It's safe, quiet and green, and everything is close."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "prep",
+      "kind": "writing",
+      "title": "Підготовка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "p1",
+          "title": "Як описати своє місто",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Сьогодні ти описуєш **своє місто чи район**. Обсяг **близько 100 слів** (90–110).\n\nСтруктура в 4 абзаци:\n\n**1. Вступ** — що за місто, де, скільки людей.\n\n**2. Що там є** — пам'ятки, парки, кафе, транспорт.\n\n**3. Проблеми** — чого бракує, що не подобається.\n\n**4. Висновок** — твоя загальна думка."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Що потрібно",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "Кількість",
+                  "a lot of, many, much, a few, a little, very few, very little, most people"
+                ],
+                [
+                  "Є / немає",
+                  "There's a…, There are some…, There isn't much…, There's no…"
+                ],
+                [
+                  "Опис",
+                  "busy, quiet, safe, green, expensive, crowded"
+                ],
+                [
+                  "Висновок",
+                  "All in all, … is a great place to live. / The best thing about … is…"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Мета цього тексту — **слова кількості з етапів 6 і 7**. Використай щонайменше 5 різних: many, much, a few, a little, most, some, no…"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "p2",
+          "title": "Зразок",
+          "mode": "read",
+          "task": "Прочитай зразок. Знайди всі слова кількості.",
+          "textId": "model5",
+          "showTranscript": true
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Письмо",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "e1",
+          "title": "Моє місто чи район",
+          "exercise": {
+            "kind": "essay",
+            "instruction": "Напиши свій текст — про реальне місто.",
+            "task": "Опиши своє місто чи район (близько 100 слів):\n\n• що це за місто, де воно, скільки людей;\n• що там є;\n• які проблеми;\n• твоя загальна думка.",
+            "level": "A2",
+            "words": {
+              "min": 90,
+              "max": 120
+            },
+            "checklist": [
+              "чотири абзаци: вступ, що є, проблеми, висновок",
+              "щонайменше 5 різних слів кількості (many, much, a few, a little, most, some, no)",
+              "much / many і few / little — з правильними іменниками",
+              "щонайменше 4 слова з теми «місто»",
+              "обсяг близько 100 слів"
+            ],
+            "useLanguage": [
+              "I live in…, a … town in the … of…",
+              "There are a lot of… / a few…",
+              "There isn't much… / There's very little…",
+              "Most people…",
+              "All in all, … is a great place to live."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "описати місто за чіткою структурою",
+            "вживати слова кількості з етапів 6 і 7",
+            "писати про переваги й проблеми"
+          ]
+        }
+      ]
+    }
+  ]
+}

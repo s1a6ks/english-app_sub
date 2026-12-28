@@ -1,0 +1,637 @@
+{
+  "id": "A2-32",
+  "schemaVersion": 1,
+  "title": "Подорожі",
+  "goal": "Тема слів: Подорожі.",
+  "minutes": 35,
+  "texts": {
+    "trip": [
+      {
+        "text": "Last month I travelled around Portugal by train for two weeks. It was my first trip alone, and I learned a lot."
+      },
+      {
+        "text": "Most of the trains were modern and comfortable, and all of them were on time. Some of the old regional trains were slow, but the views from the windows were beautiful."
+      },
+      {
+        "text": "I stayed in hostels. Most of them were clean and friendly, and some had free breakfast. None of them were expensive — about twenty euros a night."
+      },
+      {
+        "text": "Most people I met spoke English, so I had no problems. Some of the other travellers became my friends, and we still write to each other."
+      },
+      {
+        "text": "My advice? Travel light — I took a big suitcase, and I didn't use most of the things in it!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай every/all і тварин.",
+            "items": [
+              {
+                "q": "I go running every ___.",
+                "options": [
+                  "day",
+                  "days"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My cat sleeps ___ day.",
+                "options": [
+                  "all",
+                  "every"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Everybody ___ ready.",
+                "options": [
+                  "is",
+                  "are"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I take the dog ___ a walk.",
+                "options": [
+                  "for",
+                  "on"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: подорожі",
+          "source": "English Vocabulary in Use: Elementary — Unit 32 Travelling",
+          "groups": [
+            {
+              "title": "Транспорт",
+              "words": [
+                {
+                  "en": "by train / by bus / by car / by plane",
+                  "ua": "потягом / автобусом / машиною / літаком",
+                  "collocation": "by + транспорт, без артикля",
+                  "example": "We travelled by train.",
+                  "exampleUa": "Ми подорожували потягом."
+                },
+                {
+                  "en": "on foot",
+                  "ua": "пішки",
+                  "example": "We explored the city on foot.",
+                  "exampleUa": "Ми оглядали місто пішки.",
+                  "core": true
+                },
+                {
+                  "en": "flight",
+                  "ua": "рейс, переліт",
+                  "example": "Our flight was delayed.",
+                  "exampleUa": "Наш рейс затримали.",
+                  "core": true
+                },
+                {
+                  "en": "platform",
+                  "ua": "платформа",
+                  "example": "The train leaves from platform 3.",
+                  "exampleUa": "Потяг відправляється з третьої платформи.",
+                  "core": true
+                },
+                {
+                  "en": "timetable",
+                  "ua": "розклад",
+                  "example": "Check the timetable before you go.",
+                  "exampleUa": "Перевір розклад перед поїздкою.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Квитки й аеропорт",
+              "words": [
+                {
+                  "en": "single / return ticket",
+                  "ua": "квиток в один бік / туди й назад",
+                  "example": "A return ticket to Lviv, please.",
+                  "exampleUa": "Квиток до Львова туди й назад, будь ласка.",
+                  "core": true
+                },
+                {
+                  "en": "book in advance",
+                  "ua": "бронювати заздалегідь",
+                  "example": "It's cheaper to book in advance.",
+                  "exampleUa": "Заздалегідь бронювати дешевше."
+                },
+                {
+                  "en": "check in / boarding pass",
+                  "ua": "реєстрація / посадковий талон",
+                  "example": "Have you got your boarding pass?",
+                  "exampleUa": "У тебе є посадковий талон?",
+                  "core": true
+                },
+                {
+                  "en": "hand luggage",
+                  "ua": "ручна поклажа",
+                  "example": "I only take hand luggage.",
+                  "exampleUa": "Я беру лише ручну поклажу.",
+                  "core": true
+                },
+                {
+                  "en": "delayed / cancelled",
+                  "ua": "затриманий / скасований",
+                  "example": "The train was cancelled.",
+                  "exampleUa": "Потяг скасували.",
+                  "core": true
+                },
+                {
+                  "en": "departures / arrivals",
+                  "ua": "виліт / приліт",
+                  "example": "Meet me at arrivals.",
+                  "exampleUa": "Зустрінь мене в зоні прильоту."
+                }
+              ]
+            },
+            {
+              "title": "Мандрівка",
+              "words": [
+                {
+                  "en": "travel / a trip / a journey",
+                  "ua": "подорожувати / поїздка / дорога",
+                  "example": "The journey took five hours.",
+                  "exampleUa": "Дорога зайняла п'ять годин.",
+                  "core": true
+                },
+                {
+                  "en": "travel light",
+                  "ua": "подорожувати з мінімумом речей",
+                  "example": "I always travel light.",
+                  "exampleUa": "Я завжди подорожую налегке."
+                },
+                {
+                  "en": "backpack / backpacker",
+                  "ua": "рюкзак / мандрівник з рюкзаком",
+                  "example": "Backpackers often stay in hostels.",
+                  "exampleUa": "Мандрівники з рюкзаками часто живуть у хостелах."
+                },
+                {
+                  "en": "explore",
+                  "ua": "досліджувати, оглядати",
+                  "example": "We explored the old town.",
+                  "exampleUa": "Ми оглянули старе місто."
+                },
+                {
+                  "en": "get lost",
+                  "ua": "заблукати",
+                  "example": "We got lost in Venice.",
+                  "exampleUa": "Ми заблукали у Венеції.",
+                  "core": true
+                },
+                {
+                  "en": "miss the train / the flight",
+                  "ua": "запізнитися на потяг / рейс",
+                  "example": "Hurry up, or we'll miss the train!",
+                  "exampleUa": "Швидше, а то запізнимося на потяг!",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "How long does it take?",
+                  "ua": "Скільки часу це займає?",
+                  "example": "How long does it take to get to Krakow?",
+                  "exampleUa": "Скільки часу їхати до Кракова?",
+                  "core": true
+                },
+                {
+                  "en": "Is this seat free?",
+                  "ua": "Це місце вільне?",
+                  "example": "Excuse me, is this seat free?",
+                  "exampleUa": "Перепрошую, це місце вільне?",
+                  "core": true
+                },
+                {
+                  "en": "What time does the train leave?",
+                  "ua": "О котрій відправляється потяг?",
+                  "example": "What time does the next train leave?",
+                  "exampleUa": "О котрій наступний потяг?"
+                },
+                {
+                  "en": "Have a safe trip!",
+                  "ua": "Щасливої дороги!",
+                  "example": "Bye! Have a safe trip!",
+                  "exampleUa": "Бувай! Щасливої дороги!",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Because of the snow, our flight was ___ and we had to stay another night. (скасовано)",
+                "answers": [
+                  "cancelled"
+                ]
+              },
+              {
+                "text": "We didn't have a map, so we got ___.",
+                "answers": [
+                  "lost"
+                ]
+              },
+              {
+                "text": "She slept too long and ___ her flight to Rome.",
+                "answers": [
+                  "missed"
+                ]
+              },
+              {
+                "text": "You can take this bag on the plane as hand ___.",
+                "answers": [
+                  "luggage"
+                ]
+              },
+              {
+                "text": "The train to Malmö leaves from ___ 4.",
+                "answers": [
+                  "platform"
+                ]
+              },
+              {
+                "text": "Is this seat ___, or is somebody sitting here?",
+                "answers": [
+                  "free"
+                ]
+              },
+              {
+                "text": "We missed the last bus and went home on ___.",
+                "answers": [
+                  "foot"
+                ]
+              },
+              {
+                "text": "Check the ___. I think the last train leaves at 23.40. (розклад)",
+                "answers": [
+                  "timetable"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Квитки й аеропорт",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "A ticket there and back is a ___ ticket.",
+                "options": [
+                  "return",
+                  "single",
+                  "double"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Your flight is late. It's ___.",
+                "options": [
+                  "delayed",
+                  "cancelled",
+                  "missed"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You need a ___ pass to get on the plane.",
+                "options": [
+                  "boarding",
+                  "check",
+                  "travel"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's cheaper to book ___ advance.",
+                "options": [
+                  "in",
+                  "on",
+                  "at"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Мандрівка",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "journey",
+                "right": "дорога, подорож"
+              },
+              {
+                "left": "get lost",
+                "right": "заблукати"
+              },
+              {
+                "left": "miss the train",
+                "right": "запізнитися на потяг"
+              },
+              {
+                "left": "platform",
+                "right": "платформа"
+              },
+              {
+                "left": "hand luggage",
+                "right": "ручна поклажа"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "How long does it ___ to get there?",
+                "answers": [
+                  "take"
+                ]
+              },
+              {
+                "text": "Excuse me, is this seat ___?",
+                "answers": [
+                  "free"
+                ]
+              },
+              {
+                "text": "We travelled ___ train.",
+                "answers": [
+                  "by"
+                ]
+              },
+              {
+                "text": "Bye! Have a ___ trip!",
+                "answers": [
+                  "safe",
+                  "good",
+                  "nice"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Квиток туди й назад, будь ласка.",
+                "answers": [
+                  "A return ticket, please.",
+                  "Return ticket, please.",
+                  "A return, please."
+                ]
+              },
+              {
+                "ua": "Наш рейс скасували.",
+                "answers": [
+                  "Our flight was cancelled.",
+                  "Our flight has been cancelled.",
+                  "Our flight was canceled."
+                ]
+              },
+              {
+                "ua": "Скільки часу їхати до Львова?",
+                "answers": [
+                  "How long does it take to get to Lviv?",
+                  "How long does it take to Lviv?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твоя подорож",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про свою останню подорож: як їхав, скільки тривала дорога, чи були проблеми.",
+            "target": "Travel vocabulary; all/most/some.",
+            "count": 4,
+            "examples": [
+              "Last summer we travelled to Poland by bus.",
+              "The journey took eleven hours."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Подорожі й звички людей",
+          "task": "Розкажи про подорож, яку пам'ятаєш (most of the…, some of the…, none of the…). Потім розкажи про звички людей у твоїй країні: Most people…, Some people…",
+          "duration": "1–2 хв",
+          "questions": [
+            "How do you prefer to travel?",
+            "Tell me about your last trip.",
+            "Were there any problems?",
+            "How do most people in your country travel on holiday?",
+            "Do you travel light?"
+          ],
+          "useGrammar": [
+            "all / most / some / none (of)"
+          ],
+          "useWords": [
+            "journey",
+            "book in advance",
+            "delayed",
+            "travel light"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: a trip I remember and travel habits in my country.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: How do you prefer to travel? Tell me about your last trip. Were there any problems? How do most people in your country travel on holiday? Do you travel light?\n- Encourage me to use: all / most / some / none (of), and the words: journey, book in advance, delayed, travel light.\n- Also try to make me use these phrases: How long does it take? | Is this seat free? | What time does the train leave? | Have a safe trip!\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (all / most / some / none (of))?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Два тижні в Португалії",
+          "mode": "read",
+          "task": "Прочитай текст. Яку пораду дає автор?",
+          "textId": "trip",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "How did the writer travel?",
+                "options": [
+                  "by car",
+                  "by train",
+                  "by bus"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What were the trains like?",
+                "options": [
+                  "all late",
+                  "most were modern and all on time",
+                  "all old and slow"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How much were the hostels?",
+                "options": [
+                  "about €20 a night",
+                  "about €50 a night",
+                  "free"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Why didn't the writer have problems?",
+                "options": [
+                  "Most people spoke English.",
+                  "He spoke Portuguese.",
+                  "He had a guide."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What does the writer regret?",
+                "options": [
+                  "taking a big suitcase",
+                  "travelling alone",
+                  "going by train"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Слова кількості в тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "___ of the trains were modern",
+                "answers": [
+                  "Most"
+                ]
+              },
+              {
+                "text": "___ of them were on time",
+                "answers": [
+                  "all"
+                ]
+              },
+              {
+                "text": "___ of them were expensive",
+                "answers": [
+                  "None"
+                ]
+              },
+              {
+                "text": "___ people I met spoke English",
+                "answers": [
+                  "Most"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "говорити про подорожі й транспорт"
+          ]
+        }
+      ]
+    }
+  ]
+}

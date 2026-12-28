@@ -1,0 +1,63 @@
+{
+  "id": "A2-D0",
+  "schemaVersion": 1,
+  "title": "Вхідний тест рівня",
+  "goal": "Підтвердити, що A2 — правильна стартова точка.",
+  "minutes": 25,
+  "texts": {},
+  "steps": [
+    {
+      "id": "test",
+      "kind": "test",
+      "title": "Вхідний тест",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "i1",
+          "title": "Перевір свій рівень",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Перед стартом програми перевір свій рівень зовнішнім тестом. Так ми переконаємося, що **A2** — правильна стартова точка.\n\nПройди **один** із тестів (краще обидва):"
+            },
+            {
+              "kind": "text",
+              "text": "**1. Cambridge English — Test your English (General English)**\n\nШвидкий тест із 25 запитань, без реєстрації. Показує приблизний рівень за шкалою CEFR.\n\n[Пройти тест Cambridge](https://www.cambridgeenglish.org/test-your-english/general-english/)"
+            },
+            {
+              "kind": "text",
+              "text": "**2. British Council — Online English level test**\n\nПотрібен безкоштовний акаунт LearnEnglish. Наприкінці дає приблизну оцінку рівня.\n\n[Пройти тест British Council](https://learnenglish.britishcouncil.org/english-levels/online-english-level-test)"
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Як читати результат:\n\n**A1 або нижче** — почни з діагностики й не поспішай: можливо, частину Units 1–49 доведеться пройти повністю.\n\n**A2** — програма Strong A2 саме для тебе.\n\n**B1 і вище** — пройди діагностику A2; якщо все «добре засвоєно», можна переходити до B1."
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Тести дають **приблизний** рівень і перевіряють переважно граматику й лексику. Це не офіційний сертифікат."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "пройти зовнішній тест рівня",
+            "записати результат у нотатку нижче (рівень і бал)",
+            "далі — Діагностика 1"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,591 @@
+{
+  "id": "A2-D3",
+  "schemaVersion": 1,
+  "title": "Діагностика 3: Units 25–35",
+  "goal": "Перевірити майбутній час і модальні дієслова та пройти лексику Unit 3 (тіло).",
+  "minutes": 75,
+  "texts": {
+    "grandpa": [
+      {
+        "text": "My grandfather, Ivan, is eighty-two, but he looks younger. He's tall and thin, with short grey hair and a grey moustache. He has big hands, because he worked as a carpenter all his life."
+      },
+      {
+        "text": "He has a bad back, so he walks slowly, and sometimes his knees hurt. But he still goes for a walk every morning. \"Your legs need exercise,\" he always says."
+      },
+      {
+        "text": "His eyes are light blue, and he wears glasses for reading. When he laughs, his whole face smiles. I think I take after him: I have the same blue eyes and the same big hands."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "grammar",
+      "kind": "test",
+      "title": "Діагностика",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "d0",
+          "title": "Як проходить діагностика",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Мета діагностики — **не вивчати заново**, а перевірити, що з граматики Units 1–49 вже засвоєно.\n\nСьогодні два тести: T5 (Units 25–29) і T6 (Units 30–35). У кожному — **10 завдань** на розуміння і **5 власних речень**.\n\nПісля тестів побачиш результат по кожному: **добре засвоєно**, **потрібне закріплення** або **потрібне повторне опрацювання**."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Не підглядай у книгу й не поспішай. Помилки — це добре: вони показують, до яких юнітів повернутися. Неправильні відповіді можна одразу додати в журнал помилок."
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "t5a",
+          "title": "Тест T5: вибір",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Units 25–29 · present for future, going to, will, shall, might. Обери правильний варіант. Не підглядай у книгу — тест показує, що вже засвоєно.",
+            "items": [
+              {
+                "q": "What ___ tomorrow evening?",
+                "options": [
+                  "are you doing",
+                  "do you do",
+                  "will you doing"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm ___ to buy a new laptop next month.",
+                "options": [
+                  "going",
+                  "will",
+                  "go"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Look at those clouds! It ___ rain.",
+                "options": [
+                  "is going to",
+                  "will to",
+                  "goes to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— The phone is ringing. — I ___ answer it.",
+                "options": [
+                  "'ll",
+                  "'m going",
+                  "am"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I think Sweden ___ win the match.",
+                "options": [
+                  "will",
+                  "is",
+                  "does"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm not sure. I ___ go to the party.",
+                "options": [
+                  "might",
+                  "will to",
+                  "going"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We ___ Anna on Saturday. It's all arranged.",
+                "options": [
+                  "are meeting",
+                  "meet",
+                  "will to meet"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ I open the window? — Yes, please.",
+                "options": [
+                  "Shall",
+                  "Will",
+                  "Do"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t5b",
+          "title": "Тест T5: впиши",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Units 25–29. Впиши пропущене слово або форму.",
+            "items": [
+              {
+                "text": "It ___ snow tomorrow — I'm not sure.",
+                "answers": [
+                  "might"
+                ]
+              },
+              {
+                "text": "I ___ (not / go) out tonight. I'm too tired.",
+                "answers": [
+                  "am not going",
+                  "won't go",
+                  "will not go",
+                  "'m not going"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t5c",
+          "title": "Тест T5: власні речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши 5 речень самостійно.",
+            "task": "Напиши 5 речень про майбутнє: плани на вихідні (going to / present continuous), що ти вирішив зараз (will), що, можливо, станеться (might).",
+            "target": "Future forms: present continuous for arrangements, going to, will, might.",
+            "count": 5,
+            "examples": [
+              "I'm meeting my friends on Saturday.",
+              "I'm going to start running.",
+              "I might visit my parents."
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t6a",
+          "title": "Тест T6: вибір",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Units 30–35 · can/could, must/mustn't, should, have to, would like, imperatives/let's. Обери правильний варіант. Не підглядай у книгу — тест показує, що вже засвоєно.",
+            "items": [
+              {
+                "q": "I ___ swim when I was five.",
+                "options": [
+                  "could",
+                  "can",
+                  "must"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You ___ smoke here. It's not allowed.",
+                "options": [
+                  "mustn't",
+                  "don't have to",
+                  "needn't"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You ___ wear a suit. You can wear jeans.",
+                "options": [
+                  "don't have to",
+                  "mustn't",
+                  "can't"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You look tired. You ___ go to bed.",
+                "options": [
+                  "should",
+                  "must to",
+                  "ought"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ get up early tomorrow — my train is at six.",
+                "options": [
+                  "have to",
+                  "has to",
+                  "must to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ you like a cup of tea?",
+                "options": [
+                  "Would",
+                  "Do",
+                  "Will"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'd like ___ a table for two.",
+                "options": [
+                  "to book",
+                  "booking",
+                  "book"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ go to the cinema tonight!",
+                "options": [
+                  "Let's",
+                  "Let",
+                  "Let us to"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t6b",
+          "title": "Тест T6: впиши",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Units 30–35. Впиши пропущене слово або форму.",
+            "items": [
+              {
+                "text": "___ (not / touch) that! It's hot.",
+                "answers": [
+                  "Don't touch",
+                  "Do not touch"
+                ]
+              },
+              {
+                "text": "She ___ speak three languages. (вміє)",
+                "answers": [
+                  "can"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t6c",
+          "title": "Тест T6: власні речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши 5 речень самостійно.",
+            "task": "Напиши 5 речень: що ти вмієш і вмів у дитинстві (can/could), що мусиш робити на роботі (have to / must), що іншим варто робити (should), чого б ти хотів (would like).",
+            "target": "Modals: can/could, must/mustn't, have to/don't have to, should, would like.",
+            "count": 5,
+            "examples": [
+              "I could ride a bike when I was six.",
+              "I have to start work at eight."
+            ]
+          }
+        },
+        {
+          "type": "testReport",
+          "id": "rep",
+          "title": "Результат діагностики",
+          "tests": [
+            {
+              "title": "Тест T5",
+              "units": "Units 25–29",
+              "parts": [
+                "grammar.t5a",
+                "grammar.t5b",
+                "grammar.t5c"
+              ]
+            },
+            {
+              "title": "Тест T6",
+              "units": "Units 30–35",
+              "parts": [
+                "grammar.t6a",
+                "grammar.t6b",
+                "grammar.t6c"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: тіло",
+          "groups": [
+            {
+              "title": "Тіло",
+              "words": [
+                {
+                  "en": "head / face",
+                  "ua": "голова / обличчя",
+                  "example": "I have a headache — my head hurts.",
+                  "exampleUa": "У мене болить голова."
+                },
+                {
+                  "en": "neck",
+                  "ua": "шия",
+                  "example": "I can't turn my neck.",
+                  "exampleUa": "Не можу повернути шию."
+                },
+                {
+                  "en": "shoulder",
+                  "ua": "плече",
+                  "example": "My shoulder hurts after the gym.",
+                  "exampleUa": "Плече болить після спортзалу."
+                },
+                {
+                  "en": "arm / elbow",
+                  "ua": "рука (від плеча) / лікоть",
+                  "example": "He broke his arm playing football.",
+                  "exampleUa": "Він зламав руку, граючи у футбол.",
+                  "note": "arm — уся рука, hand — кисть."
+                },
+                {
+                  "en": "hand / finger",
+                  "ua": "кисть / палець",
+                  "example": "I cut my finger.",
+                  "exampleUa": "Я порізав палець."
+                },
+                {
+                  "en": "back",
+                  "ua": "спина",
+                  "example": "My back hurts.",
+                  "exampleUa": "У мене болить спина."
+                },
+                {
+                  "en": "stomach",
+                  "ua": "живіт, шлунок",
+                  "example": "I have a pain in my stomach.",
+                  "exampleUa": "У мене болить живіт.",
+                  "note": "Читається /ˈstʌmək/."
+                },
+                {
+                  "en": "leg / knee",
+                  "ua": "нога / коліно",
+                  "example": "I hurt my knee.",
+                  "exampleUa": "Я пошкодив коліно.",
+                  "note": "У knee k не читається."
+                },
+                {
+                  "en": "foot / feet",
+                  "ua": "ступня / ступні",
+                  "example": "My feet hurt after the walk.",
+                  "exampleUa": "Після прогулянки болять ноги.",
+                  "note": "Неправильна множина: foot → feet."
+                },
+                {
+                  "en": "tooth / teeth",
+                  "ua": "зуб / зуби",
+                  "example": "Brush your teeth!",
+                  "exampleUa": "Почисть зуби!",
+                  "note": "tooth → teeth"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "v1",
+          "title": "Тіло",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "neck",
+                "right": "шия"
+              },
+              {
+                "left": "shoulder",
+                "right": "плече"
+              },
+              {
+                "left": "elbow",
+                "right": "лікоть"
+              },
+              {
+                "left": "finger",
+                "right": "палець"
+              },
+              {
+                "left": "knee",
+                "right": "коліно"
+              },
+              {
+                "left": "back",
+                "right": "спина"
+              },
+              {
+                "left": "feet",
+                "right": "ступні"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vf",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова теми.",
+            "task": "Напиши 3 речення: що в тебе іноді болить і чому (наприклад, після спорту чи роботи).",
+            "target": "Topic vocabulary from the unit; present and past simple.",
+            "count": 3,
+            "examples": [
+              "My back hurts when I sit too long.",
+              "My feet hurt after work."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Опиши людину за зовнішністю",
+          "task": "Опиши зовнішність людини, яку добре знаєш: зріст, волосся, обличчя, очі, руки. Що в її зовнішності особливе?",
+          "duration": "1 хв",
+          "questions": [
+            "Who are you going to describe?",
+            "Is he or she tall or short?",
+            "What colour is his or her hair?",
+            "What are his or her eyes like?",
+            "Is there anything special about his or her face or hands?"
+          ],
+          "useGrammar": [
+            "present simple",
+            "has got / have"
+          ],
+          "useWords": [
+            "shoulder",
+            "hands",
+            "face",
+            "back"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: describing the appearance of a person I know well.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Who are you going to describe? Is he or she tall or short? What colour is his or her hair? What are his or her eyes like? Is there anything special about his or her face or hands?\n- Encourage me to use: present simple, has got / have, and the words: shoulder, hands, face, back.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (present simple, has got / have)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Мій дідусь",
+          "mode": "read",
+          "task": "Прочитай текст. Яким ти уявляєш цього чоловіка?",
+          "textId": "grandpa",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "How old is Ivan?",
+                "options": [
+                  "72",
+                  "82",
+                  "28"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why does he have big hands?",
+                "options": [
+                  "He was a carpenter.",
+                  "He plays sport.",
+                  "He is tall."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Why does he walk slowly?",
+                "options": [
+                  "He has a bad back.",
+                  "He doesn't like walking.",
+                  "He wears glasses."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What does the writer have in common with Ivan?",
+                "options": [
+                  "grey hair",
+                  "blue eyes and big hands",
+                  "a moustache"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Відповіді повними реченнями",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Відповідай повними реченнями.",
+            "task": "1) What does Ivan look like? 2) What does he do every morning? 3) Перекажи текст одним реченням.",
+            "target": "Full-sentence answers; describing appearance.",
+            "count": 3,
+            "examples": [
+              "Ivan is tall and thin, with short grey hair."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "з'ясувати рівень з T5 (Units 25–29) і T6 (Units 30–35)",
+            "назвати частини тіла й сказати, що болить",
+            "описати зовнішність людини"
+          ]
+        }
+      ]
+    }
+  ]
+}

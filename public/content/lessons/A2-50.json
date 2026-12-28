@@ -1,0 +1,637 @@
+{
+  "id": "A2-50",
+  "schemaVersion": 1,
+  "title": "Речі на кожен день",
+  "goal": "Тема слів: Речі на кожен день.",
+  "minutes": 35,
+  "texts": {
+    "plans50": [
+      {
+        "text": "Weekend plans? Check the weather first!"
+      },
+      {
+        "text": "This weekend will be a mix of sun and rain, so it's a good idea to have two plans."
+      },
+      {
+        "text": "If the weather is good on Saturday, the city market will be open all day by the river, and there's a free concert in the park at four. If you want to swim, the lake will be warm enough — 22 degrees!"
+      },
+      {
+        "text": "But if it rains, don't worry. The museums will be open until eight, and the new climbing centre has a special price: if you bring a friend, you'll get 50% off."
+      },
+      {
+        "text": "On Sunday it will probably be cloudy. If you have children, take them to the science centre — they'll love it. And if you're tired after a busy week, just stay at home with a good book. You deserve it!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай when і фразові дієслова.",
+            "items": [
+              {
+                "q": "When I ___ home, I'll call you.",
+                "options": [
+                  "get",
+                  "will get"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Wait until I ___ back.",
+                "options": [
+                  "come",
+                  "will come"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Put ___ your coat.",
+                "options": [
+                  "on",
+                  "off"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm looking ___ my keys.",
+                "options": [
+                  "for",
+                  "at"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: речі на кожен день",
+          "source": "English Vocabulary in Use: Elementary — Unit 47 Everyday things",
+          "groups": [
+            {
+              "title": "Вдома",
+              "words": [
+                {
+                  "en": "scissors",
+                  "ua": "ножиці",
+                  "collocation": "scissors are; a pair of scissors",
+                  "example": "Where are the scissors?",
+                  "exampleUa": "Де ножиці?",
+                  "core": true
+                },
+                {
+                  "en": "tape / glue",
+                  "ua": "скотч / клей",
+                  "example": "Can you pass me the tape?",
+                  "exampleUa": "Передай скотч, будь ласка.",
+                  "core": true
+                },
+                {
+                  "en": "torch / candle",
+                  "ua": "ліхтарик / свічка",
+                  "example": "If there's a power cut, use the torch.",
+                  "exampleUa": "Якщо вимкнуть світло, бери ліхтарик.",
+                  "core": true
+                },
+                {
+                  "en": "plug / socket",
+                  "ua": "штепсель / розетка",
+                  "example": "Is there a socket near the bed?",
+                  "exampleUa": "Біля ліжка є розетка?",
+                  "core": true
+                },
+                {
+                  "en": "battery / charger",
+                  "ua": "батарейка / зарядка",
+                  "example": "The remote needs new batteries.",
+                  "exampleUa": "Пульту потрібні нові батарейки.",
+                  "core": true
+                },
+                {
+                  "en": "tissues",
+                  "ua": "паперові хустинки",
+                  "example": "Have you got any tissues?",
+                  "exampleUa": "У тебе є хустинки?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "У сумці",
+              "words": [
+                {
+                  "en": "wallet / purse",
+                  "ua": "гаманець",
+                  "example": "I left my wallet at home.",
+                  "exampleUa": "Я лишив гаманець удома."
+                },
+                {
+                  "en": "keys / key ring",
+                  "ua": "ключі / брелок",
+                  "example": "Don't forget your keys!",
+                  "exampleUa": "Не забудь ключі!",
+                  "core": true
+                },
+                {
+                  "en": "umbrella",
+                  "ua": "парасолька",
+                  "example": "If it rains, take an umbrella.",
+                  "exampleUa": "Якщо буде дощ, візьми парасольку.",
+                  "core": true
+                },
+                {
+                  "en": "water bottle",
+                  "ua": "пляшка для води",
+                  "example": "I always carry a water bottle.",
+                  "exampleUa": "Я завжди ношу з собою пляшку води.",
+                  "core": true
+                },
+                {
+                  "en": "headphones / earphones",
+                  "ua": "навушники",
+                  "example": "I can't find my earphones.",
+                  "exampleUa": "Не можу знайти навушники."
+                },
+                {
+                  "en": "sunglasses",
+                  "ua": "сонцезахисні окуляри",
+                  "example": "If it's sunny, take your sunglasses.",
+                  "exampleUa": "Якщо сонячно, візьми окуляри."
+                }
+              ]
+            },
+            {
+              "title": "Документи й гроші",
+              "words": [
+                {
+                  "en": "ID card / passport",
+                  "ua": "посвідчення / паспорт",
+                  "example": "You need your ID card.",
+                  "exampleUa": "Потрібне посвідчення.",
+                  "core": true
+                },
+                {
+                  "en": "bank card / cash",
+                  "ua": "банківська картка / готівка",
+                  "example": "Do you have any cash?",
+                  "exampleUa": "У тебе є готівка?",
+                  "core": true
+                },
+                {
+                  "en": "receipt / ticket",
+                  "ua": "чек / квиток",
+                  "example": "Keep the receipt.",
+                  "exampleUa": "Збережи чек.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Дії з речами",
+              "words": [
+                {
+                  "en": "lose / find",
+                  "ua": "загубити / знайти",
+                  "example": "I lost my keys again!",
+                  "exampleUa": "Я знову загубив ключі!",
+                  "core": true
+                },
+                {
+                  "en": "forget / remember",
+                  "ua": "забути / пам'ятати",
+                  "example": "Remember to take your charger.",
+                  "exampleUa": "Не забудь узяти зарядку."
+                },
+                {
+                  "en": "carry",
+                  "ua": "носити (з собою)",
+                  "example": "I carry my laptop everywhere.",
+                  "exampleUa": "Я всюди ношу ноутбук.",
+                  "core": true
+                },
+                {
+                  "en": "leave (something somewhere)",
+                  "ua": "залишити (щось десь)",
+                  "example": "I left my phone on the bus.",
+                  "exampleUa": "Я залишив телефон в автобусі.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Have you got everything?",
+                  "ua": "Усе взяв?",
+                  "example": "Have you got everything? Keys, wallet, phone?",
+                  "exampleUa": "Усе взяв? Ключі, гаманець, телефон?"
+                },
+                {
+                  "en": "I can't find my…",
+                  "ua": "Не можу знайти свій…",
+                  "example": "I can't find my glasses.",
+                  "exampleUa": "Не можу знайти окуляри."
+                },
+                {
+                  "en": "Just in case.",
+                  "ua": "Про всяк випадок.",
+                  "example": "Take an umbrella, just in case.",
+                  "exampleUa": "Візьми парасольку про всяк випадок.",
+                  "core": true
+                },
+                {
+                  "en": "It's in my bag somewhere.",
+                  "ua": "Десь у сумці.",
+                  "example": "My phone? It's in my bag somewhere.",
+                  "exampleUa": "Телефон? Десь у сумці."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Take some water with you, just in ___.",
+                "answers": [
+                  "case"
+                ]
+              },
+              {
+                "text": "I've ___ my umbrella on the bus again. (залишив)",
+                "answers": [
+                  "left"
+                ]
+              },
+              {
+                "text": "It's too dark in the garage. Have you got a ___? (ліхтарик)",
+                "answers": [
+                  "torch"
+                ]
+              },
+              {
+                "text": "I need ___ to cut this paper.",
+                "answers": [
+                  "scissors"
+                ]
+              },
+              {
+                "text": "This bag is too heavy for me to ___. (нести)",
+                "answers": [
+                  "carry"
+                ]
+              },
+              {
+                "text": "Have you got any ___? I've got a runny nose. (серветки)",
+                "answers": [
+                  "tissues"
+                ]
+              },
+              {
+                "text": "You can't buy beer here without an ID ___.",
+                "answers": [
+                  "card"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Речі на кожен день",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "You need these to cut paper.",
+                "options": [
+                  "scissors",
+                  "tape",
+                  "glue"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There's a power cut. Where's the ___?",
+                "options": [
+                  "torch",
+                  "plug",
+                  "socket"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You plug the charger into a ___.",
+                "options": [
+                  "socket",
+                  "plug",
+                  "battery"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Речі й дії",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "tissues",
+                "right": "паперові хустинки"
+              },
+              {
+                "left": "receipt",
+                "right": "чек"
+              },
+              {
+                "left": "carry",
+                "right": "носити з собою"
+              },
+              {
+                "left": "leave",
+                "right": "залишити"
+              },
+              {
+                "left": "tape",
+                "right": "скотч"
+              },
+              {
+                "left": "cash",
+                "right": "готівка"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Have you got ___? Keys, wallet, phone?",
+                "answers": [
+                  "everything"
+                ]
+              },
+              {
+                "text": "Take an umbrella, just in ___.",
+                "answers": [
+                  "case"
+                ]
+              },
+              {
+                "text": "I can't ___ my glasses anywhere.",
+                "answers": [
+                  "find"
+                ]
+              },
+              {
+                "text": "I ___ my phone on the bus yesterday!",
+                "answers": [
+                  "left"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Візьми парасольку про всяк випадок.",
+                "answers": [
+                  "Take an umbrella, just in case.",
+                  "Take an umbrella just in case."
+                ]
+              },
+              {
+                "ua": "Я знову загубив ключі.",
+                "answers": [
+                  "I lost my keys again.",
+                  "I've lost my keys again."
+                ]
+              },
+              {
+                "ua": "Усе взяв?",
+                "answers": [
+                  "Have you got everything?",
+                  "Do you have everything?",
+                  "Did you take everything?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твоя сумка",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: що ти завжди носиш із собою, що часто губиш чи забуваєш, що береш про всяк випадок.",
+            "target": "Everyday things vocabulary; if.",
+            "count": 4,
+            "examples": [
+              "I always carry my phone, keys and wallet.",
+              "If it's cloudy, I take an umbrella, just in case."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Плани на вихідні",
+          "task": "Розкажи про плани на вихідні з різними варіантами: if the weather is good…, if it rains…, if I have time…, if my friends are free…",
+          "duration": "1–2 хв",
+          "questions": [
+            "What will you do this weekend if the weather is good?",
+            "What will you do if it rains?",
+            "What do you always take with you when you go out?",
+            "What will you do if you lose your keys?",
+            "If you have free time tonight, what will you do?"
+          ],
+          "useGrammar": [
+            "if + present, will",
+            "if vs when"
+          ],
+          "useWords": [
+            "umbrella",
+            "just in case",
+            "charger",
+            "forget / remember"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: weekend plans with different options.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What will you do this weekend if the weather is good? What will you do if it rains? What do you always take with you when you go out? What will you do if you lose your keys? If you have free time tonight, what will you do?\n- Encourage me to use: if + present, will, if vs when, and the words: umbrella, just in case, charger, forget / remember.\n- Also try to make me use these phrases: Have you got everything? | I can't find my… | Just in case. | It's in my bag somewhere.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (if + present, will, if vs when)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Плани на вихідні",
+          "mode": "read",
+          "task": "Прочитай статтю. Що можна робити, якщо піде дощ?",
+          "textId": "plans50",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "When is the free concert?",
+                "options": [
+                  "Saturday at four",
+                  "Sunday at four",
+                  "Saturday morning"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How warm will the lake be?",
+                "options": [
+                  "18 degrees",
+                  "22 degrees",
+                  "25 degrees"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How can you get 50% off at the climbing centre?",
+                "options": [
+                  "come before noon",
+                  "bring a friend",
+                  "be a student"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What will the weather be like on Sunday?",
+                "options": [
+                  "sunny",
+                  "rainy",
+                  "cloudy"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "What does the writer suggest for tired people?",
+                "options": [
+                  "go to the museum",
+                  "stay at home with a book",
+                  "go swimming"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "if у тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "If the weather ___ good on Saturday",
+                "answers": [
+                  "is"
+                ]
+              },
+              {
+                "text": "But if it ___, don't worry",
+                "answers": [
+                  "rains"
+                ]
+              },
+              {
+                "text": "if you bring a friend, you'___ get 50% off",
+                "answers": [
+                  "ll"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "називати речі на кожен день"
+          ]
+        }
+      ]
+    }
+  ]
+}

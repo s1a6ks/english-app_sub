@@ -1,0 +1,2016 @@
+{
+  "id": "A2-G16",
+  "schemaVersion": 1,
+  "title": "Усі часи разом",
+  "goal": "Повторити часи й базову граматику перед фіналом.",
+  "minutes": 65,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u67",
+      "kind": "grammar",
+      "title": "теперішні",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "d0",
+          "title": "Діагностика",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Спочатку — коротка **діагностика** без підготовки. Не підглядай у шпаргалку: мета — побачити, що ти пам'ятаєш з першої половини Мерфі.\n\nТеми: to be, have got, Present Simple, Present Continuous, різниця між ними."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Балів немає, оцінюєш себе сам. **Легко** — проглянь тему швидко. **Місцями важко** — уважно прочитай шпаргалку. **Важко** — зроби всі вправи й повтори тему в книжці."
+            }
+          ],
+          "source": "Units 1–9"
+        },
+        {
+          "type": "exercise",
+          "id": "d1",
+          "title": "Діагностика: форми",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "My sister ___ a teacher.",
+                "options": [
+                  "is",
+                  "are",
+                  "be"
+                ],
+                "answer": 0,
+                "explain": "Unit 1–2"
+              },
+              {
+                "q": "___ you tired?",
+                "options": [
+                  "Are",
+                  "Do",
+                  "Is"
+                ],
+                "answer": 0,
+                "explain": "Unit 2"
+              },
+              {
+                "q": "She ___ got two brothers.",
+                "options": [
+                  "has",
+                  "have",
+                  "is"
+                ],
+                "answer": 0,
+                "explain": "Unit 9"
+              },
+              {
+                "q": "Look! It ___.",
+                "options": [
+                  "'s raining",
+                  "rains",
+                  "rain"
+                ],
+                "answer": 0,
+                "explain": "Unit 3"
+              },
+              {
+                "q": "He ___ in a bank.",
+                "options": [
+                  "works",
+                  "work",
+                  "working"
+                ],
+                "answer": 0,
+                "explain": "Unit 5"
+              },
+              {
+                "q": "___ she like coffee?",
+                "options": [
+                  "Does",
+                  "Do",
+                  "Is"
+                ],
+                "answer": 0,
+                "explain": "Unit 7"
+              },
+              {
+                "q": "I ___ meat.",
+                "options": [
+                  "don't eat",
+                  "doesn't eat",
+                  "not eat"
+                ],
+                "answer": 0,
+                "explain": "Unit 6"
+              },
+              {
+                "q": "What ___ at the moment?",
+                "options": [
+                  "are you doing",
+                  "do you do",
+                  "you are doing"
+                ],
+                "answer": 0,
+                "explain": "Unit 4"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "d2",
+          "title": "Діагностика: Simple чи Continuous",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I usually ___ to work by bus.",
+                "options": [
+                  "go",
+                  "'m going"
+                ],
+                "answer": 0,
+                "explain": "Unit 8"
+              },
+              {
+                "q": "Today I ___ to work by bike.",
+                "options": [
+                  "'m going",
+                  "go"
+                ],
+                "answer": 0,
+                "explain": "Unit 8"
+              },
+              {
+                "q": "I ___ what you mean.",
+                "options": [
+                  "know",
+                  "'m knowing"
+                ],
+                "answer": 0,
+                "explain": "Unit 8"
+              },
+              {
+                "q": "Water ___ at 100 degrees.",
+                "options": [
+                  "boils",
+                  "is boiling"
+                ],
+                "answer": 0,
+                "explain": "Unit 5"
+              },
+              {
+                "q": "Be quiet! The baby ___.",
+                "options": [
+                  "is sleeping",
+                  "sleeps"
+                ],
+                "answer": 0,
+                "explain": "Unit 8"
+              },
+              {
+                "q": "She ___ a new car.",
+                "options": [
+                  "wants",
+                  "is wanting"
+                ],
+                "answer": 0,
+                "explain": "Unit 8"
+              }
+            ]
+          }
+        },
+        {
+          "type": "testReport",
+          "id": "rep",
+          "title": "Результат діагностики",
+          "tests": [
+            {
+              "title": "Форми: be, have got, Present Simple / Continuous",
+              "units": "1–7, 9",
+              "parts": [
+                "u67.d1"
+              ]
+            },
+            {
+              "title": "Simple чи Continuous",
+              "units": "8",
+              "parts": [
+                "u67.d2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Теперішні часи: шпаргалка",
+          "blocks": [
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**Швидкий режим.** Це повторення. Якщо діагностика далась **легко** — проглянь шпаргалку й переходь одразу до вправ. Якщо менше — прочитай уважно."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "",
+                "Present Simple",
+                "Present Continuous"
+              ],
+              "rows": [
+                [
+                  "коли",
+                  "звички, факти, розклад",
+                  "зараз, цими днями, тимчасово, плани"
+                ],
+                [
+                  "+",
+                  "I **work**, she **works**",
+                  "I'**m working**, she'**s working**"
+                ],
+                [
+                  "–",
+                  "I **don't** work, she **doesn't** work",
+                  "I'**m not** working, she **isn't** working"
+                ],
+                [
+                  "?",
+                  "**Do** you work? **Does** she work?",
+                  "**Are** you working? **Is** she working?"
+                ],
+                [
+                  "сигнали",
+                  "always, usually, every day, on Mondays",
+                  "now, at the moment, today, this week, these days"
+                ]
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "be",
+                "have got"
+              ],
+              "rows": [
+                [
+                  "I **am**, you / we / they **are**, he / she / it **is**",
+                  "I / you / we / they **have got**, he / she **has got**"
+                ],
+                [
+                  "**Are** you tired? — Yes, I am.",
+                  "**Have** you **got** a car? — No, I haven't."
+                ],
+                [
+                  "I'**m not** / he **isn't** / they **aren't**",
+                  "I **haven't got** / she **hasn't got**"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Дієслова стану **не** вживаємо в continuous: know, like, love, want, need, understand, believe, prefer. ~~I'm knowing~~ → **I know**."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Units 1–9"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Типові помилки",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "She work in a bank.",
+                  "right": "She **works** in a bank.",
+                  "why": "he / she / it + -s."
+                },
+                {
+                  "wrong": "Do she like coffee?",
+                  "right": "**Does** she like coffee?",
+                  "why": "he / she / it — does."
+                },
+                {
+                  "wrong": "I'm going to work every day.",
+                  "right": "I **go** to work every day.",
+                  "why": "Звичка — Present Simple."
+                },
+                {
+                  "wrong": "Look! It rains.",
+                  "right": "Look! It'**s raining**.",
+                  "why": "Зараз — Continuous."
+                },
+                {
+                  "wrong": "I'm wanting a coffee.",
+                  "right": "I **want** a coffee.",
+                  "why": "want — дієслово стану."
+                },
+                {
+                  "wrong": "She doesn't works.",
+                  "right": "She doesn't **work**.",
+                  "why": "Після doesn't — без -s."
+                },
+                {
+                  "wrong": "Are you have a car?",
+                  "right": "**Have** you **got** / **Do** you **have** a car?",
+                  "why": "Не змішуй be і have."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Звичка / факт → **Present Simple**: She works",
+                "Зараз / тимчасово → **Present Continuous**: She's working",
+                "he / she / it: **-s**, **does / doesn't**",
+                "know, like, want, need — не в continuous",
+                "have got / has got"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Новий сусід",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "My new neighbour ___ from Portugal. (come)",
+                "answers": [
+                  "comes"
+                ]
+              },
+              {
+                "text": "He ___ as a chef, but this week he's at home. (work)",
+                "answers": [
+                  "works"
+                ]
+              },
+              {
+                "text": "He ___ Swedish at the moment, and it isn't easy. (learn)",
+                "answers": [
+                  "'s learning",
+                  "is learning"
+                ]
+              },
+              {
+                "text": "He ___ much yet, but he smiles a lot. (understand — заперечення)",
+                "answers": [
+                  "doesn't understand"
+                ]
+              },
+              {
+                "text": "Right now he ___ something, and it smells amazing. (cook)",
+                "answers": [
+                  "'s cooking",
+                  "is cooking"
+                ]
+              },
+              {
+                "text": "I ___ to ask him for the recipe, but I'm too shy. (want)",
+                "answers": [
+                  "want"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Why you are laughing?",
+                "answers": [
+                  "Why are you laughing?"
+                ],
+                "explain": "порядок слів у питанні"
+              },
+              {
+                "wrong": "She's usually working from home on Fridays. (звичка)",
+                "answers": [
+                  "She usually works from home on Fridays."
+                ],
+                "explain": "звичка — Present Simple"
+              },
+              {
+                "wrong": "How much does it costs?",
+                "answers": [
+                  "How much does it cost?"
+                ],
+                "explain": "після does — без -s"
+              },
+              {
+                "wrong": "I'm not agree with you.",
+                "answers": [
+                  "I don't agree with you."
+                ],
+                "explain": "agree — дієслово"
+              },
+              {
+                "wrong": "Look, that man wears two different shoes today!",
+                "answers": [
+                  "Look, that man is wearing two different shoes today!"
+                ],
+                "explain": "зараз — Continuous"
+              },
+              {
+                "wrong": "Has your brother got children or he lives alone?",
+                "answers": [
+                  "Has your brother got children or does he live alone?"
+                ],
+                "explain": "друге питання теж потребує does"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Я не пам'ятаю, як його звати, але знаю, де він живе.",
+                "answers": [
+                  "I don't remember his name, but I know where he lives.",
+                  "I can't remember his name, but I know where he lives."
+                ]
+              },
+              {
+                "ua": "Чому вона плаче? Їй щось болить?",
+                "answers": [
+                  "Why is she crying? Is she in pain?",
+                  "Why is she crying? Does something hurt?",
+                  "Why is she crying? Does anything hurt?"
+                ]
+              },
+              {
+                "ua": "Цього місяця я сплю мало, бо працюю вночі.",
+                "answers": [
+                  "I'm not sleeping much this month because I'm working at night.",
+                  "I'm not sleeping much this month because I'm working nights.",
+                  "This month I'm sleeping very little because I'm working at night."
+                ]
+              },
+              {
+                "ua": "Як часто ти телефонуєш батькам?",
+                "answers": [
+                  "How often do you call your parents?",
+                  "How often do you phone your parents?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твоє життя зараз",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Звички й тимчасове.",
+            "task": "Напиши 4 речення: що ти робиш зазвичай (Present Simple) і що робиш цими днями / цього тижня (Present Continuous).",
+            "target": "Present Simple vs Continuous; state verbs.",
+            "count": 4,
+            "examples": [
+              "I usually get up at seven.",
+              "This week I'm working from home."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u68",
+      "kind": "grammar",
+      "title": "минулі",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "d0",
+          "title": "Діагностика",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Спочатку — коротка **діагностика** без підготовки. Не підглядай у шпаргалку: мета — побачити, що ти пам'ятаєш з першої половини Мерфі.\n\nТеми: was / were, Past Simple, Past Continuous, used to."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Балів немає, оцінюєш себе сам. **Легко** — проглянь тему швидко. **Місцями важко** — уважно прочитай шпаргалку. **Важко** — зроби всі вправи й повтори тему в книжці."
+            }
+          ],
+          "source": "Units 10–14, 36"
+        },
+        {
+          "type": "exercise",
+          "id": "d1",
+          "title": "Діагностика: Past Simple",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I ___ at home yesterday.",
+                "options": [
+                  "was",
+                  "were",
+                  "am"
+                ],
+                "answer": 0,
+                "explain": "Unit 10"
+              },
+              {
+                "q": "We ___ to Rome last year.",
+                "options": [
+                  "went",
+                  "goed",
+                  "go"
+                ],
+                "answer": 0,
+                "explain": "Unit 11"
+              },
+              {
+                "q": "___ you see the match?",
+                "options": [
+                  "Did",
+                  "Were",
+                  "Do"
+                ],
+                "answer": 0,
+                "explain": "Unit 12"
+              },
+              {
+                "q": "I didn't ___ him.",
+                "options": [
+                  "see",
+                  "saw",
+                  "seen"
+                ],
+                "answer": 0,
+                "explain": "Unit 12"
+              },
+              {
+                "q": "Where ___ you yesterday?",
+                "options": [
+                  "were",
+                  "was",
+                  "did"
+                ],
+                "answer": 0,
+                "explain": "Unit 10"
+              },
+              {
+                "q": "She ___ a cake for my birthday.",
+                "options": [
+                  "made",
+                  "maked",
+                  "make"
+                ],
+                "answer": 0,
+                "explain": "Unit 11"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "d2",
+          "title": "Діагностика: Past Continuous і used to",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I ___ dinner when the phone rang.",
+                "options": [
+                  "was cooking",
+                  "cooked",
+                  "cook"
+                ],
+                "answer": 0,
+                "explain": "Unit 14"
+              },
+              {
+                "q": "What ___ at 8 o'clock last night?",
+                "options": [
+                  "were you doing",
+                  "did you do",
+                  "you were doing"
+                ],
+                "answer": 0,
+                "explain": "Unit 13"
+              },
+              {
+                "q": "While we ___, it started to rain.",
+                "options": [
+                  "were walking",
+                  "walked"
+                ],
+                "answer": 0,
+                "explain": "Unit 14"
+              },
+              {
+                "q": "I ___ live in Kharkiv. Now I live in Lund.",
+                "options": [
+                  "used to",
+                  "use to",
+                  "was used to"
+                ],
+                "answer": 0,
+                "explain": "Unit 36"
+              },
+              {
+                "q": "Did you ___ play football?",
+                "options": [
+                  "use to",
+                  "used to"
+                ],
+                "answer": 0,
+                "explain": "Unit 36"
+              },
+              {
+                "q": "She ___ asleep when I came home.",
+                "options": [
+                  "was",
+                  "were"
+                ],
+                "answer": 0,
+                "explain": "Unit 13"
+              }
+            ]
+          }
+        },
+        {
+          "type": "testReport",
+          "id": "rep",
+          "title": "Результат діагностики",
+          "tests": [
+            {
+              "title": "Past Simple, was / were",
+              "units": "10–12",
+              "parts": [
+                "u68.d1"
+              ]
+            },
+            {
+              "title": "Past Continuous, used to",
+              "units": "13–14, 36",
+              "parts": [
+                "u68.d2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Минулі часи: шпаргалка",
+          "blocks": [
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**Швидкий режим.** Це повторення. Якщо діагностика далась **легко** — проглянь шпаргалку й переходь одразу до вправ. Якщо менше — прочитай уважно."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "",
+                "Past Simple",
+                "Past Continuous"
+              ],
+              "rows": [
+                [
+                  "коли",
+                  "завершена дія в минулому",
+                  "дія тривала в певний момент"
+                ],
+                [
+                  "+",
+                  "I **worked**, I **went**",
+                  "I **was** work**ing**, they **were** work**ing**"
+                ],
+                [
+                  "–",
+                  "I **didn't** work / go",
+                  "I **wasn't** working"
+                ],
+                [
+                  "?",
+                  "**Did** you work / go?",
+                  "**Were** you working?"
+                ],
+                [
+                  "сигнали",
+                  "yesterday, last week, ago, in 2020",
+                  "at 8 o'clock yesterday, when…, while…"
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "**Разом**: довга дія (continuous) + коротка, що її «перервала» (simple):\n\nI **was cooking** when the phone **rang**. While we **were walking**, it **started** to rain."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "used to",
+                "Значення"
+              ],
+              "rows": [
+                [
+                  "I **used to** live in Kharkiv.",
+                  "Раніше я жив у Харкові (тепер ні)."
+                ],
+                [
+                  "I **didn't use to** like coffee.",
+                  "Раніше я не любив каву."
+                ],
+                [
+                  "**Did** you **use to** play football?",
+                  "Ти раніше грав у футбол?"
+                ]
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Units 10–14, 36"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Типові помилки",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I goed to the shop.",
+                  "right": "I **went** to the shop.",
+                  "why": "Неправильне дієслово."
+                },
+                {
+                  "wrong": "Did you went there?",
+                  "right": "Did you **go** there?",
+                  "why": "Після did — проста форма."
+                },
+                {
+                  "wrong": "I didn't saw him.",
+                  "right": "I didn't **see** him.",
+                  "why": "Після didn't — проста форма."
+                },
+                {
+                  "wrong": "I cooked when the phone rang. (довга дія)",
+                  "right": "I **was cooking** when the phone rang.",
+                  "why": "Довга дія — continuous."
+                },
+                {
+                  "wrong": "I use to live in Kyiv.",
+                  "right": "I **used to** live in Kyiv.",
+                  "why": "У ствердженні — used to."
+                },
+                {
+                  "wrong": "Did you used to…?",
+                  "right": "Did you **use to**…?",
+                  "why": "Після did — use to."
+                },
+                {
+                  "wrong": "I was go to school.",
+                  "right": "I **went** / I **was going** to school.",
+                  "why": "was + -ing або past simple."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Завершене → **Past Simple**: I went, I didn't go, Did you go?",
+                "Тривало в момент → **Past Continuous**: I was cooking",
+                "Was …ing **when** + past simple",
+                "**used to** — раніше (тепер ні); did … **use to**",
+                "Неправильні: go–went, see–saw, have–had, take–took…"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Перший день у Швеції",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "When I ___ out of the airport, it was snowing. (come)",
+                "answers": [
+                  "came"
+                ]
+              },
+              {
+                "text": "I ___ a thin jacket, because it had been warm at home. (wear)",
+                "answers": [
+                  "was wearing"
+                ]
+              },
+              {
+                "text": "Nobody ___ for me, so I took a bus. (wait)",
+                "answers": [
+                  "was waiting"
+                ]
+              },
+              {
+                "text": "While I ___ out of the window, I missed my stop. (look)",
+                "answers": [
+                  "was looking"
+                ]
+              },
+              {
+                "text": "I ___ how to say “stop” in Swedish! (know — заперечення)",
+                "answers": [
+                  "didn't know"
+                ]
+              },
+              {
+                "text": "I ___ be scared of moments like that, but now I laugh. (раніше)",
+                "answers": [
+                  "used to"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "What did you did when you heard the news?",
+                "answers": [
+                  "What did you do when you heard the news?"
+                ],
+                "explain": "після did — do"
+              },
+              {
+                "wrong": "While I was cooking, I was cutting my finger. (коротка дія)",
+                "answers": [
+                  "While I was cooking, I cut my finger."
+                ],
+                "explain": "коротка дія — cut"
+              },
+              {
+                "wrong": "There was no buses, so we walked home.",
+                "answers": [
+                  "There were no buses, so we walked home."
+                ],
+                "explain": "множина — were"
+              },
+              {
+                "wrong": "Did he used to have long hair?",
+                "answers": [
+                  "Did he use to have long hair?"
+                ],
+                "explain": "після did — use to"
+              },
+              {
+                "wrong": "I saw her yesterday, but she didn't saw me.",
+                "answers": [
+                  "I saw her yesterday, but she didn't see me."
+                ],
+                "explain": "після didn't — see"
+              },
+              {
+                "wrong": "When we got there, everybody danced. (уже танцювали)",
+                "answers": [
+                  "When we got there, everybody was dancing."
+                ],
+                "explain": "дія тривала — Continuous"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Що ти робив, коли я подзвонив?",
+                "answers": [
+                  "What were you doing when I called?",
+                  "What were you doing when I called you?"
+                ]
+              },
+              {
+                "ua": "Вона впала, коли бігла на автобус.",
+                "answers": [
+                  "She fell when she was running for the bus.",
+                  "She fell while she was running for the bus.",
+                  "She fell when she was running to the bus."
+                ]
+              },
+              {
+                "ua": "Раніше ми не користувалися інтернетом щодня.",
+                "answers": [
+                  "We didn't use to use the internet every day.",
+                  "We didn't use the internet every day before."
+                ]
+              },
+              {
+                "ua": "Він нічого не сказав і просто вийшов.",
+                "answers": [
+                  "He didn't say anything and just left.",
+                  "He said nothing and just left.",
+                  "He didn't say anything, he just left."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твоя історія",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Минулі часи.",
+            "task": "Напиши 4 речення про незвичайний день у минулому: що ти робив, коли щось сталося (was …ing when…), і що ти робив раніше, а тепер ні (used to).",
+            "target": "Past Simple, Past Continuous, used to.",
+            "count": 4,
+            "examples": [
+              "I was walking to work when I saw an old friend.",
+              "I used to work in a shop."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u69",
+      "kind": "grammar",
+      "title": "perfect",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "d0",
+          "title": "Діагностика",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Спочатку — коротка **діагностика** без підготовки. Не підглядай у шпаргалку: мета — побачити, що ти пам'ятаєш з першої половини Мерфі.\n\nТеми: Present Perfect, Present Perfect Continuous, Present Perfect чи Past Simple, пасив, неправильні дієслова."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Балів немає, оцінюєш себе сам. **Легко** — проглянь тему швидко. **Місцями важко** — уважно прочитай шпаргалку. **Важко** — зроби всі вправи й повтори тему в книжці."
+            }
+          ],
+          "source": "Units 15–24"
+        },
+        {
+          "type": "exercise",
+          "id": "d1",
+          "title": "Діагностика: Present Perfect",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "Have you ever ___ sushi?",
+                "options": [
+                  "eaten",
+                  "ate",
+                  "eat"
+                ],
+                "answer": 0,
+                "explain": "Unit 16"
+              },
+              {
+                "q": "I've ___ finished. (щойно)",
+                "options": [
+                  "just",
+                  "yet",
+                  "ever"
+                ],
+                "answer": 0,
+                "explain": "Unit 15"
+              },
+              {
+                "q": "She's lived here ___ 2019.",
+                "options": [
+                  "since",
+                  "for"
+                ],
+                "answer": 0,
+                "explain": "Unit 19"
+              },
+              {
+                "q": "I ___ to Rome in 2019.",
+                "options": [
+                  "went",
+                  "have been",
+                  "have gone"
+                ],
+                "answer": 0,
+                "explain": "Unit 20"
+              },
+              {
+                "q": "How long ___ you known her?",
+                "options": [
+                  "have",
+                  "did",
+                  "are"
+                ],
+                "answer": 0,
+                "explain": "Unit 17"
+              },
+              {
+                "q": "I've been waiting ___ an hour.",
+                "options": [
+                  "for",
+                  "since"
+                ],
+                "answer": 0,
+                "explain": "Unit 18"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "d2",
+          "title": "Діагностика: пасив і неправильні дієслова",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "English ___ all over the world.",
+                "options": [
+                  "is spoken",
+                  "speaks",
+                  "is speaking"
+                ],
+                "answer": 0,
+                "explain": "Unit 21"
+              },
+              {
+                "q": "The castle ___ in 1500.",
+                "options": [
+                  "was built",
+                  "built",
+                  "is built"
+                ],
+                "answer": 0,
+                "explain": "Unit 22"
+              },
+              {
+                "q": "This song was written ___ Adele.",
+                "options": [
+                  "by",
+                  "from",
+                  "of"
+                ],
+                "answer": 0,
+                "explain": "Unit 21"
+              },
+              {
+                "q": "I've ___ my keys!",
+                "options": [
+                  "lost",
+                  "losed",
+                  "lose"
+                ],
+                "answer": 0,
+                "explain": "Unit 25"
+              },
+              {
+                "q": "Have you ___ the new film?",
+                "options": [
+                  "seen",
+                  "saw",
+                  "see"
+                ],
+                "answer": 0,
+                "explain": "Unit 24"
+              },
+              {
+                "q": "He ___ in the army for two years. (і досі не в армії)",
+                "options": [
+                  "was",
+                  "has been"
+                ],
+                "answer": 0,
+                "explain": "Unit 20"
+              }
+            ]
+          }
+        },
+        {
+          "type": "testReport",
+          "id": "rep",
+          "title": "Результат діагностики",
+          "tests": [
+            {
+              "title": "Present Perfect і Perfect Continuous",
+              "units": "15–20",
+              "parts": [
+                "u69.d1"
+              ]
+            },
+            {
+              "title": "Пасив і неправильні дієслова",
+              "units": "21–25",
+              "parts": [
+                "u69.d2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Present Perfect і пасив: шпаргалка",
+          "blocks": [
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**Швидкий режим.** Це повторення. Якщо діагностика далась **легко** — проглянь шпаргалку й переходь одразу до вправ. Якщо менше — прочитай уважно."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "",
+                "Present Perfect",
+                "Past Simple"
+              ],
+              "rows": [
+                [
+                  "коли",
+                  "досвід (колись), результат зараз, до тепер",
+                  "конкретний час у минулому"
+                ],
+                [
+                  "форма",
+                  "have / has + 3-тя форма",
+                  "2-га форма"
+                ],
+                [
+                  "приклад",
+                  "I'**ve been** to Rome. She'**s lost** her keys.",
+                  "I **went** to Rome **in 2019**."
+                ],
+                [
+                  "сигнали",
+                  "ever, never, just, already, yet, for, since",
+                  "yesterday, last…, ago, in 2019, when…"
+                ]
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Present Perfect Continuous",
+                "Значення"
+              ],
+              "rows": [
+                [
+                  "I'**ve been waiting** for an hour.",
+                  "Я чекаю вже годину (і досі)."
+                ],
+                [
+                  "How long **have** you **been learning** English?",
+                  "Як довго ти вчиш англійську?"
+                ]
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Пасив",
+                "Форма",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "Present",
+                  "am / is / are + 3-тя форма",
+                  "English **is spoken** everywhere."
+                ],
+                [
+                  "Past",
+                  "was / were + 3-тя форма",
+                  "The castle **was built** in 1500."
+                ],
+                [
+                  "хто зробив",
+                  "by…",
+                  "It was written **by** Shevchenko."
+                ]
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Units 15–24"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Типові помилки",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I have been to Rome in 2019.",
+                  "right": "I **went** to Rome in 2019.",
+                  "why": "Конкретний час — Past Simple."
+                },
+                {
+                  "wrong": "Did you ever eat sushi?",
+                  "right": "**Have** you ever **eaten** sushi?",
+                  "why": "Досвід — Present Perfect."
+                },
+                {
+                  "wrong": "I live here since 2020.",
+                  "right": "I'**ve lived** here since 2020.",
+                  "why": "since — Present Perfect."
+                },
+                {
+                  "wrong": "I've seen him yesterday.",
+                  "right": "I **saw** him yesterday.",
+                  "why": "yesterday — Past Simple."
+                },
+                {
+                  "wrong": "The bridge built in 1900.",
+                  "right": "The bridge **was built** in 1900.",
+                  "why": "Пасив — be + 3-тя форма."
+                },
+                {
+                  "wrong": "English is speak here.",
+                  "right": "English is **spoken** here.",
+                  "why": "3-тя форма."
+                },
+                {
+                  "wrong": "I'm waiting for an hour.",
+                  "right": "I'**ve been waiting** for an hour.",
+                  "why": "Як довго — perfect continuous."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Досвід / результат / до тепер → **Present Perfect**: Have you ever…?",
+                "Конкретний час → **Past Simple**: in 2019, yesterday",
+                "Як довго (і досі) → **have been + -ing**",
+                "Пасив: **is / was + 3-тя форма** (+ by…)",
+                "Неправильні 3-ті форми: been, gone, seen, done, eaten, written, built"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Старий будинок",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "We've lived in this house ___ 2015.",
+                "answers": [
+                  "since"
+                ]
+              },
+              {
+                "text": "It ___ more than a hundred years ago. (build — пасив)",
+                "answers": [
+                  "was built"
+                ]
+              },
+              {
+                "text": "Three families ___ here before us. (live)",
+                "answers": [
+                  "lived",
+                  "had lived"
+                ]
+              },
+              {
+                "text": "We've already ___ the roof and two windows. (change)",
+                "answers": [
+                  "changed"
+                ]
+              },
+              {
+                "text": "The kitchen ___ yet, but it's going to be blue. (paint — пасив, заперечення: 3 слова)",
+                "answers": [
+                  "hasn't been painted",
+                  "has not been painted",
+                  "isn't painted"
+                ]
+              },
+              {
+                "text": "I've ___ on it all summer, and I'm exhausted. (work — «працюю все літо»)",
+                "answers": [
+                  "been working"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "When have you bought this car?",
+                "answers": [
+                  "When did you buy this car?"
+                ],
+                "explain": "when — конкретний час, Past Simple"
+              },
+              {
+                "wrong": "I've been knowing him since school.",
+                "answers": [
+                  "I've known him since school."
+                ],
+                "explain": "know — без -ing"
+              },
+              {
+                "wrong": "The letter was wrote in English.",
+                "answers": [
+                  "The letter was written in English."
+                ],
+                "explain": "3-тя форма — written"
+              },
+              {
+                "wrong": "She has gone to London twice. (була й повернулася)",
+                "answers": [
+                  "She has been to London twice."
+                ],
+                "explain": "була — been to"
+              },
+              {
+                "wrong": "Has the parcel sent yet?",
+                "answers": [
+                  "Has the parcel been sent yet?"
+                ],
+                "explain": "пасив — been sent"
+              },
+              {
+                "wrong": "We're married for ten years.",
+                "answers": [
+                  "We've been married for ten years."
+                ],
+                "explain": "досі триває — Present Perfect"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Мій телефон вкрали, коли я був у метро.",
+                "answers": [
+                  "My phone was stolen when I was on the metro.",
+                  "My phone was stolen when I was on the underground.",
+                  "My phone was stolen while I was on the metro."
+                ]
+              },
+              {
+                "ua": "Як довго ти вже працюєш тут?",
+                "answers": [
+                  "How long have you been working here?",
+                  "How long have you worked here?"
+                ]
+              },
+              {
+                "ua": "Я щойно говорив з нею, вона вже їде.",
+                "answers": [
+                  "I've just talked to her, she's already on her way.",
+                  "I've just spoken to her. She's already on her way.",
+                  "I've just talked to her. She's on her way."
+                ]
+              },
+              {
+                "ua": "Цю пісню написали до того, як ти народився.",
+                "answers": [
+                  "This song was written before you were born."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твій досвід",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Have you ever…?",
+            "task": "Напиши 4 речення про свій досвід: де ти бував (I've been to…), чого ніколи не робив (I've never…), коли саме щось сталося (Past Simple), що ти робиш уже довго (I've been …ing for…).",
+            "target": "Present Perfect vs Past Simple; perfect continuous; passive.",
+            "count": 4,
+            "examples": [
+              "I've been to Poland many times.",
+              "I went to Krakow last summer."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u70",
+      "kind": "grammar",
+      "title": "майбутнє",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "d0",
+          "title": "Діагностика",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Спочатку — коротка **діагностика** без підготовки. Не підглядай у шпаргалку: мета — побачити, що ти пам'ятаєш з першої половини Мерфі.\n\nТеми: майбутнє (going to, will, Present Continuous), модальні, there is / it is, питання, непряма мова."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Балів немає, оцінюєш себе сам. **Легко** — проглянь тему швидко. **Місцями важко** — уважно прочитай шпаргалку. **Важко** — зроби всі вправи й повтори тему в книжці."
+            }
+          ],
+          "source": "Units 25–35, 37–50"
+        },
+        {
+          "type": "exercise",
+          "id": "d1",
+          "title": "Діагностика: майбутнє й модальні",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "Look at those clouds! It ___ rain.",
+                "options": [
+                  "'s going to",
+                  "will to",
+                  "rains"
+                ],
+                "answer": 0,
+                "explain": "Unit 27"
+              },
+              {
+                "q": "I'm meeting Anna ___ 6. (домовились)",
+                "options": [
+                  "at",
+                  "in"
+                ],
+                "answer": 0,
+                "explain": "Unit 26"
+              },
+              {
+                "q": "— The phone's ringing. — I ___ get it!",
+                "options": [
+                  "'ll",
+                  "'m going to",
+                  "get"
+                ],
+                "answer": 0,
+                "explain": "Unit 28"
+              },
+              {
+                "q": "You ___ smoke here. It's not allowed.",
+                "options": [
+                  "mustn't",
+                  "don't have to"
+                ],
+                "answer": 0,
+                "explain": "Unit 32"
+              },
+              {
+                "q": "You ___ see a doctor.",
+                "options": [
+                  "should",
+                  "should to"
+                ],
+                "answer": 0,
+                "explain": "Unit 33"
+              },
+              {
+                "q": "I ___ swim when I was five.",
+                "options": [
+                  "could",
+                  "can"
+                ],
+                "answer": 0,
+                "explain": "Unit 31"
+              },
+              {
+                "q": "It ___ rain later. I'm not sure.",
+                "options": [
+                  "might",
+                  "must"
+                ],
+                "answer": 0,
+                "explain": "Unit 30"
+              },
+              {
+                "q": "You ___ come if you don't want to.",
+                "options": [
+                  "don't have to",
+                  "mustn't"
+                ],
+                "answer": 0,
+                "explain": "Unit 34"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "d2",
+          "title": "Діагностика: there is, питання, непряма мова",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "___ a bank near here?",
+                "options": [
+                  "Is there",
+                  "Is it",
+                  "Are there"
+                ],
+                "answer": 0,
+                "explain": "Unit 37"
+              },
+              {
+                "q": "___ cold today.",
+                "options": [
+                  "It's",
+                  "There's"
+                ],
+                "answer": 0,
+                "explain": "Unit 39"
+              },
+              {
+                "q": "Where ___ live?",
+                "options": [
+                  "do you",
+                  "you",
+                  "are you"
+                ],
+                "answer": 0,
+                "explain": "Unit 45"
+              },
+              {
+                "q": "Who ___ you?",
+                "options": [
+                  "called",
+                  "did call"
+                ],
+                "answer": 0,
+                "explain": "Unit 47"
+              },
+              {
+                "q": "You're Ukrainian, ___?",
+                "options": [
+                  "aren't you",
+                  "don't you",
+                  "isn't it"
+                ],
+                "answer": 0,
+                "explain": "Unit 51"
+              },
+              {
+                "q": "She said she ___ tired.",
+                "options": [
+                  "was",
+                  "is being"
+                ],
+                "answer": 0,
+                "explain": "Unit 50"
+              },
+              {
+                "q": "He told ___ he would call.",
+                "options": [
+                  "me",
+                  "to me",
+                  "—"
+                ],
+                "answer": 0,
+                "explain": "Unit 50"
+              },
+              {
+                "q": "What ___ to you?",
+                "options": [
+                  "happened",
+                  "did happen"
+                ],
+                "answer": 0,
+                "explain": "Unit 47"
+              }
+            ]
+          }
+        },
+        {
+          "type": "testReport",
+          "id": "rep",
+          "title": "Результат діагностики",
+          "tests": [
+            {
+              "title": "Майбутнє й модальні",
+              "units": "25–35",
+              "parts": [
+                "u70.d1"
+              ]
+            },
+            {
+              "title": "there is, питання, непряма мова",
+              "units": "37–50",
+              "parts": [
+                "u70.d2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Майбутнє й модальні: шпаргалка",
+          "blocks": [
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**Швидкий режим.** Це повторення. Якщо діагностика далась **легко** — проглянь шпаргалку й переходь одразу до вправ. Якщо менше — прочитай уважно."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Форма",
+                "Коли",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**be going to**",
+                  "план, рішення вже прийняте; видно, що станеться",
+                  "I'**m going to** buy a car. Look — it'**s going to** rain."
+                ],
+                [
+                  "**Present Continuous**",
+                  "домовленість на конкретний час",
+                  "I'**m meeting** Anna at 6."
+                ],
+                [
+                  "**will**",
+                  "рішення в момент мови, обіцянка, прогноз",
+                  "I'**ll** help you! I think it'**ll** be sunny."
+                ]
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Модальне",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**can / could**",
+                  "можу / міг; прохання",
+                  "Can you help me? I could swim at five."
+                ],
+                [
+                  "**must / have to**",
+                  "мушу (сам вважаю / правила)",
+                  "I must call Mum. I have to wear a uniform."
+                ],
+                [
+                  "**mustn't / don't have to**",
+                  "не можна / не обов'язково",
+                  "You **mustn't** smoke. You **don't have to** come."
+                ],
+                [
+                  "**should**",
+                  "варто (порада)",
+                  "You **should** see a doctor."
+                ],
+                [
+                  "**might / may**",
+                  "можливо",
+                  "It **might** rain."
+                ]
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Units 25–35, 37–50"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Запитання й непряма мова",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Тип",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "з допоміжним",
+                  "**Do** you live here? **Did** she call? **Have** you seen it? **Are** you coming?"
+                ],
+                [
+                  "питальне слово",
+                  "**Where** do you live? **What** did she say? **How long** have you been here?"
+                ],
+                [
+                  "питання до підмета (без do)",
+                  "**Who** called you? **What** happened?"
+                ],
+                [
+                  "розділове",
+                  "You're Ukrainian, **aren't you**? She lives here, **doesn't she**?"
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "**Непряма мова** (Unit 50): She said (that) she **was** tired. He told **me** he **would** call."
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I will meet Anna at 6. (вже домовились)",
+                  "right": "I'**m meeting** Anna at 6.",
+                  "why": "Домовленість — continuous."
+                },
+                {
+                  "wrong": "You don't have to smoke here. (заборона)",
+                  "right": "You **mustn't** smoke here.",
+                  "why": "Заборона — mustn't."
+                },
+                {
+                  "wrong": "You should to see a doctor.",
+                  "right": "You should **see** a doctor.",
+                  "why": "Після should — без to."
+                },
+                {
+                  "wrong": "Where you live?",
+                  "right": "Where **do** you live?",
+                  "why": "Потрібне do."
+                },
+                {
+                  "wrong": "Who did call you?",
+                  "right": "Who **called** you?",
+                  "why": "Питання до підмета — без did."
+                },
+                {
+                  "wrong": "He said me that…",
+                  "right": "He **told me** / He **said** that…",
+                  "why": "tell + людина."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "План → **going to**; домовленість → **-ing**; рішення зараз → **will**",
+                "must (сам) / have to (правило); **mustn't** — не можна; **don't have to** — не обов'язково",
+                "should + дієслово (без to)",
+                "Питання: допоміжне + підмет; Who called? — без did",
+                "Непряма мова: said (that) + зсув часу"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Плани на літо",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "Have you decided yet? What ___ do this summer? (ти збираєшся — 4 слова)",
+                "answers": [
+                  "are you going to"
+                ]
+              },
+              {
+                "text": "I'm ___ to Croatia with my sister. We've already bought the tickets. (fly)",
+                "answers": [
+                  "flying"
+                ]
+              },
+              {
+                "text": "You ___ take a visa, it's in the EU. (не обов'язково)",
+                "answers": [
+                  "don't have to",
+                  "don't need to",
+                  "needn't"
+                ]
+              },
+              {
+                "text": "But you ___ forget your passport! (не можна)",
+                "answers": [
+                  "mustn't",
+                  "can't",
+                  "shouldn't"
+                ]
+              },
+              {
+                "text": "I think it ___ be very hot there in August. (will)",
+                "answers": [
+                  "will",
+                  "'ll"
+                ]
+              },
+              {
+                "text": "My sister said she ___ find a cheap flat for us. (will)",
+                "answers": [
+                  "would",
+                  "will"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "What time are you leave tomorrow?",
+                "answers": [
+                  "What time are you leaving tomorrow?"
+                ],
+                "explain": "домовленість — -ing"
+              },
+              {
+                "wrong": "I can to help you if you want.",
+                "answers": [
+                  "I can help you if you want."
+                ],
+                "explain": "can — без to"
+              },
+              {
+                "wrong": "Who did break the window?",
+                "answers": [
+                  "Who broke the window?"
+                ],
+                "explain": "питання до підмета — без did"
+              },
+              {
+                "wrong": "You mustn't come if you're tired. We'll manage. (не обов'язково)",
+                "answers": [
+                  "You don't have to come if you're tired. We'll manage."
+                ],
+                "explain": "не обов'язково — don't have to"
+              },
+              {
+                "wrong": "She asked me where do I live.",
+                "answers": [
+                  "She asked me where I live.",
+                  "She asked me where I lived."
+                ],
+                "explain": "непряме питання — прямий порядок"
+              },
+              {
+                "wrong": "It's going be late when we arrive.",
+                "answers": [
+                  "It's going to be late when we arrive.",
+                  "It'll be late when we arrive."
+                ],
+                "explain": "going to be"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Можливо, я запізнюся, тож починайте без мене.",
+                "answers": [
+                  "I might be late, so start without me.",
+                  "I may be late, so start without me."
+                ]
+              },
+              {
+                "ua": "Йому довелося продати машину торік.",
+                "answers": [
+                  "He had to sell his car last year.",
+                  "He had to sell the car last year."
+                ]
+              },
+              {
+                "ua": "Що сталося? Хто це зробив?",
+                "answers": [
+                  "What happened? Who did this?",
+                  "What happened? Who did it?",
+                  "What's happened? Who did this?"
+                ]
+              },
+              {
+                "ua": "Він сказав, що не зможе прийти завтра.",
+                "answers": [
+                  "He said he couldn't come tomorrow.",
+                  "He said he wouldn't be able to come tomorrow.",
+                  "He said he can't come tomorrow.",
+                  "He said that he couldn't come tomorrow."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої плани",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Майбутнє й модальні.",
+            "task": "Напиши 4 речення про свої плани на рік: що ти збираєшся робити (going to), що вже домовлено (Present Continuous), що мусиш (have to / must), що варто (should).",
+            "target": "going to / will / present continuous; must / have to / should.",
+            "count": 4,
+            "examples": [
+              "I'm going to pass my B1 exam.",
+              "I have to find a new job."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "розрізняти Present Simple і Continuous",
+            "не вживати know, want, like у continuous",
+            "розрізняти Past Simple і Past Continuous",
+            "was …ing when + Past Simple",
+            "Present Perfect — досвід, результат; Past Simple — конкретний час",
+            "for / since з perfect",
+            "going to (план), Present Continuous (домовленість), will (рішення зараз)",
+            "must / have to; mustn't ≠ don't have to; should"
+          ]
+        }
+      ]
+    }
+  ]
+}

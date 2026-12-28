@@ -1,0 +1,1928 @@
+{
+  "id": "A2-G08",
+  "schemaVersion": 1,
+  "title": "good чи well, enough, too",
+  "goal": "Прикметники, прислівники, «достатньо» й «занадто».",
+  "minutes": 60,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u36",
+      "kind": "grammar",
+      "title": "good",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Прикметник: де він стоїть",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Прикметник** описує іменник: який він? **old** house, **interesting** film.\n\nВ англійській прикметник стоїть у двох місцях:\n\n**1. Перед іменником**: a **good** film, **cold** water.\n\n**2. Після be та дієслів стану**: The film **is good**. The water **is cold**."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "It's a **beautiful** day.",
+                  "ua": "Сьогодні чудовий день."
+                },
+                {
+                  "en": "The news **was** really **bad**.",
+                  "ua": "Новини були дуже погані."
+                },
+                {
+                  "en": "She has **long dark** hair.",
+                  "ua": "У неї довге темне волосся."
+                },
+                {
+                  "en": "This soup **is** too **salty**.",
+                  "ua": "Цей суп пересолений."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Прикметник **ніколи не змінюється**: немає роду, числа чи відмінка. a **young** man, a **young** woman, **young** people — завжди young. ~~youngs people~~ ✗"
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 85"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Дієслова стану: look, feel, sound…",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Після цих дієслів ставимо **прикметник** (не прислівник!), бо вони описують **стан**, а не дію."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Дієслово",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**look**",
+                  "виглядати",
+                  "You **look tired**."
+                ],
+                [
+                  "**feel**",
+                  "почуватися",
+                  "I **feel great** today."
+                ],
+                [
+                  "**sound**",
+                  "звучати (по розповіді)",
+                  "That **sounds interesting**!"
+                ],
+                [
+                  "**taste**",
+                  "мати смак",
+                  "This cake **tastes delicious**."
+                ],
+                [
+                  "**smell**",
+                  "пахнути",
+                  "The coffee **smells good**."
+                ],
+                [
+                  "**seem**",
+                  "здаватися",
+                  "She **seems nice**."
+                ],
+                [
+                  "**get / become**",
+                  "ставати",
+                  "It's **getting dark**."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "— I've got a new job. — That **sounds great**!",
+                  "ua": "— У мене нова робота. — Звучить чудово!"
+                },
+                {
+                  "en": "You **look** really **happy** today.",
+                  "ua": "Ти сьогодні виглядаєш дуже щасливим."
+                },
+                {
+                  "en": "The film **seemed** a bit **long**.",
+                  "ua": "Фільм здався трохи довгим."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "-ed чи -ing: bored чи boring",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Дуже часта плутанина. Пари прикметників на **-ed** і **-ing** мають різний зміст:\n\n**-ed** — як **людина почувається**: I'm **bored**. (мені нудно)\n\n**-ing** — **яка річ** (що викликає це почуття): The film is **boring**. (фільм нудний)"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "-ed — я почуваюся",
+                "-ing — воно таке"
+              ],
+              "rows": [
+                [
+                  "I'm **bored**.",
+                  "The lesson is **boring**."
+                ],
+                [
+                  "I'm **interested** in history.",
+                  "History is **interesting**."
+                ],
+                [
+                  "I was **tired** after work.",
+                  "Work was **tiring**."
+                ],
+                [
+                  "She was **surprised**.",
+                  "The news was **surprising**."
+                ],
+                [
+                  "I'm **excited** about the trip.",
+                  "The trip will be **exciting**."
+                ],
+                [
+                  "He was **worried**.",
+                  "The situation is **worrying**."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "~~I'm boring~~ означає «я нудна людина»! Якщо тобі нудно — **I'm bored**."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Порядок і шпаргалка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Якщо прикметників кілька, зазвичай порядок такий: **думка → розмір → вік → колір → матеріал** + іменник.\n\na **nice big old** house; a **small black leather** bag; **beautiful long** hair."
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "a house old",
+                  "right": "an **old house**",
+                  "why": "Прикметник — перед іменником."
+                },
+                {
+                  "wrong": "They are youngs.",
+                  "right": "They are **young**.",
+                  "why": "Прикметник не змінюється."
+                },
+                {
+                  "wrong": "I'm boring at this lesson.",
+                  "right": "I'm **bored** in this lesson.",
+                  "why": "Почуття — -ed."
+                },
+                {
+                  "wrong": "You look tiredly.",
+                  "right": "You **look tired**.",
+                  "why": "Після look — прикметник."
+                },
+                {
+                  "wrong": "The film was very interested.",
+                  "right": "The film was very **interesting**.",
+                  "why": "Яка річ — -ing."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Прикметник — **перед іменником** або **після be**",
+                "Не змінюється: young man / young people",
+                "look / feel / sound / taste / seem + **прикметник**",
+                "**-ed** — я почуваюся (bored); **-ing** — річ така (boring)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Прикметник: форма й місце",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "It's a ___.",
+                "options": [
+                  "good film",
+                  "film good"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "They are ___.",
+                "options": [
+                  "young",
+                  "youngs"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The lesson was ___. Everybody fell asleep.",
+                "options": [
+                  "boring",
+                  "bored"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I was ___ during the lesson.",
+                "options": [
+                  "bored",
+                  "boring"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You look ___. Are you OK?",
+                "options": [
+                  "tired",
+                  "tiredly"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm ___ in history.",
+                "options": [
+                  "interested",
+                  "interesting"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "That ___ great!",
+                "options": [
+                  "sounds",
+                  "sounds like"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Прем'єра",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "I'd heard that the film was ___, but I nearly fell asleep. (excite)",
+                "answers": [
+                  "exciting"
+                ]
+              },
+              {
+                "text": "The people next to me looked ___ too. (bore)",
+                "answers": [
+                  "bored"
+                ]
+              },
+              {
+                "text": "The man in front of us kept talking, and my girlfriend was getting ___. (anger)",
+                "answers": [
+                  "angry"
+                ]
+              },
+              {
+                "text": "“This popcorn tastes ___,” she said. (жахливо)",
+                "answers": [
+                  "awful",
+                  "terrible",
+                  "horrible"
+                ]
+              },
+              {
+                "text": "In the end we were so ___ that we left. (tire)",
+                "answers": [
+                  "tired"
+                ]
+              },
+              {
+                "text": "Outside it was dark, and the snow looked ___. (beauty)",
+                "answers": [
+                  "beautiful"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "She felt happily when she read the review.",
+                "answers": [
+                  "She felt happy when she read the review."
+                ],
+                "explain": "feel + прикметник"
+              },
+              {
+                "wrong": "I'm really interesting in old films.",
+                "answers": [
+                  "I'm really interested in old films."
+                ],
+                "explain": "людина відчуває — -ed"
+              },
+              {
+                "wrong": "They've bought a table wooden big.",
+                "answers": [
+                  "They've bought a big wooden table."
+                ],
+                "explain": "розмір → матеріал, перед іменником"
+              },
+              {
+                "wrong": "Yesterday's news were shocked.",
+                "answers": [
+                  "Yesterday's news was shocking."
+                ],
+                "explain": "новина викликає почуття — -ing"
+              },
+              {
+                "wrong": "Your soup smells wonderfully!",
+                "answers": [
+                  "Your soup smells wonderful!"
+                ],
+                "explain": "smell + прикметник"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Вона виглядала втомленою, коли я побачив її вранці.",
+                "answers": [
+                  "She looked tired when I saw her in the morning.",
+                  "She looked tired when I saw her this morning."
+                ]
+              },
+              {
+                "ua": "Це звучить цікаво, але я вже маю плани.",
+                "answers": [
+                  "That sounds interesting, but I already have plans.",
+                  "It sounds interesting, but I already have plans.",
+                  "That sounds interesting, but I've already got plans."
+                ]
+              },
+              {
+                "ua": "Я був здивований, що квитки були такі дешеві.",
+                "answers": [
+                  "I was surprised that the tickets were so cheap.",
+                  "I was surprised the tickets were so cheap."
+                ]
+              },
+              {
+                "ua": "Кава охолола, бо ти занадто довго розмовляв. (стала холодна)",
+                "answers": [
+                  "The coffee got cold because you talked for too long.",
+                  "The coffee got cold because you were talking for too long.",
+                  "The coffee has got cold because you talked too long."
+                ]
+              },
+              {
+                "ua": "Він носить стару чорну шкіряну куртку. (leather)",
+                "answers": [
+                  "He wears an old black leather jacket.",
+                  "He's wearing an old black leather jacket."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твій фільм",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Опиши фільм.",
+            "task": "Опиши фільм чи серіал, який ти нещодавно бачив (4 речення): який він, як ти почувався (-ed / -ing), що сподобалося.",
+            "target": "Adjectives; -ed/-ing; look/sound/seem + adjective.",
+            "count": 4,
+            "examples": [
+              "I watched a very funny series last week.",
+              "The ending was surprising."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u37",
+      "kind": "grammar",
+      "title": "well",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Прислівник: як відбувається дія",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Прикметник** описує **іменник** (який?): a **quick** answer.\n\n**Прислівник** описує **дію** (як?): She answered **quickly**.\n\nБільшість прислівників утворюємо додаванням **-ly** до прикметника."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Прикметник (який?)",
+                "Прислівник (як?)"
+              ],
+              "rows": [
+                [
+                  "a **slow** driver",
+                  "He drives **slowly**."
+                ],
+                [
+                  "a **quiet** voice",
+                  "She speaks **quietly**."
+                ],
+                [
+                  "a **careful** worker",
+                  "Work **carefully**!"
+                ],
+                [
+                  "a **bad** day",
+                  "I slept **badly**."
+                ],
+                [
+                  "**clear** instructions",
+                  "Please speak **clearly**."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Please drive **carefully**.",
+                  "ua": "Будь ласка, їдь обережно."
+                },
+                {
+                  "en": "She speaks English **perfectly**.",
+                  "ua": "Вона ідеально говорить англійською."
+                },
+                {
+                  "en": "The meeting went **badly**.",
+                  "ua": "Нарада пройшла погано."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 86"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Правопис -ly",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Закінчення",
+                "Правило",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "більшість",
+                  "**+ ly**",
+                  "quick → quick**ly**, nice → nice**ly**"
+                ],
+                [
+                  "-y",
+                  "**y → ily**",
+                  "easy → eas**ily**, happy → happ**ily**, angry → angr**ily**"
+                ],
+                [
+                  "-le",
+                  "**le → ly**",
+                  "terrible → terrib**ly**, possible → possib**ly**"
+                ],
+                [
+                  "-ic",
+                  "**+ ally**",
+                  "automatic → automatic**ally**"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Деякі слова на **-ly** — це прикметники, а не прислівники: **friendly, lovely, lonely, ugly**. Сказати «дружньо» — **in a friendly way**."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Неправильні прислівники",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Кілька дуже частих слів утворюють прислівник не за правилом."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Прикметник",
+                "Прислівник",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "good",
+                  "**well**",
+                  "She's a **good** singer. She sings **well**."
+                ],
+                [
+                  "fast",
+                  "**fast**",
+                  "a **fast** car — He drives **fast**."
+                ],
+                [
+                  "hard",
+                  "**hard**",
+                  "**hard** work — I work **hard**."
+                ],
+                [
+                  "late",
+                  "**late**",
+                  "a **late** train — He arrived **late**."
+                ],
+                [
+                  "early",
+                  "**early**",
+                  "an **early** flight — I got up **early**."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "**hardly** — це зовсім інше слово: «ледве, майже не». I **hardly** slept = я майже не спав. **lately** = останнім часом."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "You speak English very **well**!",
+                  "ua": "Ти дуже добре говориш англійською!"
+                },
+                {
+                  "en": "He works **hard** every day.",
+                  "ua": "Він щодня важко працює."
+                },
+                {
+                  "en": "Sorry, I'm **late**.",
+                  "ua": "Вибач, я запізнився."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Наскільки? very, quite, a bit",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Ще одна група прислівників показує **ступінь**: наскільки щось добре, погано, дорого. Вони стоять **перед прикметником** або іншим прислівником: **really** good, **quite** expensive, **a bit** slowly."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Слово",
+                "Сила",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**extremely**",
+                  "надзвичайно",
+                  "The exam was **extremely** difficult."
+                ],
+                [
+                  "**very / really**",
+                  "дуже",
+                  "The film was **really** good. He drives **very** fast."
+                ],
+                [
+                  "**pretty / quite**",
+                  "досить, доволі",
+                  "The hotel was **pretty** nice. Her English is **quite** good."
+                ],
+                [
+                  "**a bit / a little**",
+                  "трохи (часто про мінус)",
+                  "I'm **a bit** tired. It's **a little** expensive."
+                ],
+                [
+                  "**not very**",
+                  "не дуже (м'яко)",
+                  "The food was**n't very** good."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**quite good** у британській англійській — «непогано, нормально», а не «дуже добре». Хочеш похвалити — кажи **really good**."
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "**a bit** зазвичай про щось неприємне: a bit cold, a bit late, a bit expensive. ~~a bit beautiful~~ звучить дивно — краще **quite / really beautiful**."
+            },
+            {
+              "kind": "text",
+              "text": "Порядок з артиклем: **quite a** good film, **a really** good film, **a very** old house. ~~a quite good film~~ ✗"
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I'm **a bit** tired today.",
+                  "ua": "Я сьогодні трохи втомлений."
+                },
+                {
+                  "en": "Stockholm is **pretty** expensive.",
+                  "ua": "Стокгольм досить дорогий."
+                },
+                {
+                  "en": "You speak **really** well!",
+                  "ua": "Ти дуже добре говориш!"
+                },
+                {
+                  "en": "The test wasn't **very** difficult.",
+                  "ua": "Тест був не дуже складний."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t5",
+          "title": "Де ставити + шпаргалка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Прислівник способу дії зазвичай стоїть **після дієслова** або **після додатка** — не між дієсловом і додатком."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "❌",
+                "✅"
+              ],
+              "rows": [
+                [
+                  "She speaks **well** English.",
+                  "She speaks English **well**."
+                ],
+                [
+                  "He opened **slowly** the door.",
+                  "He opened the door **slowly**."
+                ]
+              ]
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "He drives very careful.",
+                  "right": "He drives very **carefully**.",
+                  "why": "Як? — прислівник."
+                },
+                {
+                  "wrong": "She sings very good.",
+                  "right": "She sings very **well**.",
+                  "why": "good → well."
+                },
+                {
+                  "wrong": "I work hardly.",
+                  "right": "I work **hard**.",
+                  "why": "hardly = майже не."
+                },
+                {
+                  "wrong": "You look sadly.",
+                  "right": "You **look sad**.",
+                  "why": "Після look — прикметник."
+                },
+                {
+                  "wrong": "I speak well English.",
+                  "right": "I speak English **well**.",
+                  "why": "Прислівник — після додатка."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Прикметник — **який?**; прислівник — **як?**",
+                "прикметник + **-ly**: quick → quickly; easy → easily",
+                "good → **well**; fast, hard, late, early — без змін",
+                "hardly = майже не",
+                "Порядок: дієслово + **додаток** + прислівник",
+                "Наскільки: **extremely** › **really / very** › **pretty / quite** › **a bit**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Прикметник чи прислівник",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "She drives very ___.",
+                "options": [
+                  "carefully",
+                  "careful"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He's a ___ driver.",
+                "options": [
+                  "careful",
+                  "carefully"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You speak English very ___!",
+                "options": [
+                  "well",
+                  "good"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I work ___ every day.",
+                "options": [
+                  "hard",
+                  "hardly"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The computer works ___.",
+                "options": [
+                  "slowly",
+                  "slow"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ slept last night — only two hours.",
+                "options": [
+                  "hardly",
+                  "hard"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Sorry, I'm ___.",
+                "options": [
+                  "late",
+                  "lately"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Поспішав",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "I woke up late and got dressed ___. (quick)",
+                "answers": [
+                  "quickly"
+                ]
+              },
+              {
+                "text": "It was raining ___, so I couldn't cycle. (сильно)",
+                "answers": [
+                  "hard",
+                  "heavily"
+                ]
+              },
+              {
+                "text": "I drove as ___ as I could, but the roads were icy. (careful)",
+                "answers": [
+                  "carefully"
+                ]
+              },
+              {
+                "text": "I was going too ___ when I saw the red light. (fast)",
+                "answers": [
+                  "fast"
+                ]
+              },
+              {
+                "text": "___, nobody was hurt. (lucky)",
+                "answers": [
+                  "Luckily"
+                ]
+              },
+              {
+                "text": "My boss spoke to me ___, but I felt terrible. (kind)",
+                "answers": [
+                  "kindly"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "She sings beautiful, but she never practises.",
+                "answers": [
+                  "She sings beautifully, but she never practises."
+                ],
+                "explain": "як співає — прислівник"
+              },
+              {
+                "wrong": "He has worked very hardly this month.",
+                "answers": [
+                  "He has worked very hard this month."
+                ],
+                "explain": "hardly = майже не"
+              },
+              {
+                "wrong": "You don't look good. Did you sleep bad?",
+                "answers": [
+                  "You don't look good. Did you sleep badly?"
+                ],
+                "explain": "спати як — badly"
+              },
+              {
+                "wrong": "We arrived lately because the train was delayed.",
+                "answers": [
+                  "We arrived late because the train was delayed."
+                ],
+                "explain": "lately = останнім часом"
+              },
+              {
+                "wrong": "She explained the problem very good.",
+                "answers": [
+                  "She explained the problem very well."
+                ],
+                "explain": "good → well"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Він відповів на всі запитання правильно, але дуже повільно.",
+                "answers": [
+                  "He answered all the questions correctly, but very slowly.",
+                  "He answered all the questions correctly but very slowly."
+                ]
+              },
+              {
+                "ua": "Якщо говоритимеш чітко, вони тебе зрозуміють.",
+                "answers": [
+                  "If you speak clearly, they'll understand you.",
+                  "If you speak clearly, they will understand you."
+                ]
+              },
+              {
+                "ua": "Я майже не сплю цього тижня, бо маю дедлайн.",
+                "answers": [
+                  "I'm hardly sleeping this week because I have a deadline.",
+                  "I've hardly slept this week because I have a deadline.",
+                  "I hardly sleep this week because I have a deadline."
+                ]
+              },
+              {
+                "ua": "Квартира була досить дешева, але трохи темна.",
+                "answers": [
+                  "The flat was quite cheap, but a bit dark.",
+                  "The flat was pretty cheap, but a bit dark.",
+                  "The flat was quite cheap, but a little dark."
+                ]
+              },
+              {
+                "ua": "Вона раптом зупинилася й тихо засміялася.",
+                "answers": [
+                  "She suddenly stopped and laughed quietly.",
+                  "Suddenly she stopped and laughed quietly."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g7",
+          "title": "Наскільки?",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово, яке підходить за змістом.",
+            "items": [
+              {
+                "q": "I slept only four hours. I'm ___ tired.",
+                "options": [
+                  "really",
+                  "not very",
+                  "quite a"
+                ],
+                "answer": 0,
+                "explain": "4 години сну — дуже втомлений."
+              },
+              {
+                "q": "The hotel was OK, nothing special. It was ___ good.",
+                "options": [
+                  "quite",
+                  "extremely",
+                  "too"
+                ],
+                "answer": 0,
+                "explain": "quite good — нормально, непогано."
+              },
+              {
+                "q": "It's only 5 minutes late. It's ___ late, no problem.",
+                "options": [
+                  "a bit",
+                  "extremely",
+                  "really"
+                ],
+                "answer": 0,
+                "explain": "Невелика проблема — a bit."
+              },
+              {
+                "q": "Wow, you play the guitar ___ well!",
+                "options": [
+                  "really",
+                  "a bit",
+                  "not very"
+                ],
+                "answer": 0,
+                "explain": "Похвала — really."
+              },
+              {
+                "q": "It was ___ good film.",
+                "options": [
+                  "quite a",
+                  "a quite",
+                  "quite"
+                ],
+                "answer": 0,
+                "explain": "quite a + прикметник + іменник."
+              },
+              {
+                "q": "The food wasn't ___ good, so we left.",
+                "options": [
+                  "very",
+                  "too much",
+                  "a"
+                ],
+                "answer": 0,
+                "explain": "not very good — м'яко «поганий»."
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твоя проблема",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Як це сталося?",
+            "task": "Розкажи про проблему вдома чи на роботі (4 речення) з прислівниками: quickly, badly, slowly, carefully, well, hard.",
+            "target": "Adverbs of manner; good → well; hard, fast, late.",
+            "count": 4,
+            "examples": [
+              "My laptop works very slowly.",
+              "My colleague explains things badly."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u42",
+      "kind": "grammar",
+      "title": "enough",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "enough + іменник",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**enough** — **достатньо**. Перед **іменником** ставимо enough **перед** ним."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "We have **enough time**.",
+                  "ua": "У нас достатньо часу."
+                },
+                {
+                  "en": "Is there **enough food** for everyone?",
+                  "ua": "Їжі на всіх вистачить?"
+                },
+                {
+                  "en": "I don't have **enough money** for a new car.",
+                  "ua": "У мене не вистачає грошей на нову машину."
+                },
+                {
+                  "en": "There aren't **enough chairs**.",
+                  "ua": "Не вистачає стільців."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Українське «не вистачає X» → **There isn't / aren't enough X** або **I don't have enough X**."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 91"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "прикметник + enough",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "З **прикметником** або **прислівником** — навпаки: enough стоїть **після** нього."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "enough + іменник",
+                "прикметник + enough"
+              ],
+              "rows": [
+                [
+                  "**enough money**",
+                  "rich **enough**"
+                ],
+                [
+                  "**enough experience**",
+                  "old **enough**, good **enough**"
+                ],
+                [
+                  "**enough time**",
+                  "fast **enough**, early **enough**"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Is the room **big enough**?",
+                  "ua": "Кімната достатньо велика?"
+                },
+                {
+                  "en": "I'm not **old enough** to drive.",
+                  "ua": "Я ще недостатньо дорослий, щоб водити."
+                },
+                {
+                  "en": "You didn't run **fast enough**.",
+                  "ua": "Ти біг недостатньо швидко."
+                },
+                {
+                  "en": "My English isn't **good enough** yet.",
+                  "ua": "Моя англійська ще недостатньо хороша."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "~~enough big~~ ✗ → **big enough**. Правило: прикметник — **перед** enough, іменник — **після**."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "enough + for / to",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Схема",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**enough … for + людина / річ**",
+                  "Is there enough food **for** everybody? The flat is big enough **for** us."
+                ],
+                [
+                  "**enough … to + дієслово**",
+                  "I don't have enough money **to buy** a car. She's old enough **to vote**."
+                ],
+                [
+                  "**enough … for somebody to do**",
+                  "The text is easy enough **for me to read**."
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "**enough** може стояти й саме: I've had **enough**. — З мене досить! / Я наївся. **That's enough!** — Досить!"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "The room isn't enough big.",
+                  "right": "The room isn't **big enough**.",
+                  "why": "прикметник + enough."
+                },
+                {
+                  "wrong": "I don't have money enough.",
+                  "right": "I don't have **enough money**.",
+                  "why": "enough + іменник."
+                },
+                {
+                  "wrong": "I'm not enough old to drive.",
+                  "right": "I'm not **old enough** to drive.",
+                  "why": "old enough."
+                },
+                {
+                  "wrong": "We have enough time for finish it.",
+                  "right": "…enough time **to finish** it.",
+                  "why": "enough + to + дієслово."
+                },
+                {
+                  "wrong": "It's enough good.",
+                  "right": "It's **good enough**.",
+                  "why": "good enough."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**enough + іменник**: enough time, enough money",
+                "**прикметник + enough**: big enough, old enough",
+                "enough … **for** someone; enough … **to** do",
+                "There isn't / aren't **enough**… = не вистачає"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "enough: де стоїть",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I don't have ___.",
+                "options": [
+                  "enough time",
+                  "time enough"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Is the room ___?",
+                "options": [
+                  "big enough",
+                  "enough big"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm not ___ to drive.",
+                "options": [
+                  "old enough",
+                  "enough old"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There aren't ___ for everybody.",
+                "options": [
+                  "enough chairs",
+                  "chairs enough"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I don't have enough money ___ a new car.",
+                "options": [
+                  "to buy",
+                  "for buy",
+                  "for buying"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My English isn't ___ yet.",
+                "options": [
+                  "good enough",
+                  "enough good"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Is there enough food ___ everyone?",
+                "options": [
+                  "for",
+                  "to"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Переїзд",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "We didn't have ___ boxes, so I went to the supermarket. (досить)",
+                "answers": [
+                  "enough"
+                ]
+              },
+              {
+                "text": "The van wasn't big ___ for the sofa.",
+                "answers": [
+                  "enough"
+                ]
+              },
+              {
+                "text": "We weren't strong enough ___ carry it upstairs.",
+                "answers": [
+                  "to"
+                ]
+              },
+              {
+                "text": "We had enough food ___ everyone who helped.",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "By six o'clock we still hadn't done ___. (досить)",
+                "answers": [
+                  "enough"
+                ]
+              },
+              {
+                "text": "Next time I'll start early ___ to finish before dark.",
+                "answers": [
+                  "enough"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "He isn't enough old to drive.",
+                "answers": [
+                  "He isn't old enough to drive."
+                ],
+                "explain": "прикметник + enough"
+              },
+              {
+                "wrong": "We haven't got money enough for a holiday this year.",
+                "answers": [
+                  "We haven't got enough money for a holiday this year."
+                ],
+                "explain": "enough + іменник"
+              },
+              {
+                "wrong": "Did you sleep good enough last night?",
+                "answers": [
+                  "Did you sleep well enough last night?"
+                ],
+                "explain": "прислівник — well"
+              },
+              {
+                "wrong": "The soup was hot enough for eat.",
+                "answers": [
+                  "The soup was hot enough to eat."
+                ],
+                "explain": "enough to + дієслово"
+              },
+              {
+                "wrong": "You didn't work enough hard to pass.",
+                "answers": [
+                  "You didn't work hard enough to pass."
+                ],
+                "explain": "hard enough"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Я недостатньо добре говорю шведською, щоб там працювати.",
+                "answers": [
+                  "I don't speak Swedish well enough to work there.",
+                  "My Swedish isn't good enough to work there."
+                ]
+              },
+              {
+                "ua": "Стільців вистачить для всіх?",
+                "answers": [
+                  "Are there enough chairs for everyone?",
+                  "Are there enough chairs for everybody?",
+                  "Will there be enough chairs for everyone?"
+                ]
+              },
+              {
+                "ua": "Якщо не матимемо досить часу, поїдемо на таксі.",
+                "answers": [
+                  "If we don't have enough time, we'll take a taxi.",
+                  "If we don't have enough time, we'll go by taxi."
+                ]
+              },
+              {
+                "ua": "Було недостатньо тепло, щоб плавати.",
+                "answers": [
+                  "It wasn't warm enough to swim.",
+                  "It wasn't warm enough to go swimming."
+                ]
+              },
+              {
+                "ua": "Ти вже досить сказав.",
+                "answers": [
+                  "You've said enough.",
+                  "You have said enough.",
+                  "You've already said enough."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Чи достатньо?",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Час, гроші, досвід.",
+            "task": "Напиши 4 речення: чого тобі вистачає, а чого ні (time, money, sleep, experience) і чи достатньо хороша твоя англійська для чогось.",
+            "target": "enough + noun; adjective + enough; enough to.",
+            "count": 4,
+            "examples": [
+              "I don't have enough time for sport.",
+              "My English isn't good enough to work in an office yet."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u43",
+      "kind": "grammar",
+      "title": "too",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "too = занадто",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**too** + прикметник / прислівник = **занадто**, більше, ніж треба. Це **проблема**, щось погано."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "This phone is **too expensive**.",
+                  "ua": "Цей телефон задорогий."
+                },
+                {
+                  "en": "You're driving **too fast**!",
+                  "ua": "Ти їдеш занадто швидко!"
+                },
+                {
+                  "en": "It's **too hot** to go out.",
+                  "ua": "Занадто спекотно, щоб виходити."
+                },
+                {
+                  "en": "I'm **too tired** to cook.",
+                  "ua": "Я занадто втомився, щоб готувати."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "**too** — негативне: «на жаль, забагато». **very** — просто «дуже», без проблеми: The phone is **very** expensive (але, може, я його куплю). The phone is **too** expensive (я його не куплю)."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 92"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "too much / too many",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "З **іменниками** — **too much** (незлічувані) і **too many** (множина)."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "too much + незлічуване",
+                "too many + множина"
+              ],
+              "rows": [
+                [
+                  "**too much** traffic",
+                  "**too many** cars"
+                ],
+                [
+                  "**too much** sugar",
+                  "**too many** sweets"
+                ],
+                [
+                  "**too much** noise",
+                  "**too many** people"
+                ],
+                [
+                  "**too much** work",
+                  "**too many** emails"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "There's **too much** sugar in this coffee.",
+                  "ua": "У каві забагато цукру."
+                },
+                {
+                  "en": "There are **too many** apps on my phone.",
+                  "ua": "У мене в телефоні забагато застосунків."
+                },
+                {
+                  "en": "I ate **too much**.",
+                  "ua": "Я переїв."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "too … for / to; too чи not enough",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Схема",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**too … for + людина**",
+                  "This jacket is too small **for me**."
+                ],
+                [
+                  "**too … to + дієслово**",
+                  "It's too cold **to swim**."
+                ],
+                [
+                  "**too … for somebody to do**",
+                  "The box is too heavy **for me to carry**."
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "**too** і **not enough** часто кажуть те саме з різних боків:"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "too",
+                "not enough"
+              ],
+              "rows": [
+                [
+                  "The car is **too small**.",
+                  "The car is**n't big enough**."
+                ],
+                [
+                  "You're **too young** to drive.",
+                  "You're **not old enough** to drive."
+                ],
+                [
+                  "The coffee is **too cold**.",
+                  "The coffee is**n't hot enough**."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "It's too much expensive.",
+                  "right": "It's **too expensive**.",
+                  "why": "too + прикметник — без much."
+                },
+                {
+                  "wrong": "There are too much people.",
+                  "right": "There are **too many** people.",
+                  "why": "people — many."
+                },
+                {
+                  "wrong": "It's too cold for swim.",
+                  "right": "It's too cold **to swim**.",
+                  "why": "too … to + дієслово."
+                },
+                {
+                  "wrong": "This cake is too delicious! (хвалиш)",
+                  "right": "This cake is **really / very** delicious!",
+                  "why": "too — це проблема."
+                },
+                {
+                  "wrong": "I'm too much tired.",
+                  "right": "I'm **too tired** / **very tired**.",
+                  "why": "too + прикметник."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**too + прикметник** = занадто (проблема)",
+                "**too much** + незлічуване; **too many** + множина",
+                "too … **for** me; too … **to** do",
+                "too small = not big **enough**",
+                "very ≠ too"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "too, too much, too many",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "This phone is ___. I can't buy it.",
+                "options": [
+                  "too expensive",
+                  "too much expensive"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There are ___ apps on my phone.",
+                "options": [
+                  "too many",
+                  "too much"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There's ___ sugar in this coffee.",
+                "options": [
+                  "too much",
+                  "too many"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's too cold ___.",
+                "options": [
+                  "to swim",
+                  "for swim",
+                  "for swimming"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "This jacket is too small ___ me.",
+                "options": [
+                  "for",
+                  "to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The cake is ___ delicious! Can I have more? (хвалиш)",
+                "options": [
+                  "really",
+                  "too"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The car is too small. = It isn't ___.",
+                "options": [
+                  "big enough",
+                  "enough big",
+                  "too big"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Не той розмір",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "I ordered a jacket, but it was ___ small.",
+                "answers": [
+                  "too"
+                ]
+              },
+              {
+                "text": "There were ___ many buttons, and I couldn't close it.",
+                "answers": [
+                  "too"
+                ]
+              },
+              {
+                "text": "It was ___ to return it, because I'd waited two months. (late — 2 слова)",
+                "answers": [
+                  "too late"
+                ]
+              },
+              {
+                "text": "It had cost ___ much to throw away.",
+                "answers": [
+                  "too"
+                ]
+              },
+              {
+                "text": "It isn't ___ warm, but my sister likes it. (не дуже)",
+                "answers": [
+                  "very"
+                ]
+              },
+              {
+                "text": "Now she says her old one is too old ___ wear.",
+                "answers": [
+                  "to"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "There was too much people on the beach.",
+                "answers": [
+                  "There were too many people on the beach.",
+                  "There was too many people on the beach."
+                ],
+                "explain": "people — too many"
+              },
+              {
+                "wrong": "The coffee is too hot for drink.",
+                "answers": [
+                  "The coffee is too hot to drink."
+                ],
+                "explain": "too … to"
+              },
+              {
+                "wrong": "I'm too much tired to go out tonight.",
+                "answers": [
+                  "I'm too tired to go out tonight."
+                ],
+                "explain": "too + прикметник"
+              },
+              {
+                "wrong": "This flat is too expensive for we.",
+                "answers": [
+                  "This flat is too expensive for us."
+                ],
+                "explain": "for + us"
+              },
+              {
+                "wrong": "You've put too many salt in the soup.",
+                "answers": [
+                  "You've put too much salt in the soup."
+                ],
+                "explain": "salt — too much"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Він був занадто малий, щоб це зрозуміти.",
+                "answers": [
+                  "He was too young to understand it.",
+                  "He was too young to understand that.",
+                  "He was too young to understand."
+                ]
+              },
+              {
+                "ua": "Було занадто голосно, і ми не могли розмовляти.",
+                "answers": [
+                  "It was too loud, and we couldn't talk.",
+                  "It was too noisy and we couldn't talk.",
+                  "It was too loud, so we couldn't talk."
+                ]
+              },
+              {
+                "ua": "Ти працюєш забагато, тобі треба відпочити.",
+                "answers": [
+                  "You work too much. You need to rest.",
+                  "You're working too much, you should have a rest.",
+                  "You work too much, you need a rest."
+                ]
+              },
+              {
+                "ua": "Якщо чай занадто солодкий, я зроблю інший.",
+                "answers": [
+                  "If the tea is too sweet, I'll make another one.",
+                  "If the tea is too sweet, I will make another.",
+                  "If the tea is too sweet, I'll make you another one."
+                ]
+              },
+              {
+                "ua": "Ця валіза занадто важка для мене.",
+                "answers": [
+                  "This suitcase is too heavy for me."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Що не так?",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Скарги на речі.",
+            "task": "Напиши 4 речення про речі, які тобі не підходять (телефон, квартира, робота): too…, too much / too many…, not … enough.",
+            "target": "too + adjective; too much / too many; not … enough.",
+            "count": 4,
+            "examples": [
+              "My phone is too slow.",
+              "There are too many meetings at my work."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "ставити прикметник перед іменником або після be",
+            "розрізняти bored / boring, interested / interesting",
+            "утворювати прислівники на -ly: slowly, easily, terribly",
+            "казати well (не good) про дію",
+            "казати enough + іменник: enough time",
+            "казати прикметник + enough: big enough",
+            "казати too + прикметник (проблема) і very (просто дуже)",
+            "too much + незлічуване, too many + множина"
+          ]
+        }
+      ]
+    }
+  ]
+}

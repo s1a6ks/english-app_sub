@@ -1,0 +1,695 @@
+{
+  "id": "A2-14",
+  "schemaVersion": 1,
+  "title": "Зв'язок і комунікація",
+  "goal": "Тема слів: Зв'язок і комунікація.",
+  "minutes": 35,
+  "texts": {
+    "proud": [
+      {
+        "speaker": "Message",
+        "voice": "airy",
+        "text": "Hi Mum! Guess what? Yesterday I fixed the kitchen tap myself! I watched a video online and bought the parts. It took me two hours, but now it works perfectly. I'm really proud of myself!"
+      },
+      {
+        "speaker": "Reply",
+        "voice": "rounded",
+        "text": "Wow, well done! Your dad always calls a plumber. Did you hurt yourself?"
+      },
+      {
+        "speaker": "Message",
+        "voice": "airy",
+        "text": "Only a little — I cut my finger. Oh, and Lucas taught himself to make bread! He makes it every weekend now. We're learning to do things ourselves — it's cheaper and more fun."
+      },
+      {
+        "speaker": "Reply",
+        "voice": "rounded",
+        "text": "That's great. And how are the kids?"
+      },
+      {
+        "speaker": "Message",
+        "voice": "airy",
+        "text": "They're fine. They're old enough to go to school by themselves now. Enjoy your holiday and take care of yourselves! Love, Nina"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай форми займенників і навчання.",
+            "items": [
+              {
+                "q": "His notes are better than ___.",
+                "options": [
+                  "mine",
+                  "my"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ is my favourite teacher.",
+                "options": [
+                  "She",
+                  "Her"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm ___ an exam tomorrow.",
+                "options": [
+                  "taking",
+                  "passing"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm good ___ languages.",
+                "options": [
+                  "at",
+                  "in"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: зв'язок і комунікація",
+          "source": "English Vocabulary in Use: Elementary — Unit 16 Communications",
+          "groups": [
+            {
+              "title": "Телефон",
+              "words": [
+                {
+                  "en": "call / ring / phone",
+                  "ua": "дзвонити",
+                  "example": "I'll call you tonight.",
+                  "exampleUa": "Я подзвоню тобі ввечері."
+                },
+                {
+                  "en": "text / message",
+                  "ua": "писати повідомлення / повідомлення",
+                  "collocation": "send a text",
+                  "example": "Text me when you arrive.",
+                  "exampleUa": "Напиши, коли приїдеш.",
+                  "core": true
+                },
+                {
+                  "en": "answer the phone",
+                  "ua": "відповісти на дзвінок",
+                  "example": "Can you answer the phone? I'm busy.",
+                  "exampleUa": "Візьмеш телефон? Я зайнятий.",
+                  "core": true
+                },
+                {
+                  "en": "missed call / voicemail",
+                  "ua": "пропущений дзвінок / голосова пошта",
+                  "collocation": "leave a voicemail",
+                  "example": "I have three missed calls.",
+                  "exampleUa": "У мене три пропущені дзвінки.",
+                  "core": true
+                },
+                {
+                  "en": "charge / battery",
+                  "ua": "заряджати / батарея",
+                  "collocation": "my battery is low",
+                  "example": "My battery is dead — I need to charge my phone.",
+                  "exampleUa": "Батарея сіла — треба зарядити телефон.",
+                  "core": true
+                },
+                {
+                  "en": "signal / charger",
+                  "ua": "сигнал (мережа) / зарядка",
+                  "example": "There's no signal here.",
+                  "exampleUa": "Тут немає зв'язку.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Інтернет і email",
+              "words": [
+                {
+                  "en": "send / receive / reply",
+                  "ua": "надіслати / отримати / відповісти",
+                  "example": "I sent you an email. Did you receive it?",
+                  "exampleUa": "Я надіслав тобі лист. Отримав?"
+                },
+                {
+                  "en": "attach / attachment",
+                  "ua": "прикріпити / вкладення",
+                  "example": "I attached the photos.",
+                  "exampleUa": "Я прикріпив фото.",
+                  "core": true
+                },
+                {
+                  "en": "website / app",
+                  "ua": "сайт / застосунок",
+                  "example": "Download the app from the website.",
+                  "exampleUa": "Завантаж застосунок із сайту."
+                },
+                {
+                  "en": "download / upload",
+                  "ua": "завантажити / вивантажити",
+                  "example": "I uploaded the photos to the cloud.",
+                  "exampleUa": "Я завантажив фото в хмару.",
+                  "core": true
+                },
+                {
+                  "en": "log in / password",
+                  "ua": "увійти / пароль",
+                  "example": "I can't log in — I forgot my password.",
+                  "exampleUa": "Не можу увійти — забув пароль.",
+                  "core": true
+                },
+                {
+                  "en": "online / offline",
+                  "ua": "онлайн / офлайн",
+                  "example": "I buy most things online.",
+                  "exampleUa": "Більшість речей я купую онлайн."
+                }
+              ]
+            },
+            {
+              "title": "Пошта",
+              "words": [
+                {
+                  "en": "letter / parcel",
+                  "ua": "лист / посилка",
+                  "example": "I got a parcel from my mum.",
+                  "exampleUa": "Я отримав посилку від мами.",
+                  "core": true
+                },
+                {
+                  "en": "stamp / envelope",
+                  "ua": "марка / конверт",
+                  "example": "I need a stamp for this letter.",
+                  "exampleUa": "Мені потрібна марка для листа.",
+                  "core": true
+                },
+                {
+                  "en": "address / postcode",
+                  "ua": "адреса / поштовий індекс",
+                  "example": "What's your address?",
+                  "exampleUa": "Яка твоя адреса?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Самостійно",
+              "words": [
+                {
+                  "en": "by myself",
+                  "ua": "сам (без допомоги, на самоті)",
+                  "collocation": "by yourself, by themselves",
+                  "example": "I live by myself.",
+                  "exampleUa": "Я живу сам."
+                },
+                {
+                  "en": "teach yourself",
+                  "ua": "навчитися самому",
+                  "example": "He taught himself to play the guitar.",
+                  "exampleUa": "Він сам навчився грати на гітарі."
+                },
+                {
+                  "en": "fix / repair",
+                  "ua": "полагодити",
+                  "example": "I fixed the tap myself.",
+                  "exampleUa": "Я сам полагодив кран.",
+                  "core": true
+                },
+                {
+                  "en": "enjoy yourself",
+                  "ua": "добре провести час",
+                  "example": "Enjoy yourselves at the party!",
+                  "exampleUa": "Гарно проведіть час на вечірці!"
+                },
+                {
+                  "en": "hurt / cut yourself",
+                  "ua": "поранитися / порізатися",
+                  "example": "Be careful! Don't cut yourself.",
+                  "exampleUa": "Обережно! Не поріжся."
+                }
+              ]
+            },
+            {
+              "title": "Фрази в телефонній розмові",
+              "words": [
+                {
+                  "en": "Hello, it's…",
+                  "ua": "Алло, це…",
+                  "example": "Hello, it's Olena. Can I speak to Max?",
+                  "exampleUa": "Алло, це Олена. Можна Макса?"
+                },
+                {
+                  "en": "Can I speak to…?",
+                  "ua": "Можна поговорити з…?",
+                  "example": "Can I speak to the manager, please?",
+                  "exampleUa": "Можна поговорити з менеджером?"
+                },
+                {
+                  "en": "Hold on, please.",
+                  "ua": "Хвилинку, будь ласка.",
+                  "example": "Hold on, please — I'll get him.",
+                  "exampleUa": "Хвилинку — зараз покличу.",
+                  "core": true
+                },
+                {
+                  "en": "I'll call you back.",
+                  "ua": "Я тобі передзвоню.",
+                  "example": "I'm driving. I'll call you back.",
+                  "exampleUa": "Я за кермом. Передзвоню.",
+                  "core": true
+                },
+                {
+                  "en": "Sorry, you're breaking up.",
+                  "ua": "Вибач, погано чути (зв'язок переривається).",
+                  "example": "Sorry, you're breaking up. I'll call you back.",
+                  "exampleUa": "Вибач, погано чути. Передзвоню."
+                },
+                {
+                  "en": "Can I leave a message?",
+                  "ua": "Можна залишити повідомлення?",
+                  "example": "He's not here. Can I leave a message?",
+                  "exampleUa": "Його немає. Можна залишити повідомлення?",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I have three missed ___ from my mum.",
+                "answers": [
+                  "calls"
+                ]
+              },
+              {
+                "text": "Can you ___ your phone in the car? (заряджати)",
+                "answers": [
+                  "charge"
+                ]
+              },
+              {
+                "text": "Hold ___, please. I'll find a pen.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "There's no ___ in the mountains, so I couldn't call.",
+                "answers": [
+                  "signal"
+                ]
+              },
+              {
+                "text": "You forgot to ___ the file to your email.",
+                "answers": [
+                  "attach"
+                ]
+              },
+              {
+                "text": "She's in a meeting. Would you like to leave a ___?",
+                "answers": [
+                  "message"
+                ]
+              },
+              {
+                "text": "My uncle can ___ anything: phones, bikes, old radios. (полагодити)",
+                "answers": [
+                  "fix",
+                  "repair"
+                ]
+              },
+              {
+                "text": "Write the ___ on the envelope, or it won't arrive.",
+                "answers": [
+                  "address"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Телефон",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "My battery is low. I need to ___ my phone.",
+                "options": [
+                  "charge",
+                  "answer",
+                  "text"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I have two ___ calls from my boss.",
+                "options": [
+                  "missed",
+                  "lost",
+                  "late"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ me when you get home.",
+                "options": [
+                  "Text",
+                  "Answer",
+                  "Receive"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I can't hear you — there's no ___ here.",
+                "options": [
+                  "signal",
+                  "battery",
+                  "charger"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Інтернет і пошта",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "attachment",
+                "right": "вкладення"
+              },
+              {
+                "left": "download",
+                "right": "завантажити"
+              },
+              {
+                "left": "log in",
+                "right": "увійти"
+              },
+              {
+                "left": "password",
+                "right": "пароль"
+              },
+              {
+                "left": "parcel",
+                "right": "посилка"
+              },
+              {
+                "left": "envelope",
+                "right": "конверт"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази по телефону",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери, що сказати.",
+            "items": [
+              {
+                "q": "You call an office. You say: ___",
+                "options": [
+                  "Hello, it's Olena. Can I speak to Max?",
+                  "Hello, I'm speaking with Max?",
+                  "Give me Max."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You need the person to wait: ___",
+                "options": [
+                  "Hold on, please.",
+                  "Call back.",
+                  "Break up."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You're busy and want to talk later: ___",
+                "options": [
+                  "I'll call you back.",
+                  "I'll call you up back.",
+                  "Leave a message."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Я тобі передзвоню.",
+                "answers": [
+                  "I'll call you back.",
+                  "I will call you back."
+                ]
+              },
+              {
+                "ua": "Можна поговорити з менеджером?",
+                "answers": [
+                  "Can I speak to the manager?",
+                  "Could I speak to the manager?",
+                  "Can I speak to the manager, please?",
+                  "May I speak to the manager?"
+                ]
+              },
+              {
+                "ua": "Я забув пароль.",
+                "answers": [
+                  "I forgot my password.",
+                  "I've forgotten my password.",
+                  "I have forgotten my password."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Як ти спілкуєшся",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: як ти спілкуєшся з родиною й друзями (дзвінки, повідомлення, email), що ти робиш онлайн.",
+            "target": "Communications vocabulary: call, text, message, online, app, email.",
+            "count": 4,
+            "examples": [
+              "I call my parents every Sunday.",
+              "I text my friends every day."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Що я зробив сам",
+          "task": "Розкажи, що ти робиш сам, без допомоги: що полагодив, чого навчився сам, що вмієш робити сам. Потім зіграй телефонну розмову.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What have you taught yourself to do?",
+            "Have you ever fixed something yourself?",
+            "Do you live by yourself?",
+            "How do you usually contact your family?",
+            "Can you remember a funny phone call?"
+          ],
+          "useGrammar": [
+            "myself / yourself / himself / themselves",
+            "by myself"
+          ],
+          "useWords": [
+            "teach yourself",
+            "fix",
+            "call",
+            "text"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: things I do or learned by myself; then a phone call roleplay.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What have you taught yourself to do? Have you ever fixed something yourself? Do you live by yourself? How do you usually contact your family? Can you remember a funny phone call?\n- Encourage me to use: myself / yourself / himself / themselves, by myself, and the words: teach yourself, fix, call, text.\n- At the end, do a short phone roleplay: I call an office to speak to the manager.\n- Also try to make me use these phrases: Hello, it's… | Can I speak to…? | Hold on, please. | I'll call you back. | Sorry, you're breaking up. | Can I leave a message?\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (myself / yourself / himself / themselves, by myself)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Повідомлення від Ніни",
+          "mode": "read",
+          "task": "Прочитай листування. Чим пишається Ніна?",
+          "textId": "proud",
+          "showTranscript": true,
+          "before": "Що ти робиш сам, а для чого кличеш майстра?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What did Nina fix?",
+                "options": [
+                  "the shower",
+                  "the kitchen tap",
+                  "her phone"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How did she learn to do it?",
+                "options": [
+                  "from her dad",
+                  "from a video online",
+                  "from a plumber"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Did she hurt herself?",
+                "options": [
+                  "No",
+                  "Yes, she cut her finger.",
+                  "Yes, she broke her arm."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What did Lucas teach himself?",
+                "options": [
+                  "to make bread",
+                  "to fix taps",
+                  "to drive"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Why are they learning to do things themselves?",
+                "options": [
+                  "It's cheaper and more fun.",
+                  "They have no money.",
+                  "Their parents told them to."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Зворотні займенники в тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши займенник з тексту.",
+            "items": [
+              {
+                "text": "I fixed the kitchen tap ___!",
+                "answers": [
+                  "myself"
+                ]
+              },
+              {
+                "text": "Lucas taught ___ to make bread.",
+                "answers": [
+                  "himself"
+                ]
+              },
+              {
+                "text": "We're learning to do things ___.",
+                "answers": [
+                  "ourselves"
+                ]
+              },
+              {
+                "text": "The kids go to school by ___.",
+                "answers": [
+                  "themselves"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "розмовляти по телефону: Can I speak to…? I'll call you back."
+          ]
+        }
+      ]
+    }
+  ]
+}

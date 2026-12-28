@@ -1,0 +1,2015 @@
+{
+  "id": "A2-G04",
+  "schemaVersion": 1,
+  "title": "a / an, множина, злічувані",
+  "goal": "Коли a чи an, як утворити множину, що можна порахувати, а що ні.",
+  "minutes": 55,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u16",
+      "kind": "grammar",
+      "title": "a / an",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Що таке a / an",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "В українській мові артиклів немає, тому це найнезвичніша частина англійської граматики. Але логіка проста.\n\n**a / an** — це колишнє слово «one» (один). Воно означає **«один, якийсь, один з багатьох»**. Ставимо його перед іменником в **однині**, коли не уточнюємо, який саме."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I have **a** phone.",
+                  "ua": "У мене є телефон. (один, якийсь)"
+                },
+                {
+                  "en": "She lives in **a** small flat.",
+                  "ua": "Вона живе в невеликій квартирі."
+                },
+                {
+                  "en": "Is there **a** bank near here?",
+                  "ua": "Тут поблизу є банк? (будь-який)"
+                },
+                {
+                  "en": "I need **an** umbrella.",
+                  "ua": "Мені потрібна парасолька."
+                },
+                {
+                  "en": "What's that? — It's **an** app for maps.",
+                  "ua": "Що це? — Це застосунок для карт."
+                }
+              ],
+              "title": "Приклади"
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Головна думка: в англійській **іменник в однині майже ніколи не стоїть «голий»**. Перед ним має бути щось: **a**, **the**, **my**, **this**… Українською «У мене є телефон» — англійською обов'язково **a** phone."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 65"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "a чи an: вирішує звук",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**a** і **an** — одне й те саме слово. Різниця тільки у вимові: **an** ставимо, щоб не було двох голосних звуків поспіль. Спробуй сказати «a apple» — язик спотикається. «An apple» — плавно.\n\nТому дивимось на **перший звук** наступного слова, а не на літеру."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Наступне слово починається з…",
+                "Артикль",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "приголосного звуку",
+                  "**a**",
+                  "**a** phone, **a** car, **a** big house"
+                ],
+                [
+                  "голосного звуку",
+                  "**an**",
+                  "**an** app, **an** egg, **an** idea, **an** old car, **an** umbrella"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**a** university",
+                  "ua": "[ˌjuː.nɪˈvɜː.sə.ti] — u читається як «ю», це приголосний звук [j]",
+                  "note": "звук [j] → a"
+                },
+                {
+                  "en": "**a** useful app, **a** uniform, **a** European city",
+                  "ua": "усі починаються з «ю» / «є»",
+                  "note": "[j] → a"
+                },
+                {
+                  "en": "**an** hour",
+                  "ua": "[ˈaʊə] — h не вимовляється, слово починається з «ау»",
+                  "note": "голосний → an"
+                },
+                {
+                  "en": "**an** honest man",
+                  "ua": "h не вимовляється",
+                  "note": "голосний → an"
+                },
+                {
+                  "en": "**a** house, **a** holiday",
+                  "ua": "тут h вимовляється",
+                  "note": "приголосний → a"
+                }
+              ],
+              "title": "Пастки: літера каже одне, звук — інше"
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Артикль залежить від слова, **яке стоїть одразу після нього**, а не від іменника: **an** apple, але **a** red apple; **a** car, але **an** old car."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Коли a / an обов'язкове",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Є ситуації, де українською ми нічого не кажемо, а англійською **a / an** обов'язкове."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Ситуація",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "**професія**",
+                  "She's **a** doctor. I'm **an** engineer. He wants to be **a** pilot."
+                ],
+                [
+                  "**що це / хто це** (описуємо, класифікуємо)",
+                  "It's **a** good app. This is **a** photo of my dog. He's **a** nice guy."
+                ],
+                [
+                  "**після there is**",
+                  "There's **a** café on the corner."
+                ],
+                [
+                  "**have / need / want + одна річ**",
+                  "I have **a** brother. I need **a** charger."
+                ],
+                [
+                  "**a / an = per (на, за)**",
+                  "twice **a** week, €3 **an** hour, 100 km **an** hour"
+                ]
+              ],
+              "title": "Ставимо a / an"
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "My sister is **a** nurse.",
+                  "ua": "Моя сестра медсестра."
+                },
+                {
+                  "en": "I go to the gym three times **a** week.",
+                  "ua": "Я ходжу в спортзал тричі на тиждень."
+                },
+                {
+                  "en": "He earns €20 **an** hour.",
+                  "ua": "Він заробляє €20 за годину."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Коли a / an НЕ ставимо",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Не ставимо",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "перед **множиною**",
+                  "I have **a** phone → I have two phones. ~~a apps~~"
+                ],
+                [
+                  "перед **незлічуваними** (про це далі)",
+                  "~~a water~~, ~~a music~~, ~~an advice~~"
+                ],
+                [
+                  "коли вже є **my / your / this / that**",
+                  "~~a my friend~~ → **a friend of mine** або **my friend**"
+                ],
+                [
+                  "перед **прикметником без іменника**",
+                  "It's nice. (не ~~It's a nice.~~) — але It's **a** nice phone."
+                ]
+              ]
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "She is nurse.",
+                  "right": "She's **a** nurse.",
+                  "why": "Професія — завжди з a/an."
+                },
+                {
+                  "wrong": "I have a idea.",
+                  "right": "I have **an** idea.",
+                  "why": "idea починається з голосного звуку."
+                },
+                {
+                  "wrong": "It's an university.",
+                  "right": "It's **a** university.",
+                  "why": "university звучить «ю…» → a."
+                },
+                {
+                  "wrong": "We waited a hour.",
+                  "right": "We waited **an** hour.",
+                  "why": "h не читається → an."
+                },
+                {
+                  "wrong": "I downloaded an apps.",
+                  "right": "I downloaded some apps.",
+                  "why": "a/an — тільки з однини."
+                },
+                {
+                  "wrong": "This is a my phone.",
+                  "right": "This is **my** phone.",
+                  "why": "a і my разом не вживаються."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**a / an** = один, якийсь — тільки з **однини** злічуваних",
+                "**a** перед приголосним **звуком**, **an** — перед голосним",
+                "a university, a useful… / an hour, an honest…",
+                "Професії: She's **a** doctor",
+                "twice **a** week, €20 **an** hour"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "a чи an",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний артикль.",
+            "items": [
+              {
+                "q": "I downloaded ___ app.",
+                "options": [
+                  "an",
+                  "a"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She's ___ engineer.",
+                "options": [
+                  "an",
+                  "a"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He's ___ teacher.",
+                "options": [
+                  "a",
+                  "an"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I waited for ___ hour.",
+                "options": [
+                  "an",
+                  "a"
+                ],
+                "answer": 0,
+                "explain": "h не читається → an"
+              },
+              {
+                "q": "It's ___ university in Lund.",
+                "options": [
+                  "a",
+                  "an"
+                ],
+                "answer": 0,
+                "explain": "university читається з «ю» → a"
+              },
+              {
+                "q": "Can I have ___ orange?",
+                "options": [
+                  "an",
+                  "a"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's ___ useful app.",
+                "options": [
+                  "a",
+                  "an"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Новий телефон",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "My old phone was ___ gift from my parents, and I'd had it for six years.",
+                "answers": [
+                  "a"
+                ]
+              },
+              {
+                "text": "Last week it fell into ___ empty bath and the screen broke.",
+                "answers": [
+                  "an"
+                ]
+              },
+              {
+                "text": "A friend who works as ___ IT specialist looked at it.",
+                "answers": [
+                  "an"
+                ]
+              },
+              {
+                "text": "He said it would take ___ hour, but it took two days.",
+                "answers": [
+                  "an"
+                ]
+              },
+              {
+                "text": "In the end he sent me ___ honest message: “Buy a new one.”",
+                "answers": [
+                  "an"
+                ]
+              },
+              {
+                "text": "So now I've got ___ used phone from a small shop near the university.",
+                "answers": [
+                  "a"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "She has been an nurse since 2015.",
+                "answers": [
+                  "She has been a nurse since 2015."
+                ],
+                "explain": "n — приголосний звук"
+              },
+              {
+                "wrong": "He wants to become engineer when he finishes school.",
+                "answers": [
+                  "He wants to become an engineer when he finishes school."
+                ],
+                "explain": "професія — з a / an"
+              },
+              {
+                "wrong": "It was a unusual question, and I didn't know what to say.",
+                "answers": [
+                  "It was an unusual question, and I didn't know what to say."
+                ],
+                "explain": "un- [ʌ] — голосний звук"
+              },
+              {
+                "wrong": "We waited for a hour, but nobody came.",
+                "answers": [
+                  "We waited for an hour, but nobody came."
+                ],
+                "explain": "h не вимовляється"
+              },
+              {
+                "wrong": "They're looking for an one-bedroom flat.",
+                "answers": [
+                  "They're looking for a one-bedroom flat."
+                ],
+                "explain": "one [w] — приголосний звук"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Якби я був лікарем, я б жив в іншому місті.",
+                "answers": [
+                  "If I were a doctor, I'd live in another city.",
+                  "If I was a doctor, I'd live in another city.",
+                  "If I were a doctor, I would live in another town."
+                ]
+              },
+              {
+                "ua": "Він працював офіціантом, коли вчився в університеті.",
+                "answers": [
+                  "He worked as a waiter when he was at university.",
+                  "He worked as a waiter when he was a student.",
+                  "He was a waiter when he was at university."
+                ]
+              },
+              {
+                "ua": "Це був жахливий тиждень, але сьогодні чудовий день.",
+                "answers": [
+                  "It was an awful week, but today is a great day.",
+                  "It was a terrible week, but today is a great day.",
+                  "It was a terrible week, but it's a wonderful day today."
+                ]
+              },
+              {
+                "ua": "Ти колись їздив на електросамокаті? (electric scooter)",
+                "answers": [
+                  "Have you ever ridden an electric scooter?"
+                ]
+              },
+              {
+                "ua": "Вона знайшла роботу за годину.",
+                "answers": [
+                  "She found a job in an hour.",
+                  "She found a job within an hour."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Опиши свій телефон.",
+            "task": "Напиши 4 речення про свій телефон і застосунки з a/an: I have an app for…, It has a good camera…",
+            "target": "a / an before singular countable nouns; jobs with a/an.",
+            "count": 4,
+            "examples": [
+              "I have an old phone with a big screen.",
+              "I use an app for my bank."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u17",
+      "kind": "grammar",
+      "title": "множина",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Як утворити множину",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Множину більшості іменників утворюємо закінченням **-s**. Але правопис і вимова трохи змінюються залежно від того, на що закінчується слово."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Слово закінчується на",
+                "Що робимо",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "більшість слів",
+                  "**+ s**",
+                  "bag → bag**s**, phone → phone**s**, day → day**s**"
+                ],
+                [
+                  "-s, -ss, -sh, -ch, -x",
+                  "**+ es** (бо інакше не вимовити)",
+                  "bus → bus**es**, glass → glass**es**, dish → dish**es**, beach → beach**es**, box → box**es**"
+                ],
+                [
+                  "приголосна + **y**",
+                  "**y → ies**",
+                  "city → cit**ies**, country → countr**ies**, baby → bab**ies**"
+                ],
+                [
+                  "голосна + **y**",
+                  "**+ s**",
+                  "day → day**s**, key → key**s**, boy → boy**s**"
+                ],
+                [
+                  "-f / -fe (часто)",
+                  "**f → ves**",
+                  "shelf → shel**ves**, knife → kni**ves**, wife → wi**ves**, leaf → lea**ves**"
+                ],
+                [
+                  "деякі на -o",
+                  "**+ es**",
+                  "tomato → tomato**es**, potato → potato**es** (але photo**s**, piano**s**)"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Вимова: після -s, -sh, -ch, -x закінчення **-es** — це окремий склад [ɪz]: bus-es, beach-es, box-es. Тому слово стає довшим на склад."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 66"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Неправильна множина",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Кілька дуже частих слів утворюють множину не за правилами. Їх треба просто запам'ятати — вони трапляються щодня."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Однина",
+                "Множина",
+                "Переклад"
+              ],
+              "rows": [
+                [
+                  "man",
+                  "**men**",
+                  "чоловік — чоловіки"
+                ],
+                [
+                  "woman",
+                  "**women** [ˈwɪmɪn]",
+                  "жінка — жінки"
+                ],
+                [
+                  "child",
+                  "**children**",
+                  "дитина — діти"
+                ],
+                [
+                  "person",
+                  "**people**",
+                  "людина — люди"
+                ],
+                [
+                  "foot",
+                  "**feet**",
+                  "стопа — стопи"
+                ],
+                [
+                  "tooth",
+                  "**teeth**",
+                  "зуб — зуби"
+                ],
+                [
+                  "mouse",
+                  "**mice**",
+                  "миша — миші"
+                ],
+                [
+                  "sheep / fish",
+                  "**sheep / fish**",
+                  "не змінюються"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "There were a lot of **people** at the beach.",
+                  "ua": "На пляжі було багато людей."
+                },
+                {
+                  "en": "We have two **children**.",
+                  "ua": "У нас двоє дітей."
+                },
+                {
+                  "en": "Brush your **teeth**!",
+                  "ua": "Почисть зуби!"
+                },
+                {
+                  "en": "My **feet** hurt after the walk.",
+                  "ua": "Після прогулянки болять ноги."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "**people** — це вже множина: People **are** friendly. ~~peoples~~ ✗. А **a person** — одна людина."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Слова, які завжди в множині",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Деякі речі складаються з **двох однакових частин** — і в англійській вони завжди в множині, навіть коли річ одна."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Завжди множина",
+                "Як порахувати"
+              ],
+              "rows": [
+                [
+                  "trousers, jeans, shorts, pyjamas",
+                  "**a pair of** jeans, **two pairs of** trousers"
+                ],
+                [
+                  "glasses, sunglasses",
+                  "**a pair of** glasses"
+                ],
+                [
+                  "scissors",
+                  "**a pair of** scissors"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "My jeans **are** too small.",
+                  "ua": "Мої джинси замалі."
+                },
+                {
+                  "en": "Where **are** my sunglasses?",
+                  "ua": "Де мої сонцезахисні окуляри?"
+                },
+                {
+                  "en": "I bought **a pair of** shoes.",
+                  "ua": "Я купив пару взуття."
+                },
+                {
+                  "en": "These trousers **are** new.",
+                  "ua": "Ці штани нові."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "З такими словами — **these / those** і **are**: These jeans are… Не кажемо ~~a jeans~~ або ~~a trousers~~ — тільки **a pair of** jeans."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I packed three T-shirt.",
+                  "right": "I packed three T-shirt**s**.",
+                  "why": "Після числа більше одного — множина."
+                },
+                {
+                  "wrong": "There were many peoples.",
+                  "right": "There were many **people**.",
+                  "why": "people — вже множина."
+                },
+                {
+                  "wrong": "I have two childs.",
+                  "right": "I have two **children**.",
+                  "why": "Неправильна множина."
+                },
+                {
+                  "wrong": "My trousers is new.",
+                  "right": "My trousers **are** new.",
+                  "why": "trousers — завжди множина."
+                },
+                {
+                  "wrong": "I bought a new sunglasses.",
+                  "right": "I bought **a pair of** new sunglasses.",
+                  "why": "Не a sunglasses, а a pair of."
+                },
+                {
+                  "wrong": "two citys",
+                  "right": "two **cities**",
+                  "why": "приголосна + y → ies."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Основне: **+s**; після s/sh/ch/x — **+es**; приголосна+y → **ies**; f/fe → **ves**",
+                "man → **men**, woman → **women**, child → **children**, person → **people**, foot → **feet**, tooth → **teeth**",
+                "people **are**",
+                "jeans / trousers / glasses **are**; **a pair of** jeans"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Множина",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну форму.",
+            "items": [
+              {
+                "q": "I have two ___.",
+                "options": [
+                  "children",
+                  "childs",
+                  "childrens"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There are three ___ on the shelf.",
+                "options": [
+                  "boxes",
+                  "boxs",
+                  "box"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We visited five ___.",
+                "options": [
+                  "countries",
+                  "countrys",
+                  "country"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Those ___ are very friendly.",
+                "options": [
+                  "people are",
+                  "people is",
+                  "peoples are"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My ___ hurt after the walk.",
+                "options": [
+                  "feet",
+                  "foots",
+                  "feets"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "These jeans ___ too small.",
+                "options": [
+                  "are",
+                  "is"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I need two ___.",
+                "options": [
+                  "knives",
+                  "knifes",
+                  "knife"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Валіза",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "We're leaving tomorrow and two of my ___ still aren't packed. (suitcase)",
+                "answers": [
+                  "suitcases"
+                ]
+              },
+              {
+                "text": "All the ___ in our group have bought new sunglasses. (woman)",
+                "answers": [
+                  "women"
+                ]
+              },
+              {
+                "text": "The ___ are excited: they've never seen the sea. (child)",
+                "answers": [
+                  "children"
+                ]
+              },
+              {
+                "text": "My feet hurt, and these shoes ___ too small. (be)",
+                "answers": [
+                  "are"
+                ]
+              },
+              {
+                "text": "The trousers I ordered ___ arrived yet. (have — заперечення)",
+                "answers": [
+                  "haven't",
+                  "have not"
+                ]
+              },
+              {
+                "text": "The police ___ checking passports at the border last summer. (be)",
+                "answers": [
+                  "were"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "There was a lot of peoples at the airport yesterday.",
+                "answers": [
+                  "There were a lot of people at the airport yesterday."
+                ],
+                "explain": "people — уже множина, were"
+              },
+              {
+                "wrong": "The news on TV were terrible last night.",
+                "answers": [
+                  "The news on TV was terrible last night."
+                ],
+                "explain": "news — однина"
+              },
+              {
+                "wrong": "I've lost two tooths in my life.",
+                "answers": [
+                  "I've lost two teeth in my life."
+                ],
+                "explain": "tooth → teeth"
+              },
+              {
+                "wrong": "Where is my jeans? I left them here.",
+                "answers": [
+                  "Where are my jeans? I left them here."
+                ],
+                "explain": "jeans — множина"
+              },
+              {
+                "wrong": "Both of his wifes were doctors.",
+                "answers": [
+                  "Both of his wives were doctors."
+                ],
+                "explain": "wife → wives"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Ці люди чекають уже дві години.",
+                "answers": [
+                  "These people have been waiting for two hours.",
+                  "These people have waited for two hours."
+                ]
+              },
+              {
+                "ua": "Мені потрібні нові окуляри, бо мої зламалися.",
+                "answers": [
+                  "I need new glasses because mine are broken.",
+                  "I need new glasses because mine broke.",
+                  "I need some new glasses because mine have broken."
+                ]
+              },
+              {
+                "ua": "Скільки дітей було на вечірці?",
+                "answers": [
+                  "How many children were there at the party?",
+                  "How many children were at the party?",
+                  "How many kids were at the party?"
+                ]
+              },
+              {
+                "ua": "Його ноги боліли після довгої прогулянки. (ступні)",
+                "answers": [
+                  "His feet hurt after the long walk.",
+                  "His feet hurt after a long walk.",
+                  "His feet were hurting after the long walk."
+                ]
+              },
+              {
+                "ua": "Поліція ще не знайшла крадіїв.",
+                "answers": [
+                  "The police haven't found the thieves yet.",
+                  "The police have not found the thieves yet."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Що ти береш у відпустку?",
+            "task": "Напиши 4 речення: що ти пакуєш у відпустку, з числами й множиною (two T-shirts, three pairs of…).",
+            "target": "Plural nouns, irregular plurals, a pair of.",
+            "count": 4,
+            "examples": [
+              "I always pack five T-shirts and two pairs of shorts.",
+              "I take two pairs of shoes."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u18",
+      "kind": "grammar",
+      "title": "a / some",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Злічувані й незлічувані: у чому різниця",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Англійська ділить іменники на дві групи.\n\n**Злічувані (countable)** — окремі речі, які можна порахувати: one apple, two apples, three apples.\n\n**Незлічувані (uncountable)** — речовини, маси, абстрактні поняття: їх не рахують поштучно. Water — не «одна вода, дві води»."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Злічувані",
+                "Незлічувані"
+              ],
+              "rows": [
+                [
+                  "apple, egg, banana, bottle",
+                  "water, milk, juice, coffee, tea"
+                ],
+                [
+                  "car, phone, bag, ticket",
+                  "bread, rice, pasta, cheese, butter, sugar"
+                ],
+                [
+                  "job, idea, song, friend",
+                  "money, music, time, work, weather"
+                ]
+              ],
+              "title": "Приклади"
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Як перевірити: чи можна сказати «одна…, дві…» про окремі штуки? **an** egg, **two** eggs — так. Water, sugar, music — ні, це маса."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 67"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Що можна, а що ні",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "",
+                "Злічувані (однина)",
+                "Злічувані (множина)",
+                "Незлічувані"
+              ],
+              "rows": [
+                [
+                  "a / an",
+                  "✓ **a** banana",
+                  "✗",
+                  "✗ ~~a water~~"
+                ],
+                [
+                  "число",
+                  "✓ one banana",
+                  "✓ three bananas",
+                  "✗ ~~three waters~~"
+                ],
+                [
+                  "some",
+                  "✗",
+                  "✓ **some** bananas",
+                  "✓ **some** water"
+                ],
+                [
+                  "дієслово",
+                  "the banana **is**",
+                  "the bananas **are**",
+                  "the water **is**"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I eat **an** apple every day.",
+                  "ua": "Я щодня з'їдаю яблуко."
+                },
+                {
+                  "en": "I bought **some** apples.",
+                  "ua": "Я купив яблука."
+                },
+                {
+                  "en": "Can I have **some** water?",
+                  "ua": "Можна трохи води?"
+                },
+                {
+                  "en": "I don't drink **milk**.",
+                  "ua": "Я не п'ю молоко."
+                },
+                {
+                  "en": "The bread **is** fresh.",
+                  "ua": "Хліб свіжий."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "З незлічуваними — **завжди однина**: The money **is** on the table. Music **is** my life. Your hair **is** nice."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Як «порахувати» незлічуване",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Якщо потрібна конкретна кількість — додаємо **ємність, шматок або міру**. Тоді рахуємо вже її: a bottle → two bottles."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Ємність / міра",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "a bottle of",
+                  "water, wine, olive oil"
+                ],
+                [
+                  "a carton of",
+                  "milk, juice"
+                ],
+                [
+                  "a packet of",
+                  "rice, pasta, biscuits, tea"
+                ],
+                [
+                  "a loaf of",
+                  "bread"
+                ],
+                [
+                  "a jar of",
+                  "honey, jam, coffee"
+                ],
+                [
+                  "a tin / a can of",
+                  "tomatoes, beans / cola"
+                ],
+                [
+                  "a bar of",
+                  "chocolate, soap"
+                ],
+                [
+                  "a cup / a glass of",
+                  "coffee, tea / water, juice"
+                ],
+                [
+                  "a piece of / a slice of",
+                  "cheese, cake, paper / bread, pizza"
+                ],
+                [
+                  "a kilo / a litre of",
+                  "sugar, apples / milk"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Two **bottles of** water, please.",
+                  "ua": "Дві пляшки води, будь ласка."
+                },
+                {
+                  "en": "I bought **a loaf of** bread.",
+                  "ua": "Я купив буханку хліба."
+                },
+                {
+                  "en": "Would you like **a cup of** tea?",
+                  "ua": "Хочеш чашку чаю?"
+                },
+                {
+                  "en": "Can I have **a piece of** cake?",
+                  "ua": "Можна шматочок торта?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки для українців",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Деякі слова, які в українській звучать як множина, в англійській — **незлічувані й в однині**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Українською",
+                "Англійською"
+              ],
+              "rows": [
+                [
+                  "гроші (множина)",
+                  "**money is** — однина"
+                ],
+                [
+                  "волосся",
+                  "**hair is** — однина (одна волосина — a hair)"
+                ],
+                [
+                  "фрукти",
+                  "**fruit** — зазвичай незлічуване: I eat a lot of fruit"
+                ],
+                [
+                  "меблі, поради, новини",
+                  "незлічувані — про них далі"
+                ]
+              ]
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "Can I have a water?",
+                  "right": "Can I have **some** water / **a glass of** water?",
+                  "why": "water — незлічуване."
+                },
+                {
+                  "wrong": "I need to buy breads.",
+                  "right": "I need to buy **some bread** / **a loaf of bread**.",
+                  "why": "bread — без множини."
+                },
+                {
+                  "wrong": "My money are in my bag.",
+                  "right": "My money **is** in my bag.",
+                  "why": "money — однина."
+                },
+                {
+                  "wrong": "I bought a rice.",
+                  "right": "I bought **some rice** / **a packet of rice**.",
+                  "why": "rice — незлічуване."
+                },
+                {
+                  "wrong": "Her hairs are long.",
+                  "right": "Her **hair is** long.",
+                  "why": "hair на голові — незлічуване."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Злічувані: **a** / числа / множина",
+                "Незлічувані: **без a**, без множини, дієслово в однині",
+                "**some** — і з множиною, і з незлічуваними",
+                "Порахувати: **a bottle of**, **a loaf of**, **a packet of**, **a piece of**",
+                "money **is**, hair **is**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Злічуване чи ні",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "Can I have ___ water, please?",
+                "options": [
+                  "some",
+                  "a",
+                  "an"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'd like ___ apple.",
+                "options": [
+                  "an",
+                  "some",
+                  "a"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We need two ___ of milk.",
+                "options": [
+                  "bottles",
+                  "milks",
+                  "bottle"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Money ___ not everything.",
+                "options": [
+                  "is",
+                  "are"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I bought ___ bread.",
+                "options": [
+                  "some",
+                  "a",
+                  "two"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I bought a ___ of bread.",
+                "options": [
+                  "loaf",
+                  "bottle",
+                  "jar"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can you buy six ___?",
+                "options": [
+                  "eggs",
+                  "egg",
+                  "some egg"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Що є в холодильнику",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "I wanted to make pancakes, but there wasn't ___ milk.",
+                "answers": [
+                  "any"
+                ]
+              },
+              {
+                "text": "There were only two ___, and I needed three. (egg)",
+                "answers": [
+                  "eggs"
+                ]
+              },
+              {
+                "text": "I went out and bought ___ bottle of milk.",
+                "answers": [
+                  "a"
+                ]
+              },
+              {
+                "text": "I also got ___ cheese, because it was cheap.",
+                "answers": [
+                  "some"
+                ]
+              },
+              {
+                "text": "At the checkout I saw that my ___ was at home. (money)",
+                "answers": [
+                  "money"
+                ]
+              },
+              {
+                "text": "Luckily, my neighbour was there, and she lent me ___ coins.",
+                "answers": [
+                  "some"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "How many money did you spend yesterday?",
+                "answers": [
+                  "How much money did you spend yesterday?"
+                ],
+                "explain": "money — незлічуване"
+              },
+              {
+                "wrong": "We need two breads for the weekend.",
+                "answers": [
+                  "We need two loaves of bread for the weekend."
+                ],
+                "explain": "рахуємо буханки"
+              },
+              {
+                "wrong": "The rice are ready, but the potatoes aren't.",
+                "answers": [
+                  "The rice is ready, but the potatoes aren't."
+                ],
+                "explain": "rice — однина"
+              },
+              {
+                "wrong": "There weren't some eggs left in the shop.",
+                "answers": [
+                  "There weren't any eggs left in the shop."
+                ],
+                "explain": "заперечення — any"
+              },
+              {
+                "wrong": "She has a long dark hair and green eyes.",
+                "answers": [
+                  "She has long dark hair and green eyes."
+                ],
+                "explain": "hair — без a"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Ми випили забагато кави, тому не могли заснути.",
+                "answers": [
+                  "We drank too much coffee, so we couldn't fall asleep.",
+                  "We drank too much coffee, so we couldn't sleep."
+                ]
+              },
+              {
+                "ua": "Чи є ще молоко, чи мені піти в магазин?",
+                "answers": [
+                  "Is there any milk left, or should I go to the shop?",
+                  "Is there any milk left or shall I go to the shop?"
+                ]
+              },
+              {
+                "ua": "Я купив три пляшки води й банку меду.",
+                "answers": [
+                  "I bought three bottles of water and a jar of honey.",
+                  "I've bought three bottles of water and a jar of honey."
+                ]
+              },
+              {
+                "ua": "Він ніколи не їсть м'яса, але любить рибу.",
+                "answers": [
+                  "He never eats meat, but he likes fish.",
+                  "He never eats meat, but he loves fish."
+                ]
+              },
+              {
+                "ua": "Скільки часу в нас залишилося?",
+                "answers": [
+                  "How much time do we have left?",
+                  "How much time have we got left?",
+                  "How much time is left?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твій список покупок",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Склади свій список.",
+            "task": "Напиши список покупок на вихідні: 6–8 позицій з a / an / some і мірами (a bottle of, a packet of).",
+            "target": "Countable/uncountable; a/an/some; containers.",
+            "count": 4,
+            "examples": [
+              "a loaf of bread",
+              "some cheese",
+              "six eggs"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u19",
+      "kind": "grammar",
+      "title": "advice",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "a / an чи some",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Згадаймо: **a / an** — одна штука; **some** — якась кількість (з множиною або незлічуваним). Часто українською обидва варіанти перекладаються однаково, тому важливо думати: **одна річ** чи **трохи / кілька**?"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "a / an — одна річ",
+                "some — кілька / трохи"
+              ],
+              "rows": [
+                [
+                  "I bought **a** book.",
+                  "I bought **some** books."
+                ],
+                [
+                  "I'd like **an** apple.",
+                  "I'd like **some** apples."
+                ],
+                [
+                  "—",
+                  "I'd like **some** juice."
+                ],
+                [
+                  "There's **a** letter for you.",
+                  "There are **some** letters for you."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "We need **some** eggs and **a** lemon.",
+                  "ua": "Нам потрібні яйця й лимон."
+                },
+                {
+                  "en": "Can you buy **some** bread and **a** newspaper?",
+                  "ua": "Купиш хліба й газету?"
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "У запитаннях-проханнях і пропозиціях теж **some**: Would you like **some** tea? Can I have **some** water?"
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 68"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Одне слово — два значення",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Деякі слова бувають і злічуваними, і незлічуваними — **значення змінюється**. Злічуване = ціла окрема річ; незлічуване = речовина, шматок, частина."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Злічуване (ціле)",
+                "Незлічуване (речовина / частина)"
+              ],
+              "rows": [
+                [
+                  "**a cake** — цілий торт",
+                  "**some cake** — шматок торта"
+                ],
+                [
+                  "**a chicken** — ціла курка (птах)",
+                  "**some chicken** — курятина"
+                ],
+                [
+                  "**a paper** — газета",
+                  "**some paper** — папір"
+                ],
+                [
+                  "**a coffee** — чашка кави",
+                  "**coffee** — кава як напій взагалі"
+                ],
+                [
+                  "**a glass** — склянка",
+                  "**glass** — скло"
+                ],
+                [
+                  "**a hair** — одна волосина",
+                  "**hair** — волосся"
+                ],
+                [
+                  "**a room** — кімната",
+                  "**room** — місце, простір"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "She made **a cake** for my birthday.",
+                  "ua": "Вона спекла торт на мій день народження."
+                },
+                {
+                  "en": "Would you like **some cake**?",
+                  "ua": "Хочеш торта (шматочок)?"
+                },
+                {
+                  "en": "**Two coffees**, please.",
+                  "ua": "Дві кави, будь ласка. (дві чашки)"
+                },
+                {
+                  "en": "I don't drink **coffee** in the evening.",
+                  "ua": "Я не п'ю каву ввечері."
+                },
+                {
+                  "en": "There's no **room** in the car.",
+                  "ua": "У машині немає місця."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Незлічувані, на яких помиляються всі",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Ці слова в українській злічувані (одна порада, дві поради), а в англійській — **незлічувані**. Отже: **без a/an**, **без -s**, дієслово **в однині**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Слово",
+                "Правильно",
+                "Одна штука"
+              ],
+              "rows": [
+                [
+                  "**advice** (поради)",
+                  "some advice, a lot of advice",
+                  "**a piece of** advice"
+                ],
+                [
+                  "**information** (інформація)",
+                  "some information",
+                  "**a piece of** information"
+                ],
+                [
+                  "**news** (новини)",
+                  "the news **is** good",
+                  "**a piece of** news"
+                ],
+                [
+                  "**furniture** (меблі)",
+                  "some new furniture",
+                  "**a piece of** furniture"
+                ],
+                [
+                  "**luggage / baggage** (багаж)",
+                  "how much luggage",
+                  "**a bag**, **a suitcase**"
+                ],
+                [
+                  "**homework** (домашнє завдання)",
+                  "a lot of homework",
+                  "—"
+                ],
+                [
+                  "**work** (робота як діяльність)",
+                  "I have a lot of work",
+                  "**a job** — посада"
+                ],
+                [
+                  "**weather** (погода)",
+                  "**What** nice weather!",
+                  "~~a nice weather~~ ✗"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Can I give you **some advice**?",
+                  "ua": "Можна дам тобі пораду?"
+                },
+                {
+                  "en": "I need **some information** about the course.",
+                  "ua": "Мені потрібна інформація про курс."
+                },
+                {
+                  "en": "**The news is** really bad.",
+                  "ua": "Новини дуже погані."
+                },
+                {
+                  "en": "How much **luggage** do you have?",
+                  "ua": "Скільки у вас багажу?"
+                },
+                {
+                  "en": "What **lovely weather**!",
+                  "ua": "Яка чудова погода!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "Can you give me an advice?",
+                  "right": "Can you give me **some advice** / **a piece of advice**?",
+                  "why": "advice — незлічуване."
+                },
+                {
+                  "wrong": "I need some informations.",
+                  "right": "I need some **information**.",
+                  "why": "Без -s."
+                },
+                {
+                  "wrong": "The news are bad.",
+                  "right": "The news **is** bad.",
+                  "why": "news — однина, хоч і з -s."
+                },
+                {
+                  "wrong": "We bought new furnitures.",
+                  "right": "We bought **new furniture**.",
+                  "why": "furniture — незлічуване."
+                },
+                {
+                  "wrong": "How many luggages?",
+                  "right": "How **much luggage**? / How many **bags**?",
+                  "why": "luggage — незлічуване."
+                },
+                {
+                  "wrong": "I have a work.",
+                  "right": "I have **a job**. / I have **work**.",
+                  "why": "a job — посада; work — робота взагалі."
+                },
+                {
+                  "wrong": "What a nice weather!",
+                  "right": "What **nice weather**!",
+                  "why": "weather — без a."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**a / an** — одна штука; **some** — кількість (множина або незлічуване)",
+                "a cake (цілий) / some cake (шматок); a coffee (чашка) / coffee (напій)",
+                "advice, information, news, furniture, luggage, homework, weather — **без a і без -s**",
+                "Одна: **a piece of** advice / information / news",
+                "news **is**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "a чи some",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "Can I give you ___ advice?",
+                "options": [
+                  "some",
+                  "an"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I need ___ information about the hotel.",
+                "options": [
+                  "some",
+                  "an"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'd like ___ coffee, please. (одну чашку)",
+                "options": [
+                  "a",
+                  "some"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Would you like ___ cake? (шматочок)",
+                "options": [
+                  "some",
+                  "a"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The news ___ really good!",
+                "options": [
+                  "is",
+                  "are"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We bought ___ new furniture.",
+                "options": [
+                  "some",
+                  "a"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She has long dark ___.",
+                "options": [
+                  "hair",
+                  "hairs"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Замовлення з пригодами",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "I needed ___ furniture for my new flat, so I looked online.",
+                "answers": [
+                  "some"
+                ]
+              },
+              {
+                "text": "I found ___ nice lamp and two chairs.",
+                "answers": [
+                  "a"
+                ]
+              },
+              {
+                "text": "A friend gave me some good ___: “Read the reviews first.” (порада)",
+                "answers": [
+                  "advice"
+                ]
+              },
+              {
+                "text": "I didn't listen, and I didn't look for any more ___. (інформація)",
+                "answers": [
+                  "information"
+                ]
+              },
+              {
+                "text": "When the box arrived, there was ___ hair inside! (одна волосина)",
+                "answers": [
+                  "a"
+                ]
+              },
+              {
+                "text": "I've asked for a refund, but there ___ no news yet. (be)",
+                "answers": [
+                  "is",
+                  "'s",
+                  "has been"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "He gave me a good advice when I was looking for work.",
+                "answers": [
+                  "He gave me some good advice when I was looking for work.",
+                  "He gave me good advice when I was looking for work."
+                ],
+                "explain": "advice — незлічуване"
+              },
+              {
+                "wrong": "We've bought new furnitures for the living room.",
+                "answers": [
+                  "We've bought new furniture for the living room."
+                ],
+                "explain": "furniture — без -s"
+              },
+              {
+                "wrong": "I have a good news: they've sent the parcel!",
+                "answers": [
+                  "I have some good news: they've sent the parcel!",
+                  "I have good news: they've sent the parcel!"
+                ],
+                "explain": "news — без a"
+              },
+              {
+                "wrong": "Would you like some biscuit? I've just made them.",
+                "answers": [
+                  "Would you like a biscuit? I've just made them.",
+                  "Would you like some biscuits? I've just made them."
+                ],
+                "explain": "один — a, кілька — some + s"
+              },
+              {
+                "wrong": "How many luggages can I take on the plane?",
+                "answers": [
+                  "How much luggage can I take on the plane?"
+                ],
+                "explain": "luggage — незлічуване"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Дай мені пораду: повернути гроші чи обміняти?",
+                "answers": [
+                  "Give me some advice: get a refund or exchange it?",
+                  "Give me some advice: should I get a refund or exchange it?"
+                ]
+              },
+              {
+                "ua": "У мене є цікава робота, але вона забирає забагато часу.",
+                "answers": [
+                  "I have an interesting job, but it takes too much time.",
+                  "I've got an interesting job, but it takes too much time."
+                ]
+              },
+              {
+                "ua": "Сьогодні багато роботи, тому я не зможу прийти.",
+                "answers": [
+                  "There's a lot of work today, so I won't be able to come.",
+                  "I have a lot of work today, so I can't come.",
+                  "I've got a lot of work today, so I won't be able to come."
+                ]
+              },
+              {
+                "ua": "Вони не дали нам жодної інформації про доставку.",
+                "answers": [
+                  "They didn't give us any information about the delivery.",
+                  "They gave us no information about the delivery.",
+                  "They haven't given us any information about delivery."
+                ]
+              },
+              {
+                "ua": "Я чув гарну новину: вона знайшла квартиру.",
+                "answers": [
+                  "I heard some good news: she found a flat.",
+                  "I've heard some good news: she's found a flat.",
+                  "I heard good news: she has found a flat."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Онлайн-покупки.",
+            "task": "Напиши 4 речення про онлайн-покупки зі словами information, advice, news, furniture, luggage — правильно, без -s і a.",
+            "target": "Uncountable nouns: information, advice, news, furniture, luggage; a piece of.",
+            "count": 4,
+            "examples": [
+              "I read some information about the shop online.",
+              "My friend gave me some good advice."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "обирати a чи an за звуком: an app, a university, an hour",
+            "ставити a/an перед професіями",
+            "утворювати множину: -s, -es, -ies, -ves",
+            "знати неправильну множину: men, women, children, people, feet, teeth",
+            "розрізняти злічувані й незлічувані іменники",
+            "вживати a / an / some правильно",
+            "розрізняти a cake і some cake, a coffee і coffee",
+            "не ставити a/-s до information, advice, news, furniture, luggage"
+          ]
+        }
+      ]
+    }
+  ]
+}

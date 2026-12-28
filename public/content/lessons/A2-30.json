@@ -1,0 +1,650 @@
+{
+  "id": "A2-30",
+  "schemaVersion": 1,
+  "title": "За містом",
+  "goal": "Тема слів: За містом.",
+  "minutes": 35,
+  "texts": {
+    "village": [
+      {
+        "text": "Last summer we wanted to go somewhere quiet, so we rented a small house in a village in the Carpathians."
+      },
+      {
+        "text": "The village is in a valley, between two hills. There's a river with clean, cold water, and a forest behind the houses. There's no supermarket — just one small shop that sells bread, milk and cheese from the farms."
+      },
+      {
+        "text": "Every morning we went for a walk in the fields. Somebody always said hello — everyone in the village is very friendly. One day a farmer invited us to his farm, and the children fed the cows and the goats."
+      },
+      {
+        "text": "There's no Wi-Fi, and in the evenings there was nothing to do — but we didn't need anything. We sat outside and looked at the stars. I've never seen so many anywhere else."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай nobody/nothing і місто.",
+            "items": [
+              {
+                "q": "Nobody ___.",
+                "options": [
+                  "came",
+                  "didn't come"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I didn't see ___.",
+                "options": [
+                  "anything",
+                  "nothing"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There's ___ to park.",
+                "options": [
+                  "nowhere",
+                  "anywhere"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The chemist's is ___ the bank.",
+                "options": [
+                  "opposite",
+                  "in front"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: за містом",
+          "source": "English Vocabulary in Use: Elementary — Unit 30 In the countryside",
+          "groups": [
+            {
+              "title": "Природа",
+              "words": [
+                {
+                  "en": "the countryside",
+                  "ua": "сільська місцевість",
+                  "example": "I prefer the countryside to the city.",
+                  "exampleUa": "Мені більше подобається сільська місцевість, ніж місто.",
+                  "core": true
+                },
+                {
+                  "en": "field / meadow",
+                  "ua": "поле / луг",
+                  "example": "There are cows in the field.",
+                  "exampleUa": "У полі корови.",
+                  "core": true
+                },
+                {
+                  "en": "forest / wood",
+                  "ua": "ліс / гай",
+                  "example": "We walked through the forest.",
+                  "exampleUa": "Ми йшли через ліс.",
+                  "core": true
+                },
+                {
+                  "en": "hill / valley",
+                  "ua": "пагорб / долина",
+                  "example": "The village is in a valley.",
+                  "exampleUa": "Село в долині.",
+                  "core": true
+                },
+                {
+                  "en": "river / stream / lake",
+                  "ua": "річка / струмок / озеро",
+                  "example": "The children swam in the lake.",
+                  "exampleUa": "Діти купалися в озері.",
+                  "core": true
+                },
+                {
+                  "en": "path",
+                  "ua": "стежка",
+                  "example": "Follow the path to the river.",
+                  "exampleUa": "Ідіть стежкою до річки.",
+                  "core": true
+                },
+                {
+                  "en": "fresh air",
+                  "ua": "свіже повітря",
+                  "example": "I love the fresh air in the mountains.",
+                  "exampleUa": "Я люблю свіже повітря в горах.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Село й ферма",
+              "words": [
+                {
+                  "en": "village / villager",
+                  "ua": "село / житель села",
+                  "example": "My grandparents live in a village.",
+                  "exampleUa": "Бабуся з дідусем живуть у селі.",
+                  "core": true
+                },
+                {
+                  "en": "farm / farmer",
+                  "ua": "ферма / фермер",
+                  "example": "The farmer grows potatoes.",
+                  "exampleUa": "Фермер вирощує картоплю.",
+                  "core": true
+                },
+                {
+                  "en": "cottage",
+                  "ua": "невеликий сільський будинок",
+                  "example": "We rented a cottage for a week.",
+                  "exampleUa": "Ми зняли будиночок на тиждень.",
+                  "core": true
+                },
+                {
+                  "en": "grow vegetables",
+                  "ua": "вирощувати овочі",
+                  "example": "We grow our own vegetables.",
+                  "exampleUa": "Ми самі вирощуємо овочі.",
+                  "core": true
+                },
+                {
+                  "en": "pick (apples / mushrooms)",
+                  "ua": "збирати (яблука / гриби)",
+                  "example": "We went to pick mushrooms.",
+                  "exampleUa": "Ми ходили по гриби.",
+                  "core": true
+                },
+                {
+                  "en": "feed the animals",
+                  "ua": "годувати тварин",
+                  "example": "The kids fed the goats.",
+                  "exampleUa": "Діти годували кіз."
+                }
+              ]
+            },
+            {
+              "title": "Що робити",
+              "words": [
+                {
+                  "en": "go hiking / go for a walk",
+                  "ua": "ходити в похід / гуляти",
+                  "example": "We went hiking in the mountains.",
+                  "exampleUa": "Ми ходили в похід у гори."
+                },
+                {
+                  "en": "go camping",
+                  "ua": "поїхати з наметами",
+                  "example": "We go camping every August.",
+                  "exampleUa": "Щосерпня ми їздимо з наметами.",
+                  "core": true
+                },
+                {
+                  "en": "have a picnic",
+                  "ua": "влаштувати пікнік",
+                  "example": "Let's have a picnic by the river.",
+                  "exampleUa": "Влаштуймо пікнік біля річки.",
+                  "core": true
+                },
+                {
+                  "en": "look at the stars",
+                  "ua": "дивитися на зорі",
+                  "example": "We looked at the stars all night.",
+                  "exampleUa": "Ми всю ніч дивилися на зорі."
+                }
+              ]
+            },
+            {
+              "title": "Місто чи село",
+              "words": [
+                {
+                  "en": "peaceful / quiet",
+                  "ua": "спокійний / тихий",
+                  "example": "It's so peaceful here.",
+                  "exampleUa": "Тут так спокійно.",
+                  "core": true
+                },
+                {
+                  "en": "noisy / crowded",
+                  "ua": "галасливий / людний",
+                  "example": "The city is too noisy for me.",
+                  "exampleUa": "Місто для мене надто галасливе."
+                },
+                {
+                  "en": "far from / close to",
+                  "ua": "далеко від / близько до",
+                  "example": "The village is far from the nearest town.",
+                  "exampleUa": "Село далеко від найближчого міста.",
+                  "core": true
+                },
+                {
+                  "en": "get away from it all",
+                  "ua": "втекти від усього, відпочити",
+                  "example": "I go to the countryside to get away from it all.",
+                  "exampleUa": "Я їду за місто, щоб від усього відпочити."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "It's so peaceful here!",
+                  "ua": "Тут так спокійно!",
+                  "example": "Listen — no cars. It's so peaceful here!",
+                  "exampleUa": "Послухай — жодних машин. Тут так спокійно!"
+                },
+                {
+                  "en": "in the middle of nowhere",
+                  "ua": "у глушині, бозна-де",
+                  "example": "The house is in the middle of nowhere.",
+                  "exampleUa": "Будинок десь у глушині.",
+                  "core": true
+                },
+                {
+                  "en": "I'm a city person.",
+                  "ua": "Я міська людина.",
+                  "example": "I like the countryside, but I'm a city person.",
+                  "exampleUa": "Мені подобається село, але я міська людина."
+                },
+                {
+                  "en": "Let's get some fresh air.",
+                  "ua": "Ходімо подихаємо свіжим повітрям.",
+                  "example": "Let's get some fresh air after lunch.",
+                  "exampleUa": "Після обіду ходімо подихаємо повітрям."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Their house is in the middle of ___. The nearest shop is 20 km away.",
+                "answers": [
+                  "nowhere"
+                ]
+              },
+              {
+                "text": "We ___ mushrooms in the forest every autumn. (збираємо)",
+                "answers": [
+                  "pick"
+                ]
+              },
+              {
+                "text": "Follow this ___ and you'll get to the lake. (стежка)",
+                "answers": [
+                  "path"
+                ]
+              },
+              {
+                "text": "I've been inside all day. I need some fresh ___.",
+                "answers": [
+                  "air"
+                ]
+              },
+              {
+                "text": "My grandparents used to ___ potatoes and tomatoes. (вирощувати)",
+                "answers": [
+                  "grow"
+                ]
+              },
+              {
+                "text": "It's so ___ here. You can only hear the birds. (мирно)",
+                "answers": [
+                  "peaceful"
+                ]
+              },
+              {
+                "text": "We went ___ last summer and slept in a tent for a week.",
+                "answers": [
+                  "camping"
+                ]
+              },
+              {
+                "text": "We live ___ from the city, so we need a car.",
+                "answers": [
+                  "far"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Природа",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Low land between two hills is a ___.",
+                "options": [
+                  "valley",
+                  "field",
+                  "forest"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A small river is a ___.",
+                "options": [
+                  "stream",
+                  "lake",
+                  "path"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A lot of trees together is a ___.",
+                "options": [
+                  "forest",
+                  "field",
+                  "farm"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We rented a small ___ in the village.",
+                "options": [
+                  "cottage",
+                  "flat",
+                  "hotel"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Що робити за містом",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "have a picnic",
+                "right": "влаштувати пікнік"
+              },
+              {
+                "left": "pick mushrooms",
+                "right": "збирати гриби"
+              },
+              {
+                "left": "fresh air",
+                "right": "свіже повітря"
+              },
+              {
+                "left": "peaceful",
+                "right": "спокійний"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "The house is in the middle of ___ — the nearest shop is 20 km away.",
+                "answers": [
+                  "nowhere"
+                ]
+              },
+              {
+                "text": "Let's get some fresh ___.",
+                "answers": [
+                  "air"
+                ]
+              },
+              {
+                "text": "I go to the village to get away from it ___.",
+                "answers": [
+                  "all"
+                ]
+              },
+              {
+                "text": "I like nature, but I'm a city ___.",
+                "answers": [
+                  "person"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Тут так спокійно!",
+                "answers": [
+                  "It's so peaceful here!",
+                  "It is so peaceful here!",
+                  "It's so quiet here!"
+                ]
+              },
+              {
+                "ua": "Ми вирощуємо свої овочі.",
+                "answers": [
+                  "We grow our own vegetables."
+                ]
+              },
+              {
+                "ua": "Влаштуймо пікнік біля річки.",
+                "answers": [
+                  "Let's have a picnic by the river.",
+                  "Let's have a picnic near the river."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Місто чи село",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: ти більше людина міста чи села, і чому; що любиш робити за містом.",
+            "target": "Countryside vocabulary; some-/any-.",
+            "count": 4,
+            "examples": [
+              "I'm a city person, but I love going to the countryside.",
+              "I like hiking and fresh air."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Відпочинок за містом",
+          "task": "Розкажи, куди хотів би поїхати відпочити (somewhere quiet / somewhere warm), що там робити, чого тобі не треба. Ти людина міста чи села?",
+          "duration": "1–2 хв",
+          "questions": [
+            "Do you prefer the city or the countryside?",
+            "Where would you like to go this summer?",
+            "Is there anything you never forget to take?",
+            "Have you ever been somewhere in the middle of nowhere?",
+            "What do you do in the countryside?"
+          ],
+          "useGrammar": [
+            "somebody / something / somewhere",
+            "anybody / anything / anywhere"
+          ],
+          "useWords": [
+            "valley",
+            "fresh air",
+            "go hiking",
+            "peaceful"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: a holiday somewhere quiet in the countryside.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Do you prefer the city or the countryside? Where would you like to go this summer? Is there anything you never forget to take? Have you ever been somewhere in the middle of nowhere? What do you do in the countryside?\n- Encourage me to use: somebody / something / somewhere, anybody / anything / anywhere, and the words: valley, fresh air, go hiking, peaceful.\n- Also try to make me use these phrases: It's so peaceful here! | in the middle of nowhere | I'm a city person. | Let's get some fresh air.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (somebody / something / somewhere, anybody / anything / anywhere)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Село в Карпатах",
+          "mode": "read",
+          "task": "Прочитай текст. Що найбільше сподобалося авторові?",
+          "textId": "village",
+          "showTranscript": true,
+          "before": "Коли ти востаннє був за містом?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Where is the village?",
+                "options": [
+                  "on a hill",
+                  "in a valley",
+                  "by the sea"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does the shop sell?",
+                "options": [
+                  "everything",
+                  "bread, milk and cheese",
+                  "souvenirs"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What did the children do on the farm?",
+                "options": [
+                  "picked apples",
+                  "fed the cows and goats",
+                  "rode horses"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What did they do in the evenings?",
+                "options": [
+                  "watched films",
+                  "looked at the stars",
+                  "went to a café"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "some- / any- у тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "we wanted to go ___ quiet",
+                "answers": [
+                  "somewhere"
+                ]
+              },
+              {
+                "text": "___ always said hello",
+                "answers": [
+                  "Somebody"
+                ]
+              },
+              {
+                "text": "we didn't need ___",
+                "answers": [
+                  "anything"
+                ]
+              },
+              {
+                "text": "I've never seen so many ___ else",
+                "answers": [
+                  "anywhere"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "говорити про природу й село"
+          ]
+        }
+      ]
+    }
+  ]
+}

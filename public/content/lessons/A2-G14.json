@@ -1,0 +1,2353 @@
+{
+  "id": "A2-G14",
+  "schemaVersion": 1,
+  "title": "Прийменники місця й руху",
+  "goal": "Де щось є і куди рухається.",
+  "minutes": 70,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u57",
+      "kind": "grammar",
+      "title": "де 1",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "in — всередині",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Для місця теж три прийменники — і логіка схожа на час.\n\n**in** — **всередині** чогось, у межах простору."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "The keys are **in** my bag.",
+                  "ua": "Ключі в сумці."
+                },
+                {
+                  "en": "There's milk **in** the fridge.",
+                  "ua": "У холодильнику є молоко."
+                },
+                {
+                  "en": "She lives **in** Lund.",
+                  "ua": "Вона живе в Лунді."
+                },
+                {
+                  "en": "They're swimming **in** the sea.",
+                  "ua": "Вони плавають у морі."
+                },
+                {
+                  "en": "I saw it **in** a magazine.",
+                  "ua": "Я бачив це в журналі."
+                }
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "in",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "кімнати, будівлі",
+                  "in the kitchen, in the office"
+                ],
+                [
+                  "міста, країни",
+                  "in Kyiv, in Sweden"
+                ],
+                [
+                  "вода, природа",
+                  "in the sea, in the park, in the garden"
+                ],
+                [
+                  "контейнери",
+                  "in a box, in my pocket"
+                ]
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 106"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "at — у точці",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**at** — у **точці**, у **місці** як пункті, де щось відбувається. Нас цікавить не «всередині», а «там, у тому місці»."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "at",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "точка, де ми стоїмо",
+                  "**at** the bus stop, **at** the door, **at** the traffic lights"
+                ],
+                [
+                  "адреса",
+                  "**at** 25 Park Street"
+                ],
+                [
+                  "подія",
+                  "**at** a party, **at** a concert, **at** a meeting"
+                ],
+                [
+                  "місце з функцією",
+                  "**at** work, **at** school, **at** home, **at** the station, **at** the airport"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Wait for me **at** the bus stop.",
+                  "ua": "Чекай мене на зупинці."
+                },
+                {
+                  "en": "I met her **at** a party.",
+                  "ua": "Я познайомився з нею на вечірці."
+                },
+                {
+                  "en": "She's **at** work until five.",
+                  "ua": "Вона на роботі до п'ятої."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "on — на поверхні",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**on** — **на поверхні**, торкаючись чогось."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "on",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "поверхня",
+                  "**on** the table, **on** the floor, **on** the wall"
+                ],
+                [
+                  "поверх",
+                  "**on** the second floor"
+                ],
+                [
+                  "транспорт (великий)",
+                  "**on** the bus, **on** the train, **on** a plane"
+                ],
+                [
+                  "лінія",
+                  "**on** the coast, **on** the river, **on** the left / right"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Your phone is **on** the table.",
+                  "ua": "Твій телефон на столі."
+                },
+                {
+                  "en": "There's a picture **on** the wall.",
+                  "ua": "На стіні картина."
+                },
+                {
+                  "en": "I read **on** the train.",
+                  "ua": "Я читаю в потязі."
+                },
+                {
+                  "en": "Our flat is **on** the third floor.",
+                  "ua": "Наша квартира на третьому поверсі."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Українське «на» не завжди **on**: **на** роботі — **at** work; **на** вечірці — **at** a party; **на** зупинці — **at** the bus stop. А «в автобусі» — **on** the bus!"
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I'm on work.",
+                  "right": "I'm **at** work.",
+                  "why": "at work."
+                },
+                {
+                  "wrong": "in the bus",
+                  "right": "**on** the bus",
+                  "why": "Автобус, потяг, літак — on."
+                },
+                {
+                  "wrong": "on the kitchen",
+                  "right": "**in** the kitchen",
+                  "why": "Кімната — in."
+                },
+                {
+                  "wrong": "in the second floor",
+                  "right": "**on** the second floor",
+                  "why": "Поверх — on."
+                },
+                {
+                  "wrong": "at Sweden",
+                  "right": "**in** Sweden",
+                  "why": "Країни, міста — in."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**in** — всередині: in the bag, in the kitchen, in Kyiv",
+                "**at** — точка / подія / функція: at the bus stop, at a party, at work",
+                "**on** — поверхня / лінія: on the table, on the wall, on the second floor",
+                "on the bus / train / plane, але in a car / taxi"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "in, at чи on",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери прийменник.",
+            "items": [
+              {
+                "q": "The keys are ___ my bag.",
+                "options": [
+                  "in",
+                  "on",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Wait for me ___ the bus stop.",
+                "options": [
+                  "at",
+                  "in",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Your phone is ___ the table.",
+                "options": [
+                  "on",
+                  "in",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She lives ___ Lund.",
+                "options": [
+                  "in",
+                  "at",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I met her ___ a party.",
+                "options": [
+                  "at",
+                  "in",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Our flat is ___ the third floor.",
+                "options": [
+                  "on",
+                  "in",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I read ___ the bus.",
+                "options": [
+                  "on",
+                  "in",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She's ___ work until five.",
+                "options": [
+                  "at",
+                  "in",
+                  "on"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Де ти?",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "— Where are you? I'm waiting ___ the bus stop.",
+                "answers": [
+                  "at"
+                ]
+              },
+              {
+                "text": "— I'm still ___ the bus! There was a lot of traffic.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "— Did you leave your keys ___ the kitchen table?",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "— No, they're ___ my pocket.",
+                "answers": [
+                  "in"
+                ]
+              },
+              {
+                "text": "— OK. There's a man standing ___ the door of our building.",
+                "answers": [
+                  "at",
+                  "by",
+                  "near",
+                  "outside"
+                ]
+              },
+              {
+                "text": "— That's Oleh. He lives ___ the top floor.",
+                "answers": [
+                  "on"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "There's a spider in the ceiling!",
+                "answers": [
+                  "There's a spider on the ceiling!"
+                ],
+                "explain": "поверхня — on"
+              },
+              {
+                "wrong": "She was sitting on the back of the car when it started to rain. (всередині)",
+                "answers": [
+                  "She was sitting in the back of the car when it started to rain."
+                ],
+                "explain": "всередині — in"
+              },
+              {
+                "wrong": "Write your name in the top of the page.",
+                "answers": [
+                  "Write your name at the top of the page."
+                ],
+                "explain": "at the top"
+              },
+              {
+                "wrong": "We've been waiting in the traffic lights for ages.",
+                "answers": [
+                  "We've been waiting at the traffic lights for ages."
+                ],
+                "explain": "точка — at"
+              },
+              {
+                "wrong": "I read it on a book when I was a child.",
+                "answers": [
+                  "I read it in a book when I was a child."
+                ],
+                "explain": "in a book"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Хтось залишив велосипед біля входу.",
+                "answers": [
+                  "Somebody has left a bike at the entrance.",
+                  "Someone left a bike at the entrance.",
+                  "Someone has left a bike near the entrance."
+                ]
+              },
+              {
+                "ua": "У небі не було жодної хмари.",
+                "answers": [
+                  "There wasn't a cloud in the sky.",
+                  "There were no clouds in the sky.",
+                  "There weren't any clouds in the sky."
+                ]
+              },
+              {
+                "ua": "Вона живе на вулиці, де ми колись грали у футбол.",
+                "answers": [
+                  "She lives in the street where we used to play football.",
+                  "She lives on the street where we used to play football."
+                ]
+              },
+              {
+                "ua": "Молоко в холодильнику, а хліб на полиці.",
+                "answers": [
+                  "The milk is in the fridge, and the bread is on the shelf.",
+                  "The milk's in the fridge and the bread's on the shelf."
+                ]
+              },
+              {
+                "ua": "Коли ми приїхали, вони вже стояли на платформі.",
+                "answers": [
+                  "When we arrived, they were already standing on the platform.",
+                  "When we arrived, they were already on the platform."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Де що",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Твоя квартира й район.",
+            "task": "Напиши 4 речення: де що лежить у твоїй кімнаті (in, on) і де що в районі (at, on the corner, in the centre).",
+            "target": "in / at / on for place.",
+            "count": 4,
+            "examples": [
+              "My laptop is on the desk.",
+              "There's a café on the corner."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u58",
+      "kind": "grammar",
+      "title": "де 2",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Сталі вирази з in",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Сьогодні — сталі вирази, які треба просто запам'ятати."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "in",
+                "Значення"
+              ],
+              "rows": [
+                [
+                  "**in** bed",
+                  "у ліжку"
+                ],
+                [
+                  "**in** hospital",
+                  "у лікарні (пацієнтом)"
+                ],
+                [
+                  "**in** prison",
+                  "у в'язниці"
+                ],
+                [
+                  "**in** the sky",
+                  "у небі"
+                ],
+                [
+                  "**in** the world",
+                  "у світі"
+                ],
+                [
+                  "**in** a photo / picture",
+                  "на фото"
+                ],
+                [
+                  "**in** the street",
+                  "на вулиці (UK)"
+                ],
+                [
+                  "**in** the city centre",
+                  "у центрі"
+                ],
+                [
+                  "**in** a car / taxi",
+                  "у машині / таксі"
+                ],
+                [
+                  "**in** the front / back (of a car)",
+                  "спереду / ззаду"
+                ],
+                [
+                  "**in** a queue / a line",
+                  "у черзі"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "You look great **in** this photo!",
+                  "ua": "Ти чудово виглядаєш на цьому фото!"
+                },
+                {
+                  "en": "It's the biggest city **in** the world.",
+                  "ua": "Це найбільше місто у світі."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Українське «**на** фото» → **in** the photo. «**На** вулиці» (британська) → **in** the street."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 107"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Сталі вирази з at",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "at",
+                "Значення"
+              ],
+              "rows": [
+                [
+                  "**at** home / work / school / university",
+                  "вдома / на роботі / у школі / в університеті"
+                ],
+                [
+                  "**at** the station / airport",
+                  "на вокзалі / в аеропорту"
+                ],
+                [
+                  "**at** the top / bottom / end (of)",
+                  "вгорі / внизу / в кінці"
+                ],
+                [
+                  "**at** the doctor's / hairdresser's",
+                  "у лікаря / в перукарні"
+                ],
+                [
+                  "**at** my sister's / Tom's",
+                  "у сестри / у Тома вдома"
+                ],
+                [
+                  "**at** the front / back (of a building)",
+                  "перед / позаду будинку"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Sign your name **at** the bottom of the page.",
+                  "ua": "Підпишіться внизу сторінки."
+                },
+                {
+                  "en": "We stayed **at** my parents' for Christmas.",
+                  "ua": "На Різдво ми гостювали в батьків."
+                },
+                {
+                  "en": "Turn left **at** the end of the street.",
+                  "ua": "В кінці вулиці поверніть ліворуч."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Сталі вирази з on",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "on",
+                "Значення"
+              ],
+              "rows": [
+                [
+                  "**on** the left / right",
+                  "ліворуч / праворуч"
+                ],
+                [
+                  "**on** the first / second floor",
+                  "на першому / другому поверсі"
+                ],
+                [
+                  "**on** a map / a menu / a list",
+                  "на карті / в меню / у списку"
+                ],
+                [
+                  "**on** the way (to)",
+                  "дорогою (до)"
+                ],
+                [
+                  "**on** TV / the radio / the internet",
+                  "по телевізору / радіо / в інтернеті"
+                ],
+                [
+                  "**on** the phone",
+                  "по телефону"
+                ],
+                [
+                  "**on** holiday / on business",
+                  "у відпустці / у відрядженні"
+                ],
+                [
+                  "**on** foot",
+                  "пішки"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "What's **on** the menu today?",
+                  "ua": "Що сьогодні в меню?"
+                },
+                {
+                  "en": "I saw it **on** TV.",
+                  "ua": "Я бачив це по телевізору."
+                },
+                {
+                  "en": "She's **on** the phone.",
+                  "ua": "Вона говорить по телефону."
+                },
+                {
+                  "en": "We go to school **on** foot.",
+                  "ua": "Ми ходимо до школи пішки."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "on the photo",
+                  "right": "**in** the photo",
+                  "why": "Фото — in."
+                },
+                {
+                  "wrong": "in TV",
+                  "right": "**on** TV",
+                  "why": "TV, radio, internet — on."
+                },
+                {
+                  "wrong": "in the left",
+                  "right": "**on** the left",
+                  "why": "Сторони — on."
+                },
+                {
+                  "wrong": "in the end of the street",
+                  "right": "**at** the end of the street",
+                  "why": "Кінець вулиці — at."
+                },
+                {
+                  "wrong": "by foot",
+                  "right": "**on** foot",
+                  "why": "Пішки — on foot."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**in**: in bed, in hospital, in the photo, in the world, in a car",
+                "**at**: at home, at work, at the end, at the doctor's, at my sister's",
+                "**on**: on the left, on the floor, on the menu, on TV, on the phone, on holiday, on foot"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Сталі вирази з in / at / on",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери прийменник.",
+            "items": [
+              {
+                "q": "You look great ___ this photo!",
+                "options": [
+                  "in",
+                  "on",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I saw it ___ TV.",
+                "options": [
+                  "on",
+                  "in",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Turn left ___ the end of the street.",
+                "options": [
+                  "at",
+                  "in",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The bank is ___ the left.",
+                "options": [
+                  "on",
+                  "in",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I go to work ___ foot.",
+                "options": [
+                  "on",
+                  "by",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She's ___ hospital with a broken leg.",
+                "options": [
+                  "in",
+                  "at",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We stayed ___ my sister's for a week.",
+                "options": [
+                  "at",
+                  "in",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What's ___ the menu today?",
+                "options": [
+                  "on",
+                  "in",
+                  "at"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Довгий день",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "My mum is ___ hospital, but she's getting better.",
+                "answers": [
+                  "in"
+                ]
+              },
+              {
+                "text": "I've been ___ work since seven.",
+                "answers": [
+                  "at"
+                ]
+              },
+              {
+                "text": "My brother isn't here: he's ___ a business trip. (у відрядженні)",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "We don't watch the news ___ TV, but today I did.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "My sister called when she was already ___ the plane.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "At last I'm ___ home, and I'm going straight to bed.",
+                "answers": [
+                  "at"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "He's in home today because he's ill.",
+                "answers": [
+                  "He's at home today because he's ill."
+                ],
+                "explain": "at home"
+              },
+              {
+                "wrong": "We met on a wedding two years ago.",
+                "answers": [
+                  "We met at a wedding two years ago."
+                ],
+                "explain": "подія — at"
+              },
+              {
+                "wrong": "I was sitting at the bus when you texted me.",
+                "answers": [
+                  "I was sitting on the bus when you texted me."
+                ],
+                "explain": "on the bus"
+              },
+              {
+                "wrong": "Did you see her in the party?",
+                "answers": [
+                  "Did you see her at the party?"
+                ],
+                "explain": "at the party"
+              },
+              {
+                "wrong": "There were three of us on the car.",
+                "answers": [
+                  "There were three of us in the car."
+                ],
+                "explain": "in a car"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Поговоримо, коли я буду вдома.",
+                "answers": [
+                  "We'll talk when I'm at home.",
+                  "We'll talk when I'm home.",
+                  "Let's talk when I'm at home."
+                ]
+              },
+              {
+                "ua": "Він раніше працював в аеропорту.",
+                "answers": [
+                  "He used to work at the airport.",
+                  "He worked at the airport before."
+                ]
+              },
+              {
+                "ua": "Вона вчиться в університеті вже два роки.",
+                "answers": [
+                  "She has been at university for two years.",
+                  "She's been at university for two years.",
+                  "She has been studying at university for two years."
+                ]
+              },
+              {
+                "ua": "Я залишив телефон у таксі, коли поспішав.",
+                "answers": [
+                  "I left my phone in the taxi when I was in a hurry.",
+                  "I left my phone in a taxi when I was in a hurry."
+                ]
+              },
+              {
+                "ua": "Діти були в школі, а я — у перукаря.",
+                "answers": [
+                  "The children were at school, and I was at the hairdresser's.",
+                  "The kids were at school, and I was at the hairdresser's."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Де ти живеш і працюєш",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Сталі вирази.",
+            "task": "Напиши 4 речення: де ти живеш (on the … floor, at the end of…), як добираєшся (on foot, by…), що бачиш з вікна, де ти буваєш (at my parents', on holiday).",
+            "target": "Fixed phrases with in / at / on.",
+            "count": 4,
+            "examples": [
+              "I live on the second floor.",
+              "I go to work on foot."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u59",
+      "kind": "grammar",
+      "title": "to / at",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "to — рух куди",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Головна різниця:\n\n**to** — **рух**, напрямок: **куди?**\n\n**in / at** — **місце**, де ти **є**: **де?**"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Куди? (to)",
+                "Де? (in / at)"
+              ],
+              "rows": [
+                [
+                  "I'm going **to** Kyiv.",
+                  "I live **in** Kyiv."
+                ],
+                [
+                  "We went **to** a party.",
+                  "We were **at** a party."
+                ],
+                [
+                  "She goes **to** work by bus.",
+                  "She's **at** work now."
+                ],
+                [
+                  "Let's go **to** the cinema.",
+                  "I'm **at** the cinema."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I'm flying **to** Rome tomorrow.",
+                  "ua": "Завтра я лечу до Рима."
+                },
+                {
+                  "en": "When did you come **to** Sweden?",
+                  "ua": "Коли ти приїхав до Швеції?"
+                },
+                {
+                  "en": "Welcome **to** our home!",
+                  "ua": "Ласкаво просимо до нас!"
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 108"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "go / come / get / arrive",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Дієслово",
+                "Прийменник",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**go, come, fly, walk, drive**",
+                  "**to**",
+                  "go **to** school, fly **to** London"
+                ],
+                [
+                  "**get**",
+                  "**to**",
+                  "How do you get **to** work?"
+                ],
+                [
+                  "**arrive**",
+                  "**in** (місто, країна) / **at** (будівля, точка)",
+                  "arrive **in** Paris, arrive **at** the hotel"
+                ],
+                [
+                  "**home**",
+                  "**без** to",
+                  "go **home**, get **home**, come **home**"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "**arrive** — ніколи не **to**: ~~arrive to Kyiv~~ ✗ → **arrive in** Kyiv; ~~arrive to the station~~ → **arrive at** the station."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "We arrived **in** Lviv at midnight.",
+                  "ua": "Ми прибули до Львова опівночі."
+                },
+                {
+                  "en": "What time did you arrive **at** the airport?",
+                  "ua": "О котрій ти приїхав в аеропорт?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "been to / gone to",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**have been to** — бував (і повернувся). Розповідаємо про досвід.\n\n**have gone to** — поїхав туди (і досі там)."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I've **been to** Spain three times.",
+                  "ua": "Я тричі бував в Іспанії."
+                },
+                {
+                  "en": "Have you ever **been to** Japan?",
+                  "ua": "Ти колись бував у Японії?"
+                },
+                {
+                  "en": "Tom isn't here. He's **gone to** the shop.",
+                  "ua": "Тома немає. Він пішов у магазин."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I'm going in Kyiv.",
+                  "right": "I'm going **to** Kyiv.",
+                  "why": "Рух — to."
+                },
+                {
+                  "wrong": "We arrived to Rome.",
+                  "right": "We arrived **in** Rome.",
+                  "why": "arrive in + місто."
+                },
+                {
+                  "wrong": "I went to home.",
+                  "right": "I went **home**.",
+                  "why": "home — без to."
+                },
+                {
+                  "wrong": "I live at Sweden.",
+                  "right": "I live **in** Sweden.",
+                  "why": "Країна — in."
+                },
+                {
+                  "wrong": "I've been in Paris twice. (досвід)",
+                  "right": "I've been **to** Paris twice.",
+                  "why": "Досвід — been to."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**to** — рух: go to, come to, fly to, get to",
+                "**in / at** — місце: live in, be at",
+                "**arrive in** місто / країна; **arrive at** будівля",
+                "**home** — без to",
+                "been **to** (бував) / gone **to** (поїхав)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "to чи in / at",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери прийменник.",
+            "items": [
+              {
+                "q": "I'm going ___ Kyiv tomorrow.",
+                "options": [
+                  "to",
+                  "in",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I live ___ Kyiv.",
+                "options": [
+                  "in",
+                  "to",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We arrived ___ Berlin at midnight.",
+                "options": [
+                  "in",
+                  "to",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What time did you arrive ___ the airport?",
+                "options": [
+                  "at",
+                  "to",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I went ___ home early.",
+                "options": [
+                  "—",
+                  "to",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I've been ___ Spain three times.",
+                "options": [
+                  "to",
+                  "in",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I go ___ a Swedish class every Tuesday.",
+                "options": [
+                  "to",
+                  "at",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm ___ the market. Where are you?",
+                "options": [
+                  "at",
+                  "to",
+                  "in"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: З Києва до Стокгольма",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "We left Kyiv at night and arrived ___ Warsaw in the morning.",
+                "answers": [
+                  "in"
+                ]
+              },
+              {
+                "text": "There we got a bus ___ the airport.",
+                "answers": [
+                  "to"
+                ]
+              },
+              {
+                "text": "We arrived ___ the airport five hours early.",
+                "answers": [
+                  "at"
+                ]
+              },
+              {
+                "text": "I'd never been ___ Sweden before.",
+                "answers": [
+                  "to"
+                ]
+              },
+              {
+                "text": "When we got ___ the hotel, our room wasn't ready.",
+                "answers": [
+                  "to"
+                ]
+              },
+              {
+                "text": "At midnight I called my parents and said, “We've finally got ___!” (сюди)",
+                "answers": [
+                  "here"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "She went in Canada to study.",
+                "answers": [
+                  "She went to Canada to study."
+                ],
+                "explain": "рух — to"
+              },
+              {
+                "wrong": "What time did you arrive to work?",
+                "answers": [
+                  "What time did you arrive at work?"
+                ],
+                "explain": "arrive at"
+              },
+              {
+                "wrong": "Have you ever been in Japan? I went there last year. (досвід)",
+                "answers": [
+                  "Have you ever been to Japan? I went there last year."
+                ],
+                "explain": "been to"
+              },
+              {
+                "wrong": "We got to there at midnight.",
+                "answers": [
+                  "We got there at midnight."
+                ],
+                "explain": "there — без to"
+              },
+              {
+                "wrong": "He's just come to home from work.",
+                "answers": [
+                  "He's just come home from work."
+                ],
+                "explain": "home — без to"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Коли ви приїдете в Берлін, напишіть нам.",
+                "answers": [
+                  "When you arrive in Berlin, text us.",
+                  "When you get to Berlin, text us.",
+                  "When you arrive in Berlin, write to us."
+                ]
+              },
+              {
+                "ua": "Ми ще не були в новому торговому центрі.",
+                "answers": [
+                  "We haven't been to the new shopping centre yet."
+                ]
+              },
+              {
+                "ua": "Він прийшов на роботу раніше, ніж начальник.",
+                "answers": [
+                  "He arrived at work before his boss.",
+                  "He got to work before the boss.",
+                  "He got to work earlier than his boss."
+                ]
+              },
+              {
+                "ua": "Я збираюся піти на концерт із подругою.",
+                "answers": [
+                  "I'm going to go to a concert with a friend.",
+                  "I'm going to a concert with a friend.",
+                  "I'm going to go to the concert with my friend."
+                ]
+              },
+              {
+                "ua": "Як ти вчора дістався додому?",
+                "answers": [
+                  "How did you get home yesterday?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Куди ти ходиш",
+          "exercise": {
+            "kind": "free",
+            "instruction": "to, in, at.",
+            "task": "Напиши 4 речення: куди ти ходиш щотижня (go to…), де ти буваєш (at…, in…), де ти бував (I've been to…).",
+            "target": "to for movement; in/at for position; arrive in/at; been to.",
+            "count": 4,
+            "examples": [
+              "Every Monday I go to the gym.",
+              "I've been to Poland many times."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u60",
+      "kind": "grammar",
+      "title": "under",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Де що розташоване",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Ці прийменники описують **розташування** предметів один відносно одного."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Прийменник",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**next to / beside**",
+                  "поруч із",
+                  "The bank is **next to** the café."
+                ],
+                [
+                  "**between**",
+                  "між (двома)",
+                  "The chemist's is **between** the bank and the café."
+                ],
+                [
+                  "**in front of**",
+                  "перед",
+                  "There's a car **in front of** the house."
+                ],
+                [
+                  "**behind**",
+                  "позаду, за",
+                  "The garden is **behind** the house."
+                ],
+                [
+                  "**opposite**",
+                  "навпроти",
+                  "The post office is **opposite** the station."
+                ],
+                [
+                  "**near**",
+                  "біля, недалеко",
+                  "I live **near** the park."
+                ]
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 109"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Вгорі, внизу, над, під",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Прийменник",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**on**",
+                  "на (торкаючись)",
+                  "The cat is **on** the sofa."
+                ],
+                [
+                  "**under**",
+                  "під",
+                  "The shoes are **under** the bed."
+                ],
+                [
+                  "**above**",
+                  "над (не торкаючись)",
+                  "There's a lamp **above** the table."
+                ],
+                [
+                  "**below**",
+                  "нижче, під",
+                  "The flat **below** ours is empty."
+                ],
+                [
+                  "**on top of**",
+                  "на верху чогось",
+                  "The box is **on top of** the wardrobe."
+                ],
+                [
+                  "**inside / outside**",
+                  "всередині / зовні",
+                  "Wait **outside**."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "My keys were **under** the newspaper.",
+                  "ua": "Ключі були під газетою."
+                },
+                {
+                  "en": "There's a mirror **above** the sink.",
+                  "ua": "Над раковиною дзеркало."
+                },
+                {
+                  "en": "They live in the flat **below** us.",
+                  "ua": "Вони живуть у квартирі під нами."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Опис фото й кімнати",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Для опису фото є корисні вирази:"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Вираз",
+                "Значення"
+              ],
+              "rows": [
+                [
+                  "**in the middle** (of)",
+                  "посередині"
+                ],
+                [
+                  "**in the corner** (of the room)",
+                  "у кутку кімнати"
+                ],
+                [
+                  "**on the left / right**",
+                  "ліворуч / праворуч"
+                ],
+                [
+                  "**in the foreground**",
+                  "на передньому плані"
+                ],
+                [
+                  "**in the background**",
+                  "на задньому плані"
+                ],
+                [
+                  "**at the top / bottom** (of the photo)",
+                  "вгорі / внизу (фото)"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**In the middle** of the photo, there's a little girl.",
+                  "ua": "Посередині фото — маленька дівчинка."
+                },
+                {
+                  "en": "There's a big plant **in the corner**.",
+                  "ua": "У кутку великий вазон."
+                },
+                {
+                  "en": "**In the background** you can see the mountains.",
+                  "ua": "На задньому плані видно гори."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "next the café",
+                  "right": "**next to** the café",
+                  "why": "next to — з to."
+                },
+                {
+                  "wrong": "in front the house",
+                  "right": "**in front of** the house",
+                  "why": "in front of — з of."
+                },
+                {
+                  "wrong": "opposite of the station",
+                  "right": "**opposite** the station",
+                  "why": "opposite — без of."
+                },
+                {
+                  "wrong": "between the bank, the café",
+                  "right": "between the bank **and** the café",
+                  "why": "between … and."
+                },
+                {
+                  "wrong": "on the corner of the room",
+                  "right": "**in** the corner of the room",
+                  "why": "Кут кімнати — in."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "next to, between … and, in front of, behind, opposite (без of), near",
+                "on (торкається) / above (над) / under / below",
+                "in the middle, in the corner, on the left / right",
+                "in the foreground / background"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Де що?",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери прийменник.",
+            "items": [
+              {
+                "q": "The cat is sleeping ___ the armchair. (під)",
+                "options": [
+                  "under",
+                  "above",
+                  "behind"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The bank is ___ the café and the pharmacy.",
+                "options": [
+                  "between",
+                  "next",
+                  "opposite"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There's a lamp ___ the table. (над, не торкається)",
+                "options": [
+                  "above",
+                  "on",
+                  "under"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The post office is ___ the station. (через дорогу)",
+                "options": [
+                  "opposite",
+                  "opposite of",
+                  "in front"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The garden is ___ the house. (позаду)",
+                "options": [
+                  "behind",
+                  "in front of",
+                  "next to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There's a car ___ the house. (перед)",
+                "options": [
+                  "in front of",
+                  "in front",
+                  "before"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There's a big plant ___ the corner of the room.",
+                "options": [
+                  "in",
+                  "on",
+                  "at"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Де моя сережка?",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "I looked ___ the bed, but there was only a sock. (під)",
+                "answers": [
+                  "under"
+                ]
+              },
+              {
+                "text": "Then I moved the wardrobe and looked ___ it. (позаду)",
+                "answers": [
+                  "behind"
+                ]
+              },
+              {
+                "text": "My sister was sitting ___ me, laughing. (навпроти)",
+                "answers": [
+                  "opposite"
+                ]
+              },
+              {
+                "text": "“Have you checked ___ the two cushions?” she asked. (між)",
+                "answers": [
+                  "between"
+                ]
+              },
+              {
+                "text": "It wasn't there. The cat was sleeping ___ to the lamp. (біля)",
+                "answers": [
+                  "next"
+                ]
+              },
+              {
+                "text": "And there it was, on the shelf ___ the cat's head! (над)",
+                "answers": [
+                  "above",
+                  "over"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "The car stopped in front the hospital.",
+                "answers": [
+                  "The car stopped in front of the hospital."
+                ],
+                "explain": "in front of"
+              },
+              {
+                "wrong": "There's a café opposite of the station.",
+                "answers": [
+                  "There's a café opposite the station."
+                ],
+                "explain": "opposite — без of"
+              },
+              {
+                "wrong": "She was standing between all the other people. (серед багатьох)",
+                "answers": [
+                  "She was standing among all the other people."
+                ],
+                "explain": "між багатьма — among"
+              },
+              {
+                "wrong": "He put his bag under of the seat.",
+                "answers": [
+                  "He put his bag under the seat."
+                ],
+                "explain": "under — без of"
+              },
+              {
+                "wrong": "My flat is next the park.",
+                "answers": [
+                  "My flat is next to the park."
+                ],
+                "explain": "next to"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Раніше перед нашим будинком було дерево.",
+                "answers": [
+                  "There used to be a tree in front of our house.",
+                  "There was a tree in front of our house before."
+                ]
+              },
+              {
+                "ua": "Хто сидів поруч із тобою в літаку?",
+                "answers": [
+                  "Who was sitting next to you on the plane?",
+                  "Who sat next to you on the plane?"
+                ]
+              },
+              {
+                "ua": "Ключ під килимком, якщо нас не буде вдома.",
+                "answers": [
+                  "The key is under the mat if we're not at home.",
+                  "The key is under the mat if we aren't home.",
+                  "The key is under the mat if we're not home."
+                ]
+              },
+              {
+                "ua": "Він сховався за дверима, коли почув кроки. (steps)",
+                "answers": [
+                  "He hid behind the door when he heard steps.",
+                  "He hid behind the door when he heard footsteps."
+                ]
+              },
+              {
+                "ua": "Наш офіс між банком і аптекою.",
+                "answers": [
+                  "Our office is between the bank and the pharmacy.",
+                  "Our office is between a bank and a chemist's."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твоя кімната",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Опиши її.",
+            "task": "Опиши свою кімнату (4 речення): що де стоїть — next to, between, opposite, under, above, in the corner.",
+            "target": "Prepositions of place for describing a room.",
+            "count": 4,
+            "examples": [
+              "My bed is next to the window.",
+              "There's a lamp above my desk."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u61",
+      "kind": "grammar",
+      "title": "through",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Рух: куди саме",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Ці прийменники описують **рух** — як ми рухаємося. Дуже потрібні, щоб пояснити дорогу."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Прийменник",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**up / down**",
+                  "вгору / вниз",
+                  "Go **up** the stairs. Walk **down** the hill."
+                ],
+                [
+                  "**along**",
+                  "уздовж",
+                  "Walk **along** the river."
+                ],
+                [
+                  "**across**",
+                  "через (поверхню, на інший бік)",
+                  "Go **across** the road / the bridge."
+                ],
+                [
+                  "**through**",
+                  "крізь, через (всередині)",
+                  "Go **through** the park / the tunnel."
+                ],
+                [
+                  "**over**",
+                  "над, через (зверху)",
+                  "Jump **over** the wall."
+                ],
+                [
+                  "**past**",
+                  "повз",
+                  "Walk **past** the church."
+                ]
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 110"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "into / out of, onto / off, round",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Прийменник",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**into**",
+                  "в, всередину (рух)",
+                  "She went **into** the shop."
+                ],
+                [
+                  "**out of**",
+                  "з, назовні",
+                  "He came **out of** the house."
+                ],
+                [
+                  "**onto / off**",
+                  "на / з (поверхні)",
+                  "The cat jumped **onto** the table. Get **off** the bus."
+                ],
+                [
+                  "**round / around**",
+                  "навколо, за ріг",
+                  "Go **round** the corner."
+                ],
+                [
+                  "**towards**",
+                  "у напрямку до",
+                  "He walked **towards** me."
+                ],
+                [
+                  "**from … to**",
+                  "від … до",
+                  "Walk **from** the station **to** the square."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "She ran **out of** the room.",
+                  "ua": "Вона вибігла з кімнати."
+                },
+                {
+                  "en": "The bakery is just **round** the corner.",
+                  "ua": "Пекарня одразу за рогом."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Як пояснити дорогу",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Поєднуємо прийменники руху з дієсловами **go, walk, turn, take, cross**."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Go **out of** the station and turn left.",
+                  "ua": "Вийдіть з вокзалу й поверніть ліворуч."
+                },
+                {
+                  "en": "Walk **along** the river **past** the bridge.",
+                  "ua": "Ідіть уздовж річки повз міст."
+                },
+                {
+                  "en": "Go **through** the park.",
+                  "ua": "Пройдіть через парк."
+                },
+                {
+                  "en": "Cross the road at the lights.",
+                  "ua": "Перейдіть дорогу на світлофорі."
+                },
+                {
+                  "en": "Take the **second** street on the right.",
+                  "ua": "Поверніть на другу вулицю праворуч."
+                },
+                {
+                  "en": "It's **at the end of** the street, **opposite** the bank.",
+                  "ua": "Це в кінці вулиці, навпроти банку."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**across** — по поверхні з одного боку на інший (across the road, across the bridge). **through** — всередині чогось (through the park, through the forest, through the door)."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "Go across the tunnel.",
+                  "right": "Go **through** the tunnel.",
+                  "why": "Всередині — through."
+                },
+                {
+                  "wrong": "She went in the shop.",
+                  "right": "She went **into** the shop.",
+                  "why": "Рух всередину — into."
+                },
+                {
+                  "wrong": "Walk along of the river.",
+                  "right": "Walk **along** the river.",
+                  "why": "without of."
+                },
+                {
+                  "wrong": "He came out the house.",
+                  "right": "He came **out of** the house.",
+                  "why": "out of."
+                },
+                {
+                  "wrong": "Go to the left.",
+                  "right": "**Turn** left. / Go **left**.",
+                  "why": "Turn left — без to the."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "up / down, along, across (поверхня), through (всередині), over, past",
+                "into / out of, onto / off, round the corner, towards",
+                "Дорога: Go out of… Turn left… Walk along… Go through… It's opposite…"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Прийменники руху",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери прийменник.",
+            "items": [
+              {
+                "q": "Go ___ the bridge to the other side.",
+                "options": [
+                  "across",
+                  "through",
+                  "along"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Go ___ the park — it's the quickest way.",
+                "options": [
+                  "through",
+                  "across",
+                  "over"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Walk ___ the river for five minutes.",
+                "options": [
+                  "along",
+                  "across",
+                  "through"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Go ___ the steps to the castle.",
+                "options": [
+                  "up",
+                  "over",
+                  "along"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She went ___ the shop to buy milk.",
+                "options": [
+                  "into",
+                  "in to the",
+                  "onto"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He came ___ the house.",
+                "options": [
+                  "out of",
+                  "out",
+                  "from of"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Walk ___ the church and turn left.",
+                "options": [
+                  "past",
+                  "through",
+                  "into"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The bakery is just ___ the corner.",
+                "options": [
+                  "round",
+                  "through",
+                  "across"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Пробіжка",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "Every morning I run ___ the river. (уздовж)",
+                "answers": [
+                  "along",
+                  "by"
+                ]
+              },
+              {
+                "text": "Yesterday a dog ran ___ the road in front of me. (через дорогу)",
+                "answers": [
+                  "across"
+                ]
+              },
+              {
+                "text": "I had to jump ___ a bike that was lying there. (через, поверх)",
+                "answers": [
+                  "over"
+                ]
+              },
+              {
+                "text": "Then I ran ___ the forest, because it was quiet. (крізь)",
+                "answers": [
+                  "through"
+                ]
+              },
+              {
+                "text": "I went ___ the lake twice and got really tired. (навколо)",
+                "answers": [
+                  "around",
+                  "round"
+                ]
+              },
+              {
+                "text": "I walked slowly ___ the hill to my house. (вгору)",
+                "answers": [
+                  "up"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "We walked through the bridge at sunset.",
+                "answers": [
+                  "We walked across the bridge at sunset.",
+                  "We walked over the bridge at sunset."
+                ],
+                "explain": "поверхня — across / over"
+              },
+              {
+                "wrong": "She came out the room and closed the door.",
+                "answers": [
+                  "She came out of the room and closed the door."
+                ],
+                "explain": "out of"
+              },
+              {
+                "wrong": "He put the letter in to the envelope.",
+                "answers": [
+                  "He put the letter into the envelope.",
+                  "He put the letter in the envelope."
+                ],
+                "explain": "into"
+              },
+              {
+                "wrong": "The train went across a long tunnel.",
+                "answers": [
+                  "The train went through a long tunnel."
+                ],
+                "explain": "крізь — through"
+              },
+              {
+                "wrong": "I fell from the bike when I was ten.",
+                "answers": [
+                  "I fell off the bike when I was ten.",
+                  "I fell off my bike when I was ten."
+                ],
+                "explain": "з поверхні — off"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Ми пройшли повз твій старий будинок учора.",
+                "answers": [
+                  "We walked past your old house yesterday.",
+                  "We went past your old house yesterday."
+                ]
+              },
+              {
+                "ua": "Коли я біг униз сходами, я впав.",
+                "answers": [
+                  "When I was running down the stairs, I fell.",
+                  "I fell when I was running down the stairs.",
+                  "When I was running down the stairs, I fell down."
+                ]
+              },
+              {
+                "ua": "Кіт заліз на дерево й не може злізти.",
+                "answers": [
+                  "The cat has climbed up the tree and can't get down.",
+                  "The cat climbed the tree and can't get down.",
+                  "The cat has climbed a tree and can't get down."
+                ]
+              },
+              {
+                "ua": "Іди цією вулицею, поки не побачиш міст.",
+                "answers": [
+                  "Go along this street until you see the bridge.",
+                  "Walk along this street until you see a bridge.",
+                  "Go down this street until you see a bridge."
+                ]
+              },
+              {
+                "ua": "Вона витягла телефон із сумки.",
+                "answers": [
+                  "She took her phone out of her bag.",
+                  "She took the phone out of her bag."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твій маршрут",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Від дому до…",
+            "task": "Поясни (4 речення), як дійти від твого дому до магазину чи зупинки: go out of, along, across, through, past, round the corner.",
+            "target": "Prepositions of movement; directions.",
+            "count": 4,
+            "examples": [
+              "Go out of my building and turn left.",
+              "Walk along the street past the school."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "in — всередині: in the bag, in Kyiv",
+            "at — точка, подія: at the bus stop, at a party, at work",
+            "in: in bed, in the photo, in the world, in hospital",
+            "at: at the end, at my sister's, at the doctor's",
+            "to — рух: go to, fly to",
+            "in / at — місце: live in, be at",
+            "next to, between … and, opposite, behind, in front of",
+            "under / above / on",
+            "рух: along, across, through, over, up / down, past, round",
+            "into / out of, onto / off"
+          ]
+        }
+      ]
+    }
+  ]
+}

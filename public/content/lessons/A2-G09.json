@@ -1,0 +1,1940 @@
+{
+  "id": "A2-G09",
+  "schemaVersion": 1,
+  "title": "Порівняння",
+  "goal": "Вищий і найвищий ступінь, than, as … as.",
+  "minutes": 60,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u38",
+      "kind": "grammar",
+      "title": "older",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Короткі прикметники: -er",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Щоб порівняти дві речі, вживаємо **вищий ступінь** (comparative). Як його утворити — залежить від довжини слова.\n\n**Короткі** прикметники (1 склад, а також 2 склади на -y) — додаємо **-er**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Тип",
+                "Правило",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "1 склад",
+                  "**+ er**",
+                  "cheap → cheap**er**, old → old**er**, fast → fast**er**"
+                ],
+                [
+                  "на -e",
+                  "**+ r**",
+                  "nice → nice**r**, large → large**r**"
+                ],
+                [
+                  "голосна + приголосна",
+                  "**подвоєння**",
+                  "big → bi**gg**er, hot → ho**tt**er, thin → thi**nn**er"
+                ],
+                [
+                  "2 склади на -y",
+                  "**y → ier**",
+                  "easy → eas**ier**, happy → happ**ier**, busy → bus**ier**"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Life is **easier** now.",
+                  "ua": "Тепер життя легше."
+                },
+                {
+                  "en": "It's **hotter** today than yesterday.",
+                  "ua": "Сьогодні спекотніше, ніж учора."
+                },
+                {
+                  "en": "Phones are **bigger** now.",
+                  "ua": "Тепер телефони більші."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 87"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Довгі прикметники: more",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Довгі** прикметники (2 склади не на -y, 3 і більше) — ставимо **more** перед ними. Закінчення не змінюється."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Прикметник",
+                "Вищий ступінь"
+              ],
+              "rows": [
+                [
+                  "expensive",
+                  "**more** expensive"
+                ],
+                [
+                  "interesting",
+                  "**more** interesting"
+                ],
+                [
+                  "modern",
+                  "**more** modern"
+                ],
+                [
+                  "dangerous",
+                  "**more** dangerous"
+                ],
+                [
+                  "comfortable",
+                  "**more** comfortable"
+                ],
+                [
+                  "polluted",
+                  "**more** polluted"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Ніколи разом: ~~more cheaper~~, ~~more bigger~~ ✗. Або **-er**, або **more** — не обидва."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Cities are **more polluted** now.",
+                  "ua": "Тепер міста забрудненіші."
+                },
+                {
+                  "en": "Flats are **more expensive** than ten years ago.",
+                  "ua": "Квартири дорожчі, ніж десять років тому."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Неправильні форми й less",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Прикметник",
+                "Вищий ступінь",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "good",
+                  "**better**",
+                  "My English is **better** now."
+                ],
+                [
+                  "bad",
+                  "**worse**",
+                  "The traffic is **worse** than before."
+                ],
+                [
+                  "far",
+                  "**further / farther**",
+                  "The station is **further** than I thought."
+                ],
+                [
+                  "much / many",
+                  "**more**",
+                  "There are **more** cars now."
+                ],
+                [
+                  "little",
+                  "**less**",
+                  "I have **less** free time."
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "**less** — «менш»: протилежність до more. **less** expensive = дешевше; **less** stressful = менш напружено."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Things got **worse** in 2020.",
+                  "ua": "У 2020-му все погіршилося."
+                },
+                {
+                  "en": "I spend **less** time on social media now.",
+                  "ua": "Тепер я менше часу проводжу в соцмережах."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "more cheaper",
+                  "right": "**cheaper**",
+                  "why": "Не обидва способи."
+                },
+                {
+                  "wrong": "gooder",
+                  "right": "**better**",
+                  "why": "Неправильна форма."
+                },
+                {
+                  "wrong": "badder / more bad",
+                  "right": "**worse**",
+                  "why": "Неправильна форма."
+                },
+                {
+                  "wrong": "expensiver",
+                  "right": "**more expensive**",
+                  "why": "Довгий прикметник — more."
+                },
+                {
+                  "wrong": "biger",
+                  "right": "**bigger**",
+                  "why": "Подвоєння приголосної."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Короткі: **-er** (cheaper, bigger, easier)",
+                "Довгі: **more** + прикметник (more expensive)",
+                "good → **better**, bad → **worse**, far → **further**",
+                "more / **less** + іменник: less time, more cars",
+                "Не: ~~more cheaper~~"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Вищий ступінь",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну форму.",
+            "items": [
+              {
+                "q": "Phones are ___ now.",
+                "options": [
+                  "bigger",
+                  "more big",
+                  "biger"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Life is ___ than before.",
+                "options": [
+                  "easier",
+                  "more easy",
+                  "easyer"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Flats are ___ now.",
+                "options": [
+                  "more expensive",
+                  "expensiver",
+                  "more expensiver"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The traffic is ___ than ten years ago.",
+                "options": [
+                  "worse",
+                  "badder",
+                  "more bad"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My English is ___ now.",
+                "options": [
+                  "better",
+                  "more good",
+                  "gooder"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Summers are ___ now.",
+                "options": [
+                  "hotter",
+                  "hoter",
+                  "more hot"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I have ___ free time than before.",
+                "options": [
+                  "less",
+                  "littler",
+                  "more little"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Тоді й тепер",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "Life was ___ when my grandparents were young. (simple)",
+                "answers": [
+                  "simpler",
+                  "more simple"
+                ]
+              },
+              {
+                "text": "Food was ___ than it is now, but people had less money. (cheap)",
+                "answers": [
+                  "cheaper"
+                ]
+              },
+              {
+                "text": "Winters used to be much ___. (cold)",
+                "answers": [
+                  "colder"
+                ]
+              },
+              {
+                "text": "Now summers are getting ___ every year. (hot)",
+                "answers": [
+                  "hotter"
+                ]
+              },
+              {
+                "text": "Travelling has become ___, so people do it more often. (easy)",
+                "answers": [
+                  "easier"
+                ]
+              },
+              {
+                "text": "My grandmother says people were ___ then, but I'm not sure. (happy)",
+                "answers": [
+                  "happier"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "This year the problem is more bad than before.",
+                "answers": [
+                  "This year the problem is worse than before."
+                ],
+                "explain": "bad → worse"
+              },
+              {
+                "wrong": "It was getting darker and more dark.",
+                "answers": [
+                  "It was getting darker and darker."
+                ],
+                "explain": "darker and darker"
+              },
+              {
+                "wrong": "We need a more cheap way to heat the house.",
+                "answers": [
+                  "We need a cheaper way to heat the house."
+                ],
+                "explain": "cheap → cheaper"
+              },
+              {
+                "wrong": "Her second book was interestinger.",
+                "answers": [
+                  "Her second book was more interesting."
+                ],
+                "explain": "довге слово — more"
+              },
+              {
+                "wrong": "The new road is more safer for cyclists.",
+                "answers": [
+                  "The new road is safer for cyclists."
+                ],
+                "explain": "або -er, або more"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Якщо купимо меншу машину, витрачатимемо менше грошей.",
+                "answers": [
+                  "If we buy a smaller car, we'll spend less money.",
+                  "If we buy a smaller car, we will spend less money."
+                ]
+              },
+              {
+                "ua": "Повітря стало чистішим відтоді, як закрили фабрику.",
+                "answers": [
+                  "The air has become cleaner since they closed the factory.",
+                  "The air has got cleaner since they closed the factory.",
+                  "The air has become cleaner since the factory closed."
+                ]
+              },
+              {
+                "ua": "Мені потрібна краща робота й більша квартира.",
+                "answers": [
+                  "I need a better job and a bigger flat."
+                ]
+              },
+              {
+                "ua": "Дні стають коротшими.",
+                "answers": [
+                  "The days are getting shorter.",
+                  "Days are getting shorter."
+                ]
+              },
+              {
+                "ua": "Іспит був легший, ніж я очікував.",
+                "answers": [
+                  "The exam was easier than I expected.",
+                  "The exam was easier than I had expected."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Тоді й тепер",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Як змінилося життя?",
+            "task": "Напиши 4 речення: як змінилося твоє життя чи світ за 10 років (bigger, more expensive, better, worse…).",
+            "target": "Comparative adjectives: -er, more, better, worse, less.",
+            "count": 4,
+            "examples": [
+              "Ten years ago I lived in a smaller flat.",
+              "Life is more expensive now."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u39",
+      "kind": "grammar",
+      "title": "than",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "than — ніж",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Щоб сказати, **з чим** порівнюємо, після вищого ступеня ставимо **than** (= ніж)."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "My brother is **older than** me.",
+                  "ua": "Мій брат старший за мене."
+                },
+                {
+                  "en": "Kyiv is **bigger than** Lviv.",
+                  "ua": "Київ більший за Львів."
+                },
+                {
+                  "en": "Tea is **cheaper than** coffee here.",
+                  "ua": "Тут чай дешевший за каву."
+                },
+                {
+                  "en": "She's **more confident than** her sister.",
+                  "ua": "Вона впевненіша за сестру."
+                },
+                {
+                  "en": "It's **warmer** today **than** yesterday.",
+                  "ua": "Сьогодні тепліше, ніж учора."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "**than** ≠ **then**: than — ніж (порівняння); then — потім, тоді. ~~bigger then~~ ✗"
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 88"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "than me чи than I am",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Після **than** у розмові ставимо **me, him, her, us, them** — або повну форму з дієсловом."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Розмовно",
+                "Повна форма"
+              ],
+              "rows": [
+                [
+                  "She's taller **than me**.",
+                  "She's taller **than I am**."
+                ],
+                [
+                  "He's older **than her**.",
+                  "He's older **than she is**."
+                ],
+                [
+                  "They work harder **than us**.",
+                  "They work harder **than we do**."
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "Також після than — інший час або ситуація:"
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "The film was better **than I expected**.",
+                  "ua": "Фільм був кращим, ніж я очікував."
+                },
+                {
+                  "en": "It's more expensive **than it was** last year.",
+                  "ua": "Це дорожче, ніж минулого року."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "much / a bit + вищий ступінь",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Щоб показати, **наскільки** більша різниця:"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Велика різниця",
+                "Маленька різниця"
+              ],
+              "rows": [
+                [
+                  "**much** older",
+                  "**a bit** older"
+                ],
+                [
+                  "**a lot** cheaper",
+                  "**a little** cheaper"
+                ],
+                [
+                  "**far** more expensive",
+                  "**slightly** more expensive"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "My sister is **much** taller than me.",
+                  "ua": "Сестра набагато вища за мене."
+                },
+                {
+                  "en": "This phone is **a bit** cheaper.",
+                  "ua": "Цей телефон трохи дешевший."
+                },
+                {
+                  "en": "Life in Sweden is **a lot** more expensive.",
+                  "ua": "Життя у Швеції значно дорожче."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "~~very older~~ ✗ — **very** з вищим ступенем не вживаємо. Тільки **much / a lot / far / a bit**."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Порівнюємо дії: faster, more slowly",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Порівнювати можна не тільки людей і речі, а й **дії**: хто швидше бігає, хто краще готує. Тоді у вищий ступінь ставимо **прислівник**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Прислівник",
+                "Вищий ступінь",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "fast, hard, early, late",
+                  "**+ er**: faster, harder, earl**ier**, later",
+                  "He drives **faster than** me."
+                ],
+                [
+                  "slowly, carefully, quietly…",
+                  "**more** + прислівник",
+                  "Could you speak **more slowly**, please?"
+                ],
+                [
+                  "well",
+                  "**better**",
+                  "She cooks **better than** me."
+                ],
+                [
+                  "badly",
+                  "**worse**",
+                  "I slept **worse** last night."
+                ],
+                [
+                  "far",
+                  "**further**",
+                  "I can't walk any **further**."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Could you speak **more slowly**, please?",
+                  "ua": "Чи не могли б ви говорити повільніше?"
+                },
+                {
+                  "en": "I work **harder** than before.",
+                  "ua": "Я працюю старанніше, ніж раніше."
+                },
+                {
+                  "en": "She got up **earlier** than usual.",
+                  "ua": "Вона встала раніше, ніж зазвичай."
+                },
+                {
+                  "en": "He speaks English **better than** me.",
+                  "ua": "Він говорить англійською краще за мене."
+                },
+                {
+                  "en": "Drive **more carefully**!",
+                  "ua": "Їдь обережніше!"
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "У розмові часто чути **speak slower** — так кажуть носії, і тебе зрозуміють. Але правильна «книжкова» форма — **more slowly**, її й тренуємо."
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "~~more fast~~, ~~more good~~ ✗ → **faster**, **better**. Слова без -ly змінюються, як прикметники."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t5",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "He is older that me.",
+                  "right": "He is older **than** me.",
+                  "why": "Порівняння — than."
+                },
+                {
+                  "wrong": "She's taller then her brother.",
+                  "right": "She's taller **than** her brother.",
+                  "why": "than, не then."
+                },
+                {
+                  "wrong": "He's very older than me.",
+                  "right": "He's **much** older than me.",
+                  "why": "very — не з вищим ступенем."
+                },
+                {
+                  "wrong": "My English is more better.",
+                  "right": "My English is **much better**.",
+                  "why": "more better ✗."
+                },
+                {
+                  "wrong": "She is older than I.",
+                  "right": "She is older **than me** / **than I am**.",
+                  "why": "У розмові — than me."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "вищий ступінь + **than**: older than me",
+                "than **me / him / her** = than **I am / he is**",
+                "**much / a lot / far** — набагато; **a bit / a little** — трохи",
+                "Дії: **faster, harder, better, worse**; **more slowly, more carefully**",
+                "~~very older~~, ~~then~~, ~~more fast~~"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "than і ступінь різниці",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I'm ten minutes older ___ my sister.",
+                "options": [
+                  "than",
+                  "that",
+                  "then"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She's taller than ___.",
+                "options": [
+                  "me",
+                  "I"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Dana is ___ more confident than me.",
+                "options": [
+                  "much",
+                  "very"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "This phone is ___ cheaper — only €10 less.",
+                "options": [
+                  "a bit",
+                  "much",
+                  "very"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He works harder than ___.",
+                "options": [
+                  "I do",
+                  "I am"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The film was better than I ___.",
+                "options": [
+                  "expected",
+                  "expect"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My brother is a lot ___ than me.",
+                "options": [
+                  "older",
+                  "old"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Дві сестри",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "Lena is two years ___ than her sister Ira. (old)",
+                "answers": [
+                  "older"
+                ]
+              },
+              {
+                "text": "But Ira has always been much ___. (tall)",
+                "answers": [
+                  "taller"
+                ]
+              },
+              {
+                "text": "At school Ira worked ___ than Lena and got better marks. (hard)",
+                "answers": [
+                  "harder"
+                ]
+              },
+              {
+                "text": "Lena says her sister was luckier than ___. (вона — об'єктна форма)",
+                "answers": [
+                  "her"
+                ]
+              },
+              {
+                "text": "Now they live closer to each other ___ before.",
+                "answers": [
+                  "than"
+                ]
+              },
+              {
+                "text": "They've become better friends ___ they were as children.",
+                "answers": [
+                  "than"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "He runs more fast than anyone I know.",
+                "answers": [
+                  "He runs faster than anyone I know."
+                ],
+                "explain": "fast → faster"
+              },
+              {
+                "wrong": "Her new job is a lot more better than the old one.",
+                "answers": [
+                  "Her new job is a lot better than the old one."
+                ],
+                "explain": "better без more"
+              },
+              {
+                "wrong": "You've eaten more that me!",
+                "answers": [
+                  "You've eaten more than me!"
+                ],
+                "explain": "than"
+              },
+              {
+                "wrong": "It was very colder yesterday than today.",
+                "answers": [
+                  "It was much colder yesterday than today.",
+                  "It was a lot colder yesterday than today."
+                ],
+                "explain": "much / a lot + -er"
+              },
+              {
+                "wrong": "My brother drives more carefully that I do.",
+                "answers": [
+                  "My brother drives more carefully than I do."
+                ],
+                "explain": "than"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Вона заробляє більше за мене, але працює довше.",
+                "answers": [
+                  "She earns more than me, but she works longer.",
+                  "She earns more than I do, but she works longer hours.",
+                  "She earns more than me, but works longer."
+                ]
+              },
+              {
+                "ua": "Поїзд був набагато дорожчий, ніж автобус.",
+                "answers": [
+                  "The train was much more expensive than the bus.",
+                  "The train was a lot more expensive than the bus."
+                ]
+              },
+              {
+                "ua": "Сьогодні я почуваюся краще, ніж учора.",
+                "answers": [
+                  "I feel better today than yesterday.",
+                  "Today I feel better than yesterday.",
+                  "I'm feeling better today than yesterday."
+                ]
+              },
+              {
+                "ua": "Ти міг би говорити трохи повільніше?",
+                "answers": [
+                  "Could you speak a bit more slowly?",
+                  "Could you speak a little more slowly?",
+                  "Could you speak a bit slower?"
+                ]
+              },
+              {
+                "ua": "Я прийшов раніше, ніж обіцяв.",
+                "answers": [
+                  "I came earlier than I promised.",
+                  "I arrived earlier than I had promised.",
+                  "I came earlier than I had promised."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g7",
+          "title": "Порівнюємо дії",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши вищий ступінь прислівника з дужок.",
+            "items": [
+              {
+                "text": "Could you speak ___, please? (slowly)",
+                "answers": [
+                  "more slowly"
+                ],
+                "explain": "-ly → more + прислівник"
+              },
+              {
+                "text": "My sister runs ___ than me. (fast)",
+                "answers": [
+                  "faster"
+                ],
+                "explain": "fast → faster"
+              },
+              {
+                "text": "He cooks ___ than his wife. (well)",
+                "answers": [
+                  "better"
+                ],
+                "explain": "well → better"
+              },
+              {
+                "text": "I got up ___ than usual today. (early)",
+                "answers": [
+                  "earlier"
+                ],
+                "explain": "early → earlier"
+              },
+              {
+                "text": "Please drive ___ — the road is icy. (carefully)",
+                "answers": [
+                  "more carefully"
+                ]
+              },
+              {
+                "text": "I slept ___ than last night. (badly)",
+                "answers": [
+                  "worse"
+                ],
+                "explain": "badly → worse"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Порівняй двох людей",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Ти і хтось близький.",
+            "task": "Порівняй себе з братом, сестрою чи другом (4 речення): вік, зовнішність, характер — з than, much, a bit.",
+            "target": "Comparatives + than; much/a bit + comparative.",
+            "count": 4,
+            "examples": [
+              "My brother is three years older than me.",
+              "He's much more patient than me."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u40",
+      "kind": "grammar",
+      "title": "as … as",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "as … as — такий самий, як",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**as + прикметник + as** = **такий самий, як**, однаковий."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "My sister is **as tall as** me.",
+                  "ua": "Сестра такого ж зросту, як я."
+                },
+                {
+                  "en": "The train is **as fast as** the plane on this route.",
+                  "ua": "На цьому маршруті потяг такий же швидкий, як літак."
+                },
+                {
+                  "en": "Gdańsk is **as beautiful as** Krakow.",
+                  "ua": "Гданськ такий самий гарний, як Краків."
+                }
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "Між **as … as** прикметник стоїть у **звичайній** формі: ~~as taller as~~ ✗ → **as tall as**."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 89"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "not as … as — не такий, як",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**not as … as** = **менш**, ніж. Це дуже природний спосіб порівнювати в розмові, особливо коли хочеш сказати м'якше."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "not as … as",
+                "= інакше"
+              ],
+              "rows": [
+                [
+                  "Lviv is**n't as big as** Kyiv.",
+                  "Kyiv is **bigger** than Lviv."
+                ],
+                [
+                  "The hostel was**n't as expensive as** the hotel.",
+                  "The hostel was **cheaper**."
+                ],
+                [
+                  "I'm **not as fit as** I was.",
+                  "Раніше я був у кращій формі."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "The weather is**n't as good as** last week.",
+                  "ua": "Погода не така гарна, як минулого тижня."
+                },
+                {
+                  "en": "It's **not as far as** I thought.",
+                  "ua": "Це не так далеко, як я думав."
+                },
+                {
+                  "en": "The beach wasn't **as crowded as** in July.",
+                  "ua": "На пляжі було не так людно, як у липні."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Українською ми теж часто кажемо «не такий… як» — тут англійська збігається. Можна казати **not so … as**, але **not as … as** — звичніше."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "the same as, as much / as many",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Конструкція",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**the same as** — такий самий, як",
+                  "My phone is **the same as** yours."
+                ],
+                [
+                  "**the same + іменник + as**",
+                  "She's **the same age as** me."
+                ],
+                [
+                  "**as much + незлічуване + as**",
+                  "I don't earn **as much money as** him."
+                ],
+                [
+                  "**as many + множина + as**",
+                  "There aren't **as many tourists as** in summer."
+                ],
+                [
+                  "**as soon as possible**",
+                  "Call me **as soon as possible**."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "We live in **the same** street **as** Anna.",
+                  "ua": "Ми живемо на тій самій вулиці, що й Анна."
+                },
+                {
+                  "en": "I don't have **as much** free time **as** before.",
+                  "ua": "У мене не так багато вільного часу, як раніше."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Після **the same** — **as**, не that чи like: ~~the same like~~ ✗."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "She's as taller as me.",
+                  "right": "She's as **tall** as me.",
+                  "why": "Звичайна форма."
+                },
+                {
+                  "wrong": "It's not as big than Kyiv.",
+                  "right": "It's not as big **as** Kyiv.",
+                  "why": "as … as."
+                },
+                {
+                  "wrong": "My phone is the same like yours.",
+                  "right": "…the same **as** yours.",
+                  "why": "the same as."
+                },
+                {
+                  "wrong": "I'm the same age with you.",
+                  "right": "I'm the same age **as** you.",
+                  "why": "as."
+                },
+                {
+                  "wrong": "There aren't as much tourists.",
+                  "right": "There aren't as **many** tourists.",
+                  "why": "tourists — many."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**as … as** — однаковий: as tall as me",
+                "**not as … as** — менш: not as big as Kyiv",
+                "Прикметник у звичайній формі",
+                "**the same as**, the same age as",
+                "as much / as many + іменник + as"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "as … as",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "Gothenburg isn't as ___ as Copenhagen.",
+                "options": [
+                  "famous",
+                  "more famous",
+                  "famouser"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My sister is as tall ___ me.",
+                "options": [
+                  "as",
+                  "than",
+                  "like"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My phone is the same ___ yours.",
+                "options": [
+                  "as",
+                  "like",
+                  "than"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There aren't as ___ tourists as in summer.",
+                "options": [
+                  "many",
+                  "much"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm the same age ___ you.",
+                "options": [
+                  "as",
+                  "like",
+                  "with"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Call me as soon as ___.",
+                "options": [
+                  "possible",
+                  "you possible",
+                  "can"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I don't earn as ___ money as him.",
+                "options": [
+                  "much",
+                  "many"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Стара робота, нова робота",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "My new job isn't ___ easy as I thought.",
+                "answers": [
+                  "as"
+                ]
+              },
+              {
+                "text": "I don't earn as ___ as before. (гроші)",
+                "answers": [
+                  "much"
+                ]
+              },
+              {
+                "text": "But I'm not as ___ as I was in the old office. (stress)",
+                "answers": [
+                  "stressed"
+                ]
+              },
+              {
+                "text": "I come home at the ___ time as my kids now. (той самий)",
+                "answers": [
+                  "same"
+                ]
+              },
+              {
+                "text": "My boss is as young ___ me, and we get on well.",
+                "answers": [
+                  "as"
+                ]
+              },
+              {
+                "text": "I haven't got as ___ meetings as I used to have.",
+                "answers": [
+                  "many"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "The second part wasn't as good than the first.",
+                "answers": [
+                  "The second part wasn't as good as the first."
+                ],
+                "explain": "as … as"
+              },
+              {
+                "wrong": "I called you as soon than I could.",
+                "answers": [
+                  "I called you as soon as I could."
+                ],
+                "explain": "as soon as"
+              },
+              {
+                "wrong": "She looks the same like her mother did at twenty.",
+                "answers": [
+                  "She looks the same as her mother did at twenty."
+                ],
+                "explain": "the same as"
+              },
+              {
+                "wrong": "He doesn't work as harder as his brother.",
+                "answers": [
+                  "He doesn't work as hard as his brother."
+                ],
+                "explain": "між as — звичайна форма"
+              },
+              {
+                "wrong": "We didn't spend as many money as last year.",
+                "answers": [
+                  "We didn't spend as much money as last year."
+                ],
+                "explain": "money — much"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Книга не така цікава, як фільм.",
+                "answers": [
+                  "The book isn't as interesting as the film.",
+                  "The book is not as interesting as the film."
+                ]
+              },
+              {
+                "ua": "Прийди якомога швидше.",
+                "answers": [
+                  "Come as soon as you can.",
+                  "Come as soon as possible."
+                ]
+              },
+              {
+                "ua": "Ми не чекали так довго, як минулого разу.",
+                "answers": [
+                  "We didn't wait as long as last time.",
+                  "We didn't wait as long as we did last time."
+                ]
+              },
+              {
+                "ua": "Її нова квартира така сама велика, як стара.",
+                "answers": [
+                  "Her new flat is as big as the old one.",
+                  "Her new flat is as big as her old one."
+                ]
+              },
+              {
+                "ua": "Ніхто не їсть так багато, як ти.",
+                "answers": [
+                  "Nobody eats as much as you.",
+                  "Nobody eats as much as you do.",
+                  "No one eats as much as you."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Два місця",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Порівняй м'яко.",
+            "task": "Порівняй два міста чи місця для вихідних (4 речення) з as … as, not as … as, the same as.",
+            "target": "as…as, not as…as, the same as.",
+            "count": 4,
+            "examples": [
+              "Lviv isn't as big as Kyiv, but it's more beautiful.",
+              "The food is just as good."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u41",
+      "kind": "grammar",
+      "title": "the best",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Найвищий ступінь: the …est",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Найвищий ступінь** (superlative) — коли порівнюємо одне з **усіма** в групі: найкращий, найбільший. Завжди з **the**.\n\nПравила — як для вищого ступеня, тільки **-est** замість -er."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Тип",
+                "Правило",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "1 склад",
+                  "**the + -est**",
+                  "**the** cheap**est**, **the** old**est**"
+                ],
+                [
+                  "на -e",
+                  "**+ st**",
+                  "**the** nice**st**"
+                ],
+                [
+                  "подвоєння",
+                  "**the** bi**gg**est, **the** ho**tt**est",
+                  "—"
+                ],
+                [
+                  "2 склади на -y",
+                  "**y → iest**",
+                  "**the** eas**iest**, **the** happ**iest**"
+                ],
+                [
+                  "довгі",
+                  "**the most** + прикметник",
+                  "**the most** beautiful, **the most** expensive"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "It's **the biggest** city in Ukraine.",
+                  "ua": "Це найбільше місто України."
+                },
+                {
+                  "en": "That was **the happiest** day of my life.",
+                  "ua": "Це був найщасливіший день мого життя."
+                },
+                {
+                  "en": "It's **the most expensive** hotel in town.",
+                  "ua": "Це найдорожчий готель у місті."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 90"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Неправильні форми",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Прикметник",
+                "Вищий",
+                "Найвищий"
+              ],
+              "rows": [
+                [
+                  "good",
+                  "better",
+                  "**the best**"
+                ],
+                [
+                  "bad",
+                  "worse",
+                  "**the worst**"
+                ],
+                [
+                  "far",
+                  "further",
+                  "**the furthest**"
+                ],
+                [
+                  "much / many",
+                  "more",
+                  "**the most**"
+                ],
+                [
+                  "little",
+                  "less",
+                  "**the least**"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "It was **the best** holiday ever!",
+                  "ua": "Це була найкраща відпустка!"
+                },
+                {
+                  "en": "What's **the worst** film you've seen?",
+                  "ua": "Який найгірший фільм ти бачив?"
+                },
+                {
+                  "en": "Who has **the most** money?",
+                  "ua": "У кого найбільше грошей?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "in чи of; ever",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Після найвищого ступеня",
+                "Коли",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**in** + місце / група",
+                  "місто, країна, клас, сім'я, команда",
+                  "the tallest **in** my family, the best **in** the world"
+                ],
+                [
+                  "**of** + період / кількість",
+                  "всіх, року, мого життя",
+                  "the best day **of** my life, the oldest **of** the three"
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "Ще дуже часта схема — **the … I've ever + 3-тя форма**: найкращий з усіх, які я колись…"
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "It's **the best** film **I've ever seen**.",
+                  "ua": "Це найкращий фільм, який я колись бачив."
+                },
+                {
+                  "en": "She's **the nicest** person **I've ever met**.",
+                  "ua": "Вона найприємніша людина з усіх, кого я знав."
+                },
+                {
+                  "en": "This is **the most difficult** thing **I've ever done**.",
+                  "ua": "Це найважче, що я колись робив."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "It's biggest city.",
+                  "right": "It's **the** biggest city.",
+                  "why": "Найвищий ступінь — з the."
+                },
+                {
+                  "wrong": "the most cheapest",
+                  "right": "**the cheapest**",
+                  "why": "Не обидва способи."
+                },
+                {
+                  "wrong": "the goodest",
+                  "right": "**the best**",
+                  "why": "Неправильна форма."
+                },
+                {
+                  "wrong": "the tallest of my family",
+                  "right": "the tallest **in** my family",
+                  "why": "Група — in."
+                },
+                {
+                  "wrong": "one of the best city",
+                  "right": "one of the best **cities**",
+                  "why": "Після one of — множина."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**the best day of my life** — найприродніший варіант. **in my life** теж почуєш у розмові, це не помилка, але з періодом часу стандартно вживають **of**."
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**the + -est**: the cheapest, the biggest, the easiest",
+                "**the most** + довгий: the most expensive",
+                "good → **the best**; bad → **the worst**",
+                "**in** + місце / група; **of** + період",
+                "the best … **I've ever** seen"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Найвищий ступінь",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну форму.",
+            "items": [
+              {
+                "q": "It was ___ day of my life.",
+                "options": [
+                  "the happiest",
+                  "the most happy",
+                  "happiest"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Kilometre thirty was ___.",
+                "options": [
+                  "the worst",
+                  "the baddest",
+                  "the most bad"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Kyiv is ___ city in Ukraine.",
+                "options": [
+                  "the biggest",
+                  "the bigest",
+                  "biggest"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's ___ hotel in town.",
+                "options": [
+                  "the most expensive",
+                  "the expensivest",
+                  "most expensive"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She's the tallest ___ my family.",
+                "options": [
+                  "in",
+                  "of"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It was the best day ___ my life.",
+                "options": [
+                  "of",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's the best film I've ever ___.",
+                "options": [
+                  "seen",
+                  "saw",
+                  "see"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Рекорди родини",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "My grandfather is the ___ person I know. (strong)",
+                "answers": [
+                  "strongest"
+                ]
+              },
+              {
+                "text": "He once walked 60 km in the ___ weather of the year. (bad)",
+                "answers": [
+                  "worst"
+                ]
+              },
+              {
+                "text": "My aunt has ___ most unusual job of all: she trains bees.",
+                "answers": [
+                  "the"
+                ]
+              },
+              {
+                "text": "I'm the youngest ___ the family.",
+                "answers": [
+                  "in",
+                  "of"
+                ]
+              },
+              {
+                "text": "My cousin has been to 40 countries. He says Iceland was the ___ beautiful.",
+                "answers": [
+                  "most"
+                ]
+              },
+              {
+                "text": "This was the ___ family party we've ever had. (good)",
+                "answers": [
+                  "best"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "It's the most cheap hotel in the centre.",
+                "answers": [
+                  "It's the cheapest hotel in the centre."
+                ],
+                "explain": "cheap → cheapest"
+              },
+              {
+                "wrong": "That was the worse film I've ever seen.",
+                "answers": [
+                  "That was the worst film I've ever seen."
+                ],
+                "explain": "bad → worst"
+              },
+              {
+                "wrong": "He's the taller of all my friends.",
+                "answers": [
+                  "He's the tallest of all my friends."
+                ],
+                "explain": "серед усіх — tallest"
+              },
+              {
+                "wrong": "What's the more difficult thing about your job? (з усього)",
+                "answers": [
+                  "What's the most difficult thing about your job?"
+                ],
+                "explain": "серед усього — the most"
+              },
+              {
+                "wrong": "She's one of the better doctors I've ever met.",
+                "answers": [
+                  "She's one of the best doctors I've ever met."
+                ],
+                "explain": "one of the best"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Це був найдовший день у моєму житті.",
+                "answers": [
+                  "It was the longest day of my life.",
+                  "That was the longest day of my life.",
+                  "It was the longest day in my life."
+                ]
+              },
+              {
+                "ua": "Хто з вас приїхав сюди найраніше?",
+                "answers": [
+                  "Who came here the earliest?",
+                  "Which of you came here the earliest?",
+                  "Which of you arrived here first?"
+                ]
+              },
+              {
+                "ua": "Це найдешевший квиток, який я зміг знайти.",
+                "answers": [
+                  "This is the cheapest ticket I could find.",
+                  "It's the cheapest ticket I could find."
+                ]
+              },
+              {
+                "ua": "Найважливіше — не здаватися.",
+                "answers": [
+                  "The most important thing is not to give up."
+                ]
+              },
+              {
+                "ua": "Вона наймолодша в команді, але працює найбільше.",
+                "answers": [
+                  "She's the youngest in the team, but she works the hardest.",
+                  "She's the youngest in the team, but she works the most.",
+                  "She is the youngest on the team, but she works the most."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Найкраще й найгірше",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Твоє життя.",
+            "task": "Напиши 4 речення про найкраще й найгірше у твоєму житті: the best day, the worst job, the most beautiful place I've ever seen…",
+            "target": "Superlatives; the best / the worst; I've ever + V3.",
+            "count": 4,
+            "examples": [
+              "The best day of my life was my son's birthday.",
+              "The worst job I've ever had was in a factory."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "утворювати вищий ступінь: -er, more, better, worse",
+            "не казати more cheaper",
+            "порівнювати з than: older than me",
+            "казати much / a lot / a bit + вищий ступінь (не very)",
+            "казати as … as (однаковий) і not as … as (менш)",
+            "the same as, the same age as",
+            "утворювати найвищий ступінь: the -est, the most…",
+            "the best, the worst"
+          ]
+        }
+      ]
+    }
+  ]
+}

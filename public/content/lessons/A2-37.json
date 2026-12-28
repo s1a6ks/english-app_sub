@@ -1,0 +1,703 @@
+{
+  "id": "A2-37",
+  "schemaVersion": 1,
+  "title": "Проблеми вдома й на роботі",
+  "goal": "Тема слів: Проблеми вдома й на роботі.",
+  "minutes": 40,
+  "texts": {
+    "problems": [
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "Today we're asking people: what's the biggest problem in your job right now?"
+      },
+      {
+        "speaker": "Nadia",
+        "voice": "rounded",
+        "text": "I work in an office. The problem is my computer — it works very slowly, and it crashes every day. I asked IT to fix it, but they work slowly too!"
+      },
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "Oh dear. And you, Peter?"
+      },
+      {
+        "speaker": "Peter",
+        "voice": "glassy",
+        "text": "I'm a delivery driver. The traffic is terrible in the mornings, so I often arrive late. Customers get angry, and they speak to me very rudely."
+      },
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "That's hard. What about you, Lina?"
+      },
+      {
+        "speaker": "Lina",
+        "voice": "buttery",
+        "text": "I work in a restaurant. We have a new manager, and she explains things badly. Nobody knows what to do. But she works hard, and I think it will get better."
+      },
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "And problems at home?"
+      },
+      {
+        "speaker": "Lina",
+        "voice": "buttery",
+        "text": "Oh, the washing machine broke yesterday, and the kitchen tap is leaking. My husband says he can fix it easily… we'll see!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай прикметники й медіа.",
+            "items": [
+              {
+                "q": "I'm ___. Let's do something!",
+                "options": [
+                  "bored",
+                  "boring"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You look ___.",
+                "options": [
+                  "tired",
+                  "tiredly"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The news ___ on at nine.",
+                "options": [
+                  "is",
+                  "are"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's worth ___.",
+                "options": [
+                  "watching",
+                  "to watch"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: проблеми вдома й на роботі",
+          "source": "English Vocabulary in Use: Elementary — Unit 36 Problems at home and work",
+          "groups": [
+            {
+              "title": "Щось зламалося",
+              "words": [
+                {
+                  "en": "broken / doesn't work",
+                  "ua": "зламаний / не працює",
+                  "example": "The lift doesn't work again.",
+                  "exampleUa": "Ліфт знову не працює.",
+                  "core": true
+                },
+                {
+                  "en": "break (broke, broken)",
+                  "ua": "зламати(ся)",
+                  "example": "I broke my glasses.",
+                  "exampleUa": "Я розбив окуляри."
+                },
+                {
+                  "en": "crash",
+                  "ua": "зависнути, «впасти» (про комп'ютер)",
+                  "example": "My laptop crashed and I lost everything.",
+                  "exampleUa": "Ноутбук завис, і я все втратив.",
+                  "core": true
+                },
+                {
+                  "en": "leak / a leak",
+                  "ua": "протікати / протікання",
+                  "example": "The kitchen tap is leaking.",
+                  "exampleUa": "Кран на кухні протікає.",
+                  "core": true
+                },
+                {
+                  "en": "a power cut",
+                  "ua": "відключення світла",
+                  "example": "There was a power cut last night.",
+                  "exampleUa": "Учора ввечері вимкнули світло."
+                },
+                {
+                  "en": "stuck",
+                  "ua": "застряглий, заблокований",
+                  "example": "The door is stuck.",
+                  "exampleUa": "Двері заклинило.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Вдома",
+              "words": [
+                {
+                  "en": "tap / sink",
+                  "ua": "кран / раковина",
+                  "example": "The sink is blocked.",
+                  "exampleUa": "Раковина забилася."
+                },
+                {
+                  "en": "washing machine / dishwasher",
+                  "ua": "пральна / посудомийна машина",
+                  "example": "The washing machine broke.",
+                  "exampleUa": "Пральна машина зламалася.",
+                  "core": true
+                },
+                {
+                  "en": "heating",
+                  "ua": "опалення",
+                  "example": "The heating isn't working.",
+                  "exampleUa": "Опалення не працює."
+                },
+                {
+                  "en": "light bulb",
+                  "ua": "лампочка",
+                  "example": "Can you change the light bulb?",
+                  "exampleUa": "Можеш поміняти лампочку?",
+                  "core": true
+                },
+                {
+                  "en": "lose / can't find",
+                  "ua": "загубити / не можу знайти",
+                  "example": "I can't find my keys anywhere.",
+                  "exampleUa": "Ніде не можу знайти ключі."
+                },
+                {
+                  "en": "spill",
+                  "ua": "розлити",
+                  "example": "I spilled coffee on my laptop.",
+                  "exampleUa": "Я розлив каву на ноутбук.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "На роботі",
+              "words": [
+                {
+                  "en": "manager / colleague",
+                  "ua": "керівник / колега",
+                  "example": "My manager is very strict.",
+                  "exampleUa": "Мій керівник дуже суворий."
+                },
+                {
+                  "en": "deadline",
+                  "ua": "дедлайн, крайній термін",
+                  "example": "I have a deadline on Friday.",
+                  "exampleUa": "У мене дедлайн у п'ятницю.",
+                  "core": true
+                },
+                {
+                  "en": "stress / stressful",
+                  "ua": "стрес / напружений",
+                  "example": "My job is very stressful.",
+                  "exampleUa": "Моя робота дуже напружена.",
+                  "core": true
+                },
+                {
+                  "en": "be late for work",
+                  "ua": "запізнитися на роботу",
+                  "example": "I was late for work again.",
+                  "exampleUa": "Я знову запізнився на роботу.",
+                  "core": true
+                },
+                {
+                  "en": "make a mistake",
+                  "ua": "помилитися",
+                  "example": "I made a big mistake in the report.",
+                  "exampleUa": "Я зробив велику помилку у звіті.",
+                  "core": true
+                },
+                {
+                  "en": "complain (about)",
+                  "ua": "скаржитися (на)",
+                  "example": "Customers complained about the service.",
+                  "exampleUa": "Клієнти скаржилися на обслуговування.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Розв'язуємо",
+              "words": [
+                {
+                  "en": "fix / repair",
+                  "ua": "полагодити",
+                  "example": "Can you fix my bike?",
+                  "exampleUa": "Можеш полагодити мій велосипед?",
+                  "core": true
+                },
+                {
+                  "en": "call a plumber / an electrician",
+                  "ua": "викликати сантехніка / електрика",
+                  "example": "We need to call a plumber.",
+                  "exampleUa": "Треба викликати сантехніка."
+                },
+                {
+                  "en": "solve a problem",
+                  "ua": "розв'язати проблему",
+                  "example": "We solved the problem quickly.",
+                  "exampleUa": "Ми швидко розв'язали проблему.",
+                  "core": true
+                },
+                {
+                  "en": "sort it out",
+                  "ua": "розібратися, владнати",
+                  "example": "Don't worry, I'll sort it out.",
+                  "exampleUa": "Не хвилюйся, я розберуся."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "What's wrong?",
+                  "ua": "Що сталося? Що не так?",
+                  "example": "You look upset. What's wrong?",
+                  "exampleUa": "Ти засмучений. Що сталося?",
+                  "core": true
+                },
+                {
+                  "en": "There's something wrong with…",
+                  "ua": "Щось не так з…",
+                  "example": "There's something wrong with my phone.",
+                  "exampleUa": "З моїм телефоном щось не так."
+                },
+                {
+                  "en": "It keeps breaking down.",
+                  "ua": "Воно постійно ламається.",
+                  "example": "My car keeps breaking down.",
+                  "exampleUa": "Моя машина постійно ламається.",
+                  "core": true
+                },
+                {
+                  "en": "What a nightmare!",
+                  "ua": "Який жах!",
+                  "example": "The train was cancelled. What a nightmare!",
+                  "exampleUa": "Потяг скасували. Який жах!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I've ___ coffee on my laptop and it doesn't turn on. (розлив)",
+                "answers": [
+                  "spilled",
+                  "spilt"
+                ]
+              },
+              {
+                "text": "The lift stopped and we were ___ inside for an hour.",
+                "answers": [
+                  "stuck"
+                ]
+              },
+              {
+                "text": "We have to finish by five. That's the ___.",
+                "answers": [
+                  "deadline"
+                ]
+              },
+              {
+                "text": "The guests ___ about the noise last night. (скаржились)",
+                "answers": [
+                  "complained"
+                ]
+              },
+              {
+                "text": "My laptop ___ breaking down. I need a new one. (весь час)",
+                "answers": [
+                  "keeps"
+                ]
+              },
+              {
+                "text": "It's dark in here. We need a new light ___.",
+                "answers": [
+                  "bulb"
+                ]
+              },
+              {
+                "text": "I was ___ for work twice last week, and my boss noticed.",
+                "answers": [
+                  "late"
+                ]
+              },
+              {
+                "text": "We all ___ mistakes when we learn something new.",
+                "answers": [
+                  "make"
+                ]
+              },
+              {
+                "text": "We tried everything, but we couldn't ___ the problem. (вирішити)",
+                "answers": [
+                  "solve"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Що сталося?",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Water is coming out of the tap all the time. It's ___.",
+                "options": [
+                  "leaking",
+                  "crashing",
+                  "broken down"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There's no electricity in the whole building. It's a power ___.",
+                "options": [
+                  "cut",
+                  "break",
+                  "leak"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My laptop stopped working and I lost my work. It ___.",
+                "options": [
+                  "crashed",
+                  "spilled",
+                  "leaked"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You need a ___ to fix the tap.",
+                "options": [
+                  "plumber",
+                  "electrician",
+                  "mechanic"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "На роботі й удома",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "deadline",
+                "right": "крайній термін"
+              },
+              {
+                "left": "colleague",
+                "right": "колега"
+              },
+              {
+                "left": "stressful",
+                "right": "напружений"
+              },
+              {
+                "left": "complain",
+                "right": "скаржитися"
+              },
+              {
+                "left": "spill",
+                "right": "розлити"
+              },
+              {
+                "left": "light bulb",
+                "right": "лампочка"
+              },
+              {
+                "left": "stuck",
+                "right": "заклинило"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "You look upset. What's ___?",
+                "answers": [
+                  "wrong"
+                ]
+              },
+              {
+                "text": "There's something wrong ___ my phone.",
+                "answers": [
+                  "with"
+                ]
+              },
+              {
+                "text": "My car keeps breaking ___.",
+                "answers": [
+                  "down"
+                ]
+              },
+              {
+                "text": "Don't worry, I'll sort it ___.",
+                "answers": [
+                  "out"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Пральна машина зламалася.",
+                "answers": [
+                  "The washing machine broke.",
+                  "The washing machine has broken.",
+                  "The washing machine is broken.",
+                  "The washing machine broke down."
+                ]
+              },
+              {
+                "ua": "Я знову запізнився на роботу.",
+                "answers": [
+                  "I was late for work again."
+                ]
+              },
+              {
+                "ua": "Треба викликати сантехніка.",
+                "answers": [
+                  "We need to call a plumber.",
+                  "I need to call a plumber."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твої проблеми",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про проблеми вдома чи на роботі: що зламалося, що ти зробив, хто допоміг.",
+            "target": "Problems vocabulary; adverbs.",
+            "count": 4,
+            "examples": [
+              "Last week the heating stopped working.",
+              "I called a plumber, and he fixed it quickly."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Розкажи про проблему",
+          "task": "Розкажи про проблему вдома чи на роботі: що сталося, як люди поводилися (spoke quickly, worked badly, reacted calmly), як ви її розв'язали.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What's the most annoying problem at your work?",
+            "Has anything broken at home recently?",
+            "How did you fix it?",
+            "Do you work well under stress?",
+            "Who helps you when something goes wrong?"
+          ],
+          "useGrammar": [
+            "adverbs: quickly, badly, well, hard"
+          ],
+          "useWords": [
+            "broken",
+            "deadline",
+            "fix",
+            "sort it out"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: a problem at home or work and how people dealt with it.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What's the most annoying problem at your work? Has anything broken at home recently? How did you fix it? Do you work well under stress? Who helps you when something goes wrong?\n- Encourage me to use: adverbs: quickly, badly, well, hard, and the words: broken, deadline, fix, sort it out.\n- Also try to make me use these phrases: What's wrong? | There's something wrong with… | It keeps breaking down. | What a nightmare!\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (adverbs: quickly, badly, well, hard)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Проблеми на роботі: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Яка проблема в кожного?",
+          "textId": "problems",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What's Nadia's problem?",
+                "options": [
+                  "Her computer is slow.",
+                  "Her manager is rude.",
+                  "She's always late."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Why does Peter arrive late?",
+                "options": [
+                  "His van breaks down.",
+                  "The traffic is terrible.",
+                  "He gets up late."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How do some customers speak to Peter?",
+                "options": [
+                  "politely",
+                  "rudely",
+                  "quickly"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does Lina say about the new manager?",
+                "options": [
+                  "She works hard but explains badly.",
+                  "She's lazy.",
+                  "She's very good."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What happened at Lina's home?",
+                "options": [
+                  "The heating broke.",
+                  "The washing machine broke and the tap is leaking.",
+                  "There was a power cut."
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі прислівники.",
+          "textId": "problems",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "It works very slowly."
+            },
+            {
+              "text": "They speak to me very rudely."
+            },
+            {
+              "text": "She explains things badly."
+            },
+            {
+              "text": "He says he can fix it easily."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "розповісти про проблему вдома чи на роботі"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "A2-W6",
+  "schemaVersion": 1,
+  "title": "Письмо 6: порівняння двох варіантів",
+  "goal": "Порівняти два варіанти й обрати один (близько 100 слів).",
+  "minutes": 45,
+  "texts": {
+    "model6": [
+      {
+        "text": "Train or plane to Kyiv?\n\nI often travel from Lviv to Kyiv, and there are two good ways to do it: by train or by plane.\n\nThe plane is faster — the flight takes only an hour. But you need to get to the airport early, so in the end it isn't much quicker than the train. It's also more expensive, and you can't take as much luggage.\n\nThe train is slower, about five hours, but it's cheaper and more comfortable. There's enough space to work, read or sleep, and you arrive right in the city centre.\n\nFor me, the train is the best choice. It's not as fast, but it's much more relaxing."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "prep",
+      "kind": "writing",
+      "title": "Підготовка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "p1",
+          "title": "Як порівняти два варіанти",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Сьогодні ти порівнюєш **два варіанти** й обираєш один: два міста для життя, дві роботи, два телефони, потяг чи літак, місто чи село. Обсяг **близько 100 слів** (90–110).\n\nСтруктура:\n\n**1. Вступ** — що порівнюєш і чому.\n\n**2. Варіант A** — плюси й мінуси.\n\n**3. Варіант B** — плюси й мінуси.\n\n**4. Висновок** — що обираєш і чому."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Що потрібно",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "Вищий ступінь",
+                  "cheaper, more comfortable, better, worse"
+                ],
+                [
+                  "as … as",
+                  "isn't as fast as, as good as"
+                ],
+                [
+                  "too / enough",
+                  "too expensive, enough space, not big enough"
+                ],
+                [
+                  "Найвищий",
+                  "the best choice, the most relaxing"
+                ],
+                [
+                  "Зв'язки",
+                  "but, also, so, in the end, for me"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Мета — граматика **етапів 8 і 9**. Використай щонайменше: 2 вищі ступені, 1 as … as, 1 too або enough, 1 найвищий ступінь."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "p2",
+          "title": "Зразок",
+          "mode": "read",
+          "task": "Прочитай зразок. Знайди всі порівняння.",
+          "textId": "model6",
+          "showTranscript": true
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Письмо",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "e1",
+          "title": "Порівняння двох варіантів",
+          "exercise": {
+            "kind": "essay",
+            "instruction": "Напиши свій текст про реальний вибір.",
+            "task": "Порівняй два варіанти й обери один (близько 100 слів):\n\n• що порівнюєш;\n• плюси й мінуси варіанта A;\n• плюси й мінуси варіанта B;\n• твій вибір і причина.",
+            "level": "A2",
+            "words": {
+              "min": 90,
+              "max": 120
+            },
+            "checklist": [
+              "чотири частини: вступ, A, B, висновок",
+              "щонайменше 2 вищі ступені (cheaper, more…) і 1 найвищий (the best)",
+              "as … as або not as … as",
+              "too або enough",
+              "обсяг близько 100 слів"
+            ],
+            "useLanguage": [
+              "There are two…: … and …",
+              "… is cheaper / faster than…",
+              "… isn't as … as…",
+              "It's too… / There's enough…",
+              "For me, … is the best choice because…"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "порівняти два варіанти за чіткою структурою",
+            "вживати вищий і найвищий ступінь, as … as, too, enough",
+            "обґрунтувати свій вибір"
+          ]
+        }
+      ]
+    }
+  ]
+}

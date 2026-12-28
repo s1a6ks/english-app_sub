@@ -1,0 +1,618 @@
+{
+  "id": "A2-54",
+  "schemaVersion": 1,
+  "title": "Слова-зв'язки",
+  "goal": "Тема слів: Слова-зв'язки.",
+  "minutes": 35,
+  "texts": {
+    "festival": [
+      {
+        "text": "LUND SUMMER FESTIVAL — PROGRAMME"
+      },
+      {
+        "text": "The festival takes place in the city park from Friday 12 July to Sunday 14 July."
+      },
+      {
+        "text": "Friday: The festival opens at 6 p.m. with a concert by local bands. At 9 p.m. there's an open-air film in the main square."
+      },
+      {
+        "text": "Saturday: In the morning, there's a farmers' market from 9 to 1. Children's theatre starts at 11 a.m. In the afternoon you can try free yoga by the lake. The big concert of the weekend starts at 8 p.m."
+      },
+      {
+        "text": "Sunday: Family picnic at noon. Last event: fireworks at 10 p.m. — don't miss them!"
+      },
+      {
+        "text": "Tickets: free entry on Friday and Sunday. For the Saturday concert, buy your ticket online by 10 July."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай if і when.",
+            "items": [
+              {
+                "q": "When I ___ home, I'll call you.",
+                "options": [
+                  "get",
+                  "will get"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "If I ___ rich, I'd travel.",
+                "options": [
+                  "were",
+                  "am"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The hotel we stayed ___ was nice.",
+                "options": [
+                  "at",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A person ___ teaches is a teacher.",
+                "options": [
+                  "who",
+                  "which"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: слова-зв'язки",
+          "source": "English Vocabulary in Use: Elementary — Unit 50 Conjunctions",
+          "groups": [
+            {
+              "title": "Послідовність",
+              "words": [
+                {
+                  "en": "first / first of all",
+                  "ua": "спочатку / насамперед",
+                  "example": "First, open the app.",
+                  "exampleUa": "Спочатку відкрий застосунок.",
+                  "core": true
+                },
+                {
+                  "en": "then / after that / next",
+                  "ua": "потім / після цього / далі",
+                  "example": "Then click 'Start'. After that, enter your name.",
+                  "exampleUa": "Потім натисни «Старт». Після цього введи ім'я.",
+                  "core": true
+                },
+                {
+                  "en": "finally / in the end",
+                  "ua": "нарешті / зрештою",
+                  "example": "Finally, we arrived at the hotel.",
+                  "exampleUa": "Нарешті ми дісталися готелю.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Додати",
+              "words": [
+                {
+                  "en": "also",
+                  "ua": "також (у середині речення)",
+                  "example": "I also speak Polish.",
+                  "exampleUa": "Я також говорю польською.",
+                  "core": true
+                },
+                {
+                  "en": "too / as well",
+                  "ua": "теж (у кінці речення)",
+                  "example": "I speak Polish too. I speak Polish as well.",
+                  "exampleUa": "Я теж говорю польською.",
+                  "core": true
+                },
+                {
+                  "en": "and then",
+                  "ua": "а потім",
+                  "example": "We had dinner and then went for a walk.",
+                  "exampleUa": "Ми повечеряли, а потім пішли погуляти."
+                }
+              ]
+            },
+            {
+              "title": "Протиставлення",
+              "words": [
+                {
+                  "en": "but",
+                  "ua": "але",
+                  "example": "It's small but cosy.",
+                  "exampleUa": "Вона маленька, але затишна."
+                },
+                {
+                  "en": "although",
+                  "ua": "хоча",
+                  "example": "Although it was raining, we went out.",
+                  "exampleUa": "Хоча йшов дощ, ми пішли надвір.",
+                  "core": true
+                },
+                {
+                  "en": "however",
+                  "ua": "однак (на початку речення)",
+                  "example": "The hotel was nice. However, it was expensive.",
+                  "exampleUa": "Готель був гарний. Однак дорогий.",
+                  "core": true
+                },
+                {
+                  "en": "on the other hand",
+                  "ua": "з іншого боку",
+                  "example": "It's cheap. On the other hand, it's far.",
+                  "exampleUa": "Дешево. З іншого боку, далеко."
+                }
+              ]
+            },
+            {
+              "title": "Причина й результат",
+              "words": [
+                {
+                  "en": "because / because of",
+                  "ua": "бо, тому що / через",
+                  "example": "We cancelled because of the rain.",
+                  "exampleUa": "Ми скасували через дощ.",
+                  "core": true
+                },
+                {
+                  "en": "so",
+                  "ua": "тому, отже",
+                  "example": "I was tired, so I went home.",
+                  "exampleUa": "Я втомився, тому пішов додому.",
+                  "core": true
+                },
+                {
+                  "en": "that's why",
+                  "ua": "ось чому",
+                  "example": "I love the sea. That's why I live in Odesa.",
+                  "exampleUa": "Я люблю море. Ось чому живу в Одесі.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "By the way,…",
+                  "ua": "До речі,…",
+                  "example": "By the way, did you call Anna?",
+                  "exampleUa": "До речі, ти подзвонив Анні?",
+                  "core": true
+                },
+                {
+                  "en": "Anyway,…",
+                  "ua": "Утім, / Хай там як,…",
+                  "example": "Anyway, let's talk about the plan.",
+                  "exampleUa": "Хай там як, поговорімо про план.",
+                  "core": true
+                },
+                {
+                  "en": "For example,…",
+                  "ua": "Наприклад,…",
+                  "example": "I love sport — for example, tennis.",
+                  "exampleUa": "Я люблю спорт — наприклад, теніс.",
+                  "core": true
+                },
+                {
+                  "en": "Actually,…",
+                  "ua": "Насправді,…",
+                  "example": "Actually, I'm not from Kyiv.",
+                  "exampleUa": "Насправді я не з Києва.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "___ it was raining, we decided to walk. (хоча)",
+                "answers": [
+                  "Although"
+                ]
+              },
+              {
+                "text": "I lost my key. ___ why I was so late.",
+                "answers": [
+                  "That's"
+                ]
+              },
+              {
+                "text": "I love fruit, for ___, mangoes and grapes.",
+                "answers": [
+                  "example"
+                ]
+              },
+              {
+                "text": "We waited an hour, and ___ the bus came. (нарешті)",
+                "answers": [
+                  "finally"
+                ]
+              },
+              {
+                "text": "The flat is small. ___, it's very close to my work. (однак)",
+                "answers": [
+                  "However"
+                ]
+              },
+              {
+                "text": "By the ___, did you call your mum?",
+                "answers": [
+                  "way"
+                ]
+              },
+              {
+                "text": "It was a strange evening. ___, let's talk about you. (хай там як)",
+                "answers": [
+                  "Anyway"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Слова-зв'язки",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "___ it was cold, we went swimming.",
+                "options": [
+                  "Although",
+                  "However",
+                  "Because"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The hotel was nice. ___, it was too expensive.",
+                "options": [
+                  "However",
+                  "Although",
+                  "Because"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I speak Polish ___.",
+                "options": [
+                  "too",
+                  "also",
+                  "as"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I love the sea. That's ___ I live in Odesa.",
+                "options": [
+                  "why",
+                  "because",
+                  "so"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Послідовність і інше",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "first of all",
+                "right": "насамперед"
+              },
+              {
+                "left": "after that",
+                "right": "після цього"
+              },
+              {
+                "left": "finally",
+                "right": "нарешті"
+              },
+              {
+                "left": "by the way",
+                "right": "до речі"
+              },
+              {
+                "left": "actually",
+                "right": "насправді"
+              },
+              {
+                "left": "for example",
+                "right": "наприклад"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Вставляємо зв'язки",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "First, we had breakfast. ___, we went to the museum.",
+                "answers": [
+                  "Then",
+                  "After that",
+                  "Next"
+                ]
+              },
+              {
+                "text": "It's cheap. On the other ___, it's far from the centre.",
+                "answers": [
+                  "hand"
+                ]
+              },
+              {
+                "text": "We cancelled the trip because ___ the storm.",
+                "answers": [
+                  "of"
+                ]
+              },
+              {
+                "text": "I ___ speak German. (також, у середині)",
+                "answers": [
+                  "also"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Хоча йшов дощ, ми пішли надвір.",
+                "answers": [
+                  "Although it was raining, we went out.",
+                  "Although it rained, we went out."
+                ]
+              },
+              {
+                "ua": "До речі, ти подзвонив Анні?",
+                "answers": [
+                  "By the way, did you call Anna?",
+                  "By the way, have you called Anna?"
+                ]
+              },
+              {
+                "ua": "Я теж говорю польською.",
+                "answers": [
+                  "I speak Polish too.",
+                  "I speak Polish as well.",
+                  "I also speak Polish."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Розкажи послідовно",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова-зв'язки.",
+            "task": "Розкажи про свій вчорашній день послідовно (4 речення): first, then, after that, finally — і одне although або however.",
+            "target": "Linking words; at/on/in.",
+            "count": 4,
+            "examples": [
+              "First, I got up at seven.",
+              "Then I went to work by bus."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Мій розклад",
+          "task": "Розкажи про свій розклад: о котрій ти встаєш і починаєш роботу (at…), що робиш у різні дні (on Monday…), що буває в різні місяці й пори року (in summer…). Використовуй first, then, after that.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What time do you start work?",
+            "What do you do on Fridays?",
+            "What do you usually do at the weekend?",
+            "When is your birthday?",
+            "What do you like doing in winter?"
+          ],
+          "useGrammar": [
+            "at / on / in for time"
+          ],
+          "useWords": [
+            "first",
+            "then",
+            "although",
+            "by the way"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my schedule: times, days and months.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What time do you start work? What do you do on Fridays? What do you usually do at the weekend? When is your birthday? What do you like doing in winter?\n- Encourage me to use: at / on / in for time, and the words: first, then, although, by the way.\n- Also try to make me use these phrases: By the way,… | Anyway,… | For example,… | Actually,…\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (at / on / in for time)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Програма фестивалю",
+          "mode": "read",
+          "task": "Прочитай програму. Коли можна піти з дітьми?",
+          "textId": "festival",
+          "showTranscript": true,
+          "before": "Ти любиш фестивалі?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "When does the festival open?",
+                "options": [
+                  "Friday at 6 p.m.",
+                  "Saturday at 9 a.m.",
+                  "Friday at 9 p.m."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where is the open-air film?",
+                "options": [
+                  "in the park",
+                  "in the main square",
+                  "by the lake"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "When is the farmers' market?",
+                "options": [
+                  "Saturday morning",
+                  "Sunday at noon",
+                  "Friday evening"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "When are the fireworks?",
+                "options": [
+                  "Saturday at 8 p.m.",
+                  "Sunday at 10 p.m.",
+                  "Friday at 10 p.m."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Which day do you need a ticket for the concert?",
+                "options": [
+                  "Friday",
+                  "Saturday",
+                  "Sunday"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Прийменники в тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши прийменник з тексту.",
+            "items": [
+              {
+                "text": "The festival opens ___ 6 p.m.",
+                "answers": [
+                  "at"
+                ]
+              },
+              {
+                "text": "___ the morning, there's a farmers' market",
+                "answers": [
+                  "In"
+                ]
+              },
+              {
+                "text": "Family picnic ___ noon",
+                "answers": [
+                  "at"
+                ]
+              },
+              {
+                "text": "free entry ___ Friday and Sunday",
+                "answers": [
+                  "on"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "слова-зв'язки: first, then, although, however"
+          ]
+        }
+      ]
+    }
+  ]
+}

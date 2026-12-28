@@ -1,0 +1,126 @@
+{
+  "id": "A2-W10",
+  "schemaVersion": 1,
+  "title": "Письмо 10: неформальний лист",
+  "goal": "Написати неформальний лист другові (близько 100 слів).",
+  "minutes": 45,
+  "texts": {
+    "model10": [
+      {
+        "text": "Hi Sam,\n\nHow are you? Sorry I didn't write back sooner — it's been a crazy month!\n\nGuess what? I've moved to a new flat. It's on the fifth floor, so the view is amazing, but the lift often breaks down! I've already put up some pictures, but I still haven't unpacked all the boxes.\n\nI've also started going to a yoga class on Tuesdays. I'm not very good at it yet, but I love it.\n\nWhy don't you come round next month? You can stay with me — the sofa is very comfortable. Let me know!\n\nTake care,\nOlya"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "prep",
+      "kind": "writing",
+      "title": "Підготовка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "p1",
+          "title": "Як написати неформальний лист",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Сьогодні — **неформальний лист** (email) другові. Обсяг **близько 100 слів** (90–110).\n\nСтруктура:\n\n**1. Привітання** — Hi … / Dear …\n\n**2. Вступ** — How are you? Sorry I didn't write sooner…\n\n**3. Новини** — 2 абзаци: що нового в житті.\n\n**4. Пропозиція / запитання** — Why don't you…? / Let's…\n\n**5. Завершення** — Take care / Love / See you soon + ім'я."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Частина",
+                "Корисні фрази"
+              ],
+              "rows": [
+                [
+                  "Початок",
+                  "Hi Sam, / How are you? / Thanks for your email! / Sorry I didn't write back sooner."
+                ],
+                [
+                  "Новини",
+                  "Guess what? / I've just… / I've started… / By the way,…"
+                ],
+                [
+                  "Пропозиція",
+                  "Why don't you come round? / Let's meet up. / Would you like to…?"
+                ],
+                [
+                  "Кінець",
+                  "Let me know! / Write soon! / Take care, / Love, / See you soon,"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Неформальний стиль — це **скорочення** (I've, it's, don't), фразові дієслова (come round, catch up), вигуки (Guess what?). Використай щонайменше **3 фразові дієслова**."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "p2",
+          "title": "Зразок",
+          "mode": "read",
+          "task": "Прочитай зразок. Знайди фрази для початку й кінця і фразові дієслова.",
+          "textId": "model10",
+          "showTranscript": true
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Письмо",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "e1",
+          "title": "Неформальний лист другові",
+          "exercise": {
+            "kind": "essay",
+            "instruction": "Напиши справжній лист другові чи подрузі.",
+            "task": "Напиши лист другові, якого давно не бачив (близько 100 слів):\n\n• привітайся і вибачся, що довго не писав;\n• розкажи 2–3 новини зі свого життя;\n• запропонуй зустрітися чи приїхати.",
+            "level": "A2",
+            "words": {
+              "min": 90,
+              "max": 120
+            },
+            "checklist": [
+              "правильна структура: привітання, вступ, новини, пропозиція, завершення",
+              "неформальний стиль: скорочення, Guess what?, Let me know!",
+              "щонайменше 3 фразові дієслова",
+              "present perfect для новин (I've moved, I've started)",
+              "обсяг близько 100 слів"
+            ],
+            "useLanguage": [
+              "Hi …, How are you?",
+              "Sorry I didn't write back sooner.",
+              "Guess what? I've…",
+              "Why don't you come round…?",
+              "Take care, / Write soon,"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "написати неформальний лист за структурою",
+            "вживати фрази для початку й кінця листа",
+            "вживати фразові дієслова в письмі"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "A2-W11",
+  "schemaVersion": 1,
+  "title": "Письмо 11: історія",
+  "goal": "Написати історію в минулому часі (100–120 слів).",
+  "minutes": 50,
+  "texts": {
+    "model11": [
+      {
+        "text": "A day I'll never forget\n\nLast spring I decided to go hiking in the Carpathians with my friend Oleh. We got up very early, packed some sandwiches and set off at six.\n\nThe weather was perfect at first, but while we were climbing, it suddenly started to rain. We couldn't see the path, and soon we realised we were lost. We were cold, wet and a bit scared.\n\nAfter an hour, we heard a dog barking. It was a shepherd with his sheep! He took us to his small wooden house, gave us hot tea and showed us the way back.\n\nWe've been hiking many times since then, but we always take a map now!"
+      }
+    ],
+    "pics": [
+      {
+        "text": "Picture 1: Two friends are getting up early and packing sandwiches. Outside it's sunny."
+      },
+      {
+        "text": "Picture 2: The friends are walking in the mountains. Dark clouds, heavy rain, they look worried."
+      },
+      {
+        "text": "Picture 3: An old man with a dog and sheep is giving them hot tea in a small wooden house."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "prep",
+      "kind": "writing",
+      "title": "Підготовка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "p1",
+          "title": "Як написати історію",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Сьогодні — **історія в минулому часі**, як в **A2 Key Writing Part 7** (на іспиті там 3 картинки й 35+ слів). Ми пишемо довше: **100–120 слів**.\n\nСтруктура:\n\n**1. Початок** — коли, де, хто, що планували.\n\n**2. Проблема** — що пішло не так (was …ing when…).\n\n**3. Розв'язка** — що сталося далі.\n\n**4. Кінець** — як закінчилося, що ти відчув / чого навчився."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Що потрібно",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "Past Simple",
+                  "we got up, we set off, he took us"
+                ],
+                [
+                  "Past Continuous + when / while",
+                  "while we were climbing, it started to rain"
+                ],
+                [
+                  "Слова-зв'язки",
+                  "at first, then, suddenly, after an hour, in the end"
+                ],
+                [
+                  "Почуття",
+                  "we were scared / tired / relieved"
+                ],
+                [
+                  "Кінцівка",
+                  "Since then… / Now we always… / I'll never forget…"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Перевір **усі** неправильні дієслова (went, got, took, saw, heard) і хоча б одне речення з **was / were + -ing**."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "p2",
+          "title": "Зразок",
+          "mode": "read",
+          "task": "Прочитай зразок. Знайди Past Simple, Past Continuous і слова-зв'язки.",
+          "textId": "model11",
+          "showTranscript": true
+        },
+        {
+          "type": "text",
+          "id": "p3",
+          "title": "Картинки до історії",
+          "mode": "read",
+          "task": "Як на іспиті: три «картинки» (описані словами). Можеш написати історію за ними — або свою власну.",
+          "textId": "pics",
+          "showTranscript": true
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Письмо",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "e1",
+          "title": "Історія: незвичайний день або подорож",
+          "exercise": {
+            "kind": "essay",
+            "instruction": "Напиши свою історію.",
+            "task": "Напиши історію про незвичайний день або подорож (100–120 слів). Можна за трьома картинками або про реальний випадок з твого життя.\n\n• початок: коли, де, хто;\n• проблема: що пішло не так;\n• розв'язка;\n• кінець: як закінчилося.",
+            "level": "A2",
+            "words": {
+              "min": 100,
+              "max": 130
+            },
+            "checklist": [
+              "чотири частини: початок, проблема, розв'язка, кінець",
+              "Past Simple з правильними неправильними дієсловами",
+              "щонайменше одне речення was / were + -ing + when / while",
+              "слова-зв'язки: at first, then, suddenly, in the end",
+              "обсяг 100–120 слів"
+            ],
+            "useLanguage": [
+              "Last … I decided to…",
+              "At first… but while we were…, suddenly…",
+              "After that… / Then…",
+              "In the end… / I'll never forget…"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "написати історію в минулому часі за структурою",
+            "поєднувати Past Simple і Past Continuous",
+            "вживати слова-зв'язки в розповіді"
+          ]
+        }
+      ]
+    }
+  ]
+}

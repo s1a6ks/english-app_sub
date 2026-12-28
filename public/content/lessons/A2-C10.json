@@ -1,0 +1,281 @@
+{
+  "id": "A2-C10",
+  "schemaVersion": 1,
+  "title": "Перевірка етапу 10",
+  "goal": "Перевірка етапу 10",
+  "minutes": 10,
+  "texts": {
+    "part4": [
+      {
+        "speaker": "1",
+        "voice": "airy",
+        "text": "You will hear a woman talking to a shop assistant. — Woman: Excuse me, I bought this jacket here last week, but it's too small. Can I change it for a bigger one? Assistant: Of course. Have you got the receipt? Woman: Yes, here it is."
+      },
+      {
+        "speaker": "2",
+        "voice": "rounded",
+        "text": "You will hear a man leaving a message. — Man: Hi Jo, it's Pete. I can't come to the cinema tonight — I've still got a lot of work. But I'm free on Thursday. Can we go then? Call me back."
+      },
+      {
+        "speaker": "3",
+        "voice": "glassy",
+        "text": "You will hear a teacher talking to students. — Teacher: Before you go, give me your homework, please. Put it on my desk. And don't forget: next week's test is on Tuesday, not Monday."
+      },
+      {
+        "speaker": "4",
+        "voice": "buttery",
+        "text": "You will hear two friends talking about a present. — Girl: What did you get Dad for his birthday? Boy: I wanted to buy him a book, but he's already got so many. So I bought him a nice scarf instead."
+      },
+      {
+        "speaker": "5",
+        "voice": "airy",
+        "text": "You will hear an announcement at a train station. — Announcer: The 10:15 train to Malmö will leave from platform 6, not platform 4. The train is about ten minutes late. We apologise for the delay."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "test",
+      "kind": "test",
+      "title": "Перевірка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t0",
+          "title": "Перевірка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Змішаний тест на весь етап: порядок слів, місце прислівників частоти, still / yet / already, два додатки. Мета — побачити, що вже легко, а що варто повторити."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Тут же — завдання у форматі **A2 Key Listening Part 4**: п'ять коротких записів, до кожного одне запитання з трьома варіантами. Перед прослуховуванням прочитай запитання — знатимеш, що шукати."
+            }
+          ],
+          "source": "Units 93–96 · Vocabulary Units 42–44"
+        },
+        {
+          "type": "exercise",
+          "id": "t1",
+          "title": "Тест: граматика",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне речення.",
+            "items": [
+              {
+                "q": "Unit 93",
+                "options": [
+                  "She speaks English very well.",
+                  "She speaks very well English."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Unit 93",
+                "options": [
+                  "We went to Rome last year.",
+                  "We went last year to Rome."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Unit 94",
+                "options": [
+                  "I always drink tea.",
+                  "I drink always tea."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Unit 94",
+                "options": [
+                  "He is never late.",
+                  "He never is late."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Unit 95",
+                "options": [
+                  "I haven't finished yet.",
+                  "I haven't yet finished."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Unit 95",
+                "options": [
+                  "I still don't know.",
+                  "I don't still know."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Unit 95",
+                "options": [
+                  "I've already eaten.",
+                  "I've eaten yet."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Unit 96",
+                "options": [
+                  "Give it to me.",
+                  "Give me it."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Unit 96",
+                "options": [
+                  "Can you explain this to me?",
+                  "Can you explain me this?"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Unit 94",
+                "options": [
+                  "We all live here.",
+                  "We live all here."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t2",
+          "title": "Тест: лексика Units 42–44",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "— Dinner's ready! — I'm ___!",
+                "answers": [
+                  "coming"
+                ]
+              },
+              {
+                "text": "My dream came ___.",
+                "answers": [
+                  "true"
+                ]
+              },
+              {
+                "text": "It ___ twenty minutes to get there.",
+                "answers": [
+                  "takes"
+                ]
+              },
+              {
+                "text": "Take ___ your shoes, please.",
+                "answers": [
+                  "off"
+                ]
+              },
+              {
+                "text": "Can you ___ me a glass of water? (сюди)",
+                "answers": [
+                  "bring"
+                ]
+              },
+              {
+                "text": "This song brings ___ memories.",
+                "answers": [
+                  "back"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "t3",
+          "title": "A2 Key Listening Part 4: п'ять записів",
+          "mode": "listen",
+          "task": "Слухай кожен запис і відповідай на запитання.",
+          "textId": "part4",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "t4",
+          "title": "A2 Key Listening Part 4: запитання",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "1. What's the problem with the jacket?",
+                "options": [
+                  "It's too small.",
+                  "It's the wrong colour.",
+                  "It's broken."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "2. When does Pete want to go to the cinema?",
+                "options": [
+                  "tonight",
+                  "on Thursday",
+                  "at the weekend"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "3. When is the test?",
+                "options": [
+                  "on Monday",
+                  "on Tuesday",
+                  "today"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "4. What did the boy buy his dad?",
+                "options": [
+                  "a book",
+                  "a scarf",
+                  "a phone"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "5. Which platform does the train leave from?",
+                "options": [
+                  "4",
+                  "6",
+                  "10"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "побачити, що вже легко, а що варто повторити",
+            "виконати завдання у форматі іспиту A2 Key"
+          ]
+        }
+      ]
+    }
+  ]
+}

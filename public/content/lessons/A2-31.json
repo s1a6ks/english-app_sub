@@ -1,0 +1,669 @@
+{
+  "id": "A2-31",
+  "schemaVersion": 1,
+  "title": "Тварини",
+  "goal": "Тема слів: Тварини.",
+  "minutes": 40,
+  "texts": {
+    "pets": [
+      {
+        "speaker": "Ira",
+        "voice": "airy",
+        "text": "Is that a new photo of your dog?"
+      },
+      {
+        "speaker": "Dan",
+        "voice": "rounded",
+        "text": "Yes, that's Bruno. He's three now. I take him for a walk every morning and every evening."
+      },
+      {
+        "speaker": "Ira",
+        "voice": "airy",
+        "text": "Every morning? Even in winter?"
+      },
+      {
+        "speaker": "Dan",
+        "voice": "rounded",
+        "text": "Every day! It's good for me too. What about you — have you got any pets?"
+      },
+      {
+        "speaker": "Ira",
+        "voice": "airy",
+        "text": "I've got two cats. They sleep all day and play all night!"
+      },
+      {
+        "speaker": "Dan",
+        "voice": "rounded",
+        "text": "Ha! That's cats. Did you have pets when you were a child?"
+      },
+      {
+        "speaker": "Ira",
+        "voice": "airy",
+        "text": "Yes, we lived on a farm, so we had everything — chickens, rabbits, a horse… My brother wanted a snake, but Mum said no."
+      },
+      {
+        "speaker": "Dan",
+        "voice": "rounded",
+        "text": "I'm scared of snakes. And spiders! Every time I see a spider, I scream."
+      },
+      {
+        "speaker": "Ira",
+        "voice": "airy",
+        "text": "Really? I think all animals are beautiful. Even spiders."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай some-/any- і село.",
+            "items": [
+              {
+                "q": "Would you like ___ to drink?",
+                "options": [
+                  "something",
+                  "anything"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I don't know ___ here.",
+                "options": [
+                  "anybody",
+                  "somebody"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's go ___ quiet.",
+                "options": [
+                  "somewhere",
+                  "to somewhere"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A small river is a ___.",
+                "options": [
+                  "stream",
+                  "valley"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: тварини",
+          "source": "English Vocabulary in Use: Elementary — Unit 31 Animals",
+          "groups": [
+            {
+              "title": "Домашні улюбленці",
+              "words": [
+                {
+                  "en": "pet",
+                  "ua": "домашній улюбленець",
+                  "example": "Have you got any pets?",
+                  "exampleUa": "У тебе є домашні тварини?",
+                  "core": true
+                },
+                {
+                  "en": "dog / puppy",
+                  "ua": "собака / цуценя",
+                  "example": "We got a puppy last week.",
+                  "exampleUa": "Минулого тижня ми взяли цуценя.",
+                  "core": true
+                },
+                {
+                  "en": "cat / kitten",
+                  "ua": "кіт / кошеня",
+                  "example": "My cat sleeps all day.",
+                  "exampleUa": "Мій кіт спить увесь день.",
+                  "core": true
+                },
+                {
+                  "en": "rabbit / hamster",
+                  "ua": "кролик / хом'як",
+                  "example": "The kids want a hamster.",
+                  "exampleUa": "Діти хочуть хом'ячка.",
+                  "core": true
+                },
+                {
+                  "en": "parrot / goldfish",
+                  "ua": "папуга / золота рибка",
+                  "example": "Our parrot can say hello.",
+                  "exampleUa": "Наш папуга вміє казати «привіт»."
+                }
+              ]
+            },
+            {
+              "title": "Тварини на фермі",
+              "words": [
+                {
+                  "en": "cow / horse",
+                  "ua": "корова / кінь",
+                  "example": "The cows are in the field.",
+                  "exampleUa": "Корови в полі.",
+                  "core": true
+                },
+                {
+                  "en": "pig / sheep / goat",
+                  "ua": "свиня / вівця / коза",
+                  "collocation": "sheep — множина теж sheep",
+                  "example": "There are a lot of sheep on the hill.",
+                  "exampleUa": "На пагорбі багато овець.",
+                  "core": true
+                },
+                {
+                  "en": "chicken / duck",
+                  "ua": "курка / качка",
+                  "example": "We have six chickens.",
+                  "exampleUa": "У нас шість курей."
+                }
+              ]
+            },
+            {
+              "title": "Дикі тварини",
+              "words": [
+                {
+                  "en": "wild animals",
+                  "ua": "дикі тварини",
+                  "example": "There are wild animals in the forest.",
+                  "exampleUa": "У лісі є дикі тварини.",
+                  "core": true
+                },
+                {
+                  "en": "bear / wolf / fox",
+                  "ua": "ведмідь / вовк / лисиця",
+                  "example": "Have you ever seen a bear?",
+                  "exampleUa": "Ти колись бачив ведмедя?",
+                  "core": true
+                },
+                {
+                  "en": "deer",
+                  "ua": "олень",
+                  "collocation": "deer — множина теж deer",
+                  "example": "We saw two deer in the forest.",
+                  "exampleUa": "Ми бачили двох оленів у лісі."
+                },
+                {
+                  "en": "lion / tiger / elephant / monkey",
+                  "ua": "лев / тигр / слон / мавпа",
+                  "example": "The kids loved the elephants at the zoo.",
+                  "exampleUa": "Дітям сподобалися слони в зоопарку."
+                },
+                {
+                  "en": "snake / spider",
+                  "ua": "змія / павук",
+                  "example": "I'm scared of spiders.",
+                  "exampleUa": "Я боюся павуків.",
+                  "core": true
+                },
+                {
+                  "en": "bird / insect",
+                  "ua": "птах / комаха",
+                  "example": "There are many birds in the park.",
+                  "exampleUa": "У парку багато птахів."
+                }
+              ]
+            },
+            {
+              "title": "Догляд і поведінка",
+              "words": [
+                {
+                  "en": "take the dog for a walk",
+                  "ua": "вигулювати собаку",
+                  "example": "I take the dog for a walk twice a day.",
+                  "exampleUa": "Я вигулюю собаку двічі на день.",
+                  "core": true
+                },
+                {
+                  "en": "feed",
+                  "ua": "годувати",
+                  "example": "Don't forget to feed the cat!",
+                  "exampleUa": "Не забудь погодувати кота!",
+                  "core": true
+                },
+                {
+                  "en": "vet",
+                  "ua": "ветеринар",
+                  "example": "We took the dog to the vet.",
+                  "exampleUa": "Ми повели собаку до ветеринара.",
+                  "core": true
+                },
+                {
+                  "en": "bark / bite",
+                  "ua": "гавкати / кусати",
+                  "example": "Does your dog bite?",
+                  "exampleUa": "Твій собака кусається?",
+                  "core": true
+                },
+                {
+                  "en": "be scared of / afraid of",
+                  "ua": "боятися",
+                  "example": "She's scared of dogs.",
+                  "exampleUa": "Вона боїться собак.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Have you got any pets?",
+                  "ua": "У тебе є домашні тварини?",
+                  "example": "Have you got any pets?",
+                  "exampleUa": "У тебе є домашні тварини?"
+                },
+                {
+                  "en": "I'm a dog person / a cat person.",
+                  "ua": "Я собачник / кошатник.",
+                  "example": "I'm definitely a dog person.",
+                  "exampleUa": "Я точно собачник."
+                },
+                {
+                  "en": "Can I stroke him?",
+                  "ua": "Можна його погладити?",
+                  "example": "What a lovely dog! Can I stroke him?",
+                  "exampleUa": "Який гарний собака! Можна погладити?",
+                  "core": true
+                },
+                {
+                  "en": "He's friendly.",
+                  "ua": "Він не кусається / дружній.",
+                  "example": "Don't worry, he's friendly.",
+                  "exampleUa": "Не бійся, він дружній."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Our cat isn't eating. We should take her to the ___.",
+                "answers": [
+                  "vet"
+                ]
+              },
+              {
+                "text": "The neighbour's dog ___ every time someone rings the bell. (гавкає)",
+                "answers": [
+                  "barks"
+                ]
+              },
+              {
+                "text": "Have you ___ the fish today? (годував)",
+                "answers": [
+                  "fed"
+                ]
+              },
+              {
+                "text": "I've been ___ of spiders since I was little.",
+                "answers": [
+                  "scared",
+                  "afraid"
+                ]
+              },
+              {
+                "text": "Our cat had four ___ last week. (кошенята)",
+                "answers": [
+                  "kittens"
+                ]
+              },
+              {
+                "text": "It's your turn to take the dog for a ___.",
+                "answers": [
+                  "walk"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Тварини",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери тварину.",
+            "items": [
+              {
+                "q": "A baby dog is a ___.",
+                "options": [
+                  "puppy",
+                  "kitten",
+                  "calf"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "This animal gives us milk.",
+                "options": [
+                  "cow",
+                  "horse",
+                  "pig"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A big wild animal that lives in forests and likes honey.",
+                "options": [
+                  "bear",
+                  "wolf",
+                  "deer"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A doctor for animals is a ___.",
+                "options": [
+                  "vet",
+                  "farmer",
+                  "zoo keeper"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Множина й переклад",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "sheep",
+                "right": "вівця / вівці"
+              },
+              {
+                "left": "goat",
+                "right": "коза"
+              },
+              {
+                "left": "wolf",
+                "right": "вовк"
+              },
+              {
+                "left": "spider",
+                "right": "павук"
+              },
+              {
+                "left": "kitten",
+                "right": "кошеня"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Have you got any ___? — Yes, a cat and a dog.",
+                "answers": [
+                  "pets"
+                ]
+              },
+              {
+                "text": "I take the dog ___ a walk every evening.",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "She's ___ of snakes.",
+                "answers": [
+                  "scared",
+                  "afraid"
+                ]
+              },
+              {
+                "text": "What a lovely dog! Can I ___ him?",
+                "answers": [
+                  "stroke"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "У тебе є домашні тварини?",
+                "answers": [
+                  "Have you got any pets?",
+                  "Do you have any pets?"
+                ]
+              },
+              {
+                "ua": "Я боюся павуків.",
+                "answers": [
+                  "I'm scared of spiders.",
+                  "I'm afraid of spiders.",
+                  "I am scared of spiders.",
+                  "I am afraid of spiders."
+                ]
+              },
+              {
+                "ua": "Не бійся, він дружній.",
+                "answers": [
+                  "Don't worry, he's friendly.",
+                  "Don't be afraid, he's friendly.",
+                  "Don't be scared, he's friendly."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твої тварини",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: які тварини в тебе є чи були, ти собачник чи кошатник, кого боїшся.",
+            "target": "Animal vocabulary; every/all.",
+            "count": 4,
+            "examples": [
+              "I'm a cat person.",
+              "When I was a child, we had a dog and two rabbits."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Мої улюблені тварини",
+          "task": "Розкажи про тварин у своєму житті: які в тебе є чи були, що ти робиш з ними щодня (every day / all day), кого любиш, а кого боїшся.",
+          "duration": "1–2 хв",
+          "questions": [
+            "Have you got any pets?",
+            "What do you do with your pet every day?",
+            "Are you a dog person or a cat person?",
+            "Are you scared of any animals?",
+            "What's your favourite wild animal?"
+          ],
+          "useGrammar": [
+            "every / all",
+            "everybody / everything"
+          ],
+          "useWords": [
+            "pet",
+            "feed",
+            "take for a walk",
+            "be scared of"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my favourite animals and pets.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Have you got any pets? What do you do with your pet every day? Are you a dog person or a cat person? Are you scared of any animals? What's your favourite wild animal?\n- Encourage me to use: every / all, everybody / everything, and the words: pet, feed, take for a walk, be scared of.\n- Also try to make me use these phrases: Have you got any pets? | I'm a dog person / a cat person. | Can I stroke him? | He's friendly.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (every / all, everybody / everything)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Розмова про тварин: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Які тварини є в Дена і в Іри?",
+          "textId": "pets",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "How old is Bruno?",
+                "options": [
+                  "two",
+                  "three",
+                  "four"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "When does Dan walk Bruno?",
+                "options": [
+                  "every morning and evening",
+                  "only in summer",
+                  "at the weekend"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What do Ira's cats do at night?",
+                "options": [
+                  "sleep",
+                  "play",
+                  "eat"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where did Ira live as a child?",
+                "options": [
+                  "in a city",
+                  "on a farm",
+                  "near a zoo"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is Dan scared of?",
+                "options": [
+                  "dogs and cats",
+                  "snakes and spiders",
+                  "horses"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди every і all.",
+          "textId": "pets",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "I take him for a walk every morning."
+            },
+            {
+              "text": "They sleep all day and play all night!"
+            },
+            {
+              "text": "Every time I see a spider, I scream."
+            },
+            {
+              "text": "All animals are beautiful."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "говорити про тварин і домашніх улюбленців"
+          ]
+        }
+      ]
+    }
+  ]
+}

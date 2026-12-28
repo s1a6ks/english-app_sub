@@ -1,0 +1,630 @@
+{
+  "id": "A2-63",
+  "schemaVersion": 1,
+  "title": "Суфікси",
+  "goal": "Тема слів: Суфікси.",
+  "minutes": 40,
+  "texts": {
+    "strengths": [
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "Today we're talking about strengths and fears. Let's start with Kateryna."
+      },
+      {
+        "speaker": "Kateryna",
+        "voice": "rounded",
+        "text": "I'm good at languages — I speak four. But I'm terrible at maths. And I'm afraid of flying, which is a problem because I love travelling!"
+      },
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "How do you travel then?"
+      },
+      {
+        "speaker": "Kateryna",
+        "voice": "rounded",
+        "text": "By train, mostly. It takes longer, but I'm not worried about anything."
+      },
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "And you, Jonas?"
+      },
+      {
+        "speaker": "Jonas",
+        "voice": "glassy",
+        "text": "I'm quite good at fixing things — bikes, computers. I'm interested in technology. But I'm scared of dogs, even small ones! My neighbours think it's very funny."
+      },
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "Ha! And Marta?"
+      },
+      {
+        "speaker": "Marta",
+        "voice": "buttery",
+        "text": "I'm good at listening to people — that's why I'm a nurse. I'm proud of my job. But I'm bad at saying no. I always say yes to extra shifts, and then I'm tired of everything!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай by/with і префікси.",
+            "items": [
+              {
+                "q": "I go to work ___ bus.",
+                "options": [
+                  "by",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We came ___ foot.",
+                "options": [
+                  "on",
+                  "by"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Not possible = ___.",
+                "options": [
+                  "impossible",
+                  "unpossible"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Not agree = ___.",
+                "options": [
+                  "disagree",
+                  "unagree"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: суфікси",
+          "source": "English Vocabulary in Use: Elementary — Unit 59 Suffixes",
+          "groups": [
+            {
+              "title": "Люди: -er / -or / -ist / -ian",
+              "words": [
+                {
+                  "en": "teacher / driver / worker",
+                  "ua": "вчитель / водій / працівник",
+                  "collocation": "дієслово + -er",
+                  "example": "My dad is a bus driver.",
+                  "exampleUa": "Мій тато — водій автобуса."
+                },
+                {
+                  "en": "actor / visitor / inventor",
+                  "ua": "актор / відвідувач / винахідник",
+                  "collocation": "-or",
+                  "example": "The museum has a lot of visitors.",
+                  "exampleUa": "У музеї багато відвідувачів.",
+                  "core": true
+                },
+                {
+                  "en": "artist / dentist / tourist",
+                  "ua": "художник / стоматолог / турист",
+                  "collocation": "-ist",
+                  "example": "I'm going to the dentist.",
+                  "exampleUa": "Я йду до стоматолога."
+                },
+                {
+                  "en": "musician / electrician",
+                  "ua": "музикант / електрик",
+                  "collocation": "-ian",
+                  "example": "We need an electrician.",
+                  "exampleUa": "Нам потрібен електрик.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Прикметники: -ful / -less / -y",
+              "words": [
+                {
+                  "en": "useful / useless",
+                  "ua": "корисний / марний",
+                  "collocation": "-ful = з; -less = без",
+                  "example": "This app is really useful.",
+                  "exampleUa": "Цей застосунок дуже корисний.",
+                  "core": true
+                },
+                {
+                  "en": "careful / careless",
+                  "ua": "обережний / недбалий",
+                  "example": "Be careful!",
+                  "exampleUa": "Будь обережний!",
+                  "core": true
+                },
+                {
+                  "en": "helpful / painful",
+                  "ua": "корисний, готовий допомогти / болючий",
+                  "example": "The staff were very helpful.",
+                  "exampleUa": "Персонал дуже допомагав.",
+                  "core": true
+                },
+                {
+                  "en": "sunny / rainy / windy",
+                  "ua": "сонячний / дощовий / вітряний",
+                  "collocation": "іменник + -y",
+                  "example": "It's a windy day.",
+                  "exampleUa": "Сьогодні вітряно."
+                }
+              ]
+            },
+            {
+              "title": "Іменники: -ness / -ment / -ion",
+              "words": [
+                {
+                  "en": "happiness / kindness",
+                  "ua": "щастя / доброта",
+                  "collocation": "прикметник + -ness",
+                  "example": "Thank you for your kindness.",
+                  "exampleUa": "Дякую за доброту.",
+                  "core": true
+                },
+                {
+                  "en": "illness / darkness",
+                  "ua": "хвороба / темрява",
+                  "example": "After a long illness, she went back to work.",
+                  "exampleUa": "Після тривалої хвороби вона повернулася на роботу."
+                },
+                {
+                  "en": "government / agreement",
+                  "ua": "уряд / угода",
+                  "collocation": "дієслово + -ment",
+                  "example": "The government made a new law.",
+                  "exampleUa": "Уряд ухвалив новий закон."
+                },
+                {
+                  "en": "decision / information / invitation",
+                  "ua": "рішення / інформація / запрошення",
+                  "collocation": "дієслово + -ion",
+                  "example": "It was a difficult decision.",
+                  "exampleUa": "Це було складне рішення.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Як зрозуміти нове слово",
+              "words": [
+                {
+                  "en": "employ → employer / employee",
+                  "ua": "наймати → роботодавець / працівник",
+                  "example": "The company has 200 employees.",
+                  "exampleUa": "У компанії 200 працівників."
+                },
+                {
+                  "en": "paint → painter / painting",
+                  "ua": "малювати → художник / картина",
+                  "example": "This painting is by a local painter.",
+                  "exampleUa": "Ця картина — роботи місцевого художника."
+                },
+                {
+                  "en": "excite → exciting / excitement",
+                  "ua": "хвилювати → захопливий / хвилювання",
+                  "example": "The kids were full of excitement.",
+                  "exampleUa": "Діти були в захваті."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Be careful!",
+                  "ua": "Будь обережний!",
+                  "example": "Be careful! The floor is wet.",
+                  "exampleUa": "Обережно! Підлога мокра.",
+                  "core": true
+                },
+                {
+                  "en": "That's really useful.",
+                  "ua": "Це дуже корисно.",
+                  "example": "Thanks for the tip — that's really useful.",
+                  "exampleUa": "Дякую за пораду — дуже корисно."
+                },
+                {
+                  "en": "It's a difficult decision.",
+                  "ua": "Це складне рішення.",
+                  "example": "Should I take the job? It's a difficult decision.",
+                  "exampleUa": "Погодитися на роботу? Складне рішення."
+                },
+                {
+                  "en": "It's useless!",
+                  "ua": "Це марно!",
+                  "example": "I tried to fix it, but it's useless!",
+                  "exampleUa": "Я намагався полагодити, але марно!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "We need to make a ___ before Monday. (рішення)",
+                "answers": [
+                  "decision"
+                ]
+              },
+              {
+                "text": "This old map is ___. Half of the streets have changed. (некорисна)",
+                "answers": [
+                  "useless"
+                ]
+              },
+              {
+                "text": "The lights don't work. Let's call an ___.",
+                "answers": [
+                  "electrician"
+                ]
+              },
+              {
+                "text": "He broke three plates in one day. He's so ___!",
+                "answers": [
+                  "careless"
+                ]
+              },
+              {
+                "text": "Money can't buy ___. (щастя)",
+                "answers": [
+                  "happiness"
+                ]
+              },
+              {
+                "text": "Thanks for your advice. It was really ___! (корисна)",
+                "answers": [
+                  "useful",
+                  "helpful"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Суфікси",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "A person who plays music professionally is a ___.",
+                "options": [
+                  "musician",
+                  "musicer",
+                  "musicist"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Without care = ___.",
+                "options": [
+                  "careless",
+                  "careful",
+                  "uncare"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The noun from 'happy' is ___.",
+                "options": [
+                  "happiness",
+                  "happyment",
+                  "happion"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The noun from 'decide' is ___.",
+                "options": [
+                  "decision",
+                  "decidement",
+                  "decideness"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Суфікси",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "useful",
+                "right": "корисний"
+              },
+              {
+                "left": "useless",
+                "right": "марний"
+              },
+              {
+                "left": "employee",
+                "right": "працівник"
+              },
+              {
+                "left": "kindness",
+                "right": "доброта"
+              },
+              {
+                "left": "electrician",
+                "right": "електрик"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Утвори слово",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Утвори слово від слова в дужках.",
+            "items": [
+              {
+                "text": "The museum has a lot of ___. (visit — люди)",
+                "answers": [
+                  "visitors"
+                ]
+              },
+              {
+                "text": "Be ___! The floor is wet. (care)",
+                "answers": [
+                  "careful"
+                ]
+              },
+              {
+                "text": "Thank you for the ___ to your party. (invite)",
+                "answers": [
+                  "invitation"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Будь обережний!",
+                "answers": [
+                  "Be careful!"
+                ]
+              },
+              {
+                "ua": "Це дуже корисно.",
+                "answers": [
+                  "That's really useful.",
+                  "It's really useful.",
+                  "That's very useful.",
+                  "It's very useful."
+                ]
+              },
+              {
+                "ua": "Це було складне рішення.",
+                "answers": [
+                  "It was a difficult decision.",
+                  "It was a hard decision."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Слова з суфіксами",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення зі словами з суфіксами: корисна річ, складне рішення, професія друзів, що робить тебе щасливим (happiness).",
+            "target": "Suffixes -er/-ist/-ian, -ful/-less, -ness/-ment/-ion.",
+            "count": 4,
+            "examples": [
+              "The most useful app on my phone is the map.",
+              "My best friend is a musician."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "У чому я добрий і чого боюся",
+          "task": "Розкажи про свої сильні й слабкі сторони (good at, bad at, interested in), страхи (afraid of, scared of) і чим пишаєшся (proud of).",
+          "duration": "1–2 хв",
+          "questions": [
+            "What are you good at?",
+            "What are you bad at?",
+            "What are you afraid of?",
+            "What are you proud of?",
+            "What are you interested in at the moment?"
+          ],
+          "useGrammar": [
+            "adjective + preposition (+ -ing)"
+          ],
+          "useWords": [
+            "careful",
+            "useful",
+            "decision",
+            "happiness"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my strengths, weaknesses and fears.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What are you good at? What are you bad at? What are you afraid of? What are you proud of? What are you interested in at the moment?\n- Encourage me to use: adjective + preposition (+ -ing), and the words: careful, useful, decision, happiness.\n- Also try to make me use these phrases: Be careful! | That's really useful. | It's a difficult decision. | It's useless!\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (adjective + preposition (+ -ing))?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Сильні сторони й страхи: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Хто чого боїться?",
+          "textId": "strengths",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Хто це?",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери людину.",
+            "items": [
+              {
+                "q": "Who is afraid of flying?",
+                "options": [
+                  "Kateryna",
+                  "Jonas",
+                  "Marta"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who is good at fixing things?",
+                "options": [
+                  "Kateryna",
+                  "Jonas",
+                  "Marta"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who is bad at saying no?",
+                "options": [
+                  "Kateryna",
+                  "Jonas",
+                  "Marta"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "Who speaks four languages?",
+                "options": [
+                  "Kateryna",
+                  "Jonas",
+                  "Marta"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who is scared of dogs?",
+                "options": [
+                  "Kateryna",
+                  "Jonas",
+                  "Marta"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі пари прикметник + прийменник.",
+          "textId": "strengths",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "I'm good at languages."
+            },
+            {
+              "text": "I'm afraid of flying."
+            },
+            {
+              "text": "I'm interested in technology."
+            },
+            {
+              "text": "I'm proud of my job."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "суфікси: -er, -ist, -ian, -ful, -less, -ness, -ion"
+          ]
+        }
+      ]
+    }
+  ]
+}

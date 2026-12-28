@@ -1,0 +1,678 @@
+{
+  "id": "A2-51",
+  "schemaVersion": 1,
+  "title": "Розмова",
+  "goal": "Тема слів: Розмова.",
+  "minutes": 40,
+  "texts": {
+    "million": [
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "Today's question: what would you do if you had a million euros? Let's hear from our listeners."
+      },
+      {
+        "speaker": "Dmytro",
+        "voice": "rounded",
+        "text": "If I had a million, I'd buy a house for my parents first. They've worked hard all their lives. Then I'd travel around South America."
+      },
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "Lovely. And Karin?"
+      },
+      {
+        "speaker": "Karin",
+        "voice": "glassy",
+        "text": "Honestly, I wouldn't change much. I'd pay for my flat and give some money to an animal charity. But I'd keep my job — I'd get bored without it!"
+      },
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "Interesting! And you, Leo?"
+      },
+      {
+        "speaker": "Leo",
+        "voice": "buttery",
+        "text": "If I were rich, I'd open a small restaurant by the sea. I'd cook every day and I'd never wear a suit again!"
+      },
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "Would you tell your friends?"
+      },
+      {
+        "speaker": "Leo",
+        "voice": "buttery",
+        "text": "No way! If I told them, they'd all ask me for money!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай if 1 і речі.",
+            "items": [
+              {
+                "q": "If it ___, we'll stay in.",
+                "options": [
+                  "rains",
+                  "will rain"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "If you don't hurry, you ___ late.",
+                "options": [
+                  "'ll be",
+                  "are be"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Take an umbrella, just in ___.",
+                "options": [
+                  "case",
+                  "time"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ my phone on the bus.",
+                "options": [
+                  "left",
+                  "forgot at"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: розмова",
+          "source": "English Vocabulary in Use: Elementary — Unit 48 Talking",
+          "groups": [
+            {
+              "title": "say, tell, speak, talk",
+              "words": [
+                {
+                  "en": "say something (to somebody)",
+                  "ua": "сказати щось (комусь)",
+                  "example": "What did she say? She said hello to me.",
+                  "exampleUa": "Що вона сказала? Привіталася зі мною."
+                },
+                {
+                  "en": "tell somebody something",
+                  "ua": "сказати / розповісти комусь",
+                  "example": "Tell me the truth.",
+                  "exampleUa": "Скажи мені правду.",
+                  "core": true
+                },
+                {
+                  "en": "tell a story / a joke / a lie",
+                  "ua": "розповісти історію / жарт / збрехати",
+                  "example": "He always tells funny jokes.",
+                  "exampleUa": "Він завжди розповідає смішні жарти.",
+                  "core": true
+                },
+                {
+                  "en": "speak (a language) / speak to",
+                  "ua": "говорити (мовою) / говорити з",
+                  "example": "Can I speak to the manager?",
+                  "exampleUa": "Можна поговорити з менеджером?",
+                  "core": true
+                },
+                {
+                  "en": "talk to / talk about",
+                  "ua": "розмовляти з / про",
+                  "example": "We talked about our plans.",
+                  "exampleUa": "Ми говорили про наші плани.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Питати й відповідати",
+              "words": [
+                {
+                  "en": "ask a question",
+                  "ua": "поставити запитання",
+                  "example": "Can I ask you a question?",
+                  "exampleUa": "Можна запитання?",
+                  "core": true
+                },
+                {
+                  "en": "ask for help / advice",
+                  "ua": "попросити допомоги / поради",
+                  "example": "Don't be afraid to ask for help.",
+                  "exampleUa": "Не бійся просити допомоги.",
+                  "core": true
+                },
+                {
+                  "en": "answer / reply",
+                  "ua": "відповісти",
+                  "example": "She didn't answer my message.",
+                  "exampleUa": "Вона не відповіла на моє повідомлення.",
+                  "core": true
+                },
+                {
+                  "en": "explain",
+                  "ua": "пояснити",
+                  "collocation": "explain something to somebody",
+                  "example": "Can you explain it to me?",
+                  "exampleUa": "Можеш мені це пояснити?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Як говорять",
+              "words": [
+                {
+                  "en": "whisper / shout",
+                  "ua": "шепотіти / кричати",
+                  "example": "Don't shout! I can hear you.",
+                  "exampleUa": "Не кричи! Я тебе чую.",
+                  "core": true
+                },
+                {
+                  "en": "chat",
+                  "ua": "базікати, балакати",
+                  "example": "We chatted for hours.",
+                  "exampleUa": "Ми базікали годинами."
+                },
+                {
+                  "en": "argue (with)",
+                  "ua": "сперечатися (з)",
+                  "example": "They argue about money.",
+                  "exampleUa": "Вони сперечаються через гроші.",
+                  "core": true
+                },
+                {
+                  "en": "discuss",
+                  "ua": "обговорювати",
+                  "collocation": "discuss something (без about!)",
+                  "example": "Let's discuss the problem.",
+                  "exampleUa": "Обговорімо проблему.",
+                  "note": "~~discuss about~~ ✗",
+                  "core": true
+                },
+                {
+                  "en": "complain",
+                  "ua": "скаржитися",
+                  "example": "He complains about everything.",
+                  "exampleUa": "Він на все скаржиться.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "У розмові",
+              "words": [
+                {
+                  "en": "agree / disagree",
+                  "ua": "погоджуватися / не погоджуватися",
+                  "example": "I agree with you.",
+                  "exampleUa": "Я з тобою згоден.",
+                  "core": true
+                },
+                {
+                  "en": "interrupt",
+                  "ua": "перебивати",
+                  "example": "Sorry to interrupt, but…",
+                  "exampleUa": "Вибач, що перебиваю, але…",
+                  "core": true
+                },
+                {
+                  "en": "mean",
+                  "ua": "мати на увазі",
+                  "example": "What do you mean?",
+                  "exampleUa": "Що ти маєш на увазі?"
+                },
+                {
+                  "en": "repeat",
+                  "ua": "повторити",
+                  "example": "Could you repeat that, please?",
+                  "exampleUa": "Можете повторити?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Sorry, what did you say?",
+                  "ua": "Вибач, що ти сказав?",
+                  "example": "Sorry, what did you say? It's noisy here.",
+                  "exampleUa": "Вибач, що ти сказав? Тут шумно."
+                },
+                {
+                  "en": "To be honest,…",
+                  "ua": "Чесно кажучи,…",
+                  "example": "To be honest, I don't like it.",
+                  "exampleUa": "Чесно кажучи, мені не подобається."
+                },
+                {
+                  "en": "No way!",
+                  "ua": "Та ну! / Ні за що!",
+                  "example": "— He won the lottery! — No way!",
+                  "exampleUa": "— Він виграв у лотерею! — Та ну!"
+                },
+                {
+                  "en": "Keep in touch!",
+                  "ua": "Не зникай! / Пиши!",
+                  "example": "Bye! Keep in touch!",
+                  "exampleUa": "Бувай! Пиши!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Can I ask you a ___? It's a bit personal.",
+                "answers": [
+                  "question"
+                ]
+              },
+              {
+                "text": "Don't ___ me when I'm speaking! (перебивай)",
+                "answers": [
+                  "interrupt"
+                ]
+              },
+              {
+                "text": "Sorry, I didn't hear you. Could you ___ that?",
+                "answers": [
+                  "repeat"
+                ]
+              },
+              {
+                "text": "My sister and I never ___ about politics. We always shout. (сперечаймось)",
+                "answers": [
+                  "argue"
+                ]
+              },
+              {
+                "text": "She ___ us a funny story about her first day at work.",
+                "answers": [
+                  "told"
+                ]
+              },
+              {
+                "text": "We were in the library, so we had to ___. (шепотіти)",
+                "answers": [
+                  "whisper"
+                ]
+              },
+              {
+                "text": "Who were you talking ___ on the phone for so long?",
+                "answers": [
+                  "to"
+                ]
+              },
+              {
+                "text": "If you're lost, ___ for help. (проси)",
+                "answers": [
+                  "ask"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "say, tell, speak, talk",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Can you ___ me the truth?",
+                "options": [
+                  "tell",
+                  "say",
+                  "speak"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What did she ___ to you?",
+                "options": [
+                  "say",
+                  "tell",
+                  "talk"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Do you ___ German?",
+                "options": [
+                  "speak",
+                  "talk",
+                  "say"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We ___ about our plans for hours.",
+                "options": [
+                  "talked",
+                  "said",
+                  "told"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's ___ the problem.",
+                "options": [
+                  "discuss",
+                  "discuss about",
+                  "talk"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Як говорять",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "whisper",
+                "right": "шепотіти"
+              },
+              {
+                "left": "shout",
+                "right": "кричати"
+              },
+              {
+                "left": "argue",
+                "right": "сперечатися"
+              },
+              {
+                "left": "complain",
+                "right": "скаржитися"
+              },
+              {
+                "left": "interrupt",
+                "right": "перебивати"
+              },
+              {
+                "left": "explain",
+                "right": "пояснити"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Sorry, what did you ___? It's noisy here.",
+                "answers": [
+                  "say"
+                ]
+              },
+              {
+                "text": "To be ___, I don't like it.",
+                "answers": [
+                  "honest"
+                ]
+              },
+              {
+                "text": "— He won the lottery! — No ___!",
+                "answers": [
+                  "way"
+                ]
+              },
+              {
+                "text": "Could you ___ that, please? (сказати ще раз)",
+                "answers": [
+                  "repeat"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Можна поставити запитання?",
+                "answers": [
+                  "Can I ask a question?",
+                  "Can I ask you a question?",
+                  "May I ask a question?"
+                ]
+              },
+              {
+                "ua": "Що ти маєш на увазі?",
+                "answers": [
+                  "What do you mean?"
+                ]
+              },
+              {
+                "ua": "Я з тобою згоден.",
+                "answers": [
+                  "I agree with you."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Ти в розмові",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: з ким ти любиш розмовляти, про що сперечаєшся, чи легко тобі просити допомоги, якою мовою говориш удома.",
+            "target": "Talking vocabulary; say/tell/speak/talk.",
+            "count": 4,
+            "examples": [
+              "I love chatting with my sister.",
+              "We often argue about politics."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Якби в мене був мільйон",
+          "task": "Розкажи, що б ти зробив, якби мав мільйон (if I had…, I'd…). Потім — інші уявні ситуації: якби жив в іншій країні, якби мав іншу роботу. Дай пораду: If I were you…",
+          "duration": "1–2 хв",
+          "questions": [
+            "What would you do if you had a million euros?",
+            "Would you stop working?",
+            "If you could live anywhere, where would you live?",
+            "What would you do if you were the president?",
+            "What advice would you give to a friend who wants to move abroad?"
+          ],
+          "useGrammar": [
+            "if + past, would",
+            "If I were you…"
+          ],
+          "useWords": [
+            "tell",
+            "to be honest",
+            "No way!",
+            "agree"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: what I would do with a million and other imaginary situations.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What would you do if you had a million euros? Would you stop working? If you could live anywhere, where would you live? What would you do if you were the president? What advice would you give to a friend who wants to move abroad?\n- Encourage me to use: if + past, would, If I were you…, and the words: tell, to be honest, No way!, agree.\n- Also try to make me use these phrases: Sorry, what did you say? | To be honest,… | No way! | Keep in touch!\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (if + past, would, If I were you…)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Що б ви зробили з мільйоном: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Хто не змінив би своє життя?",
+          "textId": "million",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What would Dmytro do first?",
+                "options": [
+                  "travel",
+                  "buy a house for his parents",
+                  "open a restaurant"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where would Dmytro travel?",
+                "options": [
+                  "Asia",
+                  "South America",
+                  "Africa"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why would Karin keep her job?",
+                "options": [
+                  "She'd get bored without it.",
+                  "She needs the money.",
+                  "She loves her boss."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What would Leo open?",
+                "options": [
+                  "a café in the city",
+                  "a small restaurant by the sea",
+                  "a hotel"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why wouldn't Leo tell his friends?",
+                "options": [
+                  "They'd ask for money.",
+                  "They wouldn't believe him.",
+                  "They'd be angry."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі речення з if і would.",
+          "textId": "million",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "If I had a million, I'd buy a house for my parents."
+            },
+            {
+              "text": "I wouldn't change much."
+            },
+            {
+              "text": "If I were rich, I'd open a small restaurant."
+            },
+            {
+              "text": "If I told them, they'd all ask me for money!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "розрізняти say, tell, speak, talk"
+          ]
+        }
+      ]
+    }
+  ]
+}

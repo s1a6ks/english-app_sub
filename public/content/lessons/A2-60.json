@@ -1,0 +1,638 @@
+{
+  "id": "A2-60",
+  "schemaVersion": 1,
+  "title": "Поширені прикметники",
+  "goal": "Тема слів: Поширені прикметники.",
+  "minutes": 35,
+  "texts": {
+    "photo60": [
+      {
+        "text": "This is a photo of my grandparents' living room in their house in the village. I took it last summer."
+      },
+      {
+        "text": "In the middle of the room, there's a big wooden table with a white tablecloth. On the table there's a bowl of cherries from the garden."
+      },
+      {
+        "text": "Behind the table, there's an old sofa, and above the sofa there are a lot of family photos on the wall. My favourite one is in the top left corner — it's my mum when she was a little girl."
+      },
+      {
+        "text": "On the right, next to the window, there's my grandad's armchair. His cat is sleeping under it, as always. In front of the window there's a small TV, but it's usually off."
+      },
+      {
+        "text": "In the background, you can see the door to the kitchen. My grandma is standing between the door and the fridge, smiling. It's my favourite place in the world."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай to/in/at.",
+            "items": [
+              {
+                "q": "We arrived ___ Rome.",
+                "options": [
+                  "in",
+                  "to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I've been ___ Spain twice.",
+                "options": [
+                  "to",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can I give you some ___?",
+                "options": [
+                  "advice",
+                  "advices"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How ___ luggage?",
+                "options": [
+                  "much",
+                  "many"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: поширені прикметники",
+          "source": "English Vocabulary in Use: Elementary — Unit 56 Common adjectives",
+          "groups": [
+            {
+              "title": "Оцінка: добре",
+              "words": [
+                {
+                  "en": "lovely / beautiful",
+                  "ua": "чудовий / гарний",
+                  "example": "What a lovely room!",
+                  "exampleUa": "Яка чудова кімната!",
+                  "core": true
+                },
+                {
+                  "en": "great / wonderful / fantastic",
+                  "ua": "чудовий / прекрасний / фантастичний",
+                  "example": "We had a wonderful time.",
+                  "exampleUa": "Ми чудово провели час.",
+                  "core": true
+                },
+                {
+                  "en": "cosy",
+                  "ua": "затишний",
+                  "example": "Their flat is small but cosy.",
+                  "exampleUa": "Їхня квартира маленька, але затишна."
+                },
+                {
+                  "en": "comfortable",
+                  "ua": "зручний",
+                  "example": "This armchair is very comfortable.",
+                  "exampleUa": "Це крісло дуже зручне."
+                }
+              ]
+            },
+            {
+              "title": "Оцінка: погано",
+              "words": [
+                {
+                  "en": "awful / terrible / horrible",
+                  "ua": "жахливий",
+                  "example": "The weather was awful.",
+                  "exampleUa": "Погода була жахлива.",
+                  "core": true
+                },
+                {
+                  "en": "ugly",
+                  "ua": "потворний",
+                  "example": "That's an ugly building.",
+                  "exampleUa": "Це потворна будівля.",
+                  "core": true
+                },
+                {
+                  "en": "uncomfortable",
+                  "ua": "незручний",
+                  "example": "The bed was uncomfortable.",
+                  "exampleUa": "Ліжко було незручне."
+                },
+                {
+                  "en": "messy / untidy",
+                  "ua": "безладний, неохайний",
+                  "example": "My son's room is always messy.",
+                  "exampleUa": "У кімнаті сина завжди безлад.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Розмір і вигляд",
+              "words": [
+                {
+                  "en": "huge / tiny",
+                  "ua": "величезний / крихітний",
+                  "example": "They have a huge garden.",
+                  "exampleUa": "У них величезний сад.",
+                  "core": true
+                },
+                {
+                  "en": "wide / narrow",
+                  "ua": "широкий / вузький",
+                  "example": "The streets are very narrow.",
+                  "exampleUa": "Вулиці дуже вузькі.",
+                  "core": true
+                },
+                {
+                  "en": "light / dark",
+                  "ua": "світлий / темний",
+                  "example": "The room is light and sunny.",
+                  "exampleUa": "Кімната світла й сонячна.",
+                  "core": true
+                },
+                {
+                  "en": "modern / old-fashioned",
+                  "ua": "сучасний / старомодний",
+                  "example": "The kitchen is very modern.",
+                  "exampleUa": "Кухня дуже сучасна."
+                },
+                {
+                  "en": "wooden / plastic / metal",
+                  "ua": "дерев'яний / пластиковий / металевий",
+                  "example": "a big wooden table",
+                  "exampleUa": "великий дерев'яний стіл",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Протилежності",
+              "words": [
+                {
+                  "en": "clean / dirty",
+                  "ua": "чистий / брудний",
+                  "example": "The streets are clean.",
+                  "exampleUa": "Вулиці чисті.",
+                  "core": true
+                },
+                {
+                  "en": "noisy / quiet",
+                  "ua": "галасливий / тихий",
+                  "example": "It's a noisy street.",
+                  "exampleUa": "Це галаслива вулиця.",
+                  "core": true
+                },
+                {
+                  "en": "full / empty",
+                  "ua": "повний / порожній",
+                  "example": "The fridge is empty!",
+                  "exampleUa": "Холодильник порожній!",
+                  "core": true
+                },
+                {
+                  "en": "soft / hard",
+                  "ua": "м'який / твердий",
+                  "example": "The bed is too hard.",
+                  "exampleUa": "Ліжко занадто тверде.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "It looks…",
+                  "ua": "Виглядає…",
+                  "example": "Your new flat looks great!",
+                  "exampleUa": "Твоя нова квартира чудово виглядає!"
+                },
+                {
+                  "en": "What a … !",
+                  "ua": "Який(а)… !",
+                  "example": "What a beautiful view!",
+                  "exampleUa": "Який гарний краєвид!",
+                  "core": true
+                },
+                {
+                  "en": "It's a bit…",
+                  "ua": "Трохи…",
+                  "example": "It's a bit small, but it's OK.",
+                  "exampleUa": "Трохи замала, але нормально."
+                },
+                {
+                  "en": "I can see…",
+                  "ua": "Я бачу…",
+                  "example": "In the photo I can see a big table.",
+                  "exampleUa": "На фото я бачу великий стіл."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Our first flat was ___: one room and no kitchen. (крихітна)",
+                "answers": [
+                  "tiny"
+                ]
+              },
+              {
+                "text": "The glass is ___. Would you like some more water?",
+                "answers": [
+                  "empty"
+                ]
+              },
+              {
+                "text": "What ___ day! Let's go outside. (чудовий — 2 слова)",
+                "answers": [
+                  "a lovely"
+                ]
+              },
+              {
+                "text": "This bed is too ___. My back hurts every morning. (жорстке)",
+                "answers": [
+                  "hard"
+                ]
+              },
+              {
+                "text": "The street is so ___ that only one car can go through.",
+                "answers": [
+                  "narrow"
+                ]
+              },
+              {
+                "text": "His room is always ___: clothes and plates everywhere.",
+                "answers": [
+                  "messy"
+                ]
+              },
+              {
+                "text": "The food was ___! I couldn't eat it. (жахлива)",
+                "answers": [
+                  "awful",
+                  "terrible",
+                  "horrible"
+                ]
+              },
+              {
+                "text": "The building is really ___, but the flats inside are lovely. (негарна)",
+                "answers": [
+                  "ugly"
+                ]
+              },
+              {
+                "text": "We've got an old ___ table that my father made. (дерев'яний)",
+                "answers": [
+                  "wooden"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Прикметники",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Very, very small = ___.",
+                "options": [
+                  "tiny",
+                  "narrow",
+                  "light"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The opposite of 'clean' is ___.",
+                "options": [
+                  "dirty",
+                  "messy room",
+                  "empty"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Nothing inside — the fridge is ___.",
+                "options": [
+                  "empty",
+                  "full",
+                  "hard"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Протилежності",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай протилежності.",
+            "pairs": [
+              {
+                "left": "wide",
+                "right": "narrow"
+              },
+              {
+                "left": "huge",
+                "right": "tiny"
+              },
+              {
+                "left": "noisy",
+                "right": "quiet"
+              },
+              {
+                "left": "soft",
+                "right": "hard"
+              },
+              {
+                "left": "light",
+                "right": "dark"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "What a beautiful ___ from the window!",
+                "answers": [
+                  "view"
+                ]
+              },
+              {
+                "text": "Your new flat ___ great!",
+                "answers": [
+                  "looks"
+                ]
+              },
+              {
+                "text": "It's a ___ small, but it's OK.",
+                "answers": [
+                  "bit"
+                ]
+              },
+              {
+                "text": "In the photo I can ___ my grandparents.",
+                "answers": [
+                  "see"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Яка чудова кімната!",
+                "answers": [
+                  "What a lovely room!",
+                  "What a beautiful room!",
+                  "What a wonderful room!"
+                ]
+              },
+              {
+                "ua": "Квартира маленька, але затишна.",
+                "answers": [
+                  "The flat is small but cosy.",
+                  "The flat is small, but cosy.",
+                  "The apartment is small but cosy."
+                ]
+              },
+              {
+                "ua": "Вулиці дуже вузькі.",
+                "answers": [
+                  "The streets are very narrow."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Улюблене місце",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Опиши своє улюблене місце вдома (4 речення) з прикметниками й прийменниками місця.",
+            "target": "Common adjectives; place prepositions.",
+            "count": 4,
+            "examples": [
+              "My favourite place is the balcony.",
+              "It's small but very cosy."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Опиши фото чи кімнату",
+          "task": "Опиши фото з телефона або свою кімнату: що посередині, що ліворуч і праворуч, що на задньому плані, що під / над / між.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What's your favourite room at home?",
+            "What's in the middle of it?",
+            "What's on the walls?",
+            "Describe a photo on your phone.",
+            "What can you see in the background?"
+          ],
+          "useGrammar": [
+            "next to / between / opposite / under / above / behind",
+            "in the middle / in the corner / in the background"
+          ],
+          "useWords": [
+            "cosy",
+            "huge / tiny",
+            "It looks…",
+            "What a…!"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: describing a photo or a room.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What's your favourite room at home? What's in the middle of it? What's on the walls? Describe a photo on your phone. What can you see in the background?\n- Encourage me to use: next to / between / opposite / under / above / behind, in the middle / in the corner / in the background, and the words: cosy, huge / tiny, It looks…, What a…!.\n- Also try to make me use these phrases: It looks… | What a … ! | It's a bit… | I can see…\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (next to / between / opposite / under / above / behind, in the middle / in the corner / in the background)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Вітальня бабусі й дідуся",
+          "mode": "read",
+          "task": "Прочитай опис фото. Уяви кімнату.",
+          "textId": "photo60",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What's on the table?",
+                "options": [
+                  "a bowl of cherries",
+                  "family photos",
+                  "a TV"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where are the family photos?",
+                "options": [
+                  "above the sofa",
+                  "next to the window",
+                  "on the table"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where is the cat?",
+                "options": [
+                  "on the sofa",
+                  "under grandad's armchair",
+                  "in the kitchen"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What's in front of the window?",
+                "options": [
+                  "an armchair",
+                  "a small TV",
+                  "the fridge"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where is grandma?",
+                "options": [
+                  "between the door and the fridge",
+                  "on the sofa",
+                  "in the garden"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Прийменники в тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "___ the middle of the room",
+                "answers": [
+                  "In"
+                ]
+              },
+              {
+                "text": "___ the table, there's an old sofa",
+                "answers": [
+                  "Behind"
+                ]
+              },
+              {
+                "text": "His cat is sleeping ___ it",
+                "answers": [
+                  "under"
+                ]
+              },
+              {
+                "text": "___ the background, you can see the door",
+                "answers": [
+                  "In"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "прикметники: cosy, huge, tiny, messy, old-fashioned"
+          ]
+        }
+      ]
+    }
+  ]
+}

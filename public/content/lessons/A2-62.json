@@ -1,0 +1,629 @@
+{
+  "id": "A2-62",
+  "schemaVersion": 1,
+  "title": "Префікси",
+  "goal": "Тема слів: Префікси.",
+  "minutes": 35,
+  "texts": {
+    "transport": [
+      {
+        "text": "How do Europeans get around?"
+      },
+      {
+        "text": "A new study looked at how people in different European countries travel to work and school."
+      },
+      {
+        "text": "In the Netherlands, more than a quarter of all trips are by bike. Many Dutch people cycle to work in every weather — with a raincoat, of course!"
+      },
+      {
+        "text": "In big cities like Paris and London, most people go by metro or by bus. Driving in the city centre is slow and expensive, and parking is a nightmare."
+      },
+      {
+        "text": "In smaller towns and in the countryside, people usually travel by car. Public transport there is often unreliable — sometimes there's only one bus an hour."
+      },
+      {
+        "text": "And on foot? Walking is most popular in southern Europe, where the weather is warm and cities are compact. In Spain, many people walk to work."
+      },
+      {
+        "text": "The study also found that people who cycle or walk are happier with their journey than people who drive. Maybe it's time to try something new?"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай прийменники руху.",
+            "items": [
+              {
+                "q": "Go ___ the bridge.",
+                "options": [
+                  "across",
+                  "through"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Go ___ the park.",
+                "options": [
+                  "through",
+                  "across"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There's a problem ___ my phone.",
+                "options": [
+                  "with",
+                  "of"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can you tell me the ___ to the station?",
+                "options": [
+                  "way",
+                  "road"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: префікси",
+          "source": "English Vocabulary in Use: Elementary — Unit 58 Prefixes",
+          "groups": [
+            {
+              "title": "un- = не",
+              "words": [
+                {
+                  "en": "unhappy / unfriendly",
+                  "ua": "нещасний / непривітний",
+                  "example": "The waiter was very unfriendly.",
+                  "exampleUa": "Офіціант був дуже непривітний.",
+                  "core": true
+                },
+                {
+                  "en": "unusual / unknown",
+                  "ua": "незвичайний / невідомий",
+                  "example": "It's unusual to see snow in May.",
+                  "exampleUa": "Сніг у травні — незвично.",
+                  "core": true
+                },
+                {
+                  "en": "unreliable",
+                  "ua": "ненадійний",
+                  "example": "The buses here are unreliable.",
+                  "exampleUa": "Автобуси тут ненадійні."
+                },
+                {
+                  "en": "untidy / unlucky",
+                  "ua": "неохайний / невдалий, нещасливий",
+                  "example": "I'm so unlucky!",
+                  "exampleUa": "Мені так не щастить!",
+                  "core": true
+                },
+                {
+                  "en": "unlock / undo",
+                  "ua": "відімкнути / скасувати",
+                  "example": "Can you unlock the door?",
+                  "exampleUa": "Можеш відімкнути двері?"
+                }
+              ]
+            },
+            {
+              "title": "in- / im- / il- / ir- = не",
+              "words": [
+                {
+                  "en": "impossible",
+                  "ua": "неможливий",
+                  "example": "Parking here is impossible.",
+                  "exampleUa": "Припаркуватися тут неможливо.",
+                  "core": true
+                },
+                {
+                  "en": "impolite / impatient",
+                  "ua": "неввічливий / нетерплячий",
+                  "example": "Don't be so impatient!",
+                  "exampleUa": "Не будь таким нетерплячим!",
+                  "core": true
+                },
+                {
+                  "en": "incorrect / informal",
+                  "ua": "неправильний / неформальний",
+                  "example": "This answer is incorrect.",
+                  "exampleUa": "Ця відповідь неправильна."
+                },
+                {
+                  "en": "illegal",
+                  "ua": "незаконний",
+                  "example": "It's illegal to park here.",
+                  "exampleUa": "Тут паркуватися незаконно.",
+                  "core": true
+                },
+                {
+                  "en": "irregular",
+                  "ua": "неправильний (дієслово)",
+                  "example": "'Go' is an irregular verb.",
+                  "exampleUa": "«Go» — неправильне дієслово."
+                }
+              ]
+            },
+            {
+              "title": "dis- / mis-",
+              "words": [
+                {
+                  "en": "dislike",
+                  "ua": "не любити",
+                  "example": "I dislike cold weather.",
+                  "exampleUa": "Я не люблю холодну погоду.",
+                  "core": true
+                },
+                {
+                  "en": "disagree",
+                  "ua": "не погоджуватися",
+                  "example": "I disagree with you.",
+                  "exampleUa": "Я з тобою не згоден.",
+                  "core": true
+                },
+                {
+                  "en": "disappear",
+                  "ua": "зникнути",
+                  "example": "My keys disappeared!",
+                  "exampleUa": "Мої ключі зникли!",
+                  "core": true
+                },
+                {
+                  "en": "misunderstand",
+                  "ua": "неправильно зрозуміти",
+                  "example": "Sorry, I misunderstood you.",
+                  "exampleUa": "Вибач, я тебе неправильно зрозумів.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "re- / ex- / over-",
+              "words": [
+                {
+                  "en": "redo / rewrite / rebuild",
+                  "ua": "переробити / переписати / відбудувати",
+                  "example": "I had to rewrite the email.",
+                  "exampleUa": "Довелося переписати лист.",
+                  "core": true
+                },
+                {
+                  "en": "reuse / recycle",
+                  "ua": "використати знову / переробити",
+                  "example": "We reuse plastic bags.",
+                  "exampleUa": "Ми знову використовуємо пакети.",
+                  "core": true
+                },
+                {
+                  "en": "ex-wife / ex-boss",
+                  "ua": "колишня дружина / колишній начальник",
+                  "example": "My ex-boss lives in Oslo.",
+                  "exampleUa": "Мій колишній начальник живе в Осло."
+                },
+                {
+                  "en": "oversleep / overeat",
+                  "ua": "проспати / переїсти",
+                  "example": "I overslept and missed the bus.",
+                  "exampleUa": "Я проспав і запізнився на автобус.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "That's impossible!",
+                  "ua": "Це неможливо!",
+                  "example": "Ten kilometres in 20 minutes? That's impossible!",
+                  "exampleUa": "Десять кілометрів за 20 хвилин? Неможливо!"
+                },
+                {
+                  "en": "I'm afraid I disagree.",
+                  "ua": "Боюся, я не згоден.",
+                  "example": "I'm afraid I disagree with you.",
+                  "exampleUa": "Боюся, я з тобою не згоден.",
+                  "core": true
+                },
+                {
+                  "en": "How unlucky!",
+                  "ua": "От невдача!",
+                  "example": "You missed it by one minute? How unlucky!",
+                  "exampleUa": "Запізнився на хвилину? От невдача!"
+                },
+                {
+                  "en": "Sorry, I misunderstood.",
+                  "ua": "Вибач, я неправильно зрозумів.",
+                  "example": "Oh, Friday? Sorry, I misunderstood.",
+                  "exampleUa": "А, п'ятниця? Вибач, я неправильно зрозумів."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "It's ___ to park here. You'll have to pay a fine. (незаконно)",
+                "answers": [
+                  "illegal"
+                ]
+              },
+              {
+                "text": "I'm sorry, I ___ you. I thought you said Tuesday. (неправильно зрозумів)",
+                "answers": [
+                  "misunderstood"
+                ]
+              },
+              {
+                "text": "We often ___ about films, but we're still friends. (не погоджуємося)",
+                "answers": [
+                  "disagree"
+                ]
+              },
+              {
+                "text": "My keys have ___ again! They were here a minute ago. (зникли)",
+                "answers": [
+                  "disappeared"
+                ]
+              },
+              {
+                "text": "It's ___ to finish this in one day. We need at least three. (неможливо)",
+                "answers": [
+                  "impossible"
+                ]
+              },
+              {
+                "text": "I missed the bus because I ___. (проспав)",
+                "answers": [
+                  "overslept"
+                ]
+              },
+              {
+                "text": "It's very ___ to see snow here in May. (незвично)",
+                "answers": [
+                  "unusual"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Префікси",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "Not possible = ___.",
+                "options": [
+                  "impossible",
+                  "unpossible",
+                  "dispossible"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Not friendly = ___.",
+                "options": [
+                  "unfriendly",
+                  "infriendly",
+                  "disfriendly"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Not agree = ___.",
+                "options": [
+                  "disagree",
+                  "unagree",
+                  "inagree"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Write again = ___.",
+                "options": [
+                  "rewrite",
+                  "overwrite",
+                  "exwrite"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Префікси",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "illegal",
+                "right": "незаконний"
+              },
+              {
+                "left": "disappear",
+                "right": "зникнути"
+              },
+              {
+                "left": "misunderstand",
+                "right": "неправильно зрозуміти"
+              },
+              {
+                "left": "oversleep",
+                "right": "проспати"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Утвори слово",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Додай префікс до слова в дужках.",
+            "items": [
+              {
+                "text": "Don't be so ___! (patient)",
+                "answers": [
+                  "impatient"
+                ]
+              },
+              {
+                "text": "My room is always ___. (tidy)",
+                "answers": [
+                  "untidy"
+                ]
+              },
+              {
+                "text": "I ___ and missed the train. (slept — over)",
+                "answers": [
+                  "overslept"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Це неможливо!",
+                "answers": [
+                  "That's impossible!",
+                  "It's impossible!",
+                  "That is impossible!"
+                ]
+              },
+              {
+                "ua": "Боюся, я не згоден.",
+                "answers": [
+                  "I'm afraid I disagree.",
+                  "I am afraid I disagree."
+                ]
+              },
+              {
+                "ua": "Вибач, я неправильно зрозумів.",
+                "answers": [
+                  "Sorry, I misunderstood.",
+                  "Sorry, I misunderstood you."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Слова з префіксами",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення зі словами з префіксами: що для тебе неможливо, що ти не любиш (dislike), коли ти проспав, з чим не згоден.",
+            "target": "Prefixes un- / im- / dis- / re- / over-.",
+            "count": 4,
+            "examples": [
+              "It's impossible to find parking in my street.",
+              "I dislike getting up early."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Як я подорожую",
+          "task": "Розкажи, як ти добираєшся на роботу й подорожуєш (by bus, on foot, by train), з ким (with), що робиш у дорозі, про що говориш (about).",
+          "duration": "1–2 хв",
+          "questions": [
+            "How do you get to work?",
+            "Do you prefer travelling by train or by car?",
+            "What do you do on the bus or train?",
+            "Who do you usually travel with?",
+            "Is public transport reliable where you live?"
+          ],
+          "useGrammar": [
+            "by / on / with / about"
+          ],
+          "useWords": [
+            "unreliable",
+            "impossible",
+            "disagree",
+            "reuse"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: how I travel and what I talk about.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: How do you get to work? Do you prefer travelling by train or by car? What do you do on the bus or train? Who do you usually travel with? Is public transport reliable where you live?\n- Encourage me to use: by / on / with / about, and the words: unreliable, impossible, disagree, reuse.\n- Also try to make me use these phrases: That's impossible! | I'm afraid I disagree. | How unlucky! | Sorry, I misunderstood.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (by / on / with / about)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Як пересуваються європейці",
+          "mode": "read",
+          "task": "Прочитай статтю. Хто щасливіший у дорозі?",
+          "textId": "transport",
+          "showTranscript": true,
+          "before": "Як ти добираєшся на роботу чи навчання?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Which country cycles the most?",
+                "options": [
+                  "Spain",
+                  "the Netherlands",
+                  "France"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How do most people in Paris and London travel?",
+                "options": [
+                  "by car",
+                  "by metro or bus",
+                  "by bike"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why do people in the countryside use cars?",
+                "options": [
+                  "Public transport is unreliable.",
+                  "They like driving.",
+                  "It's cheaper."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where is walking most popular?",
+                "options": [
+                  "northern Europe",
+                  "southern Europe",
+                  "the UK"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who is happier with their journey?",
+                "options": [
+                  "drivers",
+                  "people who cycle or walk",
+                  "bus passengers"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "by / on / with у тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "trips are ___ bike",
+                "answers": [
+                  "by"
+                ]
+              },
+              {
+                "text": "___ a raincoat, of course",
+                "answers": [
+                  "with"
+                ]
+              },
+              {
+                "text": "And ___ foot?",
+                "answers": [
+                  "on"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "префікси: un-, im-, dis-, re-, over-"
+          ]
+        }
+      ]
+    }
+  ]
+}

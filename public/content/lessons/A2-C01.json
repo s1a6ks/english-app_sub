@@ -1,0 +1,202 @@
+{
+  "id": "A2-C01",
+  "schemaVersion": 1,
+  "title": "Перевірка етапу 1",
+  "goal": "Перевірка етапу 1",
+  "minutes": 5,
+  "texts": {},
+  "steps": [
+    {
+      "id": "test",
+      "kind": "test",
+      "title": "Перевірка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t0",
+          "title": "Перевірка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Це змішаний тест на все, що ми пройшли на цьому етапі: непряма мова, форми дієслова, to чи -ing, want somebody to, мета дії.\n\nМета — побачити, що вже легко, а що варто повторити. Якщо менше — подивись, у якій темі помилки, і повтори відповідну частину граматики."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Порада: не поспішай і не підглядай у теорію. Тест показує, що вже засвоєно, а що треба закріпити."
+            }
+          ],
+          "source": "Units 50–54 · Vocabulary Units 5–7"
+        },
+        {
+          "type": "exercise",
+          "id": "t1",
+          "title": "Тест: граматика",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "\"I'm hungry.\" → He said he ___ hungry.",
+                "options": [
+                  "were",
+                  "was",
+                  "be"
+                ],
+                "answer": 1,
+                "explain": "Unit 50. Без зсуву теж можна, якщо це досі правда — але тут тренуємо зсув."
+              },
+              {
+                "q": "She ___ me that she was busy.",
+                "options": [
+                  "said",
+                  "told"
+                ],
+                "answer": 1,
+                "explain": "Unit 50"
+              },
+              {
+                "q": "I can ___ a car.",
+                "options": [
+                  "drive",
+                  "to drive",
+                  "driving"
+                ],
+                "answer": 0,
+                "explain": "Unit 51"
+              },
+              {
+                "q": "They're ___ dinner now.",
+                "options": [
+                  "have",
+                  "having",
+                  "to have"
+                ],
+                "answer": 1,
+                "explain": "Unit 51"
+              },
+              {
+                "q": "I enjoy ___ new people.",
+                "options": [
+                  "to meet",
+                  "meeting"
+                ],
+                "answer": 1,
+                "explain": "Unit 52"
+              },
+              {
+                "q": "We decided ___ a taxi.",
+                "options": [
+                  "to take",
+                  "taking"
+                ],
+                "answer": 0,
+                "explain": "Unit 52"
+              },
+              {
+                "q": "I want ___ me with my homework.",
+                "options": [
+                  "that you help",
+                  "you to help",
+                  "you help"
+                ],
+                "answer": 1,
+                "explain": "Unit 53"
+              },
+              {
+                "q": "He told me ___ worry.",
+                "options": [
+                  "not to",
+                  "don't"
+                ],
+                "answer": 0,
+                "explain": "Unit 53"
+              },
+              {
+                "q": "I went to the shop ___ some bread.",
+                "options": [
+                  "to buy",
+                  "for buy"
+                ],
+                "answer": 0,
+                "explain": "Unit 54"
+              },
+              {
+                "q": "Let's go out ___ a drink.",
+                "options": [
+                  "to",
+                  "for"
+                ],
+                "answer": 1,
+                "explain": "Unit 54"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t2",
+          "title": "Тест: лексика Units 5–7",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "— What does he look ___? — He's tall and slim.",
+                "answers": [
+                  "like"
+                ]
+              },
+              {
+                "text": "He never helps at home. He's so ___.",
+                "answers": [
+                  "lazy"
+                ]
+              },
+              {
+                "text": "I have a sore ___, so I can't sing.",
+                "answers": [
+                  "throat"
+                ]
+              },
+              {
+                "text": "You should take these tablets twice a ___.",
+                "answers": [
+                  "day"
+                ]
+              },
+              {
+                "text": "I'm afraid ___ flying.",
+                "answers": [
+                  "of"
+                ]
+              },
+              {
+                "text": "I'm very ___ of my son — he passed all his exams!",
+                "answers": [
+                  "proud"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "побачити, що вже легко, а що варто повторити",
+            "виконати завдання у форматі іспиту A2 Key"
+          ]
+        }
+      ]
+    }
+  ]
+}

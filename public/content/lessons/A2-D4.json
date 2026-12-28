@@ -1,0 +1,787 @@
+{
+  "id": "A2-D4",
+  "schemaVersion": 1,
+  "title": "Діагностика 4: Units 36–49",
+  "goal": "Перевірити used to, there is, питання й пройти лексику Unit 4 (одяг); написати About me.",
+  "minutes": 90,
+  "texts": {
+    "shop": [
+      {
+        "speaker": "Assistant",
+        "voice": "airy",
+        "text": "Hi there. Can I help you?"
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "Yes, I'm looking for a warm jacket for the winter."
+      },
+      {
+        "speaker": "Assistant",
+        "voice": "airy",
+        "text": "What size are you?"
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "Medium, I think."
+      },
+      {
+        "speaker": "Assistant",
+        "voice": "airy",
+        "text": "How about this one? It's very warm, and it's on sale this week."
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "I like the colour. Can I try it on?"
+      },
+      {
+        "speaker": "Assistant",
+        "voice": "airy",
+        "text": "Of course. The changing rooms are over there."
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "Hmm… it's a bit small. Have you got it in large?"
+      },
+      {
+        "speaker": "Assistant",
+        "voice": "airy",
+        "text": "Yes, here you are."
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "That's perfect. How much is it?"
+      },
+      {
+        "speaker": "Assistant",
+        "voice": "airy",
+        "text": "It was ninety-nine euros, but today it's seventy."
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "Great, I'll take it. Can I pay by card?"
+      },
+      {
+        "speaker": "Assistant",
+        "voice": "airy",
+        "text": "Sure. Would you like a bag?"
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "No, thanks. I'll wear it now — it's freezing outside!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "grammar",
+      "kind": "test",
+      "title": "Діагностика",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "d0",
+          "title": "Як проходить діагностика",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Мета діагностики — **не вивчати заново**, а перевірити, що з граматики Units 1–49 вже засвоєно.\n\nСьогодні два тести: T7 (Units 36–42) і T8 (Units 43–49). У кожному — **10 завдань** на розуміння і **5 власних речень**.\n\nПісля тестів побачиш результат по кожному: **добре засвоєно**, **потрібне закріплення** або **потрібне повторне опрацювання**."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Не підглядай у книгу й не поспішай. Помилки — це добре: вони показують, до яких юнітів повернутися. Неправильні відповіді можна одразу додати в журнал помилок."
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "t7a",
+          "title": "Тест T7: вибір",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Units 36–42 · used to, there is/are/was/were, it, короткі відповіді, so/neither, too/either. Обери правильний варіант. Не підглядай у книгу — тест показує, що вже засвоєно.",
+            "items": [
+              {
+                "q": "I ___ live in Kharkiv, but now I live in Stockholm.",
+                "options": [
+                  "used to",
+                  "use to",
+                  "was used to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ a bank near here?",
+                "options": [
+                  "Is there",
+                  "Are there",
+                  "Has it"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ any shops in your village?",
+                "options": [
+                  "Are there",
+                  "Is there",
+                  "Have"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There ___ a lot of people at the party yesterday.",
+                "options": [
+                  "were",
+                  "was",
+                  "had"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___'s cold today.",
+                "options": [
+                  "It",
+                  "There",
+                  "This"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— I'm hungry. — So ___ I.",
+                "options": [
+                  "am",
+                  "do",
+                  "have"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— I don't like coffee. — Neither ___ I.",
+                "options": [
+                  "do",
+                  "am",
+                  "don't"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— Are you tired? — Yes, I ___.",
+                "options": [
+                  "am",
+                  "do",
+                  "is"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t7b",
+          "title": "Тест T7: впиши",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Units 36–42. Впиши пропущене слово або форму.",
+            "items": [
+              {
+                "text": "I'm not Swedish, and my wife isn't Swedish ___.",
+                "answers": [
+                  "either"
+                ]
+              },
+              {
+                "text": "— She can't drive. — Neither ___ I.",
+                "answers": [
+                  "can"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t7c",
+          "title": "Тест T7: власні речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши 5 речень самостійно.",
+            "task": "Напиши 5 речень: що ти робив раніше, а тепер не робиш (used to), що є і чого немає у твоєму місті (there is/are), і дві короткі відповіді-реакції (So do I / Neither am I).",
+            "target": "used to, there is/are/was/were, short answers, so/neither + auxiliary.",
+            "count": 5,
+            "examples": [
+              "I used to play football every day.",
+              "There isn't a cinema in my village."
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t8a",
+          "title": "Тест T8: вибір",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Units 43–49 · заперечення, питання (who/what/which/how), How long does it take, Do you know where…. Обери правильний варіант. Не підглядай у книгу — тест показує, що вже засвоєно.",
+            "items": [
+              {
+                "q": "She ___ like fish.",
+                "options": [
+                  "doesn't",
+                  "don't",
+                  "isn't"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ you see Anna yesterday?",
+                "options": [
+                  "Did",
+                  "Were",
+                  "Have"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who ___ you this present?",
+                "options": [
+                  "gave",
+                  "did give",
+                  "did gave"
+                ],
+                "answer": 0,
+                "explain": "Питання до підмета — без did."
+              },
+              {
+                "q": "Who ___ you call last night?",
+                "options": [
+                  "did",
+                  "do",
+                  "were"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What is the weather ___ today?",
+                "options": [
+                  "like",
+                  "as",
+                  "how"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ is it from here to the station?",
+                "options": [
+                  "How far",
+                  "How long",
+                  "How much"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How long ___ to get to work?",
+                "options": [
+                  "does it take",
+                  "takes it",
+                  "is it taking"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Do you know where ___?",
+                "options": [
+                  "she lives",
+                  "does she live",
+                  "lives she"
+                ],
+                "answer": 0,
+                "explain": "Непряме питання — прямий порядок слів."
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t8b",
+          "title": "Тест T8: впиши",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Units 43–49. Впиши пропущене слово або форму.",
+            "items": [
+              {
+                "text": "___ colour do you prefer, red or blue?",
+                "answers": [
+                  "Which"
+                ]
+              },
+              {
+                "text": "I don't know what time the film ___ (start).",
+                "answers": [
+                  "starts"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t8c",
+          "title": "Тест T8: власні речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши 5 речень самостійно.",
+            "task": "Напиши 5 питань: два звичайні (Did you…? Where do…?), одне з Who як підметом (Who lives…?), одне How long does it take…?, одне непряме (Do you know where…?).",
+            "target": "Questions: auxiliaries, subject/object questions, how long does it take, indirect questions.",
+            "count": 5,
+            "examples": [
+              "Who made this cake?",
+              "How long does it take to get to the airport?",
+              "Do you know where the station is?"
+            ]
+          }
+        },
+        {
+          "type": "testReport",
+          "id": "rep",
+          "title": "Результат діагностики",
+          "tests": [
+            {
+              "title": "Тест T7",
+              "units": "Units 36–42",
+              "parts": [
+                "grammar.t7a",
+                "grammar.t7b",
+                "grammar.t7c"
+              ]
+            },
+            {
+              "title": "Тест T8",
+              "units": "Units 43–49",
+              "parts": [
+                "grammar.t8a",
+                "grammar.t8b",
+                "grammar.t8c"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: одяг",
+          "groups": [
+            {
+              "title": "Одяг",
+              "words": [
+                {
+                  "en": "clothes",
+                  "ua": "одяг",
+                  "example": "I need some new clothes.",
+                  "exampleUa": "Мені потрібен новий одяг.",
+                  "note": "Тільки множина: clothes are."
+                },
+                {
+                  "en": "wear",
+                  "ua": "носити (бути вдягненим)",
+                  "collocation": "wear a jacket, wear glasses",
+                  "example": "She always wears jeans.",
+                  "exampleUa": "Вона завжди носить джинси.",
+                  "note": "wear – wore – worn"
+                },
+                {
+                  "en": "put on / take off",
+                  "ua": "вдягнути / зняти",
+                  "collocation": "put on your coat, take off your shoes",
+                  "example": "Take off your shoes, please.",
+                  "exampleUa": "Зніми взуття, будь ласка."
+                },
+                {
+                  "en": "get dressed",
+                  "ua": "одягатися",
+                  "example": "I get dressed after breakfast.",
+                  "exampleUa": "Я одягаюся після сніданку."
+                },
+                {
+                  "en": "try on",
+                  "ua": "приміряти",
+                  "collocation": "try it on",
+                  "example": "Can I try this jacket on?",
+                  "exampleUa": "Можна приміряти цю куртку?"
+                },
+                {
+                  "en": "jacket / coat",
+                  "ua": "куртка, піджак / пальто",
+                  "example": "It's cold — wear your coat.",
+                  "exampleUa": "Холодно — вдягни пальто."
+                },
+                {
+                  "en": "jumper / sweater",
+                  "ua": "светр",
+                  "example": "She's wearing a warm jumper.",
+                  "exampleUa": "На ній теплий светр."
+                },
+                {
+                  "en": "trousers / jeans",
+                  "ua": "штани / джинси",
+                  "collocation": "a pair of trousers",
+                  "example": "These jeans are too big.",
+                  "exampleUa": "Ці джинси завеликі.",
+                  "note": "Завжди множина: these jeans."
+                },
+                {
+                  "en": "shirt / T-shirt",
+                  "ua": "сорочка / футболка",
+                  "example": "He wears a white shirt to work.",
+                  "exampleUa": "Він носить на роботу білу сорочку."
+                },
+                {
+                  "en": "dress / skirt",
+                  "ua": "сукня / спідниця",
+                  "example": "She bought a red dress for the wedding.",
+                  "exampleUa": "Вона купила червону сукню на весілля."
+                },
+                {
+                  "en": "shoes / trainers / boots",
+                  "ua": "туфлі / кросівки / черевики",
+                  "example": "I run in my old trainers.",
+                  "exampleUa": "Я бігаю в старих кросівках."
+                },
+                {
+                  "en": "socks",
+                  "ua": "шкарпетки",
+                  "example": "I need some warm socks.",
+                  "exampleUa": "Мені потрібні теплі шкарпетки."
+                },
+                {
+                  "en": "hat / scarf / gloves",
+                  "ua": "шапка / шарф / рукавички",
+                  "example": "Don't forget your hat and gloves.",
+                  "exampleUa": "Не забудь шапку й рукавички."
+                },
+                {
+                  "en": "a pair of",
+                  "ua": "пара (чогось)",
+                  "collocation": "a pair of shoes / jeans / glasses",
+                  "example": "I bought a pair of boots.",
+                  "exampleUa": "Я купив пару черевиків."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "v1",
+          "title": "Одяг",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "It's cold. ___ your coat.",
+                "options": [
+                  "Put on",
+                  "Wear",
+                  "Try on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She always ___ jeans to work.",
+                "options": [
+                  "wears",
+                  "puts on",
+                  "tries on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can I ___ this dress? Where's the changing room?",
+                "options": [
+                  "try on",
+                  "take off",
+                  "get dressed"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I bought a new ___ of trainers.",
+                "options": [
+                  "pair",
+                  "two",
+                  "set"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vf",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова теми.",
+            "task": "Напиши 3 речення: що ти носиш на роботу, що у вихідні й що вдягаєш узимку.",
+            "target": "Topic vocabulary from the unit; present and past simple.",
+            "count": 3,
+            "examples": [
+              "At work I wear a shirt and trousers.",
+              "At the weekend I usually wear jeans and trainers."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Що я ношу",
+          "task": "Розкажи, що ти носиш на роботі, у вихідні й на свята. Що ти носив раніше, а тепер ні (used to)? Що купив останнім часом?",
+          "duration": "1 хв",
+          "questions": [
+            "What do you usually wear at work?",
+            "What do you wear at the weekend?",
+            "What did you use to wear when you were a teenager?",
+            "When did you last buy some clothes?",
+            "Do you like shopping for clothes?"
+          ],
+          "useGrammar": [
+            "present simple",
+            "used to",
+            "past simple"
+          ],
+          "useWords": [
+            "wear",
+            "put on",
+            "try on",
+            "a pair of"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: what I wear at work, at the weekend and on special occasions.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What do you usually wear at work? What do you wear at the weekend? What did you use to wear when you were a teenager? When did you last buy some clothes? Do you like shopping for clothes?\n- Encourage me to use: present simple, used to, past simple, and the words: wear, put on, try on, a pair of.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (present simple, used to, past simple)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "У магазині одягу: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Що купує покупець?",
+          "textId": "shop",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What is the customer looking for?",
+                "options": [
+                  "a warm jacket",
+                  "a pair of boots",
+                  "a summer dress"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What is the problem with the first one?",
+                "options": [
+                  "the colour",
+                  "it's a bit small",
+                  "the price"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How much does the customer pay?",
+                "options": [
+                  "€99",
+                  "€70",
+                  "€90"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How does the customer pay?",
+                "options": [
+                  "in cash",
+                  "by card",
+                  "he doesn't pay"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why doesn't the customer want a bag?",
+                "options": [
+                  "He's going to wear it now.",
+                  "He has a bag.",
+                  "Bags cost extra."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди фрази, корисні в магазині.",
+          "textId": "shop",
+          "showTranscript": true
+        },
+        {
+          "type": "words",
+          "id": "l4",
+          "title": "Корисні фрази в магазині",
+          "words": [
+            {
+              "en": "Can I help you?",
+              "ua": "Вам допомогти?",
+              "example": "Hi there. Can I help you?",
+              "exampleUa": "Добрий день. Вам допомогти?"
+            },
+            {
+              "en": "I'm looking for…",
+              "ua": "Я шукаю…",
+              "example": "I'm looking for a warm jacket.",
+              "exampleUa": "Я шукаю теплу куртку."
+            },
+            {
+              "en": "What size are you?",
+              "ua": "Який у вас розмір?",
+              "example": "— What size are you? — Medium.",
+              "exampleUa": "— Який розмір? — Середній."
+            },
+            {
+              "en": "on sale",
+              "ua": "зі знижкою",
+              "example": "It's on sale this week.",
+              "exampleUa": "Цього тижня зі знижкою."
+            },
+            {
+              "en": "Have you got it in…?",
+              "ua": "У вас є такий у… (розмірі/кольорі)?",
+              "example": "Have you got it in large?",
+              "exampleUa": "У вас є такий у великому розмірі?"
+            },
+            {
+              "en": "I'll take it.",
+              "ua": "Я візьму.",
+              "example": "That's perfect. I'll take it.",
+              "exampleUa": "Ідеально. Я візьму."
+            }
+          ]
+        },
+        {
+          "type": "shadowing",
+          "id": "l5",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "I'm looking for a warm jacket."
+            },
+            {
+              "text": "Can I try it on?"
+            },
+            {
+              "text": "Have you got it in large?"
+            },
+            {
+              "text": "I'll take it. Can I pay by card?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Письмо: About me",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "e1",
+          "title": "About me",
+          "exercise": {
+            "kind": "essay",
+            "instruction": "Перша письмова робота — стартова точка, з якою ти порівнюватимеш свої тексти наприкінці програми.",
+            "task": "Напиши про себе приблизно 60 слів:\n\n• хто ти, звідки, де живеш зараз;\n• твоя родина;\n• твоя робота або навчання;\n• що любиш робити у вільний час;\n• навіщо вчиш англійську.",
+            "level": "A2",
+            "words": {
+              "min": 50,
+              "max": 75
+            },
+            "checklist": [
+              "усі 5 пунктів завдання",
+              "речення з’єднані: and, but, because",
+              "різні часи там, де потрібно",
+              "приблизно 60 слів"
+            ],
+            "useLanguage": [
+              "I'm from…",
+              "I live in…",
+              "I work as…",
+              "In my free time I…",
+              "I'm learning English because…"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "з'ясувати рівень з T7 (Units 36–42) і T8 (Units 43–49)",
+            "переглянути результати всіх восьми тестів і позначити юніти для закріплення",
+            "налаштувати повторення слів у словнику (позначка «Вчу»)",
+            "написати About me — стартову роботу"
+          ]
+        }
+      ]
+    }
+  ]
+}

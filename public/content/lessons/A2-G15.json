@@ -1,0 +1,2296 @@
+{
+  "id": "A2-G15",
+  "schemaVersion": 1,
+  "title": "Сталі прийменники, фразові дієслова",
+  "goal": "Які прийменники йдуть у парі зі словами і як працюють фразові дієслова.",
+  "minutes": 70,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u62",
+      "kind": "grammar",
+      "title": "by / with",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "by і on: транспорт",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Транспорт — без артикля після **by**: **by** car, **by** bus, **by** train, **by** plane, **by** bike. Пішки — **on foot**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "by (як?)",
+                "in / on (де саме?)"
+              ],
+              "rows": [
+                [
+                  "I go to work **by** bus.",
+                  "I read **on** the bus."
+                ],
+                [
+                  "We travelled **by** train.",
+                  "We met **on** the train."
+                ],
+                [
+                  "She came **by** car.",
+                  "She's **in** the car."
+                ],
+                [
+                  "—",
+                  "**on** foot (пішки)"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "З **my / the / a** — вже не by: by car, але **in my car**; by bus, але **on the 8:15 bus**."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 111"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "by — ще значення",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "by",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "автор (ким?)",
+                  "a book **by** Orwell, a song **by** Adele, a painting **by** Van Gogh"
+                ],
+                [
+                  "біля",
+                  "Sit **by** the window. a house **by** the sea"
+                ],
+                [
+                  "до (не пізніше)",
+                  "Finish it **by** Friday."
+                ],
+                [
+                  "як? (спосіб)",
+                  "pay **by** card, send **by** email"
+                ],
+                [
+                  "by + -self",
+                  "**by** myself (сам)"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "This song is **by** my favourite band.",
+                  "ua": "Цю пісню виконує мій улюблений гурт."
+                },
+                {
+                  "en": "Can I pay **by** card?",
+                  "ua": "Можна оплатити карткою?"
+                },
+                {
+                  "en": "Please send it **by** Friday.",
+                  "ua": "Будь ласка, надішліть до п'ятниці."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**by** Friday — не пізніше п'ятниці (дедлайн). **until** Friday — весь час до п'ятниці: I'm here **until** Friday. І ще: **pay by card** — стандарт, але **pay with a card** у магазинах теж почуєш, це не помилка."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "with, without, about",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Прийменник",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**with**",
+                  "з (разом, за допомогою)",
+                  "I live **with** my parents. Cut it **with** a knife."
+                ],
+                [
+                  "**with**",
+                  "з (який має)",
+                  "a girl **with** long hair, a room **with** a view"
+                ],
+                [
+                  "**without**",
+                  "без",
+                  "coffee **without** sugar"
+                ],
+                [
+                  "**about**",
+                  "про",
+                  "a film **about** a dog; talk **about** the weather"
+                ],
+                [
+                  "**on**",
+                  "на тему (офіційно)",
+                  "a book **on** history, a lecture **on** climate"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Who's the man **with** the beard?",
+                  "ua": "Хто той чоловік з бородою?"
+                },
+                {
+                  "en": "I can't live **without** coffee.",
+                  "ua": "Я не можу жити без кави."
+                },
+                {
+                  "en": "What's the film **about**?",
+                  "ua": "Про що фільм?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "by the bus",
+                  "right": "**by** bus",
+                  "why": "by + транспорт — без the."
+                },
+                {
+                  "wrong": "by foot",
+                  "right": "**on** foot",
+                  "why": "Пішки — on foot."
+                },
+                {
+                  "wrong": "a book of Orwell",
+                  "right": "a book **by** Orwell",
+                  "why": "Автор — by."
+                },
+                {
+                  "wrong": "Finish it until Friday. (не пізніше)",
+                  "right": "Finish it **by** Friday.",
+                  "why": "Дедлайн — by; until — весь час до."
+                },
+                {
+                  "wrong": "a girl in long hair",
+                  "right": "a girl **with** long hair",
+                  "why": "Риса — with."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "by car / bus / train / plane / bike; **on foot**",
+                "in my car, on the bus — з артиклем уже не by",
+                "by — автор, біля, до (дедлайн), спосіб: by card",
+                "with — з; without — без; about — про"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "by, on, with, about",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери прийменник.",
+            "items": [
+              {
+                "q": "I go to work ___ bus.",
+                "options": [
+                  "by",
+                  "on",
+                  "with"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We came ___ foot.",
+                "options": [
+                  "on",
+                  "by",
+                  "with"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I read ___ the bus.",
+                "options": [
+                  "on",
+                  "by",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "This song is ___ my favourite band.",
+                "options": [
+                  "by",
+                  "of",
+                  "from"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can I pay ___ card?",
+                "options": [
+                  "by",
+                  "with",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who's the girl ___ long hair?",
+                "options": [
+                  "with",
+                  "in",
+                  "by"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What's the film ___?",
+                "options": [
+                  "about",
+                  "of",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Please send it ___ Friday. (не пізніше)",
+                "options": [
+                  "by",
+                  "until",
+                  "on"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: День без машини",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "My car broke down, so I went to work ___ bus.",
+                "answers": [
+                  "by"
+                ]
+              },
+              {
+                "text": "In the evening I came home ___ foot.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "I was walking ___ my colleague Sara. (з)",
+                "answers": [
+                  "with"
+                ]
+              },
+              {
+                "text": "She was reading a book ___ a woman who lived alone on an island. (про)",
+                "answers": [
+                  "about"
+                ]
+              },
+              {
+                "text": "It was written ___ a Finnish author.",
+                "answers": [
+                  "by"
+                ]
+              },
+              {
+                "text": "We went into a café, but they didn't let us pay ___ card.",
+                "answers": [
+                  "by",
+                  "with"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "We're going to Finland with ferry.",
+                "answers": [
+                  "We're going to Finland by ferry."
+                ],
+                "explain": "транспорт — by"
+              },
+              {
+                "wrong": "I cut the bread by an old knife.",
+                "answers": [
+                  "I cut the bread with an old knife."
+                ],
+                "explain": "інструмент — with"
+              },
+              {
+                "wrong": "This picture was painted from my grandmother.",
+                "answers": [
+                  "This picture was painted by my grandmother."
+                ],
+                "explain": "автор — by"
+              },
+              {
+                "wrong": "She left the house without say goodbye.",
+                "answers": [
+                  "She left the house without saying goodbye."
+                ],
+                "explain": "without + -ing"
+              },
+              {
+                "wrong": "Did you go there by your friend's car?",
+                "answers": [
+                  "Did you go there in your friend's car?"
+                ],
+                "explain": "чия машина — in"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Він відчинив двері ногою, бо руки були зайняті.",
+                "answers": [
+                  "He opened the door with his foot because his hands were full.",
+                  "He opened the door with his foot because his hands were busy."
+                ]
+              },
+              {
+                "ua": "Ми сперечалися про гроші весь вечір.",
+                "answers": [
+                  "We argued about money all evening.",
+                  "We were arguing about money all evening."
+                ]
+              },
+              {
+                "ua": "Ти можеш прийти без подарунка.",
+                "answers": [
+                  "You can come without a present.",
+                  "You can come without a gift."
+                ]
+              },
+              {
+                "ua": "Дівчина з рудим волоссям чекає на тебе.",
+                "answers": [
+                  "The girl with red hair is waiting for you.",
+                  "A girl with red hair is waiting for you."
+                ]
+              },
+              {
+                "ua": "Якщо поїдеш потягом, зекономиш час.",
+                "answers": [
+                  "If you go by train, you'll save time.",
+                  "If you take the train, you'll save time."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Як ти подорожуєш",
+          "exercise": {
+            "kind": "free",
+            "instruction": "by, on, with, about.",
+            "task": "Напиши 4 речення: як ти добираєшся на роботу (by…/on foot), з ким подорожуєш (with), про що говориш у дорозі (about), що читаєш у транспорті (on the bus).",
+            "target": "by / on / with / without / about.",
+            "count": 4,
+            "examples": [
+              "I usually go to work by tram.",
+              "I listen to podcasts about history on the train."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u63",
+      "kind": "grammar",
+      "title": "good at",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Прикметник + прийменник",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Після багатьох прикметників стоїть **певний** прийменник, і він часто **не збігається** з українським. Їх треба вчити **парами**, як одне слово."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Пара",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**afraid of / scared of**",
+                  "боятися",
+                  "I'm **afraid of** spiders."
+                ],
+                [
+                  "**good at / bad at**",
+                  "добре / погано вміти",
+                  "She's **good at** maths."
+                ],
+                [
+                  "**interested in**",
+                  "цікавитися",
+                  "I'm **interested in** history."
+                ],
+                [
+                  "**proud of**",
+                  "пишатися",
+                  "I'm **proud of** you!"
+                ],
+                [
+                  "**tired of**",
+                  "втомитися від",
+                  "I'm **tired of** waiting."
+                ]
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 112"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Почуття до людей і речей",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Пара",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**nice / kind to**",
+                  "добрий до",
+                  "She was very **kind to** me."
+                ],
+                [
+                  "**angry with** (людина) / **about** (річ)",
+                  "сердитися на",
+                  "I'm **angry with** him. I'm **angry about** the price."
+                ],
+                [
+                  "**worried about**",
+                  "хвилюватися через",
+                  "I'm **worried about** my exam."
+                ],
+                [
+                  "**excited about**",
+                  "бути в захваті від",
+                  "We're **excited about** the trip."
+                ],
+                [
+                  "**fond of**",
+                  "любити, бути прив'язаним",
+                  "She's very **fond of** her grandma."
+                ],
+                [
+                  "**full of**",
+                  "повний",
+                  "The box is **full of** books."
+                ],
+                [
+                  "**similar to / different from**",
+                  "схожий на / відрізняється від",
+                  "Polish is **similar to** Ukrainian."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Українське «сердитися **на**» → **angry with**; «хвилюватися **за**» → **worried about**. Буквальний переклад не працює!"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Прийменник + -ing",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Після прийменника дієслово стоїть у формі **-ing**."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I'm good at **cooking**.",
+                  "ua": "Я добре готую."
+                },
+                {
+                  "en": "She's afraid of **flying**.",
+                  "ua": "Вона боїться літати."
+                },
+                {
+                  "en": "I'm interested in **learning** Spanish.",
+                  "ua": "Мені цікаво вивчати іспанську."
+                },
+                {
+                  "en": "I'm tired of **waiting**.",
+                  "ua": "Я втомився чекати."
+                },
+                {
+                  "en": "He's bad at **remembering** names.",
+                  "ua": "Він погано запам'ятовує імена."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "~~I'm good at cook~~ ✗, ~~afraid of fly~~ ✗ → **at cooking**, **of flying**."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I'm afraid from dogs.",
+                  "right": "I'm afraid **of** dogs.",
+                  "why": "afraid of."
+                },
+                {
+                  "wrong": "She's good in maths.",
+                  "right": "She's good **at** maths.",
+                  "why": "good at."
+                },
+                {
+                  "wrong": "I'm interested about history.",
+                  "right": "I'm interested **in** history.",
+                  "why": "interested in."
+                },
+                {
+                  "wrong": "I'm angry on him.",
+                  "right": "I'm angry **with** him.",
+                  "why": "angry with (людина)."
+                },
+                {
+                  "wrong": "I'm good at swim.",
+                  "right": "I'm good at **swimming**.",
+                  "why": "Прийменник + -ing."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "afraid **of**, good / bad **at**, interested **in**, proud **of**, tired **of**",
+                "kind **to**, angry **with** (людина) / **about** (річ), worried **about**, excited **about**",
+                "similar **to**, different **from**, full **of**",
+                "Прийменник + **-ing**: good at cooking"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Прикметник + прийменник",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери прийменник.",
+            "items": [
+              {
+                "q": "I'm afraid ___ flying.",
+                "options": [
+                  "of",
+                  "from",
+                  "about"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She's good ___ languages.",
+                "options": [
+                  "at",
+                  "in",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm interested ___ technology.",
+                "options": [
+                  "in",
+                  "about",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm proud ___ my job.",
+                "options": [
+                  "of",
+                  "for",
+                  "about"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm worried ___ my exam.",
+                "options": [
+                  "about",
+                  "for",
+                  "of"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm angry ___ him.",
+                "options": [
+                  "with",
+                  "on",
+                  "to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She was very kind ___ me.",
+                "options": [
+                  "to",
+                  "with",
+                  "for"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Polish is similar ___ Ukrainian.",
+                "options": [
+                  "to",
+                  "with",
+                  "as"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Мій син",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "My son is good ___ drawing, but he hates sport.",
+                "answers": [
+                  "at"
+                ]
+              },
+              {
+                "text": "He's always been interested ___ how things work.",
+                "answers": [
+                  "in"
+                ]
+              },
+              {
+                "text": "When he was small, he was afraid ___ the dark.",
+                "answers": [
+                  "of"
+                ]
+              },
+              {
+                "text": "Now he's older, and he's getting tired ___ school.",
+                "answers": [
+                  "of"
+                ]
+              },
+              {
+                "text": "I got angry ___ him last week, because he'd lied to me.",
+                "answers": [
+                  "with",
+                  "at"
+                ]
+              },
+              {
+                "text": "Then he said sorry, and I was very proud ___ him.",
+                "answers": [
+                  "of"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "I'm not very good in remember names.",
+                "answers": [
+                  "I'm not very good at remembering names."
+                ],
+                "explain": "good at + -ing"
+              },
+              {
+                "wrong": "She was really nice with me when I was ill.",
+                "answers": [
+                  "She was really nice to me when I was ill."
+                ],
+                "explain": "nice to"
+              },
+              {
+                "wrong": "Are you interested to work with us?",
+                "answers": [
+                  "Are you interested in working with us?"
+                ],
+                "explain": "interested in + -ing"
+              },
+              {
+                "wrong": "My coat is very different of yours.",
+                "answers": [
+                  "My coat is very different from yours.",
+                  "My coat is very different to yours."
+                ],
+                "explain": "different from"
+              },
+              {
+                "wrong": "He's married with a doctor.",
+                "answers": [
+                  "He's married to a doctor."
+                ],
+                "explain": "married to"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Вибач, що запізнився.",
+                "answers": [
+                  "I'm sorry for being late.",
+                  "I'm sorry I'm late.",
+                  "Sorry for being late.",
+                  "Sorry I'm late."
+                ]
+              },
+              {
+                "ua": "Вона боялася літати, доки не спробувала.",
+                "answers": [
+                  "She was afraid of flying until she tried it.",
+                  "She was scared of flying until she tried it.",
+                  "She was afraid of flying until she tried."
+                ]
+              },
+              {
+                "ua": "Я втомився чекати, ходімо додому.",
+                "answers": [
+                  "I'm tired of waiting, let's go home.",
+                  "I'm tired of waiting. Let's go home."
+                ]
+              },
+              {
+                "ua": "Вулиці були повні людей.",
+                "answers": [
+                  "The streets were full of people."
+                ]
+              },
+              {
+                "ua": "Мені шкода того хлопця.",
+                "answers": [
+                  "I feel sorry for that boy.",
+                  "I feel sorry for that guy.",
+                  "I'm sorry for that boy."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Ти: сильні сторони й страхи",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Прикметник + прийменник.",
+            "task": "Напиши 4 речення: у чому ти добрий (good at), у чому поганий (bad at), чого боїшся (afraid of), чим пишаєшся (proud of).",
+            "target": "Adjective + preposition (+ -ing).",
+            "count": 4,
+            "examples": [
+              "I'm good at cooking.",
+              "I'm afraid of heights."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u64",
+      "kind": "grammar",
+      "title": "listen to",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Дієслово + прийменник",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Деякі дієслова завжди потребують прийменника перед додатком. Знову — вчимо **парами**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Пара",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**listen to**",
+                  "слухати",
+                  "I **listen to** music every day."
+                ],
+                [
+                  "**look at**",
+                  "дивитися на",
+                  "**Look at** this photo!"
+                ],
+                [
+                  "**wait for**",
+                  "чекати",
+                  "I'm **waiting for** the bus."
+                ],
+                [
+                  "**talk to / about**",
+                  "говорити з / про",
+                  "I **talked to** my boss **about** it."
+                ],
+                [
+                  "**ask for**",
+                  "просити",
+                  "She **asked for** help."
+                ],
+                [
+                  "**belong to**",
+                  "належати",
+                  "This bag **belongs to** Anna."
+                ]
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 113"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Ще пари",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Пара",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**look for**",
+                  "шукати",
+                  "I'm **looking for** my keys."
+                ],
+                [
+                  "**look after**",
+                  "доглядати",
+                  "Can you **look after** my cat?"
+                ],
+                [
+                  "**think about / of**",
+                  "думати про",
+                  "I'm **thinking about** buying a car."
+                ],
+                [
+                  "**depend on**",
+                  "залежати від",
+                  "It **depends on** the weather."
+                ],
+                [
+                  "**pay for**",
+                  "платити за",
+                  "Who **paid for** the dinner?"
+                ],
+                [
+                  "**apply for**",
+                  "подавати заявку на",
+                  "I **applied for** a job."
+                ],
+                [
+                  "**laugh at**",
+                  "сміятися з",
+                  "Everybody **laughed at** his joke."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**listen** без додатка — без to: **Listen!** Але **listen to** me. **wait** без додатка — без for: **Wait!** Але **wait for** me."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Без прийменника!",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "А тут навпаки: в українській є прийменник, а в англійській — **немає**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Українською",
+                "Англійською"
+              ],
+              "rows": [
+                [
+                  "подзвонити **до** когось",
+                  "**call / phone** somebody (~~call to~~)"
+                ],
+                [
+                  "відповісти **на** запитання",
+                  "**answer** a question (~~answer to~~)"
+                ],
+                [
+                  "увійти **в** кімнату",
+                  "**enter** a room (~~enter into~~)"
+                ],
+                [
+                  "обговорити (**про**)",
+                  "**discuss** something (~~discuss about~~)"
+                ],
+                [
+                  "одружитися **з**",
+                  "**marry** somebody (~~marry with~~)"
+                ],
+                [
+                  "дістатися **до**",
+                  "**reach** a place (~~reach to~~)"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Зверни увагу: **call** somebody, **answer** a question, **discuss** a problem, **marry** somebody — без прийменника."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I listen music.",
+                  "right": "I listen **to** music.",
+                  "why": "listen to."
+                },
+                {
+                  "wrong": "Look this photo!",
+                  "right": "Look **at** this photo!",
+                  "why": "look at."
+                },
+                {
+                  "wrong": "I'm waiting the bus.",
+                  "right": "I'm waiting **for** the bus.",
+                  "why": "wait for."
+                },
+                {
+                  "wrong": "I'll call to you tomorrow.",
+                  "right": "I'll **call you** tomorrow.",
+                  "why": "call — без to."
+                },
+                {
+                  "wrong": "Let's discuss about it.",
+                  "right": "Let's **discuss it**.",
+                  "why": "discuss — без about."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "listen **to**, look **at**, wait **for**, look **for**, look **after**",
+                "talk **to / about**, ask **for**, pay **for**, depend **on**, belong **to**",
+                "**Без** прийменника: call someone, answer a question, discuss something, marry someone, enter a room"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Дієслово + прийменник",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери прийменник або «—».",
+            "items": [
+              {
+                "q": "I listen ___ podcasts every day.",
+                "options": [
+                  "to",
+                  "—",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Look ___ this photo!",
+                "options": [
+                  "at",
+                  "—",
+                  "to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I waited ___ the bus for 25 minutes.",
+                "options": [
+                  "for",
+                  "—",
+                  "to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'll call ___ you tomorrow.",
+                "options": [
+                  "—",
+                  "to",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It depends ___ the salary.",
+                "options": [
+                  "on",
+                  "of",
+                  "from"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's discuss ___ the plan.",
+                "options": [
+                  "—",
+                  "about",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm looking ___ my keys.",
+                "options": [
+                  "for",
+                  "at",
+                  "after"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who paid ___ the dinner?",
+                "options": [
+                  "for",
+                  "—",
+                  "to"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Чоловік у парку",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "An old man was looking ___ the birds in the park.",
+                "answers": [
+                  "at"
+                ]
+              },
+              {
+                "text": "He was waiting ___ somebody, I thought.",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "I was listening ___ music, so I didn't hear him at first.",
+                "answers": [
+                  "to"
+                ]
+              },
+              {
+                "text": "He asked me ___ some bread for the birds.",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "We talked ___ his life for an hour.",
+                "answers": [
+                  "about"
+                ]
+              },
+              {
+                "text": "Since then he's always said hello ___ me.",
+                "answers": [
+                  "to"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "I've been looking my phone since lunch.",
+                "answers": [
+                  "I've been looking for my phone since lunch."
+                ],
+                "explain": "шукати — look for"
+              },
+              {
+                "wrong": "She never listens me when I'm talking.",
+                "answers": [
+                  "She never listens to me when I'm talking."
+                ],
+                "explain": "listen to"
+              },
+              {
+                "wrong": "We discussed about the plan and then voted.",
+                "answers": [
+                  "We discussed the plan and then voted."
+                ],
+                "explain": "discuss — без about"
+              },
+              {
+                "wrong": "Did you phone to the bank yesterday?",
+                "answers": [
+                  "Did you phone the bank yesterday?"
+                ],
+                "explain": "phone — без to"
+              },
+              {
+                "wrong": "The price depends from the size.",
+                "answers": [
+                  "The price depends on the size."
+                ],
+                "explain": "depend on"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Чому ти на мене так дивишся?",
+                "answers": [
+                  "Why are you looking at me like that?"
+                ]
+              },
+              {
+                "ua": "Я досі чекаю на відповідь від них.",
+                "answers": [
+                  "I'm still waiting for an answer from them.",
+                  "I'm still waiting for a reply from them.",
+                  "I'm still waiting for their answer."
+                ]
+              },
+              {
+                "ua": "Хто платитиме за вечерю?",
+                "answers": [
+                  "Who's going to pay for dinner?",
+                  "Who will pay for dinner?",
+                  "Who's paying for dinner?"
+                ]
+              },
+              {
+                "ua": "Вона подякувала нам за допомогу.",
+                "answers": [
+                  "She thanked us for our help.",
+                  "She thanked us for the help.",
+                  "She thanked us for helping her."
+                ]
+              },
+              {
+                "ua": "Якщо хочеш, я догляну за твоїм котом.",
+                "answers": [
+                  "If you want, I'll look after your cat.",
+                  "If you like, I'll look after your cat."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твій тиждень",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Дієслово + прийменник.",
+            "task": "Напиши 4 речення про свій тиждень з wait for, listen to, look for, talk to, ask for, pay for.",
+            "target": "Verb + preposition; no preposition after call/answer/discuss.",
+            "count": 4,
+            "examples": [
+              "On Monday I waited for the bus for half an hour.",
+              "I talked to my boss about holidays."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u65",
+      "kind": "grammar",
+      "title": "get up",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Що таке фразове дієслово",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Фразове дієслово** — це дієслово + маленьке слово (**up, down, in, out, on, off, away, back, over, round**). Разом вони мають **одне значення**, часто зовсім інше, ніж дієслово окремо.\n\n**get** — отримати; **get up** — встати з ліжка.\n\n**give** — дати; **give up** — кинути, здатися.\n\nУ розмовній англійській фразові дієслова — всюди. Носії рідко кажуть «return» чи «enter» — частіше **come back**, **come in**."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "What time do you **get up**?",
+                  "ua": "О котрій ти встаєш?"
+                },
+                {
+                  "en": "**Come in** and sit down!",
+                  "ua": "Заходь і сідай!"
+                },
+                {
+                  "en": "When are you **coming back**?",
+                  "ua": "Коли ти повернешся?"
+                },
+                {
+                  "en": "The plane **took off** at six.",
+                  "ua": "Літак злетів о шостій."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 114"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Що означає частка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Частка часто підказує **напрямок** — це допомагає вгадати значення."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Частка",
+                "Напрямок",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "**in / out**",
+                  "всередину / назовні",
+                  "come **in**, go **out**, get **out** (of the car)"
+                ],
+                [
+                  "**up / down**",
+                  "вгору / вниз",
+                  "get **up**, stand **up**, sit **down**, lie **down**"
+                ],
+                [
+                  "**away**",
+                  "геть, подалі",
+                  "go **away**, run **away**"
+                ],
+                [
+                  "**back**",
+                  "назад",
+                  "come **back**, go **back**, be **back**"
+                ],
+                [
+                  "**on / off**",
+                  "на / з (транспорт); почати / закінчити",
+                  "get **on** / **off** the bus; the plane took **off**"
+                ],
+                [
+                  "**round / over**",
+                  "до когось, до себе",
+                  "come **round** / **over** (зайти в гості)"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Фразові дієслова без додатка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Сьогодні — дієслова, після яких **не потрібен додаток**: дія замкнена сама на собі."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Дієслово",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**wake up**",
+                  "прокинутися",
+                  "I **woke up** at five."
+                ],
+                [
+                  "**get up**",
+                  "встати",
+                  "I **get up** at seven."
+                ],
+                [
+                  "**sit down / stand up**",
+                  "сісти / встати",
+                  "Please **sit down**."
+                ],
+                [
+                  "**go out**",
+                  "піти кудись (розважитися)",
+                  "Let's **go out** tonight."
+                ],
+                [
+                  "**come back / go back**",
+                  "повернутися",
+                  "I'll **be back** in five minutes."
+                ],
+                [
+                  "**go away**",
+                  "поїхати; піти геть",
+                  "We're **going away** for the weekend."
+                ],
+                [
+                  "**look out / watch out**",
+                  "обережно!",
+                  "**Look out**! A car!"
+                ],
+                [
+                  "**hurry up**",
+                  "поспішати",
+                  "**Hurry up**, we're late!"
+                ],
+                [
+                  "**break down**",
+                  "зламатися (машина)",
+                  "Our car **broke down**."
+                ],
+                [
+                  "**take off**",
+                  "злетіти (літак)",
+                  "The plane **took off** late."
+                ],
+                [
+                  "**get on / get off**",
+                  "сісти / вийти (транспорт)",
+                  "**Get off** at the next stop."
+                ],
+                [
+                  "**turn round**",
+                  "обернутися",
+                  "She **turned round** and smiled."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Час змінюємо в **дієслові**, частка — **без змін**: get up → **got** up; come back → **came** back."
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I get upped at seven.",
+                  "right": "I **got up** at seven.",
+                  "why": "Змінюємо get → got."
+                },
+                {
+                  "wrong": "Hurry on, we're late!",
+                  "right": "**Hurry up**, we're late!",
+                  "why": "Поспішай — hurry up."
+                },
+                {
+                  "wrong": "I'll return in five minutes. (розмова)",
+                  "right": "I'll **be back** in five minutes.",
+                  "why": "Природніше — be back."
+                },
+                {
+                  "wrong": "Our car broken down.",
+                  "right": "Our car **broke down**.",
+                  "why": "Минулий — broke."
+                },
+                {
+                  "wrong": "Go out the car!",
+                  "right": "Get **out of** the car!",
+                  "why": "Машина — get out of."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Дієслово + частка = **нове значення**: get up, give up",
+                "in / out, up / down, away, back, on / off — підказують напрямок",
+                "Без додатка: wake up, get up, sit down, go out, come back, go away, break down, take off",
+                "Час — у дієслові: got up, came back"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Фразові дієслова без додатка",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну частку.",
+            "items": [
+              {
+                "q": "What time do you get ___?",
+                "options": [
+                  "up",
+                  "on",
+                  "off"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Please sit ___.",
+                "options": [
+                  "down",
+                  "up",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'll be ___ in ten minutes.",
+                "options": [
+                  "back",
+                  "away",
+                  "off"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Our car broke ___ on the motorway.",
+                "options": [
+                  "down",
+                  "up",
+                  "out"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Hurry ___! We're late!",
+                "options": [
+                  "up",
+                  "on",
+                  "down"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Look ___! There's a car!",
+                "options": [
+                  "out",
+                  "up",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The plane took ___ at six.",
+                "options": [
+                  "off",
+                  "up",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Get ___ the bus at the next stop.",
+                "options": [
+                  "off",
+                  "out",
+                  "down"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Рейс о шостій",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "We had to ___ up at three in the morning. (прокинутися)",
+                "answers": [
+                  "wake",
+                  "get"
+                ]
+              },
+              {
+                "text": "On the way to the airport our taxi ___ down. (break)",
+                "answers": [
+                  "broke"
+                ]
+              },
+              {
+                "text": "“Calm ___,” said the driver. “I've called another one.”",
+                "answers": [
+                  "down"
+                ]
+              },
+              {
+                "text": "The second car came, and we quickly got ___. (сіли)",
+                "answers": [
+                  "in"
+                ]
+              },
+              {
+                "text": "We ran to the gate and ___ on the plane last. (get)",
+                "answers": [
+                  "got"
+                ]
+              },
+              {
+                "text": "When it finally ___ off, I was already asleep. (take)",
+                "answers": [
+                  "took"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "I've been standing all day. Can I sit up here?",
+                "answers": [
+                  "I've been standing all day. Can I sit down here?"
+                ],
+                "explain": "сісти — sit down"
+              },
+              {
+                "wrong": "The bus broke off on the motorway last night.",
+                "answers": [
+                  "The bus broke down on the motorway last night."
+                ],
+                "explain": "зламатися — break down"
+              },
+              {
+                "wrong": "Don't give off! You're nearly there.",
+                "answers": [
+                  "Don't give up! You're nearly there."
+                ],
+                "explain": "здатися — give up"
+              },
+              {
+                "wrong": "She got out the taxi and walked away.",
+                "answers": [
+                  "She got out of the taxi and walked away."
+                ],
+                "explain": "get out of"
+              },
+              {
+                "wrong": "He went to Spain in May and came again in June. (повернувся)",
+                "answers": [
+                  "He went to Spain in May and came back in June."
+                ],
+                "explain": "повернутися — come back"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Я ляжу на пів години, бо голова болить.",
+                "answers": [
+                  "I'm going to lie down for half an hour because I have a headache.",
+                  "I'll lie down for half an hour because my head hurts.",
+                  "I'll lie down for half an hour because I have a headache."
+                ]
+              },
+              {
+                "ua": "Не зупиняйся, продовжуй!",
+                "answers": [
+                  "Don't stop, go on!",
+                  "Don't stop, carry on!",
+                  "Don't stop, keep going!"
+                ]
+              },
+              {
+                "ua": "Коли ми повернулися, собака втік.",
+                "answers": [
+                  "When we got back, the dog had run away.",
+                  "When we came back, the dog had run away.",
+                  "When we came back, the dog ran away."
+                ]
+              },
+              {
+                "ua": "Якщо не сповільнишся, ми потрапимо в аварію.",
+                "answers": [
+                  "If you don't slow down, we'll have an accident."
+                ]
+              },
+              {
+                "ua": "Ми зазвичай їмо вдома, але сьогодні вечеряємо в ресторані.",
+                "answers": [
+                  "We usually eat at home, but tonight we're eating out.",
+                  "We usually eat at home, but today we're eating out."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твій ранок",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Фразові дієслова.",
+            "task": "Напиши 4 речення про свій ранок з фразовими дієсловами: wake up, get up, hurry up, go out, get on / off the bus.",
+            "target": "Phrasal verbs without an object.",
+            "count": 4,
+            "examples": [
+              "I wake up at six.",
+              "I get on the bus at 7:30."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u66",
+      "kind": "grammar",
+      "title": "turn off",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Фразові дієслова з додатком",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Багато фразових дієслів мають **додаток** (що?): **put on** your coat, **turn off** the light.\n\nДодаток-іменник може стояти **після** частки або **між** дієсловом і часткою — обидва варіанти правильні."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Дієслово + частка + іменник",
+                "Дієслово + іменник + частка"
+              ],
+              "rows": [
+                [
+                  "**Put on** your coat.",
+                  "**Put** your coat **on**."
+                ],
+                [
+                  "**Turn off** the light.",
+                  "**Turn** the light **off**."
+                ],
+                [
+                  "**Take off** your shoes.",
+                  "**Take** your shoes **off**."
+                ],
+                [
+                  "**Pick up** the kids at 5.",
+                  "**Pick** the kids **up** at 5."
+                ]
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 115"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "it / them — тільки посередині",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Якщо додаток — **займенник** (it, them, me, him, her, us), він стоїть **тільки між** дієсловом і часткою."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "❌",
+                "✅"
+              ],
+              "rows": [
+                [
+                  "Put on **it**.",
+                  "Put **it** on."
+                ],
+                [
+                  "Turn off **it**.",
+                  "Turn **it** off."
+                ],
+                [
+                  "Pick up **them**.",
+                  "Pick **them** up."
+                ],
+                [
+                  "Wake up **me** at seven.",
+                  "Wake **me** up at seven."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "— Where's my jacket? — I put **it** on the chair. (не фразове!) — OK, I'll put **it on**.",
+                  "ua": "Одягну її."
+                },
+                {
+                  "en": "The music is too loud. Turn **it** down, please.",
+                  "ua": "Музика гучна. Зроби тихіше."
+                },
+                {
+                  "en": "These are your toys. Put **them** away!",
+                  "ua": "Це твої іграшки. Прибери їх!"
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Правило як з **give it to me** (етап 10): займенник — завжди близько до дієслова."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Найчастіші фразові дієслова з додатком",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Дієслово",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**put on / take off**",
+                  "вдягнути / зняти",
+                  "Take off your shoes."
+                ],
+                [
+                  "**turn on / turn off**",
+                  "увімкнути / вимкнути",
+                  "Turn the TV off."
+                ],
+                [
+                  "**turn up / turn down**",
+                  "гучніше / тихіше",
+                  "Turn it down!"
+                ],
+                [
+                  "**pick up**",
+                  "підняти; забрати (когось)",
+                  "I'll pick you up at 6."
+                ],
+                [
+                  "**put away**",
+                  "прибрати на місце",
+                  "Put your things away."
+                ],
+                [
+                  "**throw away**",
+                  "викинути",
+                  "Don't throw it away!"
+                ],
+                [
+                  "**try on**",
+                  "приміряти",
+                  "Can I try these on?"
+                ],
+                [
+                  "**fill in**",
+                  "заповнити (форму)",
+                  "Fill in this form, please."
+                ],
+                [
+                  "**give back**",
+                  "повернути",
+                  "Give it back!"
+                ],
+                [
+                  "**look up**",
+                  "пошукати (слово, інформацію)",
+                  "Look it up in the dictionary."
+                ],
+                [
+                  "**write down**",
+                  "записати",
+                  "Write it down, or you'll forget."
+                ],
+                [
+                  "**call back / ring back**",
+                  "передзвонити",
+                  "I'll call you back."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Не всі дієслова з часткою «розділяються». **look for, look after, wait for, listen to** — це дієслова з **прийменником**: займенник завжди **після**: look **for** it (не ~~look it for~~)."
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "Put on it.",
+                  "right": "Put **it on**.",
+                  "why": "Займенник — посередині."
+                },
+                {
+                  "wrong": "Turn off them.",
+                  "right": "Turn **them off**.",
+                  "why": "Займенник — посередині."
+                },
+                {
+                  "wrong": "Can I try on them?",
+                  "right": "Can I try **them on**?",
+                  "why": "Займенник — посередині."
+                },
+                {
+                  "wrong": "I'm looking it for.",
+                  "right": "I'm looking **for it**.",
+                  "why": "look for — не розділяється."
+                },
+                {
+                  "wrong": "Write down it.",
+                  "right": "Write **it down**.",
+                  "why": "Займенник — посередині."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Іменник — до або після частки: turn off the light = turn the light off",
+                "Займенник — **тільки посередині**: turn **it** off",
+                "put on / take off, turn on / off / up / down, pick up, put away, throw away, try on, fill in, give back, look up, write down",
+                "look for / look after / listen to — не розділяються"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Де стоїть займенник",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне речення.",
+            "items": [
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "Put it on.",
+                  "Put on it."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "Turn the light off.",
+                  "Turn off it the light."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I'll pick you up at six.",
+                  "I'll pick up you at six."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "Can I try them on?",
+                  "Can I try on them?"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "Write it down.",
+                  "Write down it."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I'm looking for it.",
+                  "I'm looking it for."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "Take off your shoes.",
+                  "Take off them."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Прибирання",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "— Are these old magazines yours? Can I throw ___ away?",
+                "answers": [
+                  "them"
+                ]
+              },
+              {
+                "text": "— No! I'll put them ___ in a minute. (на місце)",
+                "answers": [
+                  "away"
+                ]
+              },
+              {
+                "text": "— And your jacket is on the floor again. Pick ___ up, please.",
+                "answers": [
+                  "it"
+                ]
+              },
+              {
+                "text": "— Can you turn the music ___? I can't hear you. (тихіше)",
+                "answers": [
+                  "down"
+                ]
+              },
+              {
+                "text": "— Did you give Tom's drill ___? He called twice. (повернув)",
+                "answers": [
+                  "back"
+                ]
+              },
+              {
+                "text": "— Not yet. I'll call him ___ after lunch.",
+                "answers": [
+                  "back"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "I don't know this word. I'll look up it later.",
+                "answers": [
+                  "I don't know this word. I'll look it up later."
+                ],
+                "explain": "it — посередині"
+              },
+              {
+                "wrong": "These shoes look nice. Can I try on them?",
+                "answers": [
+                  "These shoes look nice. Can I try them on?"
+                ],
+                "explain": "them — посередині"
+              },
+              {
+                "wrong": "He took his coat of and sat down.",
+                "answers": [
+                  "He took his coat off and sat down.",
+                  "He took off his coat and sat down."
+                ],
+                "explain": "off, а не of"
+              },
+              {
+                "wrong": "They gave us a form and we filled in it.",
+                "answers": [
+                  "They gave us a form and we filled it in."
+                ],
+                "explain": "it — посередині"
+              },
+              {
+                "wrong": "I've been looking my glasses for all morning.",
+                "answers": [
+                  "I've been looking for my glasses all morning."
+                ],
+                "explain": "look for не розділяється"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Одягни куртку, надворі холодно.",
+                "answers": [
+                  "Put on your jacket, it's cold outside.",
+                  "Put your jacket on, it's cold outside.",
+                  "Put on your jacket. It's cold outside."
+                ]
+              },
+              {
+                "ua": "Я записав її номер, але загубив папірець.",
+                "answers": [
+                  "I wrote down her number, but I lost the paper.",
+                  "I wrote her number down, but I lost the paper.",
+                  "I wrote down her number, but I've lost the piece of paper."
+                ]
+              },
+              {
+                "ua": "Хто вимкнув опалення? Увімкни його знову.",
+                "answers": [
+                  "Who turned off the heating? Turn it on again.",
+                  "Who turned the heating off? Turn it on again.",
+                  "Who switched off the heating? Switch it on again."
+                ]
+              },
+              {
+                "ua": "Ти забереш мене після роботи чи мені їхати автобусом?",
+                "answers": [
+                  "Will you pick me up after work or should I take the bus?",
+                  "Will you pick me up after work, or shall I take the bus?",
+                  "Can you pick me up after work or should I go by bus?"
+                ]
+              },
+              {
+                "ua": "Не викидай ці ліки, я їх ще приймаю.",
+                "answers": [
+                  "Don't throw away this medicine, I'm still taking it.",
+                  "Don't throw this medicine away. I'm still taking it.",
+                  "Don't throw away these pills, I'm still taking them."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Удома й на роботі",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Фразові дієслова з додатком.",
+            "task": "Напиши 4 речення-прохання чи інструкції з фразовими дієсловами й займенниками: turn it off, put them away, pick me up, write it down.",
+            "target": "Phrasal verbs with object; pronoun in the middle.",
+            "count": 4,
+            "examples": [
+              "Can you turn the TV off? Thanks!",
+              "Your clothes are on the floor. Put them away!"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "by car / bus / train / bike; on foot",
+            "by — автор, біля, до (дедлайн), спосіб: by card",
+            "afraid of, good / bad at, interested in, proud of, tired of",
+            "angry with, worried about, kind to, similar to, different from",
+            "listen to, look at, wait for, look for, look after, depend on, pay for, ask for",
+            "без прийменника: call someone, answer, discuss, marry",
+            "розуміти, що фразове дієслово — нове значення",
+            "частки підказують напрямок: up, down, in, out, back, away",
+            "фразові дієслова з додатком: turn off the light = turn the light off",
+            "займенник — посередині: turn it off, pick me up"
+          ]
+        }
+      ]
+    }
+  ]
+}

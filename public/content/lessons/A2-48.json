@@ -1,0 +1,632 @@
+{
+  "id": "A2-48",
+  "schemaVersion": 1,
+  "title": "get — ще вирази",
+  "goal": "Тема слів: get — ще вирази.",
+  "minutes": 35,
+  "texts": {
+    "whylang": [
+      {
+        "text": "Why do people learn languages?"
+      },
+      {
+        "text": "We asked our readers why they learn a foreign language. Here are some of their answers."
+      },
+      {
+        "speaker": "Olena, 34",
+        "voice": "airy",
+        "text": "I moved to Sweden two years ago, so I need Swedish for everything — the doctor, the bank, my children's school. It's hard, but I'm getting better every month."
+      },
+      {
+        "speaker": "Ahmed, 28",
+        "voice": "rounded",
+        "text": "I'm learning English because I want to work for an international company. I study every evening after work, and I watch films in English at the weekend."
+      },
+      {
+        "speaker": "Greta, 67",
+        "voice": "glassy",
+        "text": "I started learning Italian because my granddaughter lives in Rome. I want to talk to her and her friends, but my grammar is still terrible!"
+      },
+      {
+        "speaker": "Ivan, 19",
+        "voice": "buttery",
+        "text": "I learn Korean because I love K-pop and Korean TV series. My parents think it's a waste of time, but I don't agree."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай порядок слів.",
+            "items": [
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I always drink tea.",
+                  "I drink always tea."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I haven't finished yet.",
+                  "I haven't yet finished."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "Give it to me.",
+                  "Give me it."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "She speaks English well.",
+                  "She speaks well English."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: get — ще вирази",
+          "source": "English Vocabulary in Use: Elementary — Unit 45 Get / got / got",
+          "groups": [
+            {
+              "title": "Повсякденне",
+              "words": [
+                {
+                  "en": "get up",
+                  "ua": "вставати",
+                  "example": "I get up at six on weekdays.",
+                  "exampleUa": "У будні я встаю о шостій."
+                },
+                {
+                  "en": "get ready",
+                  "ua": "збиратися",
+                  "example": "Get ready — we're leaving in five minutes!",
+                  "exampleUa": "Збирайся — виходимо за п'ять хвилин!",
+                  "core": true
+                },
+                {
+                  "en": "get the bus / the train",
+                  "ua": "сісти на автобус / потяг",
+                  "example": "I get the train at 7:15.",
+                  "exampleUa": "Я сідаю на потяг о 7:15."
+                },
+                {
+                  "en": "get back",
+                  "ua": "повернутися",
+                  "example": "What time did you get back?",
+                  "exampleUa": "О котрій ти повернувся?",
+                  "core": true
+                },
+                {
+                  "en": "get a message / an email",
+                  "ua": "отримати повідомлення / лист",
+                  "example": "I got a message from Tom.",
+                  "exampleUa": "Я отримав повідомлення від Тома."
+                }
+              ]
+            },
+            {
+              "title": "Стан і зміни",
+              "words": [
+                {
+                  "en": "get better / get worse",
+                  "ua": "покращуватися / погіршуватися",
+                  "example": "My English is getting better.",
+                  "exampleUa": "Моя англійська покращується.",
+                  "core": true
+                },
+                {
+                  "en": "get a cold",
+                  "ua": "застудитися",
+                  "example": "I always get a cold in November.",
+                  "exampleUa": "Я завжди застуджуюся в листопаді.",
+                  "core": true
+                },
+                {
+                  "en": "get used to",
+                  "ua": "звикнути до",
+                  "example": "I'm getting used to the dark winters.",
+                  "exampleUa": "Я звикаю до темних зим.",
+                  "core": true
+                },
+                {
+                  "en": "get bored / get angry",
+                  "ua": "занудьгувати / розсердитися",
+                  "example": "The kids get bored on long trips.",
+                  "exampleUa": "Діти нудьгують у довгих поїздках.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Люди",
+              "words": [
+                {
+                  "en": "get to know",
+                  "ua": "познайомитися ближче",
+                  "example": "I'd like to get to know my neighbours.",
+                  "exampleUa": "Хочу ближче познайомитися із сусідами.",
+                  "core": true
+                },
+                {
+                  "en": "get on with",
+                  "ua": "ладнати з",
+                  "example": "I get on well with my boss.",
+                  "exampleUa": "Я добре ладнаю з начальником.",
+                  "core": true
+                },
+                {
+                  "en": "get together",
+                  "ua": "зібратися разом",
+                  "example": "Let's get together at the weekend.",
+                  "exampleUa": "Зберімося на вихідних.",
+                  "core": true
+                },
+                {
+                  "en": "get a job",
+                  "ua": "знайти роботу",
+                  "example": "She got a job at a hospital.",
+                  "exampleUa": "Вона знайшла роботу в лікарні."
+                }
+              ]
+            },
+            {
+              "title": "Навчання",
+              "words": [
+                {
+                  "en": "get a good mark / grade",
+                  "ua": "отримати гарну оцінку",
+                  "example": "I got a good mark in the test.",
+                  "exampleUa": "Я отримав гарну оцінку за тест.",
+                  "core": true
+                },
+                {
+                  "en": "get it",
+                  "ua": "зрозуміти",
+                  "example": "Sorry, I don't get it.",
+                  "exampleUa": "Вибач, я не розумію.",
+                  "core": true
+                },
+                {
+                  "en": "get the answer right / wrong",
+                  "ua": "відповісти правильно / неправильно",
+                  "example": "I got three answers wrong.",
+                  "exampleUa": "Я неправильно відповів на три запитання."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "I'm getting there.",
+                  "ua": "Я на шляху до цього / потроху виходить.",
+                  "example": "— How's your Swedish? — I'm getting there!",
+                  "exampleUa": "— Як твоя шведська? — Потроху виходить!",
+                  "core": true
+                },
+                {
+                  "en": "Got it!",
+                  "ua": "Зрозумів!",
+                  "example": "— Turn left at the lights. — Got it!",
+                  "exampleUa": "— На світлофорі ліворуч. — Зрозумів!"
+                },
+                {
+                  "en": "Get well soon!",
+                  "ua": "Одужуй!",
+                  "example": "Sorry you're ill. Get well soon!",
+                  "exampleUa": "Шкода, що ти хворієш. Одужуй!"
+                },
+                {
+                  "en": "You'll get used to it.",
+                  "ua": "Звикнеш.",
+                  "example": "The cold is hard at first, but you'll get used to it.",
+                  "exampleUa": "Спочатку холод важко, але звикнеш.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I hated the cold at first, but I've got ___ to it.",
+                "answers": [
+                  "used"
+                ]
+              },
+              {
+                "text": "How long will it take you to get ___? We're leaving in ten minutes. (зібратися)",
+                "answers": [
+                  "ready"
+                ]
+              },
+              {
+                "text": "You need time to get to ___ people here.",
+                "answers": [
+                  "know"
+                ]
+              },
+              {
+                "text": "I'll call you when I get ___ from work. (повернуся)",
+                "answers": [
+                  "back"
+                ]
+              },
+              {
+                "text": "Do you get ___ well with your new boss?",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "It's a long film. I got ___ after an hour. (стало нудно)",
+                "answers": [
+                  "bored"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "get-вирази",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "I ___ up at seven every day.",
+                "options": [
+                  "get",
+                  "take",
+                  "go"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I get ___ well with my colleagues.",
+                "options": [
+                  "on",
+                  "in",
+                  "up"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Sorry, I don't get ___. Can you explain again?",
+                "options": [
+                  "it",
+                  "this one",
+                  "that up"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's get ___ on Saturday — all of us.",
+                "options": [
+                  "together",
+                  "with",
+                  "on"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "get + …",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай вираз з перекладом.",
+            "pairs": [
+              {
+                "left": "get used to",
+                "right": "звикнути"
+              },
+              {
+                "left": "get to know",
+                "right": "познайомитися ближче"
+              },
+              {
+                "left": "get back",
+                "right": "повернутися"
+              },
+              {
+                "left": "get a cold",
+                "right": "застудитися"
+              },
+              {
+                "left": "get ready",
+                "right": "збиратися"
+              },
+              {
+                "left": "get better",
+                "right": "покращуватися"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "— How's your English? — I'm getting ___!",
+                "answers": [
+                  "there"
+                ]
+              },
+              {
+                "text": "— Turn left at the lights. — ___ it!",
+                "answers": [
+                  "Got"
+                ]
+              },
+              {
+                "text": "You're ill? Get ___ soon!",
+                "answers": [
+                  "well"
+                ]
+              },
+              {
+                "text": "It's hard at first, but you'll get ___ to it.",
+                "answers": [
+                  "used"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Моя англійська покращується.",
+                "answers": [
+                  "My English is getting better."
+                ]
+              },
+              {
+                "ua": "Я звикаю до холоду.",
+                "answers": [
+                  "I'm getting used to the cold.",
+                  "I am getting used to the cold."
+                ]
+              },
+              {
+                "ua": "Вибач, я не розумію.",
+                "answers": [
+                  "Sorry, I don't get it.",
+                  "Sorry, I don't understand."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Ти і мови",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про своє вивчення мов з виразами з get: що покращується, до чого звикаєш, з ким ладнаєш.",
+            "target": "get-expressions; conjunctions.",
+            "count": 4,
+            "examples": [
+              "My English is getting better, but my grammar is still weak.",
+              "I'm getting used to speaking with native speakers."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Чому я вивчаю англійську",
+          "task": "Розкажи, чому ти вчиш англійську (because…), як ти це робиш, що виходить, а що ні (but…), і що з цього буде (so…).",
+          "duration": "1–2 хв",
+          "questions": [
+            "Why are you learning English?",
+            "What's the most difficult thing for you?",
+            "How do you practise?",
+            "Is your English getting better?",
+            "What other language would you like to learn and why?"
+          ],
+          "useGrammar": [
+            "and / but / or / so / because"
+          ],
+          "useWords": [
+            "get better",
+            "get used to",
+            "I'm getting there",
+            "get it"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: why I'm learning English.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Why are you learning English? What's the most difficult thing for you? How do you practise? Is your English getting better? What other language would you like to learn and why?\n- Encourage me to use: and / but / or / so / because, and the words: get better, get used to, I'm getting there, get it.\n- Also try to make me use these phrases: I'm getting there. | Got it! | Get well soon! | You'll get used to it.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (and / but / or / so / because)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Чому люди вчать мови",
+          "mode": "read",
+          "task": "Прочитай відповіді. Хто вчить мову через роботу, а хто — через сім'ю?",
+          "textId": "whylang",
+          "showTranscript": true,
+          "before": "Чому ти вчиш англійську?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Хто це?",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери людину.",
+            "items": [
+              {
+                "q": "Who needs the language for everyday life?",
+                "options": [
+                  "Olena",
+                  "Ahmed",
+                  "Greta",
+                  "Ivan"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who learns for a career?",
+                "options": [
+                  "Olena",
+                  "Ahmed",
+                  "Greta",
+                  "Ivan"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who learns for a family member?",
+                "options": [
+                  "Olena",
+                  "Ahmed",
+                  "Greta",
+                  "Ivan"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "Whose parents don't support them?",
+                "options": [
+                  "Olena",
+                  "Ahmed",
+                  "Greta",
+                  "Ivan"
+                ],
+                "answer": 3
+              },
+              {
+                "q": "Who watches films to practise?",
+                "options": [
+                  "Olena",
+                  "Ahmed",
+                  "Greta",
+                  "Ivan"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Сполучники в тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "I moved to Sweden two years ago, ___ I need Swedish",
+                "answers": [
+                  "so"
+                ]
+              },
+              {
+                "text": "It's hard, ___ I'm getting better",
+                "answers": [
+                  "but"
+                ]
+              },
+              {
+                "text": "I'm learning English ___ I want to work…",
+                "answers": [
+                  "because"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "вирази з get: get used to, get on with, get better"
+          ]
+        }
+      ]
+    }
+  ]
+}

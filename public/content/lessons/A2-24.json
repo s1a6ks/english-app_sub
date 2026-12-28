@@ -1,0 +1,604 @@
+{
+  "id": "A2-24",
+  "schemaVersion": 1,
+  "title": "Країни, міста й природа",
+  "goal": "Тема слів: Країни, міста й природа.",
+  "minutes": 35,
+  "texts": {
+    "edinburgh": [
+      {
+        "text": "Edinburgh is the capital of Scotland, in the north of the United Kingdom. It's a beautiful old city with about 500,000 people."
+      },
+      {
+        "text": "The most famous place in the city is Edinburgh Castle. It's on a hill in the city centre, and you can see it from everywhere. Below the castle, there's a long street called the Royal Mile, with shops, cafés and old houses."
+      },
+      {
+        "text": "The city is near the sea, and on a sunny day you can walk to Arthur's Seat, a small mountain with a fantastic view. You can also visit the National Museum of Scotland — it's free!"
+      },
+      {
+        "text": "Every August, Edinburgh has a big arts festival. Thousands of tourists come from Europe, the USA and Asia. Hotels are expensive then, so book early!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай загальне/конкретне й кіно.",
+            "items": [
+              {
+                "q": "I love ___ music.",
+                "options": [
+                  "—",
+                  "the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ music in this film is great.",
+                "options": [
+                  "The",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Have you ___ the new film?",
+                "options": [
+                  "seen",
+                  "saw"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's ___ a family in Paris.",
+                "options": [
+                  "about",
+                  "of"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: країни, міста й природа",
+          "source": "Тема уроку: місця й географія",
+          "groups": [
+            {
+              "title": "Країна й місто",
+              "words": [
+                {
+                  "en": "country / capital",
+                  "ua": "країна / столиця",
+                  "example": "Oslo is the capital of Norway.",
+                  "exampleUa": "Осло — столиця Норвегії.",
+                  "core": true
+                },
+                {
+                  "en": "city / town / village",
+                  "ua": "місто (велике) / місто (невелике) / село",
+                  "example": "I grew up in a small town.",
+                  "exampleUa": "Я виріс у невеликому місті."
+                },
+                {
+                  "en": "population",
+                  "ua": "населення",
+                  "example": "The population of Kyiv is about three million.",
+                  "exampleUa": "Населення Києва — близько трьох мільйонів.",
+                  "core": true
+                },
+                {
+                  "en": "the north / south / east / west",
+                  "ua": "північ / південь / схід / захід",
+                  "collocation": "in the north of…",
+                  "example": "Lviv is in the west of Ukraine.",
+                  "exampleUa": "Львів на заході України.",
+                  "core": true
+                },
+                {
+                  "en": "the city centre / the suburbs",
+                  "ua": "центр міста / передмістя",
+                  "example": "We live in the suburbs.",
+                  "exampleUa": "Ми живемо в передмісті.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Природа",
+              "words": [
+                {
+                  "en": "mountains / hill",
+                  "ua": "гори / пагорб",
+                  "example": "The castle is on a hill.",
+                  "exampleUa": "Замок на пагорбі."
+                },
+                {
+                  "en": "river / lake",
+                  "ua": "річка / озеро",
+                  "example": "Kyiv is on the Dnipro river.",
+                  "exampleUa": "Київ стоїть на Дніпрі.",
+                  "core": true
+                },
+                {
+                  "en": "the sea / the coast",
+                  "ua": "море / узбережжя",
+                  "example": "Bergen is on the west coast.",
+                  "exampleUa": "Берген на західному узбережжі.",
+                  "core": true
+                },
+                {
+                  "en": "island",
+                  "ua": "острів",
+                  "collocation": "s не читається: /ˈaɪlənd/",
+                  "example": "We took a boat to the island.",
+                  "exampleUa": "Ми поплили на острів човном.",
+                  "core": true
+                },
+                {
+                  "en": "forest / field",
+                  "ua": "ліс / поле",
+                  "example": "There's a forest near my village.",
+                  "exampleUa": "Біля мого села ліс."
+                },
+                {
+                  "en": "beach",
+                  "ua": "пляж",
+                  "example": "The beaches are beautiful.",
+                  "exampleUa": "Пляжі чудові."
+                }
+              ]
+            },
+            {
+              "title": "Для туристів",
+              "words": [
+                {
+                  "en": "famous for",
+                  "ua": "відомий чим",
+                  "example": "Paris is famous for the Eiffel Tower.",
+                  "exampleUa": "Париж відомий Ейфелевою вежею.",
+                  "core": true
+                },
+                {
+                  "en": "a tourist attraction / sights",
+                  "ua": "туристична пам'ятка / визначні місця",
+                  "example": "The castle is the main tourist attraction.",
+                  "exampleUa": "Замок — головна пам'ятка."
+                },
+                {
+                  "en": "castle / museum / cathedral",
+                  "ua": "замок / музей / собор",
+                  "example": "We visited the old cathedral.",
+                  "exampleUa": "Ми відвідали старий собор.",
+                  "core": true
+                },
+                {
+                  "en": "a view",
+                  "ua": "краєвид",
+                  "example": "There's a fantastic view from the hill.",
+                  "exampleUa": "З пагорба чудовий краєвид.",
+                  "core": true
+                },
+                {
+                  "en": "a festival",
+                  "ua": "фестиваль",
+                  "example": "The city has a big music festival.",
+                  "exampleUa": "У місті великий музичний фестиваль."
+                }
+              ]
+            },
+            {
+              "title": "Опис місця",
+              "words": [
+                {
+                  "en": "beautiful / old / modern",
+                  "ua": "гарний / старий / сучасний",
+                  "example": "It's a beautiful old city.",
+                  "exampleUa": "Це гарне старе місто."
+                },
+                {
+                  "en": "busy / quiet",
+                  "ua": "жвавий / тихий",
+                  "example": "The village is very quiet.",
+                  "exampleUa": "Село дуже тихе."
+                },
+                {
+                  "en": "expensive / cheap",
+                  "ua": "дорогий / дешевий",
+                  "example": "London is very expensive.",
+                  "exampleUa": "Лондон дуже дорогий."
+                },
+                {
+                  "en": "crowded",
+                  "ua": "переповнений людьми",
+                  "example": "The beach is crowded in summer.",
+                  "exampleUa": "Влітку пляж переповнений.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "I've always wanted to visit…",
+                  "ua": "Я завжди хотів побувати в…",
+                  "example": "I've always wanted to visit Japan.",
+                  "exampleUa": "Я завжди хотів побувати в Японії.",
+                  "core": true
+                },
+                {
+                  "en": "It's worth visiting.",
+                  "ua": "Варто відвідати.",
+                  "example": "The museum is worth visiting.",
+                  "exampleUa": "Музей варто відвідати.",
+                  "core": true
+                },
+                {
+                  "en": "You should see…",
+                  "ua": "Тобі варто побачити…",
+                  "example": "You should see the old town!",
+                  "exampleUa": "Тобі варто побачити старе місто!"
+                },
+                {
+                  "en": "Where exactly is it?",
+                  "ua": "А де саме це?",
+                  "example": "Bergen? Where exactly is it?",
+                  "exampleUa": "Берген? А де саме це?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Stockholm is built on fourteen ___.",
+                "answers": [
+                  "islands"
+                ]
+              },
+              {
+                "text": "The old town is always ___ in July. You can't move!",
+                "answers": [
+                  "crowded"
+                ]
+              },
+              {
+                "text": "We climbed for three hours, but the ___ from the top was amazing.",
+                "answers": [
+                  "view"
+                ]
+              },
+              {
+                "text": "Lviv is famous ___ its coffee and its old streets.",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "They used to live in the centre, but they've moved to the ___. (передмістя)",
+                "answers": [
+                  "suburbs"
+                ]
+              },
+              {
+                "text": "It's a small museum, but it's ___ visiting.",
+                "answers": [
+                  "worth"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Країна й природа",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Kyiv is the ___ of Ukraine.",
+                "options": [
+                  "capital",
+                  "capitol",
+                  "center"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Land with water all around it is an ___.",
+                "options": [
+                  "island",
+                  "lake",
+                  "coast"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Bergen is on the west ___ of Norway.",
+                "options": [
+                  "coast",
+                  "beach",
+                  "side"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A very small town in the countryside is a ___.",
+                "options": [
+                  "village",
+                  "city",
+                  "suburb"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Для туристів",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "famous for",
+                "right": "відомий чим"
+              },
+              {
+                "left": "sights",
+                "right": "визначні місця"
+              },
+              {
+                "left": "castle",
+                "right": "замок"
+              },
+              {
+                "left": "view",
+                "right": "краєвид"
+              },
+              {
+                "left": "crowded",
+                "right": "переповнений людьми"
+              },
+              {
+                "left": "population",
+                "right": "населення"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Львів відомий своєю кавою.",
+                "answers": [
+                  "Lviv is famous for its coffee.",
+                  "Lviv is famous for coffee."
+                ]
+              },
+              {
+                "ua": "Цей музей варто відвідати.",
+                "answers": [
+                  "This museum is worth visiting.",
+                  "The museum is worth visiting.",
+                  "It's worth visiting this museum."
+                ]
+              },
+              {
+                "ua": "Я завжди хотів побувати в Японії.",
+                "answers": [
+                  "I've always wanted to visit Japan.",
+                  "I have always wanted to visit Japan.",
+                  "I've always wanted to go to Japan."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Твоє місто",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про своє рідне місто: де воно, яке воно, чим відоме, що варто побачити.",
+            "target": "Places vocabulary; the with geographical names.",
+            "count": 4,
+            "examples": [
+              "My home town is in the east of Ukraine.",
+              "It's famous for its parks."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Місце, де я був або хочу побувати",
+          "task": "Розкажи про країну чи місто, де ти був або хочеш побувати: де воно, що там є (річки, гори, музеї), чим відоме, що варто побачити.",
+          "duration": "1–2 хв",
+          "questions": [
+            "Where are you from exactly?",
+            "What's your home town famous for?",
+            "Which countries have you visited?",
+            "Where would you like to go?",
+            "What should tourists see in your country?"
+          ],
+          "useGrammar": [
+            "the + rivers, seas, mountains, the USA/UK",
+            "no the + countries, cities"
+          ],
+          "useWords": [
+            "capital",
+            "coast",
+            "famous for",
+            "worth visiting"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: a country or city I have visited or want to visit.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Where are you from exactly? What's your home town famous for? Which countries have you visited? Where would you like to go? What should tourists see in your country?\n- Encourage me to use: the + rivers, seas, mountains, the USA/UK, no the + countries, cities, and the words: capital, coast, famous for, worth visiting.\n- Also try to make me use these phrases: I've always wanted to visit… | It's worth visiting. | You should see… | Where exactly is it?\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (the + rivers, seas, mountains, the USA/UK, no the + countries, cities)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Единбург",
+          "mode": "read",
+          "task": "Прочитай текст. Чим відомий Единбург?",
+          "textId": "edinburgh",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Where is Edinburgh?",
+                "options": [
+                  "in the south of England",
+                  "in the north of the UK",
+                  "in Ireland"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is the most famous place?",
+                "options": [
+                  "the Royal Mile",
+                  "Edinburgh Castle",
+                  "Arthur's Seat"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is Arthur's Seat?",
+                "options": [
+                  "a museum",
+                  "a small mountain",
+                  "a street"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why should you book hotels early in August?",
+                "options": [
+                  "They're expensive because of the festival.",
+                  "They close.",
+                  "The weather is bad."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Артиклі в назвах",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши the або «-», як у тексті.",
+            "items": [
+              {
+                "text": "in ___ north of the United Kingdom",
+                "answers": [
+                  "the"
+                ]
+              },
+              {
+                "text": "___ Edinburgh Castle",
+                "answers": [
+                  "-"
+                ]
+              },
+              {
+                "text": "___ Royal Mile",
+                "answers": [
+                  "the"
+                ]
+              },
+              {
+                "text": "tourists from ___ USA",
+                "answers": [
+                  "the"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "згадати й ужити слова цієї теми"
+          ]
+        }
+      ]
+    }
+  ]
+}

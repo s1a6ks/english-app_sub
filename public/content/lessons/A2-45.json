@@ -1,0 +1,645 @@
+{
+  "id": "A2-45",
+  "schemaVersion": 1,
+  "title": "take — вирази",
+  "goal": "Тема слів: take — вирази.",
+  "minutes": 40,
+  "texts": {
+    "habits": [
+      {
+        "speaker": "Max",
+        "voice": "airy",
+        "text": "You always look so relaxed, Ella. What's your secret?"
+      },
+      {
+        "speaker": "Ella",
+        "voice": "rounded",
+        "text": "Ha! I'm not always relaxed. But I have some good habits. I usually go to bed at ten, and I never take my phone to bed."
+      },
+      {
+        "speaker": "Max",
+        "voice": "airy",
+        "text": "Never? I always check my phone in bed. Sometimes until one in the morning!"
+      },
+      {
+        "speaker": "Ella",
+        "voice": "rounded",
+        "text": "That's your problem! I also take a walk every evening, even when it's cold."
+      },
+      {
+        "speaker": "Max",
+        "voice": "airy",
+        "text": "I hardly ever walk. I take the car everywhere. What about breakfast?"
+      },
+      {
+        "speaker": "Ella",
+        "voice": "rounded",
+        "text": "I always have a proper breakfast — eggs or porridge. Do you usually eat breakfast?"
+      },
+      {
+        "speaker": "Max",
+        "voice": "airy",
+        "text": "Not usually. I just take a coffee to work. I'm often hungry by ten."
+      },
+      {
+        "speaker": "Ella",
+        "voice": "rounded",
+        "text": "Well, maybe it's time for some new habits!"
+      },
+      {
+        "speaker": "Max",
+        "voice": "airy",
+        "text": "Maybe. I'll take your advice. Starting… tomorrow!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай порядок слів і come.",
+            "items": [
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "She speaks English well.",
+                  "She speaks well English."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I go to work every day.",
+                  "I every day go to work."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— Dinner's ready! — I'm ___!",
+                "options": [
+                  "coming",
+                  "going"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My dream came ___.",
+                "options": [
+                  "true",
+                  "real"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: take — вирази",
+          "source": "English Vocabulary in Use: Elementary — Unit 43 Take / took / taken",
+          "groups": [
+            {
+              "title": "Транспорт і час",
+              "words": [
+                {
+                  "en": "take the bus / a taxi / the train",
+                  "ua": "їхати автобусом / таксі / потягом",
+                  "example": "I take the bus to work.",
+                  "exampleUa": "Я їжджу на роботу автобусом.",
+                  "core": true
+                },
+                {
+                  "en": "take time / it takes…",
+                  "ua": "займати час / це займає…",
+                  "example": "It takes twenty minutes to get there.",
+                  "exampleUa": "Туди двадцять хвилин.",
+                  "core": true
+                },
+                {
+                  "en": "take your time",
+                  "ua": "не поспішай",
+                  "example": "Take your time — there's no hurry.",
+                  "exampleUa": "Не поспішай, часу досить.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Взяти з собою",
+              "words": [
+                {
+                  "en": "take an umbrella / your passport",
+                  "ua": "взяти парасольку / паспорт",
+                  "example": "Take an umbrella — it's going to rain.",
+                  "exampleUa": "Візьми парасольку — буде дощ."
+                },
+                {
+                  "en": "take somebody to…",
+                  "ua": "відвести / відвезти когось до…",
+                  "example": "I take the kids to school.",
+                  "exampleUa": "Я відводжу дітей до школи."
+                },
+                {
+                  "en": "take away",
+                  "ua": "на винос; забрати",
+                  "example": "Eat in or take away?",
+                  "exampleUa": "Тут чи з собою?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Дії",
+              "words": [
+                {
+                  "en": "take a photo / a selfie",
+                  "ua": "зробити фото / селфі",
+                  "example": "Can you take a photo of us?",
+                  "exampleUa": "Можеш нас сфотографувати?",
+                  "core": true
+                },
+                {
+                  "en": "take a shower / a bath",
+                  "ua": "прийняти душ / ванну",
+                  "example": "I take a shower every morning.",
+                  "exampleUa": "Я щоранку приймаю душ.",
+                  "core": true
+                },
+                {
+                  "en": "take a break / a nap",
+                  "ua": "зробити перерву / подрімати",
+                  "example": "Let's take a break.",
+                  "exampleUa": "Зробімо перерву.",
+                  "core": true
+                },
+                {
+                  "en": "take an exam / a test",
+                  "ua": "складати іспит",
+                  "example": "I'm taking my driving test on Monday.",
+                  "exampleUa": "У понеділок я складаю на права.",
+                  "core": true
+                },
+                {
+                  "en": "take medicine / a pill",
+                  "ua": "приймати ліки / таблетку",
+                  "example": "Take one pill three times a day.",
+                  "exampleUa": "Приймай одну таблетку тричі на день.",
+                  "core": true
+                },
+                {
+                  "en": "take a walk",
+                  "ua": "прогулятися",
+                  "example": "I take a walk every evening.",
+                  "exampleUa": "Я щовечора гуляю."
+                }
+              ]
+            },
+            {
+              "title": "Інше",
+              "words": [
+                {
+                  "en": "take part in",
+                  "ua": "брати участь у",
+                  "example": "Ten teams took part in the competition.",
+                  "exampleUa": "У змаганні брали участь десять команд.",
+                  "core": true
+                },
+                {
+                  "en": "take care of",
+                  "ua": "піклуватися про",
+                  "example": "Who takes care of your dog?",
+                  "exampleUa": "Хто доглядає твого собаку?",
+                  "core": true
+                },
+                {
+                  "en": "take advice",
+                  "ua": "прислухатися до поради",
+                  "example": "I'll take your advice.",
+                  "exampleUa": "Я прислухаюся до твоєї поради."
+                },
+                {
+                  "en": "take off / put on",
+                  "ua": "знімати / вдягати (одяг)",
+                  "example": "Take off your shoes, please.",
+                  "exampleUa": "Зніміть, будь ласка, взуття."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Take care!",
+                  "ua": "Бережи себе!",
+                  "example": "Bye! Take care!",
+                  "exampleUa": "Бувай! Бережи себе!"
+                },
+                {
+                  "en": "How long does it take?",
+                  "ua": "Скільки часу це займає?",
+                  "example": "How long does it take by train?",
+                  "exampleUa": "Скільки їхати потягом?",
+                  "core": true
+                },
+                {
+                  "en": "I'll take it.",
+                  "ua": "Беру. (у магазині)",
+                  "example": "It fits perfectly. I'll take it!",
+                  "exampleUa": "Ідеально сидить. Беру!",
+                  "core": true
+                },
+                {
+                  "en": "Is this seat taken?",
+                  "ua": "Це місце зайняте?",
+                  "example": "Excuse me, is this seat taken?",
+                  "exampleUa": "Перепрошую, це місце зайняте?",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "It ___ me an hour to get home yesterday.",
+                "answers": [
+                  "took"
+                ]
+              },
+              {
+                "text": "You look tired. Take a ___ and have some coffee.",
+                "answers": [
+                  "break"
+                ]
+              },
+              {
+                "text": "More than a thousand people took ___ in the race.",
+                "answers": [
+                  "part"
+                ]
+              },
+              {
+                "text": "Who's going to take ___ of your cat when you're away?",
+                "answers": [
+                  "care"
+                ]
+              },
+              {
+                "text": "There's no hurry. Take your ___.",
+                "answers": [
+                  "time"
+                ]
+              },
+              {
+                "text": "You can't sit there. That chair is ___. (зайнятий)",
+                "answers": [
+                  "taken"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "take-вирази",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "It ___ twenty minutes to get to work.",
+                "options": [
+                  "takes",
+                  "does",
+                  "makes"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can you ___ a photo of us?",
+                "options": [
+                  "take",
+                  "make",
+                  "do"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Take ___ your shoes, please.",
+                "options": [
+                  "off",
+                  "out",
+                  "away"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— Eat in or take ___? — Take away, please.",
+                "options": [
+                  "away",
+                  "off",
+                  "out to"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "take + …",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай вираз з перекладом.",
+            "pairs": [
+              {
+                "left": "take a break",
+                "right": "зробити перерву"
+              },
+              {
+                "left": "take part in",
+                "right": "брати участь у"
+              },
+              {
+                "left": "take care of",
+                "right": "піклуватися про"
+              },
+              {
+                "left": "take medicine",
+                "right": "приймати ліки"
+              },
+              {
+                "left": "take your time",
+                "right": "не поспішай"
+              },
+              {
+                "left": "take an exam",
+                "right": "складати іспит"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Bye! Take ___!",
+                "answers": [
+                  "care"
+                ]
+              },
+              {
+                "text": "How long does it ___ by train?",
+                "answers": [
+                  "take"
+                ]
+              },
+              {
+                "text": "It fits perfectly. I'll ___ it!",
+                "answers": [
+                  "take"
+                ]
+              },
+              {
+                "text": "Excuse me, is this seat ___?",
+                "answers": [
+                  "taken"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Я їжджу на роботу автобусом.",
+                "answers": [
+                  "I take the bus to work.",
+                  "I go to work by bus."
+                ]
+              },
+              {
+                "ua": "Зробімо перерву.",
+                "answers": [
+                  "Let's take a break.",
+                  "Let's have a break."
+                ]
+              },
+              {
+                "ua": "Не поспішай.",
+                "answers": [
+                  "Take your time."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твій день з take",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про свій день з take: транспорт, скільки часу щось займає, перерви, душ, ліки…",
+            "target": "take-expressions; frequency adverbs.",
+            "count": 4,
+            "examples": [
+              "I usually take the train to work.",
+              "It takes forty minutes."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Мої звички й розпорядок",
+          "task": "Розкажи про свої звички: що ти робиш завжди, зазвичай, іноді, майже ніколи. Які звички хочеш змінити?",
+          "duration": "1–2 хв",
+          "questions": [
+            "What do you always do in the morning?",
+            "How do you usually get to work?",
+            "What do you hardly ever do?",
+            "Do you have any bad habits?",
+            "What new habit would you like to start?"
+          ],
+          "useGrammar": [
+            "always / usually / often / sometimes / never: position"
+          ],
+          "useWords": [
+            "take the bus",
+            "take a break",
+            "it takes…",
+            "take care of"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my habits and daily routine.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What do you always do in the morning? How do you usually get to work? What do you hardly ever do? Do you have any bad habits? What new habit would you like to start?\n- Encourage me to use: always / usually / often / sometimes / never: position, and the words: take the bus, take a break, it takes…, take care of.\n- Also try to make me use these phrases: Take care! | How long does it take? | I'll take it. | Is this seat taken?\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (always / usually / often / sometimes / never: position)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Розмова про звички: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Хто має кращі звички — Макс чи Елла?",
+          "textId": "habits",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What time does Ella usually go to bed?",
+                "options": [
+                  "at ten",
+                  "at eleven",
+                  "at one"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What does Ella never do?",
+                "options": [
+                  "take her phone to bed",
+                  "have breakfast",
+                  "walk"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How does Max get everywhere?",
+                "options": [
+                  "by bus",
+                  "by car",
+                  "on foot"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does Max usually have for breakfast?",
+                "options": [
+                  "eggs",
+                  "porridge",
+                  "just a coffee"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "When will Max start new habits?",
+                "options": [
+                  "today",
+                  "tomorrow",
+                  "next week"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі прислівники частоти й подивись, де вони стоять.",
+          "textId": "habits",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "I usually go to bed at ten."
+            },
+            {
+              "text": "I never take my phone to bed."
+            },
+            {
+              "text": "I hardly ever walk."
+            },
+            {
+              "text": "I'm often hungry by ten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "розповідати про звички; вирази з take"
+          ]
+        }
+      ]
+    }
+  ]
+}

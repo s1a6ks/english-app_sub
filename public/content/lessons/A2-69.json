@@ -1,0 +1,431 @@
+{
+  "id": "A2-69",
+  "schemaVersion": 1,
+  "title": "Повторення слів: етапи 7–10",
+  "goal": "Тема слів: Повторення слів: етапи 7–10.",
+  "minutes": 30,
+  "texts": {
+    "exp69": [
+      {
+        "speaker": "Yulia",
+        "voice": "airy",
+        "text": "Have you ever been to Asia, Ben?"
+      },
+      {
+        "speaker": "Ben",
+        "voice": "rounded",
+        "text": "Yes, I have. I went to Vietnam two years ago. It was amazing."
+      },
+      {
+        "speaker": "Yulia",
+        "voice": "airy",
+        "text": "Lucky you! I've never been outside Europe. What was the best thing?"
+      },
+      {
+        "speaker": "Ben",
+        "voice": "rounded",
+        "text": "The food! I've never eaten so well in my life. And the people were so friendly."
+      },
+      {
+        "speaker": "Yulia",
+        "voice": "airy",
+        "text": "Have you tried anything really strange?"
+      },
+      {
+        "speaker": "Ben",
+        "voice": "rounded",
+        "text": "Yes — I ate a snake once! It tasted like chicken, honestly."
+      },
+      {
+        "speaker": "Yulia",
+        "voice": "airy",
+        "text": "No way! I've been learning Japanese for a year, so I really want to go to Japan."
+      },
+      {
+        "speaker": "Ben",
+        "voice": "rounded",
+        "text": "Have you booked anything yet?"
+      },
+      {
+        "speaker": "Yulia",
+        "voice": "airy",
+        "text": "Not yet. I've been saving money since January. Maybe next spring!"
+      },
+      {
+        "speaker": "Ben",
+        "voice": "rounded",
+        "text": "You should go to Kyoto. It was built more than a thousand years ago, and it's beautiful."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай минулі часи.",
+            "items": [
+              {
+                "q": "I ___ to Rome last year.",
+                "options": [
+                  "went",
+                  "have gone"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ dinner when he called.",
+                "options": [
+                  "was cooking",
+                  "cooked"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ live in Kyiv.",
+                "options": [
+                  "used to",
+                  "use to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Did you ___ him?",
+                "options": [
+                  "see",
+                  "saw"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "vr0",
+          "title": "Повторення лексики",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Нових слів немає — повторюємо лексику етапів 7–10. Якщо щось не пам'ятаєш, відкрий **Словник** або **Журнал помилок**."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Помилки з цього кроку автоматично потрапляють у журнал — переглянь їх перед фінальною перевіркою."
+            }
+          ],
+          "source": "Units 31–45"
+        },
+        {
+          "type": "exercise",
+          "id": "vr1",
+          "title": "Повторення: тварини, подорожі, злочин, медіа",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "A baby cat is a ___.",
+                "options": [
+                  "kitten",
+                  "puppy",
+                  "calf"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Our flight was ___ — two hours late.",
+                "options": [
+                  "delayed",
+                  "cancelled out",
+                  "missed"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The police ___ the thief.",
+                "options": [
+                  "caught",
+                  "stole",
+                  "robbed"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A short film that sells something is an ___.",
+                "options": [
+                  "advert",
+                  "article",
+                  "episode"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The milk has gone ___.",
+                "options": [
+                  "off",
+                  "out",
+                  "bad off"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr2",
+          "title": "Повторення: проблеми, have / do / make / take",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "deadline",
+                "right": "крайній термін"
+              },
+              {
+                "left": "make up your mind",
+                "right": "визначитися"
+              },
+              {
+                "left": "do me a favour",
+                "right": "зробити послугу"
+              },
+              {
+                "left": "have a go",
+                "right": "спробувати"
+              },
+              {
+                "left": "take part in",
+                "right": "брати участь у"
+              },
+              {
+                "left": "pollution",
+                "right": "забруднення"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr3",
+          "title": "Повторення: фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Lovely weather, ___ it?",
+                "answers": [
+                  "isn't"
+                ]
+              },
+              {
+                "text": "It doesn't make any ___.",
+                "answers": [
+                  "difference"
+                ]
+              },
+              {
+                "text": "Bye! Take ___!",
+                "answers": [
+                  "care"
+                ]
+              },
+              {
+                "text": "Is this seat ___? (зайняте)",
+                "answers": [
+                  "taken"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr4",
+          "title": "Твоє речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з повторення.",
+            "task": "Напиши 4 речення про свій досвід (Present Perfect) зі словами з етапів 7–10: тварини, подорожі, проблеми, have / make / take.",
+            "target": "Review vocabulary.",
+            "count": 4,
+            "examples": [
+              "I've never had a pet.",
+              "I've taken part in a marathon."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Мій досвід",
+          "task": "Поговоримо про досвід: Have you ever…? Розкажи, де ти бував, що пробував, чого ніколи не робив. Коли питають «коли?» — переходь на Past Simple. Додай, що ти робиш уже довго (I've been …ing for…).",
+          "duration": "1–2 хв",
+          "questions": [
+            "Have you ever been abroad?",
+            "When did you go?",
+            "What's the most interesting thing you've ever done?",
+            "Have you ever eaten something strange?",
+            "How long have you been learning English?"
+          ],
+          "useGrammar": [
+            "Present Perfect vs Past Simple",
+            "Present Perfect Continuous",
+            "passive (was built, is made)"
+          ],
+          "useWords": [
+            "ever / never",
+            "just / already / yet",
+            "for / since"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my experiences: Have you ever…?\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Have you ever been abroad? When did you go? What's the most interesting thing you've ever done? Have you ever eaten something strange? How long have you been learning English?\n- Encourage me to use: Present Perfect vs Past Simple, Present Perfect Continuous, passive (was built, is made), and the words: ever / never, just / already / yet, for / since.\n- Ask 'Have you ever…?' questions, then follow up with 'When…? What was it like?' so I switch between Present Perfect and Past Simple.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (Present Perfect vs Past Simple, Present Perfect Continuous, passive (was built, is made))?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Розмова про досвід: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Де бував Бен і куди хоче Юлія?",
+          "textId": "exp69",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "When did Ben go to Vietnam?",
+                "options": [
+                  "last year",
+                  "two years ago",
+                  "five years ago"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Has Yulia been outside Europe?",
+                "options": [
+                  "yes",
+                  "no"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What did the snake taste like?",
+                "options": [
+                  "fish",
+                  "chicken",
+                  "nothing"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How long has Yulia been learning Japanese?",
+                "options": [
+                  "six months",
+                  "a year",
+                  "two years"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does Ben say about Kyoto?",
+                "options": [
+                  "It's new and modern.",
+                  "It was built more than a thousand years ago.",
+                  "It's very expensive."
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди Present Perfect, Past Simple і пасив.",
+          "textId": "exp69",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "Have you ever been to Asia?"
+            },
+            {
+              "text": "I went to Vietnam two years ago."
+            },
+            {
+              "text": "I've never eaten so well in my life."
+            },
+            {
+              "text": "I've been saving money since January."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "згадати й ужити слова цієї теми"
+          ]
+        }
+      ]
+    }
+  ]
+}

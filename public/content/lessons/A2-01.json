@@ -1,0 +1,1135 @@
+{
+  "id": "A2-01",
+  "schemaVersion": 1,
+  "title": "Родина, життя, тіло, одяг",
+  "goal": "Тема слів: Родина, життя, тіло, одяг.",
+  "minutes": 50,
+  "texts": {
+    "station-call": [
+      {
+        "speaker": "Lisa",
+        "voice": "airy",
+        "text": "Hi Sam! Where are you? The film starts in twenty minutes."
+      },
+      {
+        "speaker": "Sam",
+        "voice": "rounded",
+        "text": "Hi Lisa. I'm really sorry. I'm still at the station."
+      },
+      {
+        "speaker": "Lisa",
+        "voice": "airy",
+        "text": "At the station? What happened?"
+      },
+      {
+        "speaker": "Sam",
+        "voice": "rounded",
+        "text": "My train is late. The driver says there's a problem with the doors."
+      },
+      {
+        "speaker": "Lisa",
+        "voice": "airy",
+        "text": "Oh no. Can you take a taxi?"
+      },
+      {
+        "speaker": "Sam",
+        "voice": "rounded",
+        "text": "I can't. There are no taxis here. But I can take the bus at seven."
+      },
+      {
+        "speaker": "Lisa",
+        "voice": "airy",
+        "text": "Okay. I'll wait for you at the café near the cinema."
+      },
+      {
+        "speaker": "Sam",
+        "voice": "rounded",
+        "text": "Great. I'll call you when I'm on the bus."
+      },
+      {
+        "speaker": "Lisa",
+        "voice": "airy",
+        "text": "Don't worry. We can watch the later film. It starts at eight."
+      },
+      {
+        "speaker": "Sam",
+        "voice": "rounded",
+        "text": "Thanks, Lisa. You're the best!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Згадаймо слова з діагностики",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Швидка розминка на лексику Units 1–4 (родина, події життя, тіло, одяг). Обери правильне слово.",
+            "items": [
+              {
+                "q": "My mother's sister is my ___.",
+                "options": [
+                  "aunt",
+                  "niece",
+                  "cousin"
+                ],
+                "answer": 0,
+                "explain": "aunt — тітка. niece — племінниця, cousin — двоюрідний брат чи сестра."
+              },
+              {
+                "q": "My grandfather was ___ in 1950.",
+                "options": [
+                  "married",
+                  "born",
+                  "grown"
+                ],
+                "answer": 1,
+                "explain": "be born — народитися: I was born in…"
+              },
+              {
+                "q": "I hurt my ___ when I was playing football.",
+                "options": [
+                  "knee",
+                  "shirt",
+                  "cousin"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can I ___ these jeans, please?",
+                "options": [
+                  "wear",
+                  "try on",
+                  "put"
+                ],
+                "answer": 1,
+                "explain": "try on — приміряти в магазині. wear — носити."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: родина, життя, тіло, одяг",
+          "source": "English Vocabulary in Use: Elementary — Units 1–4 (повторення)",
+          "groups": [
+            {
+              "title": "Родина",
+              "words": [
+                {
+                  "en": "parents",
+                  "ua": "батьки",
+                  "example": "My parents live in Kharkiv.",
+                  "exampleUa": "Мої батьки живуть у Харкові."
+                },
+                {
+                  "en": "husband / wife",
+                  "ua": "чоловік / дружина",
+                  "example": "Her husband is a doctor.",
+                  "exampleUa": "Її чоловік — лікар."
+                },
+                {
+                  "en": "son / daughter",
+                  "ua": "син / донька",
+                  "example": "They have two sons and a daughter.",
+                  "exampleUa": "У них двоє синів і донька."
+                },
+                {
+                  "en": "grandparents",
+                  "ua": "дідусь і бабуся",
+                  "collocation": "grandmother, grandfather",
+                  "example": "I visit my grandparents every summer.",
+                  "exampleUa": "Я щоліта навідую дідуся й бабусю."
+                },
+                {
+                  "en": "grandson / granddaughter",
+                  "ua": "онук / онука",
+                  "example": "Her granddaughter is five.",
+                  "exampleUa": "Її онуці п'ять років."
+                },
+                {
+                  "en": "aunt / uncle",
+                  "ua": "тітка / дядько",
+                  "example": "My uncle lives in Canada.",
+                  "exampleUa": "Мій дядько живе в Канаді."
+                },
+                {
+                  "en": "cousin",
+                  "ua": "двоюрідний брат / сестра",
+                  "collocation": "my cousin Anna",
+                  "example": "My cousin lives in Lviv.",
+                  "exampleUa": "Моя двоюрідна сестра живе у Львові."
+                },
+                {
+                  "en": "nephew / niece",
+                  "ua": "племінник / племінниця",
+                  "example": "My niece is three years old.",
+                  "exampleUa": "Моїй племінниці три роки."
+                },
+                {
+                  "en": "relatives",
+                  "ua": "родичі",
+                  "collocation": "close relatives, visit relatives",
+                  "example": "Most of my relatives live in Ukraine.",
+                  "exampleUa": "Більшість моїх родичів живуть в Україні.",
+                  "core": true
+                },
+                {
+                  "en": "an only child",
+                  "ua": "єдина дитина в сім'ї",
+                  "example": "I'm an only child.",
+                  "exampleUa": "Я єдина дитина в сім'ї.",
+                  "core": true
+                },
+                {
+                  "en": "brother-in-law / sister-in-law",
+                  "ua": "зять, шурин / невістка, зовиця",
+                  "collocation": "my wife's brother = my brother-in-law",
+                  "example": "My sister-in-law is from Poland.",
+                  "exampleUa": "Моя невістка з Польщі."
+                },
+                {
+                  "en": "take after",
+                  "ua": "бути схожим (на родича)",
+                  "collocation": "take after your mum",
+                  "example": "I take after my dad — we're both tall.",
+                  "exampleUa": "Я схожий на тата — ми обидва високі.",
+                  "core": true
+                },
+                {
+                  "en": "look after",
+                  "ua": "доглядати",
+                  "collocation": "look after children / a cat",
+                  "example": "My grandma looked after me when I was small.",
+                  "exampleUa": "Бабуся доглядала мене, коли я був малим.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Події життя",
+              "words": [
+                {
+                  "en": "be born",
+                  "ua": "народитися",
+                  "collocation": "born in 1998 / in May / in Lviv; born on 3 May",
+                  "example": "I was born in a small town near Kharkiv.",
+                  "exampleUa": "Я народився в маленькому місті біля Харкова.",
+                  "note": "in + рік, місяць, місто; on + дата.",
+                  "core": true
+                },
+                {
+                  "en": "birthday",
+                  "ua": "день народження",
+                  "collocation": "Happy birthday!",
+                  "example": "When is your birthday?",
+                  "exampleUa": "Коли в тебе день народження?"
+                },
+                {
+                  "en": "grow up",
+                  "ua": "вирости",
+                  "collocation": "grow up in a village",
+                  "example": "I grew up in Kharkiv.",
+                  "exampleUa": "Я виріс у Харкові.",
+                  "note": "grow – grew – grown",
+                  "core": true
+                },
+                {
+                  "en": "get married (to)",
+                  "ua": "одружитися (з)",
+                  "collocation": "get married to somebody",
+                  "example": "My cousin got married to her colleague.",
+                  "exampleUa": "Моя двоюрідна сестра вийшла заміж за колегу.",
+                  "note": "married to, не with",
+                  "core": true
+                },
+                {
+                  "en": "wedding",
+                  "ua": "весілля",
+                  "collocation": "go to a wedding",
+                  "example": "We're going to a wedding in June.",
+                  "exampleUa": "Ми йдемо на весілля в червні.",
+                  "note": "wedding — подія; marriage — шлюб."
+                },
+                {
+                  "en": "single",
+                  "ua": "неодружений",
+                  "collocation": "be single",
+                  "example": "He's thirty and still single.",
+                  "exampleUa": "Йому тридцять, і він досі неодружений."
+                },
+                {
+                  "en": "divorced",
+                  "ua": "розлучений",
+                  "collocation": "get divorced",
+                  "example": "My uncle is divorced.",
+                  "exampleUa": "Мій дядько розлучений.",
+                  "core": true
+                },
+                {
+                  "en": "pregnant",
+                  "ua": "вагітна",
+                  "example": "My sister is pregnant with her first baby.",
+                  "exampleUa": "Моя сестра вагітна першою дитиною."
+                },
+                {
+                  "en": "have a baby",
+                  "ua": "народити дитину",
+                  "example": "They had a baby last month.",
+                  "exampleUa": "Минулого місяця в них народилася дитина."
+                },
+                {
+                  "en": "die",
+                  "ua": "померти",
+                  "collocation": "die in 2015",
+                  "example": "My grandfather died when I was ten.",
+                  "exampleUa": "Мій дідусь помер, коли мені було десять."
+                },
+                {
+                  "en": "funeral",
+                  "ua": "похорон",
+                  "example": "The funeral is on Friday.",
+                  "exampleUa": "Похорон у п'ятницю."
+                }
+              ]
+            },
+            {
+              "title": "Тіло",
+              "words": [
+                {
+                  "en": "head / face",
+                  "ua": "голова / обличчя",
+                  "example": "I have a headache — my head hurts.",
+                  "exampleUa": "У мене болить голова."
+                },
+                {
+                  "en": "neck",
+                  "ua": "шия",
+                  "example": "I can't turn my neck.",
+                  "exampleUa": "Не можу повернути шию."
+                },
+                {
+                  "en": "shoulder",
+                  "ua": "плече",
+                  "example": "My shoulder hurts after the gym.",
+                  "exampleUa": "Плече болить після спортзалу."
+                },
+                {
+                  "en": "arm / elbow",
+                  "ua": "рука (від плеча) / лікоть",
+                  "example": "He broke his arm playing football.",
+                  "exampleUa": "Він зламав руку, граючи у футбол.",
+                  "note": "arm — уся рука, hand — кисть."
+                },
+                {
+                  "en": "hand / finger",
+                  "ua": "кисть / палець",
+                  "example": "I cut my finger.",
+                  "exampleUa": "Я порізав палець."
+                },
+                {
+                  "en": "back",
+                  "ua": "спина",
+                  "example": "My back hurts.",
+                  "exampleUa": "У мене болить спина."
+                },
+                {
+                  "en": "stomach",
+                  "ua": "живіт, шлунок",
+                  "example": "I have a pain in my stomach.",
+                  "exampleUa": "У мене болить живіт.",
+                  "note": "Читається /ˈstʌmək/."
+                },
+                {
+                  "en": "leg / knee",
+                  "ua": "нога / коліно",
+                  "example": "I hurt my knee.",
+                  "exampleUa": "Я пошкодив коліно.",
+                  "note": "У knee k не читається."
+                },
+                {
+                  "en": "foot / feet",
+                  "ua": "ступня / ступні",
+                  "example": "My feet hurt after the walk.",
+                  "exampleUa": "Після прогулянки болять ноги.",
+                  "note": "Неправильна множина: foot → feet."
+                },
+                {
+                  "en": "tooth / teeth",
+                  "ua": "зуб / зуби",
+                  "example": "Brush your teeth!",
+                  "exampleUa": "Почисть зуби!",
+                  "note": "tooth → teeth"
+                }
+              ]
+            },
+            {
+              "title": "Одяг",
+              "words": [
+                {
+                  "en": "clothes",
+                  "ua": "одяг",
+                  "example": "I need some new clothes.",
+                  "exampleUa": "Мені потрібен новий одяг.",
+                  "note": "Тільки множина: clothes are."
+                },
+                {
+                  "en": "wear",
+                  "ua": "носити (бути вдягненим)",
+                  "collocation": "wear a jacket, wear glasses",
+                  "example": "She always wears jeans.",
+                  "exampleUa": "Вона завжди носить джинси.",
+                  "note": "wear – wore – worn",
+                  "core": true
+                },
+                {
+                  "en": "put on / take off",
+                  "ua": "вдягнути / зняти",
+                  "collocation": "put on your coat, take off your shoes",
+                  "example": "Take off your shoes, please.",
+                  "exampleUa": "Зніми взуття, будь ласка.",
+                  "core": true
+                },
+                {
+                  "en": "get dressed",
+                  "ua": "одягатися",
+                  "example": "I get dressed after breakfast.",
+                  "exampleUa": "Я одягаюся після сніданку."
+                },
+                {
+                  "en": "try on",
+                  "ua": "приміряти",
+                  "collocation": "try it on",
+                  "example": "Can I try this jacket on?",
+                  "exampleUa": "Можна приміряти цю куртку?",
+                  "core": true
+                },
+                {
+                  "en": "jacket / coat",
+                  "ua": "куртка, піджак / пальто",
+                  "example": "It's cold — wear your coat.",
+                  "exampleUa": "Холодно — вдягни пальто."
+                },
+                {
+                  "en": "jumper / sweater",
+                  "ua": "светр",
+                  "example": "She's wearing a warm jumper.",
+                  "exampleUa": "На ній теплий светр."
+                },
+                {
+                  "en": "trousers / jeans",
+                  "ua": "штани / джинси",
+                  "collocation": "a pair of trousers",
+                  "example": "These jeans are too big.",
+                  "exampleUa": "Ці джинси завеликі.",
+                  "note": "Завжди множина: these jeans."
+                },
+                {
+                  "en": "shirt / T-shirt",
+                  "ua": "сорочка / футболка",
+                  "example": "He wears a white shirt to work.",
+                  "exampleUa": "Він носить на роботу білу сорочку."
+                },
+                {
+                  "en": "dress / skirt",
+                  "ua": "сукня / спідниця",
+                  "example": "She bought a red dress for the wedding.",
+                  "exampleUa": "Вона купила червону сукню на весілля."
+                },
+                {
+                  "en": "shoes / trainers / boots",
+                  "ua": "туфлі / кросівки / черевики",
+                  "example": "I run in my old trainers.",
+                  "exampleUa": "Я бігаю в старих кросівках."
+                },
+                {
+                  "en": "socks",
+                  "ua": "шкарпетки",
+                  "example": "I need some warm socks.",
+                  "exampleUa": "Мені потрібні теплі шкарпетки."
+                },
+                {
+                  "en": "hat / scarf / gloves",
+                  "ua": "шапка / шарф / рукавички",
+                  "example": "Don't forget your hat and gloves.",
+                  "exampleUa": "Не забудь шапку й рукавички."
+                },
+                {
+                  "en": "a pair of",
+                  "ua": "пара (чогось)",
+                  "collocation": "a pair of shoes / jeans / glasses",
+                  "example": "I bought a pair of boots.",
+                  "exampleUa": "Я купив пару черевиків.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази для розмови",
+              "words": [
+                {
+                  "en": "Guess what!",
+                  "ua": "Уявляєш! / Знаєш що?",
+                  "example": "Guess what! My sister is getting married!",
+                  "exampleUa": "Уявляєш! Моя сестра виходить заміж!",
+                  "core": true
+                },
+                {
+                  "en": "He told me some good news.",
+                  "ua": "Він розповів мені гарну новину.",
+                  "example": "She told me some bad news yesterday.",
+                  "exampleUa": "Вчора вона розповіла мені погану новину.",
+                  "note": "news — незлічуване: some news, не «a news»."
+                },
+                {
+                  "en": "Apparently, …",
+                  "ua": "Кажуть, … / Виявляється, …",
+                  "example": "Apparently, he's moving to Canada.",
+                  "exampleUa": "Кажуть, він переїжджає до Канади.",
+                  "core": true
+                },
+                {
+                  "en": "I couldn't believe it!",
+                  "ua": "Я не міг у це повірити!",
+                  "example": "She said she was quitting. I couldn't believe it!",
+                  "exampleUa": "Вона сказала, що звільняється. Я не міг повірити!"
+                },
+                {
+                  "en": "What did she say?",
+                  "ua": "Що вона сказала?",
+                  "example": "— I talked to Anna. — What did she say?",
+                  "exampleUa": "— Я говорив з Анною. — Що вона сказала?"
+                },
+                {
+                  "en": "Long story short, …",
+                  "ua": "Коротше кажучи, …",
+                  "example": "Long story short, we missed the train.",
+                  "exampleUa": "Коротше кажучи, ми запізнилися на потяг."
+                },
+                {
+                  "en": "By the way, …",
+                  "ua": "До речі, …",
+                  "example": "By the way, my cousin said hello.",
+                  "exampleUa": "До речі, двоюрідна сестра передавала привіт.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Nobody helped my mum with me and my brothers. She ___ us alone. (доглядала)",
+                "answers": [
+                  "looked after"
+                ]
+              },
+              {
+                "text": "I've got no brothers or sisters. I'm ___ child.",
+                "answers": [
+                  "an only"
+                ]
+              },
+              {
+                "text": "Everyone says my son ___ his grandfather: the same eyes, the same jokes. (схожий на)",
+                "answers": [
+                  "takes after"
+                ]
+              },
+              {
+                "text": "I ___ in a small village, but I moved to the city when I was 18. (виріс)",
+                "answers": [
+                  "grew up"
+                ]
+              },
+              {
+                "text": "Can I ___ these boots on? Have you got them in 43?",
+                "answers": [
+                  "try"
+                ]
+              },
+              {
+                "text": "We've got ___ all over the world: aunts in Canada, cousins in Spain.",
+                "answers": [
+                  "relatives"
+                ]
+              },
+              {
+                "text": "They were married for ten years, but now they're ___.",
+                "answers": [
+                  "divorced"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Родина",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "My sister's daughter is my ___.",
+                "options": [
+                  "niece",
+                  "nephew",
+                  "cousin"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My mother's brother is my ___.",
+                "options": [
+                  "uncle",
+                  "cousin",
+                  "grandfather"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ my mum — we have the same eyes.",
+                "options": [
+                  "take after",
+                  "look after",
+                  "grow up"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who ___ your dog when you're on holiday?",
+                "options": [
+                  "looks after",
+                  "takes after",
+                  "grows up"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Події життя",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово в правильній формі.",
+            "items": [
+              {
+                "text": "I was ___ in 1998.",
+                "answers": [
+                  "born"
+                ]
+              },
+              {
+                "text": "We ___ up in the same village.",
+                "answers": [
+                  "grew"
+                ]
+              },
+              {
+                "text": "They got ___ in June. The wedding was beautiful.",
+                "answers": [
+                  "married"
+                ]
+              },
+              {
+                "text": "My grandfather ___ when I was ten.",
+                "answers": [
+                  "died"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Тіло",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "elbow",
+                "right": "лікоть"
+              },
+              {
+                "left": "knee",
+                "right": "коліно"
+              },
+              {
+                "left": "teeth",
+                "right": "зуби"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Одяг",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "___ your coat — it's cold!",
+                "options": [
+                  "Put on",
+                  "Wear",
+                  "Try on"
+                ],
+                "answer": 0,
+                "explain": "put on — дія, wear — стан"
+              },
+              {
+                "q": "Look! He ___ a blue shirt today.",
+                "options": [
+                  "is wearing",
+                  "is putting on",
+                  "is trying"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can I ___ these jeans? Where's the changing room?",
+                "options": [
+                  "try on",
+                  "take off",
+                  "wear"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I need a new ___ of shoes.",
+                "options": [
+                  "pair",
+                  "two",
+                  "set"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери фразу, яка підходить.",
+            "items": [
+              {
+                "q": "— ___ My brother is going to be a dad! — Wow, congratulations!",
+                "options": [
+                  "Guess what!",
+                  "By the way,",
+                  "Long story short,"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ the shop is closed on Sundays. Mark told me.",
+                "options": [
+                  "Apparently,",
+                  "Guess what!",
+                  "What did she say?"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She told me ___ good news.",
+                "options": [
+                  "some",
+                  "a",
+                  "an"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx6",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською, використовуючи слова теми.",
+            "items": [
+              {
+                "ua": "Я виріс у Харкові.",
+                "answers": [
+                  "I grew up in Kharkiv."
+                ]
+              },
+              {
+                "ua": "Моя сестра вийшла заміж минулого року.",
+                "answers": [
+                  "My sister got married last year."
+                ]
+              },
+              {
+                "ua": "Можна приміряти цю куртку?",
+                "answers": [
+                  "Can I try on this jacket?",
+                  "Can I try this jacket on?",
+                  "Could I try on this jacket?",
+                  "Could I try this jacket on?"
+                ]
+              },
+              {
+                "ua": "Я схожий на маму.",
+                "answers": [
+                  "I take after my mum.",
+                  "I take after my mother.",
+                  "I look like my mum.",
+                  "I look like my mother."
+                ]
+              },
+              {
+                "ua": "У мене болить спина.",
+                "answers": [
+                  "My back hurts.",
+                  "I have backache.",
+                  "I've got backache.",
+                  "I have a backache.",
+                  "I have a pain in my back."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx7",
+          "title": "Про твою родину",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про свою родину: де ти народився й виріс, хто з родичів де живе, на кого ти схожий.",
+            "target": "Family and life events vocabulary + past simple: be born, grow up, take after, relatives, cousin, get married.",
+            "count": 4,
+            "examples": [
+              "I was born in 1999 and grew up in Kharkiv.",
+              "I take after my dad — we're both tall."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Що мені сказали цього тижня",
+          "task": "Перекажи 2–3 розмови, які були в тебе цього тижня: що тобі сказали друг, колега чи хтось із родини.",
+          "duration": "1–2 хв",
+          "questions": [
+            "Who did you talk to this week?",
+            "What did your friend tell you?",
+            "Did anyone tell you some good news?",
+            "What did someone in your family say about their plans?",
+            "What did you say to them?"
+          ],
+          "useGrammar": [
+            "said (that)…",
+            "told me (that)…",
+            "was / were",
+            "could / would"
+          ],
+          "useWords": [
+            "relatives",
+            "grow up",
+            "get married",
+            "be born",
+            "Guess what!",
+            "He told me some good news.",
+            "Apparently, …"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: retelling conversations. I will tell you what people said to me this week, using reported speech (He said that…, She told me that…).\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Who did you talk to this week? What did they tell you? Did anyone tell you some good news? What did someone in your family say about their plans?\n- Encourage me to use: said (that), told me (that), was/were, could, would, and the words: relatives, grow up, get married, be born.\n- Also try to make me use these phrases: Guess what! | He told me some good news. | Apparently, … | I couldn't believe it! | What did she say? | Long story short, … | By the way, …\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use reported speech correctly (said/told, was/were, could/would)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s2",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Телефонна розмова: прослухування 1",
+          "mode": "listen",
+          "before": "Подумай: що люди кажуть по телефону, коли запізнюються на зустріч?",
+          "task": "Послухай один раз, не читаючи. Зрозумій головне: хто дзвонить, де він і чому запізнюється.",
+          "showTranscript": false,
+          "textId": "station-call"
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Головне",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Дай відповідь після першого прослуховування.",
+            "items": [
+              {
+                "q": "Why is Sam late?",
+                "options": [
+                  "His train is late.",
+                  "He is at work.",
+                  "He forgot about the film."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where are Sam and Lisa going?",
+                "options": [
+                  "to a restaurant",
+                  "to the cinema",
+                  "to the station"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування 2: деталі",
+          "mode": "listen",
+          "task": "Послухай ще раз і зверни увагу на деталі: транспорт, місце, час.",
+          "showTranscript": false,
+          "textId": "station-call"
+        },
+        {
+          "type": "exercise",
+          "id": "l4",
+          "title": "Деталі",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What is the problem with the train?",
+                "options": [
+                  "the doors",
+                  "the driver",
+                  "the tickets"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Why can't Sam take a taxi?",
+                "options": [
+                  "He has no money.",
+                  "There are no taxis.",
+                  "Lisa says no."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where will Lisa wait?",
+                "options": [
+                  "at the station",
+                  "at home",
+                  "at a café near the cinema"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "What time does the later film start?",
+                "options": [
+                  "at seven",
+                  "at eight",
+                  "at nine"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l5",
+          "title": "Прослухування 3: з текстом",
+          "mode": "read",
+          "task": "Слухай і читай одночасно. Знайди фрази: be late, take a taxi, wait for, Don't worry.",
+          "textId": "station-call"
+        },
+        {
+          "type": "words",
+          "id": "l6",
+          "title": "Корисні фрази з розмови",
+          "words": [
+            {
+              "en": "be late",
+              "ua": "запізнюватися",
+              "collocation": "the train is late, be late for work",
+              "example": "My train is late.",
+              "exampleUa": "Мій потяг запізнюється."
+            },
+            {
+              "en": "What happened?",
+              "ua": "Що сталося?",
+              "example": "At the station? What happened?",
+              "exampleUa": "На вокзалі? Що сталося?"
+            },
+            {
+              "en": "take a taxi / a bus",
+              "ua": "поїхати на таксі / автобусі",
+              "example": "I can take the bus at seven.",
+              "exampleUa": "Я можу сісти на автобус о сьомій."
+            },
+            {
+              "en": "wait for (somebody)",
+              "ua": "чекати (на когось)",
+              "collocation": "wait for you, wait for the bus",
+              "example": "I'll wait for you at the café.",
+              "note": "Не «wait you» — потрібне for.",
+              "exampleUa": "Я чекатиму на тебе в кафе."
+            },
+            {
+              "en": "Don't worry.",
+              "ua": "Не хвилюйся.",
+              "example": "Don't worry. We can watch the later film.",
+              "exampleUa": "Не хвилюйся. Ми можемо подивитися пізніший фільм."
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "l7",
+          "title": "Перекажи розмову",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Перекажи, що сказали Sam і Lisa. Це непряма мова з граматики уроку.",
+            "items": [
+              {
+                "text": "Sam said that he ___ still at the station.",
+                "answers": [
+                  "was",
+                  "is"
+                ],
+                "explain": "Можна й без зсуву, якщо це досі правда. Але зсув — завжди правильний."
+              },
+              {
+                "text": "He told Lisa that his train ___ late.",
+                "answers": [
+                  "was",
+                  "is"
+                ],
+                "explain": "Можна й без зсуву, якщо це досі правда. Але зсув — завжди правильний."
+              },
+              {
+                "text": "He said that he ___ take the bus at seven.",
+                "answers": [
+                  "could",
+                  "can"
+                ],
+                "explain": "Можна й без зсуву, якщо це досі правда. Але зсув — завжди правильний."
+              },
+              {
+                "text": "Lisa said that she ___ wait for him at the café.",
+                "answers": [
+                  "would",
+                  "will"
+                ],
+                "explain": "Можна й без зсуву, якщо це досі правда. Але зсув — завжди правильний."
+              },
+              {
+                "text": "Sam told her that he ___ call her from the bus.",
+                "answers": [
+                  "would",
+                  "will"
+                ],
+                "explain": "Можна й без зсуву, якщо це досі правда. Але зсув — завжди правильний."
+              },
+              {
+                "text": "Lisa said they ___ watch the later film.",
+                "answers": [
+                  "could",
+                  "can"
+                ],
+                "explain": "Можна й без зсуву, якщо це досі правда. Але зсув — завжди правильний."
+              }
+            ]
+          }
+        },
+        {
+          "type": "shadowing",
+          "id": "l8",
+          "title": "Shadowing і переказ уголос",
+          "lines": [
+            {
+              "text": "I'm really sorry. I'm still at the station."
+            },
+            {
+              "text": "My train is late."
+            },
+            {
+              "text": "I'll wait for you at the café near the cinema."
+            },
+            {
+              "text": "Don't worry. We can watch the later film."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "розповісти про родину й дитинство словами з Units 1–4",
+            "зрозуміти коротку телефонну розмову й переказати її"
+          ]
+        }
+      ]
+    }
+  ]
+}

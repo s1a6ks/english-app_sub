@@ -1,0 +1,865 @@
+{
+  "id": "A2-04",
+  "schemaVersion": 1,
+  "title": "Почуття й настрій",
+  "goal": "Тема слів: Почуття й настрій.",
+  "minutes": 40,
+  "texts": {
+    "messages": [
+      {
+        "speaker": "Message 1 — from Mum",
+        "voice": "airy",
+        "text": "Hi love! Dad and I are going to the cinema tonight. I want you to take Max for a walk at seven, and please ask your sister to call me. Don't worry about dinner — there's soup in the fridge. Love, Mum"
+      },
+      {
+        "speaker": "Message 2 — from Kate (manager)",
+        "voice": "rounded",
+        "text": "Hi Olena, Tom is ill today, so I'd like you to meet the clients at ten. Could you ask Ivan to prepare the documents? And please don't be late — this meeting is very important for us. Thanks, Kate"
+      },
+      {
+        "speaker": "Message 3 — from Jo (flatmate)",
+        "voice": "glassy",
+        "text": "Sam, the landlord called. He wants us to pay the rent by Friday. He also told me to tell you not to park in front of the garage. I'm a bit worried about money this month — can we talk tonight? Jo"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай to / -ing і слова про здоров'я.",
+            "items": [
+              {
+                "q": "I enjoy ___ to music.",
+                "options": [
+                  "to listen",
+                  "listening"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "She decided ___ a doctor.",
+                "options": [
+                  "to see",
+                  "seeing"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Take these ___ twice a day.",
+                "options": [
+                  "tablets",
+                  "prescriptions"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I have a sore ___.",
+                "options": [
+                  "throat",
+                  "head"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: почуття й настрій",
+          "source": "English Vocabulary in Use: Elementary — Unit 7 Feelings",
+          "groups": [
+            {
+              "title": "Добрі почуття",
+              "words": [
+                {
+                  "en": "happy / glad",
+                  "ua": "щасливий / радий",
+                  "collocation": "glad to hear that",
+                  "example": "I'm glad you liked the present.",
+                  "exampleUa": "Я радий, що тобі сподобався подарунок."
+                },
+                {
+                  "en": "excited (about)",
+                  "ua": "в захваті, з нетерпінням чекає",
+                  "collocation": "excited about the trip",
+                  "example": "The kids are excited about Christmas.",
+                  "exampleUa": "Діти з нетерпінням чекають Різдва."
+                },
+                {
+                  "en": "proud of",
+                  "ua": "гордий (за когось)",
+                  "example": "I'm proud of you!",
+                  "exampleUa": "Я тобою пишаюся!",
+                  "core": true
+                },
+                {
+                  "en": "relaxed / calm",
+                  "ua": "розслаблений / спокійний",
+                  "example": "I feel relaxed after yoga.",
+                  "exampleUa": "Після йоги я розслаблений."
+                },
+                {
+                  "en": "lucky",
+                  "ua": "щасливчик, якому пощастило",
+                  "example": "You're so lucky to live by the sea!",
+                  "exampleUa": "Тобі так пощастило жити біля моря!"
+                },
+                {
+                  "en": "pleased (with)",
+                  "ua": "задоволений (чимось)",
+                  "collocation": "pleased with the result",
+                  "example": "My boss was pleased with my work.",
+                  "exampleUa": "Начальник був задоволений моєю роботою."
+                },
+                {
+                  "en": "in a good mood",
+                  "ua": "в гарному настрої",
+                  "example": "She's in a good mood today.",
+                  "exampleUa": "Вона сьогодні в гарному настрої."
+                }
+              ]
+            },
+            {
+              "title": "Складні почуття",
+              "words": [
+                {
+                  "en": "sad / unhappy",
+                  "ua": "сумний / нещасливий",
+                  "example": "She looked sad.",
+                  "exampleUa": "Вона виглядала сумною."
+                },
+                {
+                  "en": "upset",
+                  "ua": "засмучений",
+                  "collocation": "upset about something",
+                  "example": "She was upset because she lost her phone.",
+                  "exampleUa": "Вона засмутилася, бо загубила телефон."
+                },
+                {
+                  "en": "angry (with / about)",
+                  "ua": "сердитий (на / через)",
+                  "collocation": "angry with somebody, about something",
+                  "example": "She's angry with me.",
+                  "exampleUa": "Вона сердиться на мене."
+                },
+                {
+                  "en": "worried (about)",
+                  "ua": "стривожений (через)",
+                  "example": "I'm worried about my exam.",
+                  "exampleUa": "Я хвилююся через іспит.",
+                  "core": true
+                },
+                {
+                  "en": "nervous",
+                  "ua": "знервований",
+                  "example": "I always feel nervous before interviews.",
+                  "exampleUa": "Я завжди нервую перед співбесідами.",
+                  "core": true
+                },
+                {
+                  "en": "stressed",
+                  "ua": "у стресі",
+                  "collocation": "stressed about work",
+                  "example": "I'm stressed about my new job.",
+                  "exampleUa": "Я в стресі через нову роботу.",
+                  "core": true
+                },
+                {
+                  "en": "afraid of / scared of",
+                  "ua": "боятися (чогось)",
+                  "collocation": "afraid of dogs, scared of flying",
+                  "example": "My son is afraid of the dark.",
+                  "exampleUa": "Мій син боїться темряви."
+                },
+                {
+                  "en": "disappointed",
+                  "ua": "розчарований",
+                  "collocation": "disappointed with",
+                  "example": "I was disappointed with the film.",
+                  "exampleUa": "Фільм мене розчарував.",
+                  "core": true
+                },
+                {
+                  "en": "embarrassed",
+                  "ua": "якому соромно, збентежений",
+                  "example": "I was so embarrassed when I fell.",
+                  "exampleUa": "Мені було так соромно, коли я впав.",
+                  "core": true
+                },
+                {
+                  "en": "lonely",
+                  "ua": "самотній (почуття)",
+                  "example": "I felt lonely in my first month in Sweden.",
+                  "exampleUa": "Я почувався самотнім у перший місяць у Швеції.",
+                  "note": "alone — сам; lonely — самотньо.",
+                  "core": true
+                },
+                {
+                  "en": "jealous",
+                  "ua": "ревнивий, заздрісний",
+                  "collocation": "jealous of",
+                  "example": "He's jealous of his brother.",
+                  "exampleUa": "Він заздрить братові.",
+                  "core": true
+                },
+                {
+                  "en": "fed up (with)",
+                  "ua": "якому набридло",
+                  "collocation": "fed up with the rain",
+                  "example": "I'm fed up with this weather!",
+                  "exampleUa": "Мені набридла ця погода!",
+                  "core": true
+                },
+                {
+                  "en": "confused",
+                  "ua": "розгублений, спантеличений",
+                  "example": "I'm confused — which bus do I take?",
+                  "exampleUa": "Я розгубився — на який автобус сідати?"
+                },
+                {
+                  "en": "in a bad mood",
+                  "ua": "в поганому настрої",
+                  "example": "The boss is in a bad mood today.",
+                  "exampleUa": "Начальник сьогодні в поганому настрої."
+                }
+              ]
+            },
+            {
+              "title": "-ed чи -ing",
+              "words": [
+                {
+                  "en": "bored / boring",
+                  "ua": "якому нудно / нудний",
+                  "example": "The film was boring, so I was bored.",
+                  "exampleUa": "Фільм був нудний, тож мені було нудно.",
+                  "note": "-ed — як я почуваюся; -ing — яке щось є.",
+                  "core": true
+                },
+                {
+                  "en": "interested / interesting",
+                  "ua": "зацікавлений / цікавий",
+                  "collocation": "interested in",
+                  "example": "I'm interested in history. It's interesting.",
+                  "exampleUa": "Мене цікавить історія. Вона цікава."
+                },
+                {
+                  "en": "excited / exciting",
+                  "ua": "схвильований / захопливий",
+                  "example": "The match was exciting!",
+                  "exampleUa": "Матч був захопливий!",
+                  "core": true
+                },
+                {
+                  "en": "tired / tiring",
+                  "ua": "втомлений / виснажливий",
+                  "example": "It was a tiring day. I'm so tired.",
+                  "exampleUa": "День був виснажливий. Я такий втомлений.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Дії й реакції",
+              "words": [
+                {
+                  "en": "cry",
+                  "ua": "плакати",
+                  "example": "The baby is crying.",
+                  "exampleUa": "Малюк плаче."
+                },
+                {
+                  "en": "laugh / smile",
+                  "ua": "сміятися / посміхатися",
+                  "collocation": "laugh at a joke",
+                  "example": "He always makes me laugh.",
+                  "exampleUa": "Він завжди мене смішить."
+                },
+                {
+                  "en": "shout",
+                  "ua": "кричати",
+                  "collocation": "shout at somebody",
+                  "example": "Don't shout at me!",
+                  "exampleUa": "Не кричи на мене!"
+                },
+                {
+                  "en": "miss somebody",
+                  "ua": "сумувати за кимось",
+                  "example": "I miss my family a lot.",
+                  "exampleUa": "Я дуже сумую за родиною.",
+                  "core": true
+                },
+                {
+                  "en": "calm down",
+                  "ua": "заспокоїтися",
+                  "example": "Calm down — everything will be OK.",
+                  "exampleUa": "Заспокойся — все буде добре.",
+                  "core": true
+                },
+                {
+                  "en": "feel + adjective",
+                  "ua": "почуватися (як)",
+                  "collocation": "feel tired / better / happy",
+                  "example": "I feel much better today.",
+                  "exampleUa": "Сьогодні я почуваюся набагато краще."
+                }
+              ]
+            },
+            {
+              "title": "Фрази для розмови",
+              "words": [
+                {
+                  "en": "How do you feel about…?",
+                  "ua": "Як ти ставишся до…?",
+                  "example": "How do you feel about your new job?",
+                  "exampleUa": "Як тобі нова робота?"
+                },
+                {
+                  "en": "That's great news!",
+                  "ua": "Чудова новина!",
+                  "example": "— I got the job! — That's great news!",
+                  "exampleUa": "— Мене взяли! — Чудова новина!"
+                },
+                {
+                  "en": "I'm sorry to hear that.",
+                  "ua": "Мені шкода це чути.",
+                  "example": "— My cat is ill. — Oh, I'm sorry to hear that.",
+                  "exampleUa": "— Мій кіт захворів. — Ох, шкода це чути."
+                },
+                {
+                  "en": "Could you do me a favour?",
+                  "ua": "Можеш зробити мені послугу?",
+                  "example": "Could you do me a favour and feed my cat?",
+                  "exampleUa": "Можеш погодувати мого кота?"
+                },
+                {
+                  "en": "Would you mind …ing?",
+                  "ua": "Ти не проти…?",
+                  "collocation": "would you mind + -ing",
+                  "example": "Would you mind closing the window?",
+                  "exampleUa": "Ти не проти зачинити вікно?",
+                  "note": "Після mind — завжди -ing.",
+                  "core": true
+                },
+                {
+                  "en": "I'd really appreciate it.",
+                  "ua": "Я був би дуже вдячний.",
+                  "example": "If you could help, I'd really appreciate it.",
+                  "exampleUa": "Якби ти допоміг, я був би дуже вдячний.",
+                  "core": true
+                },
+                {
+                  "en": "No problem!",
+                  "ua": "Без проблем!",
+                  "example": "— Can you help me? — No problem!",
+                  "exampleUa": "— Допоможеш? — Без проблем!"
+                },
+                {
+                  "en": "Don't worry about it.",
+                  "ua": "Не переймайся.",
+                  "example": "— Sorry I'm late! — Don't worry about it.",
+                  "exampleUa": "— Вибач за запізнення! — Не переймайся."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I called my boss “Mum” in a meeting. I was so ___! (ніяково)",
+                "answers": [
+                  "embarrassed"
+                ]
+              },
+              {
+                "text": "Take a deep breath and ___ down. It's only an exam.",
+                "answers": [
+                  "calm"
+                ]
+              },
+              {
+                "text": "He's moved to a city where he knows nobody, so he feels ___.",
+                "answers": [
+                  "lonely"
+                ]
+              },
+              {
+                "text": "My brother is ___ because I've got a bigger room. (заздрить)",
+                "answers": [
+                  "jealous"
+                ]
+              },
+              {
+                "text": "We waited two hours and they cancelled the concert. We were really ___.",
+                "answers": [
+                  "disappointed"
+                ]
+              },
+              {
+                "text": "I'm ___ up with this job. I'm going to leave.",
+                "answers": [
+                  "fed"
+                ]
+              },
+              {
+                "text": "Would you ___ waiting for five minutes?",
+                "answers": [
+                  "mind"
+                ]
+              },
+              {
+                "text": "If you could help me tonight, I'd really ___ it. (був би вдячний)",
+                "answers": [
+                  "appreciate"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Складні почуття",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "I live alone and sometimes I feel ___.",
+                "answers": [
+                  "lonely"
+                ]
+              },
+              {
+                "text": "I'm ___ about my exam tomorrow.",
+                "answers": [
+                  "worried",
+                  "nervous",
+                  "stressed"
+                ]
+              },
+              {
+                "text": "I fell in front of everyone. I was so ___!",
+                "answers": [
+                  "embarrassed"
+                ]
+              },
+              {
+                "text": "I'm ___ up with this rain!",
+                "answers": [
+                  "fed"
+                ]
+              },
+              {
+                "text": "She's angry ___ me because I was late.",
+                "answers": [
+                  "with"
+                ]
+              },
+              {
+                "text": "Are you afraid ___ dogs?",
+                "answers": [
+                  "of"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "-ed чи -ing",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну форму.",
+            "items": [
+              {
+                "q": "The lesson was so ___.",
+                "options": [
+                  "boring",
+                  "bored"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I was ___, so I went home.",
+                "options": [
+                  "bored",
+                  "boring"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It was a ___ day at work.",
+                "options": [
+                  "tiring",
+                  "tired"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Дії й реакції",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "miss",
+                "right": "сумувати за"
+              },
+              {
+                "left": "calm down",
+                "right": "заспокоїтися"
+              },
+              {
+                "left": "smile",
+                "right": "посміхатися"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx6",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Я хвилююся через роботу.",
+                "answers": [
+                  "I'm worried about work.",
+                  "I am worried about work.",
+                  "I'm worried about my job.",
+                  "I am worried about my job."
+                ]
+              },
+              {
+                "ua": "Вона боїться собак.",
+                "answers": [
+                  "She is afraid of dogs.",
+                  "She's afraid of dogs.",
+                  "She is scared of dogs.",
+                  "She's scared of dogs."
+                ]
+              },
+              {
+                "ua": "Я сумую за домом.",
+                "answers": [
+                  "I miss home.",
+                  "I miss my home."
+                ]
+              },
+              {
+                "ua": "Фільм був нудний.",
+                "answers": [
+                  "The film was boring.",
+                  "The movie was boring."
+                ]
+              },
+              {
+                "ua": "Мені набридла ця робота.",
+                "answers": [
+                  "I'm fed up with this job.",
+                  "I am fed up with this job.",
+                  "I'm fed up with this work."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx7",
+          "title": "Про твої почуття",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: що тебе радує, через що ти хвилюєшся, чого боїшся і за чим сумуєш.",
+            "target": "Feelings vocabulary with prepositions: excited about, worried about, afraid of, proud of, miss.",
+            "count": 4,
+            "examples": [
+              "I feel nervous when I speak English on the phone.",
+              "I miss my parents and my friends."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Чого я хочу від інших",
+          "task": "Розкажи, чого ти хочеш від людей навколо (родини, друзів, колег) і що тобі казали або просили зробити останнім часом. Додай, що ти при цьому відчував.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What do you want your friends to do more often?",
+            "What did your parents tell you to do when you were a child?",
+            "Did anyone ask you to do something this week?",
+            "What would you like your boss or teacher to change?",
+            "How did you feel about it?"
+          ],
+          "useGrammar": [
+            "want / would like somebody to",
+            "ask / tell somebody (not) to"
+          ],
+          "useWords": [
+            "worried",
+            "nervous",
+            "proud of",
+            "miss",
+            "in a good/bad mood",
+            "Could you do me a favour?",
+            "Would you mind …ing?",
+            "I'd really appreciate it."
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: what I want other people to do, and what people asked or told me to do.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What do you want your friends to do more often? What did your parents tell you to do when you were a child? Did anyone ask you to do something this week? What would you like your boss or teacher to change? How did you feel about it?\n- Encourage me to use: want / would like somebody to, ask / tell somebody (not) to, and the words: worried, nervous, proud of, miss, in a good/bad mood.\n- Also try to make me use these phrases: How do you feel about…? | That's great news! | I'm sorry to hear that. | Could you do me a favour? | Would you mind …ing? | I'd really appreciate it. | No problem! | Don't worry about it.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (want / would like somebody to, ask / tell somebody (not) to)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Три повідомлення",
+          "mode": "read",
+          "task": "Прочитай три повідомлення. Хто чого хоче від кого?",
+          "textId": "messages",
+          "showTranscript": true,
+          "before": "Подумай: які прохання ти зазвичай отримуєш у повідомленнях від родини чи на роботі?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Головне",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери відповідь.",
+            "items": [
+              {
+                "q": "What do all three messages have in common?",
+                "options": [
+                  "They are invitations.",
+                  "They ask somebody to do something.",
+                  "They are about holidays."
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Деталі",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Message 1: What does Mum want her son to do?",
+                "options": [
+                  "cook dinner",
+                  "take the dog for a walk",
+                  "go to the cinema"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Message 2: Why does Kate want Olena to meet the clients?",
+                "options": [
+                  "Tom is ill.",
+                  "Olena is the manager.",
+                  "Ivan is late."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Message 2: What should Ivan do?",
+                "options": [
+                  "meet the clients",
+                  "prepare the documents",
+                  "call Kate"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Message 3: What did the landlord tell Jo?",
+                "options": [
+                  "to pay the rent by Monday",
+                  "to tell Sam not to park in front of the garage",
+                  "to clean the garage"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Message 3: How does Jo feel?",
+                "options": [
+                  "excited",
+                  "a bit worried",
+                  "angry with Sam"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "words",
+          "id": "r4",
+          "title": "Корисні слова з тексту",
+          "words": [
+            {
+              "en": "take the dog for a walk",
+              "ua": "вигуляти собаку",
+              "example": "I want you to take Max for a walk at seven.",
+              "exampleUa": "Я хочу, щоб ти вигуляв Макса о сьомій."
+            },
+            {
+              "en": "Don't worry about…",
+              "ua": "Не хвилюйся про…",
+              "example": "Don't worry about dinner.",
+              "exampleUa": "Не хвилюйся про вечерю."
+            },
+            {
+              "en": "Could you…?",
+              "ua": "Чи не міг би ти…? (ввічливе прохання)",
+              "example": "Could you ask Ivan to prepare the documents?",
+              "exampleUa": "Чи не могла б ти попросити Івана підготувати документи?"
+            },
+            {
+              "en": "pay the rent",
+              "ua": "платити оренду",
+              "example": "He wants us to pay the rent by Friday.",
+              "exampleUa": "Він хоче, щоб ми заплатили оренду до п'ятниці."
+            },
+            {
+              "en": "by Friday",
+              "ua": "до п'ятниці (не пізніше)",
+              "collocation": "by tomorrow, by 5 o'clock",
+              "example": "Please send it by Friday.",
+              "exampleUa": "Будь ласка, надішли до п'ятниці."
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "r5",
+          "title": "Перекажи прохання",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши дієслово з to (або not to).",
+            "items": [
+              {
+                "text": "Mum wants her son ___ Max for a walk.",
+                "answers": [
+                  "to take"
+                ]
+              },
+              {
+                "text": "She asked him ___ his sister to call her.",
+                "answers": [
+                  "to ask"
+                ]
+              },
+              {
+                "text": "Kate would like Olena ___ the clients at ten.",
+                "answers": [
+                  "to meet"
+                ]
+              },
+              {
+                "text": "The landlord wants them ___ the rent by Friday.",
+                "answers": [
+                  "to pay"
+                ]
+              },
+              {
+                "text": "He told Jo to tell Sam ___ park in front of the garage.",
+                "answers": [
+                  "not to"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r6",
+          "title": "Твоє повідомлення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши коротке повідомлення.",
+            "task": "Напиши коротке повідомлення (3–4 речення) другу чи сусіду з проханням: чого ти хочеш, щоб він зробив, і чому.",
+            "target": "Requests: I want you to…, Could you…?, Please don't…",
+            "count": 3,
+            "examples": [
+              "Hi Max! I'm going to Kyiv for a week.",
+              "Could you water my plants on Wednesday?"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "описувати почуття з правильними прийменниками: worried about, afraid of, proud of",
+            "зрозуміти коротке повідомлення з проханням"
+          ]
+        }
+      ]
+    }
+  ]
+}

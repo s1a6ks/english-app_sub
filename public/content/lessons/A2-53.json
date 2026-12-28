@@ -1,0 +1,547 @@
+{
+  "id": "A2-53",
+  "schemaVersion": 1,
+  "title": "Розповідь про подорож",
+  "goal": "Тема слів: Розповідь про подорож.",
+  "minutes": 35,
+  "texts": {
+    "tripstory": [
+      {
+        "text": "Last summer my wife and I went to Montenegro. It was the best trip we've ever had."
+      },
+      {
+        "text": "The hotel we stayed at was small and family-run. The woman who owned it cooked breakfast for us every morning — fresh bread, cheese from her village and the best coffee I've ever drunk."
+      },
+      {
+        "text": "The beach we went to every day was in a quiet bay. The water was so clear that you could see the fish."
+      },
+      {
+        "text": "One day we took a boat trip to an old town on the coast. The guide we had knew everything about its history. The restaurant he recommended was a bit expensive, but the fish was amazing."
+      },
+      {
+        "text": "The only problem was the road we took back to the airport — lots of bends and a crazy taxi driver! But we'd go back tomorrow."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай who/which і переїзд.",
+            "items": [
+              {
+                "q": "A person ___ rents a flat is a tenant.",
+                "options": [
+                  "who",
+                  "which"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A flat ___ is close to work.",
+                "options": [
+                  "which",
+                  "who"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We move ___ on Saturday.",
+                "options": [
+                  "in",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Is the flat still ___?",
+                "options": [
+                  "available",
+                  "free to rent"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: розповідь про подорож",
+          "source": "Тема уроку: як розповісти про поїздку",
+          "groups": [
+            {
+              "title": "Дорога",
+              "words": [
+                {
+                  "en": "on the way",
+                  "ua": "дорогою, по дорозі",
+                  "example": "On the way we stopped in Krakow.",
+                  "exampleUa": "Дорогою ми зупинилися в Кракові.",
+                  "core": true
+                },
+                {
+                  "en": "set off",
+                  "ua": "вирушити",
+                  "example": "We set off at five in the morning.",
+                  "exampleUa": "Ми вирушили о п'ятій ранку.",
+                  "core": true
+                },
+                {
+                  "en": "arrive in / at",
+                  "ua": "прибути в (місто) / в (місце)",
+                  "collocation": "arrive in a city, at a hotel",
+                  "example": "We arrived in Rome at midnight.",
+                  "exampleUa": "Ми прибули в Рим опівночі.",
+                  "core": true
+                },
+                {
+                  "en": "the journey back",
+                  "ua": "дорога назад",
+                  "example": "The journey back was terrible.",
+                  "exampleUa": "Дорога назад була жахлива."
+                }
+              ]
+            },
+            {
+              "title": "Там",
+              "words": [
+                {
+                  "en": "accommodation",
+                  "ua": "житло (на час подорожі)",
+                  "example": "The accommodation was cheap.",
+                  "exampleUa": "Житло було дешеве.",
+                  "core": true
+                },
+                {
+                  "en": "guide / guided tour",
+                  "ua": "гід / екскурсія з гідом",
+                  "example": "We went on a guided tour.",
+                  "exampleUa": "Ми поїхали на екскурсію з гідом.",
+                  "core": true
+                },
+                {
+                  "en": "local",
+                  "ua": "місцевий",
+                  "example": "We tried the local food.",
+                  "exampleUa": "Ми скуштували місцеву їжу.",
+                  "core": true
+                },
+                {
+                  "en": "bay / coast",
+                  "ua": "затока / узбережжя",
+                  "example": "The hotel was on the coast.",
+                  "exampleUa": "Готель був на узбережжі.",
+                  "core": true
+                },
+                {
+                  "en": "view",
+                  "ua": "краєвид",
+                  "example": "The view from the castle was amazing.",
+                  "exampleUa": "Краєвид із замку був неймовірний.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Враження",
+              "words": [
+                {
+                  "en": "unforgettable",
+                  "ua": "незабутній",
+                  "example": "It was an unforgettable trip.",
+                  "exampleUa": "Це була незабутня поїздка.",
+                  "core": true
+                },
+                {
+                  "en": "amazing / stunning",
+                  "ua": "дивовижний / приголомшливий",
+                  "example": "The sunset was stunning.",
+                  "exampleUa": "Захід сонця був приголомшливим.",
+                  "core": true
+                },
+                {
+                  "en": "disappointing",
+                  "ua": "розчаровуючий",
+                  "example": "The museum was a bit disappointing.",
+                  "exampleUa": "Музей трохи розчарував.",
+                  "core": true
+                },
+                {
+                  "en": "crowded / peaceful",
+                  "ua": "людний / спокійний",
+                  "example": "The old town was crowded.",
+                  "exampleUa": "Старе місто було людне.",
+                  "core": true
+                },
+                {
+                  "en": "recommend",
+                  "ua": "рекомендувати",
+                  "example": "I'd recommend it to everyone.",
+                  "exampleUa": "Я б рекомендував усім.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "It was the best trip we've ever had.",
+                  "ua": "Це була найкраща поїздка в нашому житті.",
+                  "example": "It was the best trip we've ever had.",
+                  "exampleUa": "Це була найкраща наша поїздка."
+                },
+                {
+                  "en": "We'd go back tomorrow.",
+                  "ua": "Ми б повернулися туди хоч завтра.",
+                  "example": "We loved it — we'd go back tomorrow.",
+                  "exampleUa": "Нам дуже сподобалося — повернулися б хоч завтра."
+                },
+                {
+                  "en": "The only problem was…",
+                  "ua": "Єдиною проблемою було…",
+                  "example": "The only problem was the weather.",
+                  "exampleUa": "Єдиною проблемою була погода.",
+                  "core": true
+                },
+                {
+                  "en": "You should go!",
+                  "ua": "Тобі варто поїхати!",
+                  "example": "If you like the sea, you should go!",
+                  "exampleUa": "Якщо любиш море, тобі варто поїхати!",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "We ___ off at five in the morning to avoid the traffic. (вирушили)",
+                "answers": [
+                  "set"
+                ]
+              },
+              {
+                "text": "The ___ from our window was amazing: mountains and a lake.",
+                "answers": [
+                  "view"
+                ]
+              },
+              {
+                "text": "Our guide was a ___ man who knew every street. (місцевий)",
+                "answers": [
+                  "local"
+                ]
+              },
+              {
+                "text": "The museum was ___. We'd expected something better. (розчарував)",
+                "answers": [
+                  "disappointing"
+                ]
+              },
+              {
+                "text": "I'd ___ this place to anyone who loves nature.",
+                "answers": [
+                  "recommend"
+                ]
+              },
+              {
+                "text": "We stopped for lunch ___ the way.",
+                "answers": [
+                  "on"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Подорож",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "We ___ off at five in the morning.",
+                "options": [
+                  "set",
+                  "got",
+                  "went"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A place to sleep on holiday is your ___.",
+                "options": [
+                  "accommodation",
+                  "guide",
+                  "view"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We arrived ___ Rome at midnight.",
+                "options": [
+                  "in",
+                  "at",
+                  "to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It was an ___ trip — I'll never forget it.",
+                "options": [
+                  "unforgettable",
+                  "disappointing",
+                  "crowded"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Враження",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "stunning",
+                "right": "приголомшливий"
+              },
+              {
+                "left": "disappointing",
+                "right": "розчаровуючий"
+              },
+              {
+                "left": "local",
+                "right": "місцевий"
+              },
+              {
+                "left": "on the way",
+                "right": "дорогою"
+              },
+              {
+                "left": "guided tour",
+                "right": "екскурсія з гідом"
+              },
+              {
+                "left": "coast",
+                "right": "узбережжя"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Це була найкраща поїздка в нашому житті.",
+                "answers": [
+                  "It was the best trip we've ever had.",
+                  "It was the best trip we have ever had."
+                ]
+              },
+              {
+                "ua": "Єдиною проблемою була погода.",
+                "answers": [
+                  "The only problem was the weather."
+                ]
+              },
+              {
+                "ua": "Якщо любиш море, тобі варто поїхати!",
+                "answers": [
+                  "If you like the sea, you should go!",
+                  "If you love the sea, you should go!"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Твоя найкраща поїздка",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про свою найкращу поїздку: як доїхав, де жив, що вразило, що розчарувало.",
+            "target": "Travel story vocabulary; relative clauses.",
+            "count": 4,
+            "examples": [
+              "We set off early in the morning.",
+              "The view from the hotel we stayed at was stunning."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Розповідь про подорож",
+          "task": "Розкажи про подорож, яку пам'ятаєш: the hotel we stayed at, the people we met, the food we tried, the place we liked most. Що було найкращим, а що — проблемою?",
+          "duration": "1–2 хв",
+          "questions": [
+            "Tell me about a trip you remember.",
+            "What was the place you stayed at like?",
+            "Who were the most interesting people you met?",
+            "What was the best thing you saw?",
+            "Would you go back?"
+          ],
+          "useGrammar": [
+            "relative clauses: the hotel we stayed at",
+            "who / which / that"
+          ],
+          "useWords": [
+            "accommodation",
+            "unforgettable",
+            "on the way",
+            "the only problem was…"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: a trip I remember.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Tell me about a trip you remember. What was the place you stayed at like? Who were the most interesting people you met? What was the best thing you saw? Would you go back?\n- Encourage me to use: relative clauses: the hotel we stayed at, who / which / that, and the words: accommodation, unforgettable, on the way, the only problem was….\n- Also try to make me use these phrases: It was the best trip we've ever had. | We'd go back tomorrow. | The only problem was… | You should go!\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (relative clauses: the hotel we stayed at, who / which / that)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Поїздка до Чорногорії: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Що сподобалося найбільше?",
+          "textId": "tripstory",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What kind of hotel was it?",
+                "options": [
+                  "big and modern",
+                  "small and family-run",
+                  "a hostel"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who cooked breakfast?",
+                "options": [
+                  "the woman who owned the hotel",
+                  "a chef",
+                  "they cooked themselves"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What was special about the beach?",
+                "options": [
+                  "The water was very clear.",
+                  "It was crowded.",
+                  "It had a bar."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What was the restaurant like?",
+                "options": [
+                  "cheap but bad",
+                  "a bit expensive, but the fish was amazing",
+                  "closed"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What was the only problem?",
+                "options": [
+                  "the road back to the airport",
+                  "the weather",
+                  "the food"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди речення без who / that.",
+          "textId": "tripstory",
+          "showTranscript": true
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "розповідати про подорож"
+          ]
+        }
+      ]
+    }
+  ]
+}

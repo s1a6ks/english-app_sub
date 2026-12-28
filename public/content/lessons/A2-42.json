@@ -1,0 +1,627 @@
+{
+  "id": "A2-42",
+  "schemaVersion": 1,
+  "title": "make — вирази",
+  "goal": "Тема слів: make — вирази.",
+  "minutes": 35,
+  "texts": {
+    "article42": [
+      {
+        "text": "Never enough time?"
+      },
+      {
+        "text": "\"I don't have enough time\" is one of the most common things people say. But a new study shows that most of us have more free time than we think — about five hours a day. The problem is how we use it."
+      },
+      {
+        "text": "The average person spends almost three hours a day on their phone. \"People say they aren't fit enough or don't read enough,\" says the researcher. \"But they have enough time — they just don't notice where it goes.\""
+      },
+      {
+        "text": "Her advice is simple. First, check your screen time. Second, make a plan for your evenings. Third, make sure you get enough sleep — tired people make bad decisions."
+      },
+      {
+        "text": "\"You don't need a longer day,\" she says. \"Twenty-four hours is enough. You need to make better choices.\""
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай прислівники й проблеми.",
+            "items": [
+              {
+                "q": "She speaks English ___.",
+                "options": [
+                  "well",
+                  "good"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I work ___.",
+                "options": [
+                  "hard",
+                  "hardly"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The tap is ___.",
+                "options": [
+                  "leaking",
+                  "crashing"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What's ___?",
+                "options": [
+                  "wrong",
+                  "bad"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: make — вирази",
+          "source": "English Vocabulary in Use: Elementary — Unit 41 Make / made / made",
+          "groups": [
+            {
+              "title": "Створювати",
+              "words": [
+                {
+                  "en": "make a cake / dinner / coffee",
+                  "ua": "спекти торт / приготувати вечерю / каву",
+                  "example": "I made dinner for everyone.",
+                  "exampleUa": "Я приготував вечерю для всіх."
+                },
+                {
+                  "en": "make a list / a plan",
+                  "ua": "скласти список / план",
+                  "example": "Let's make a shopping list.",
+                  "exampleUa": "Складімо список покупок.",
+                  "core": true
+                },
+                {
+                  "en": "make a film / a video",
+                  "ua": "зняти фільм / відео",
+                  "example": "He makes videos for YouTube.",
+                  "exampleUa": "Він знімає відео для YouTube."
+                },
+                {
+                  "en": "made of / made in",
+                  "ua": "зроблений з / вироблено в",
+                  "example": "It's made of wood. It's made in Sweden.",
+                  "exampleUa": "Зроблено з дерева. Виробництво — Швеція.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Рішення й зусилля",
+              "words": [
+                {
+                  "en": "make a decision / a choice",
+                  "ua": "прийняти рішення / зробити вибір",
+                  "example": "It was a difficult decision to make.",
+                  "exampleUa": "Це було складне рішення.",
+                  "core": true
+                },
+                {
+                  "en": "make an effort",
+                  "ua": "докласти зусиль",
+                  "example": "He made a real effort to learn Swedish.",
+                  "exampleUa": "Він доклав справжніх зусиль, щоб вивчити шведську.",
+                  "core": true
+                },
+                {
+                  "en": "make up your mind",
+                  "ua": "вирішити, визначитися",
+                  "example": "I can't make up my mind.",
+                  "exampleUa": "Не можу визначитися.",
+                  "core": true
+                },
+                {
+                  "en": "make sure",
+                  "ua": "переконатися, подбати",
+                  "example": "Make sure you lock the door.",
+                  "exampleUa": "Обов'язково замкни двері.",
+                  "core": true
+                },
+                {
+                  "en": "make progress",
+                  "ua": "робити успіхи",
+                  "example": "You're making good progress!",
+                  "exampleUa": "Ти робиш гарні успіхи!",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Гроші й робота",
+              "words": [
+                {
+                  "en": "make money / a living",
+                  "ua": "заробляти гроші / на життя",
+                  "example": "He makes a living as a photographer.",
+                  "exampleUa": "Він заробляє на життя фотографією.",
+                  "core": true
+                },
+                {
+                  "en": "make a profit / a loss",
+                  "ua": "отримати прибуток / збиток",
+                  "example": "The shop made a loss this year.",
+                  "exampleUa": "Цього року магазин зазнав збитку."
+                },
+                {
+                  "en": "make an appointment",
+                  "ua": "записатися (до лікаря тощо)",
+                  "example": "I need to make an appointment with the dentist.",
+                  "exampleUa": "Мені треба записатися до стоматолога.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Люди й почуття",
+              "words": [
+                {
+                  "en": "make friends",
+                  "ua": "знайомитися, заводити друзів",
+                  "example": "It's easy to make friends here.",
+                  "exampleUa": "Тут легко заводити друзів.",
+                  "core": true
+                },
+                {
+                  "en": "make somebody happy / angry",
+                  "ua": "робити когось щасливим / злити",
+                  "example": "Music makes me happy.",
+                  "exampleUa": "Музика робить мене щасливим.",
+                  "core": true
+                },
+                {
+                  "en": "make a mess",
+                  "ua": "накоїти безладу",
+                  "example": "The kids made a mess in the kitchen.",
+                  "exampleUa": "Діти влаштували безлад на кухні.",
+                  "core": true
+                },
+                {
+                  "en": "make a noise / a mistake",
+                  "ua": "шуміти / помилитися",
+                  "example": "Sorry, I made a mistake.",
+                  "exampleUa": "Вибач, я помилився.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "It makes sense.",
+                  "ua": "Це логічно / зрозуміло.",
+                  "example": "Your idea makes sense.",
+                  "exampleUa": "Твоя ідея логічна.",
+                  "core": true
+                },
+                {
+                  "en": "It doesn't make any difference.",
+                  "ua": "Це не має значення.",
+                  "example": "Today or tomorrow — it doesn't make any difference.",
+                  "exampleUa": "Сьогодні чи завтра — без різниці."
+                },
+                {
+                  "en": "Make yourself at home!",
+                  "ua": "Почувайся як удома!",
+                  "example": "Come in! Make yourself at home!",
+                  "exampleUa": "Заходь! Почувайся як удома!"
+                },
+                {
+                  "en": "I can't make it.",
+                  "ua": "Я не встигну / не зможу прийти.",
+                  "example": "Sorry, I can't make it tonight.",
+                  "exampleUa": "Вибач, сьогодні не зможу прийти.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I can't choose. I need more time to make up my ___.",
+                "answers": [
+                  "mind"
+                ]
+              },
+              {
+                "text": "Make ___ the door is locked before you go to bed.",
+                "answers": [
+                  "sure"
+                ]
+              },
+              {
+                "text": "Her English is making a lot of ___. She couldn't say a word last year. (прогрес)",
+                "answers": [
+                  "progress"
+                ]
+              },
+              {
+                "text": "Sorry, I can't make ___ tonight. I've got to work.",
+                "answers": [
+                  "it"
+                ]
+              },
+              {
+                "text": "This table is made ___ wood from an old ship.",
+                "answers": [
+                  "of"
+                ]
+              },
+              {
+                "text": "The children have made a terrible ___ in the kitchen. (безлад)",
+                "answers": [
+                  "mess"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "make-вирази",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "I can't make ___ my mind — the red one or the blue one?",
+                "options": [
+                  "up",
+                  "out",
+                  "off"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Make ___ you lock the door.",
+                "options": [
+                  "sure",
+                  "certain to",
+                  "safe"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He makes a ___ as a taxi driver.",
+                "options": [
+                  "living",
+                  "life",
+                  "work"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Sorry, I can't ___ it tonight. I'm working late.",
+                "options": [
+                  "make",
+                  "do",
+                  "go"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "make + …",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай вираз з перекладом.",
+            "pairs": [
+              {
+                "left": "make an effort",
+                "right": "докласти зусиль"
+              },
+              {
+                "left": "make progress",
+                "right": "робити успіхи"
+              },
+              {
+                "left": "make a mess",
+                "right": "накоїти безладу"
+              },
+              {
+                "left": "make friends",
+                "right": "заводити друзів"
+              },
+              {
+                "left": "make an appointment",
+                "right": "записатися"
+              },
+              {
+                "left": "made of",
+                "right": "зроблений з"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Your plan makes ___.",
+                "answers": [
+                  "sense"
+                ]
+              },
+              {
+                "text": "Come in! Make yourself at ___!",
+                "answers": [
+                  "home"
+                ]
+              },
+              {
+                "text": "Today or tomorrow — it doesn't make any ___.",
+                "answers": [
+                  "difference"
+                ]
+              },
+              {
+                "text": "You're making good ___ with your English!",
+                "answers": [
+                  "progress"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Не можу визначитися.",
+                "answers": [
+                  "I can't make up my mind.",
+                  "I cannot make up my mind."
+                ]
+              },
+              {
+                "ua": "Це логічно.",
+                "answers": [
+                  "It makes sense.",
+                  "That makes sense."
+                ]
+              },
+              {
+                "ua": "Тут легко заводити друзів.",
+                "answers": [
+                  "It's easy to make friends here.",
+                  "It is easy to make friends here."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твої рішення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: яке складне рішення ти приймав, у чому робиш успіхи, як заробляєш на життя чи хотів би.",
+            "target": "make-expressions; enough.",
+            "count": 4,
+            "examples": [
+              "Moving to Sweden was the biggest decision I've ever made.",
+              "I'm making progress with my English."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Чи достатньо в мене часу, грошей, досвіду",
+          "task": "Розкажи, чого тобі вистачає, а чого ні: часу, грошей, сну, досвіду. Чи достатньо хороша твоя англійська для твоїх цілей? Що ти робиш, щоб це змінити?",
+          "duration": "1–2 хв",
+          "questions": [
+            "Do you have enough free time?",
+            "Do you get enough sleep?",
+            "Is your English good enough for your job?",
+            "What decision did you make recently?",
+            "What are you making progress in?"
+          ],
+          "useGrammar": [
+            "enough + noun",
+            "adjective + enough",
+            "enough to…"
+          ],
+          "useWords": [
+            "make a decision",
+            "make progress",
+            "make sure",
+            "make a living"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: whether I have enough time, money and experience.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Do you have enough free time? Do you get enough sleep? Is your English good enough for your job? What decision did you make recently? What are you making progress in?\n- Encourage me to use: enough + noun, adjective + enough, enough to…, and the words: make a decision, make progress, make sure, make a living.\n- Also try to make me use these phrases: It makes sense. | It doesn't make any difference. | Make yourself at home! | I can't make it.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (enough + noun, adjective + enough, enough to…)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Ніколи не вистачає часу?",
+          "mode": "read",
+          "task": "Прочитай статтю. Що радить дослідниця?",
+          "textId": "article42",
+          "showTranscript": true,
+          "before": "Тобі вистачає часу на все?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "How much free time does the average person have?",
+                "options": [
+                  "about two hours",
+                  "about five hours",
+                  "about eight hours"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How long do people spend on their phones?",
+                "options": [
+                  "almost an hour",
+                  "almost three hours",
+                  "about five hours"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is the real problem, according to the researcher?",
+                "options": [
+                  "People don't have enough time.",
+                  "People don't notice where their time goes.",
+                  "People work too much."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why is sleep important?",
+                "options": [
+                  "Tired people make bad decisions.",
+                  "You need it for sport.",
+                  "It saves time."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What do people need, according to the researcher?",
+                "options": [
+                  "a longer day",
+                  "better choices",
+                  "more money"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "enough у тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слова з тексту.",
+            "items": [
+              {
+                "text": "I don't have ___ time",
+                "answers": [
+                  "enough"
+                ]
+              },
+              {
+                "text": "they aren't ___ enough",
+                "answers": [
+                  "fit"
+                ]
+              },
+              {
+                "text": "make sure you get enough ___",
+                "answers": [
+                  "sleep"
+                ]
+              },
+              {
+                "text": "Twenty-four hours is ___",
+                "answers": [
+                  "enough"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "вирази з make: make sure, make up your mind, make sense"
+          ]
+        }
+      ]
+    }
+  ]
+}

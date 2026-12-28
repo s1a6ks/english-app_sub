@@ -1,0 +1,131 @@
+{
+  "id": "A2-W1",
+  "schemaVersion": 1,
+  "title": "Письмо 1: email другові з проханням",
+  "goal": "Написати неформальний лист із проханнями й поясненням мети (60–80 слів).",
+  "minutes": 40,
+  "texts": {
+    "model": [
+      {
+        "text": "Hi Max,\n\nI'm going to Gothenburg on Monday for a work trip, so I need your help. Could you come to my flat on Wednesday to feed my cat? The key is with my neighbour. I'd also like you to take my parcel from the post office — I'm waiting for a new phone. Please don't forget to water the plants!\n\nThanks a lot. I'll buy you a coffee when I'm back.\n\nSee you soon,\nOlena"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "prep",
+      "kind": "writing",
+      "title": "Підготовка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "p1",
+          "title": "Як написати повідомлення з проханням",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Сьогодні ти пишеш **email другові** з проханням. Це формат **A2 Key Writing Part 6**: короткий неформальний лист, у якому треба виконати всі пункти завдання.\n\nСтруктура:\n\n**1. Привітання** — Hi Max, / Dear Max,\n\n**2. Причина** — чому ти пишеш: I'm going to… for a week, so I need your help.\n\n**3. Прохання + мета** — що зробити і навіщо: Could you come to my flat to feed my cat?\n\n**4. Подяка й завершення** — Thanks a lot! / See you soon, / Love,"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Що потрібно",
+                "Корисні фрази"
+              ],
+              "rows": [
+                [
+                  "Попросити",
+                  "Could you…? / Can you…? / I'd like you to… / I want you to…"
+                ],
+                [
+                  "Пояснити мету",
+                  "…to feed my cat. / …to take my parcel. / …for my keys."
+                ],
+                [
+                  "Нагадати",
+                  "Please don't forget to… / Don't worry about…"
+                ],
+                [
+                  "Подякувати",
+                  "Thanks a lot! / Thank you so much! / I owe you one!"
+                ],
+                [
+                  "Завершити",
+                  "See you soon, / Love, / Best wishes,"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Пиши **всі пункти завдання** — на іспиті за кожен пропущений пункт знімають бали. Обсяг тут **60–80 слів**: не менше, але й не набагато більше."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "p2",
+          "title": "Зразок",
+          "mode": "read",
+          "task": "Прочитай зразок. Знайди привітання, причину, три прохання з метою і завершення.",
+          "textId": "model",
+          "showTranscript": true
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Письмо",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "e1",
+          "title": "Твій email",
+          "exercise": {
+            "kind": "essay",
+            "instruction": "Напиши свій текст. Не копіюй зразок — придумай свою ситуацію.",
+            "task": "Ти їдеш з міста на тиждень. Напиши email другові.\n\n• Поясни, куди й навіщо ти їдеш.\n• Попроси його зробити дві-три речі (наприклад, погодувати кота, полити квіти, забрати посилку) і поясни навіщо.\n• Подякуй і попрощайся.",
+            "level": "A2",
+            "words": {
+              "min": 60,
+              "max": 80
+            },
+            "checklist": [
+              "привітання й завершення листа",
+              "пояснення, куди й навіщо ти їдеш",
+              "2–3 прохання (Could you… / I'd like you to…)",
+              "мета дії: to + дієслово",
+              "обсяг 60–80 слів"
+            ],
+            "useLanguage": [
+              "Could you…?",
+              "I'd like you to…",
+              "…to + verb",
+              "Please don't forget to…",
+              "Thanks a lot!"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "написати неформальний email з проханням за структурою",
+            "ввічливо просити: Could you…? I'd like you to…",
+            "пояснювати мету: to + дієслово",
+            "виконати всі пункти завдання в межах 60–80 слів"
+          ]
+        }
+      ]
+    }
+  ]
+}

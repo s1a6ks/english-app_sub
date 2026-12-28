@@ -1,0 +1,668 @@
+{
+  "id": "A2-18",
+  "schemaVersion": 1,
+  "title": "Магазини й покупки",
+  "goal": "Тема слів: Магазини й покупки.",
+  "minutes": 35,
+  "texts": {
+    "shoplist": [
+      {
+        "speaker": "Note",
+        "voice": "airy",
+        "text": "Shopping list for the weekend: a loaf of bread, two litres of milk, a packet of rice, some cheese, six eggs, a bottle of olive oil, some apples, a jar of honey, some water and a bar of chocolate (for me!)."
+      },
+      {
+        "speaker": "Notice",
+        "voice": "rounded",
+        "text": "CITY SUPERMARKET — This week only: buy two bottles of juice and get one free! Fresh bread every morning from 7 a.m. Please bring your own bags — plastic bags cost 2 kr. Open every day, 7 a.m. – 10 p.m."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай множину й відпустку.",
+            "items": [
+              {
+                "q": "I have two ___.",
+                "options": [
+                  "children",
+                  "childs"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "These jeans ___ new.",
+                "options": [
+                  "are",
+                  "is"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We travel ___ every year.",
+                "options": [
+                  "abroad",
+                  "to abroad"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Don't forget your ___!",
+                "options": [
+                  "passport",
+                  "pasport"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: магазини й покупки",
+          "source": "English Vocabulary in Use: Elementary — Unit 19 Shops and shopping",
+          "groups": [
+            {
+              "title": "Магазини",
+              "words": [
+                {
+                  "en": "baker's / butcher's",
+                  "ua": "пекарня / м'ясна крамниця",
+                  "example": "I buy bread at the baker's.",
+                  "exampleUa": "Хліб я купую в пекарні.",
+                  "core": true
+                },
+                {
+                  "en": "supermarket / market",
+                  "ua": "супермаркет / ринок",
+                  "example": "The market is cheaper than the supermarket.",
+                  "exampleUa": "На ринку дешевше, ніж у супермаркеті."
+                },
+                {
+                  "en": "clothes shop / shoe shop",
+                  "ua": "магазин одягу / взуття",
+                  "example": "There's a new clothes shop in town.",
+                  "exampleUa": "У місті відкрився новий магазин одягу."
+                },
+                {
+                  "en": "bookshop / newsagent's",
+                  "ua": "книгарня / кіоск з пресою",
+                  "example": "I bought a map at the newsagent's.",
+                  "exampleUa": "Я купив карту в кіоску."
+                },
+                {
+                  "en": "department store",
+                  "ua": "універмаг",
+                  "example": "You can buy everything in a department store.",
+                  "exampleUa": "В універмазі можна купити все.",
+                  "core": true
+                },
+                {
+                  "en": "shopping centre / mall",
+                  "ua": "торговий центр",
+                  "example": "Let's meet at the shopping centre.",
+                  "exampleUa": "Зустріньмося в торговому центрі."
+                }
+              ]
+            },
+            {
+              "title": "У магазині",
+              "words": [
+                {
+                  "en": "shop assistant / customer",
+                  "ua": "продавець / покупець",
+                  "example": "The shop assistant helped me find a size.",
+                  "exampleUa": "Продавець допоміг підібрати розмір."
+                },
+                {
+                  "en": "checkout / queue",
+                  "ua": "каса / черга",
+                  "collocation": "wait in a queue",
+                  "example": "There was a long queue at the checkout.",
+                  "exampleUa": "На касі була довга черга.",
+                  "core": true
+                },
+                {
+                  "en": "trolley / basket",
+                  "ua": "візок / кошик",
+                  "example": "Take a basket — we only need a few things.",
+                  "exampleUa": "Візьми кошик — нам треба кілька речей.",
+                  "core": true
+                },
+                {
+                  "en": "receipt",
+                  "ua": "чек",
+                  "example": "Keep the receipt.",
+                  "exampleUa": "Збережи чек.",
+                  "core": true
+                },
+                {
+                  "en": "price / sale",
+                  "ua": "ціна / розпродаж",
+                  "collocation": "on sale",
+                  "example": "These shoes are on sale.",
+                  "exampleUa": "Це взуття зі знижкою.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Скільки й у чому",
+              "words": [
+                {
+                  "en": "a loaf of bread",
+                  "ua": "буханка хліба",
+                  "example": "A loaf of bread, please.",
+                  "exampleUa": "Буханку хліба, будь ласка.",
+                  "core": true
+                },
+                {
+                  "en": "a bottle / a carton of milk",
+                  "ua": "пляшка / пакет молока",
+                  "example": "I need a carton of milk.",
+                  "exampleUa": "Мені потрібен пакет молока.",
+                  "core": true
+                },
+                {
+                  "en": "a packet of rice / biscuits",
+                  "ua": "пачка рису / печива",
+                  "example": "Buy a packet of rice.",
+                  "exampleUa": "Купи пачку рису.",
+                  "core": true
+                },
+                {
+                  "en": "a tin / a can of",
+                  "ua": "бляшанка",
+                  "example": "a tin of tomatoes, a can of cola",
+                  "exampleUa": "Бляшанка томатів, банка коли.",
+                  "core": true
+                },
+                {
+                  "en": "a jar of honey / jam",
+                  "ua": "банка меду / варення",
+                  "example": "A jar of honey costs ten euros.",
+                  "exampleUa": "Банка меду коштує десять євро.",
+                  "core": true
+                },
+                {
+                  "en": "a bar of chocolate",
+                  "ua": "плитка шоколаду",
+                  "example": "I bought a bar of chocolate.",
+                  "exampleUa": "Я купив плитку шоколаду."
+                },
+                {
+                  "en": "a kilo / a litre",
+                  "ua": "кілограм / літр",
+                  "example": "A kilo of apples, please.",
+                  "exampleUa": "Кілограм яблук, будь ласка."
+                }
+              ]
+            },
+            {
+              "title": "Незлічувані: some, без a",
+              "words": [
+                {
+                  "en": "water / milk / juice",
+                  "ua": "вода / молоко / сік",
+                  "collocation": "some water",
+                  "example": "Can I have some water?",
+                  "exampleUa": "Можна трохи води?"
+                },
+                {
+                  "en": "bread / rice / pasta",
+                  "ua": "хліб / рис / макарони",
+                  "collocation": "some bread",
+                  "example": "We need some bread.",
+                  "exampleUa": "Нам потрібен хліб."
+                },
+                {
+                  "en": "cheese / butter / sugar",
+                  "ua": "сир / масло / цукор",
+                  "example": "There's some cheese in the fridge.",
+                  "exampleUa": "У холодильнику є сир."
+                },
+                {
+                  "en": "money",
+                  "ua": "гроші",
+                  "collocation": "some money; money is",
+                  "example": "I don't have much money.",
+                  "exampleUa": "У мене небагато грошей.",
+                  "note": "money — однина: money is."
+                },
+                {
+                  "en": "fruit",
+                  "ua": "фрукти",
+                  "collocation": "some fruit",
+                  "example": "I eat a lot of fruit.",
+                  "exampleUa": "Я їм багато фруктів."
+                }
+              ]
+            },
+            {
+              "title": "Фрази в магазині",
+              "words": [
+                {
+                  "en": "How much is it?",
+                  "ua": "Скільки це коштує?",
+                  "collocation": "How much are they?",
+                  "example": "Excuse me, how much is this jacket?",
+                  "exampleUa": "Перепрошую, скільки коштує ця куртка?",
+                  "core": true
+                },
+                {
+                  "en": "Have you got…?",
+                  "ua": "У вас є…?",
+                  "example": "Have you got this in black?",
+                  "exampleUa": "У вас є така в чорному?"
+                },
+                {
+                  "en": "I'm just looking.",
+                  "ua": "Я просто дивлюся.",
+                  "example": "— Can I help you? — No thanks, I'm just looking.",
+                  "exampleUa": "— Вам допомогти? — Ні, дякую, я просто дивлюся.",
+                  "core": true
+                },
+                {
+                  "en": "Can I pay by card?",
+                  "ua": "Можна заплатити карткою?",
+                  "example": "Can I pay by card or only cash?",
+                  "exampleUa": "Можна карткою чи тільки готівкою?",
+                  "core": true
+                },
+                {
+                  "en": "Do you need a bag?",
+                  "ua": "Вам потрібен пакет?",
+                  "example": "— Do you need a bag? — No, thanks.",
+                  "exampleUa": "— Пакет потрібен? — Ні, дякую.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Can you get me two ___ of tomatoes for the soup? (бляшанки)",
+                "answers": [
+                  "tins",
+                  "cans"
+                ]
+              },
+              {
+                "text": "There was only one ___ open, and the queue was huge. (каса)",
+                "answers": [
+                  "checkout"
+                ]
+              },
+              {
+                "text": "Buy it now! It's in the ___ and costs half the normal price. (розпродаж)",
+                "answers": [
+                  "sale"
+                ]
+              },
+              {
+                "text": "We've got a lot to buy, so let's take a ___, not a basket. (візок)",
+                "answers": [
+                  "trolley"
+                ]
+              },
+              {
+                "text": "— Do you need any help with sizes? — Not yet, I'm just ___.",
+                "answers": [
+                  "looking"
+                ]
+              },
+              {
+                "text": "I'd like to return these. Here's the ___. (чек)",
+                "answers": [
+                  "receipt"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Де купити?",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери магазин.",
+            "items": [
+              {
+                "q": "You need bread. Go to the ___.",
+                "options": [
+                  "baker's",
+                  "butcher's",
+                  "newsagent's"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You need meat. Go to the ___.",
+                "options": [
+                  "butcher's",
+                  "baker's",
+                  "bookshop"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Clothes, shoes, toys — all in one ___.",
+                "options": [
+                  "department store",
+                  "baker's",
+                  "market stall"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Ємності",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай ємність з продуктом.",
+            "pairs": [
+              {
+                "left": "a carton of",
+                "right": "milk"
+              },
+              {
+                "left": "a jar of",
+                "right": "honey"
+              },
+              {
+                "left": "a bar of",
+                "right": "chocolate"
+              },
+              {
+                "left": "a tin of",
+                "right": "tomatoes"
+              },
+              {
+                "left": "a packet of",
+                "right": "biscuits"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "У магазині",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "There was a long ___ at the checkout.",
+                "answers": [
+                  "queue"
+                ]
+              },
+              {
+                "text": "— Can I help you? — No thanks, I'm just ___.",
+                "answers": [
+                  "looking"
+                ]
+              },
+              {
+                "text": "How much ___ these shoes?",
+                "answers": [
+                  "are"
+                ]
+              },
+              {
+                "text": "Keep the ___ — you might want to return it.",
+                "answers": [
+                  "receipt"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Скільки це коштує?",
+                "answers": [
+                  "How much is it?",
+                  "How much is this?",
+                  "How much does it cost?",
+                  "How much does this cost?"
+                ]
+              },
+              {
+                "ua": "Я просто дивлюся.",
+                "answers": [
+                  "I'm just looking.",
+                  "I am just looking."
+                ]
+              },
+              {
+                "ua": "У вас є це в чорному?",
+                "answers": [
+                  "Have you got this in black?",
+                  "Do you have this in black?",
+                  "Have you got it in black?",
+                  "Do you have it in black?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твої покупки",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: де ти купуєш продукти й одяг, що купуєш щотижня, чи любиш ходити по магазинах.",
+            "target": "Shopping vocabulary; countable/uncountable.",
+            "count": 4,
+            "examples": [
+              "I buy food at the supermarket near my flat.",
+              "Every week I buy some bread, milk and fruit."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Список покупок",
+          "task": "Розкажи, що ти купуєш на тиждень: a bottle of…, some water, a packet of… Потім зіграй сценку в магазині.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What do you usually buy every week?",
+            "Where do you do the shopping?",
+            "How much milk do you drink?",
+            "Do you prefer the market or the supermarket?",
+            "Do you like shopping for clothes?"
+          ],
+          "useGrammar": [
+            "a / an / some",
+            "a bottle of / a packet of"
+          ],
+          "useWords": [
+            "baker's",
+            "queue",
+            "receipt",
+            "How much is it?"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my weekly shopping list; then a roleplay in a shop.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What do you usually buy every week? Where do you do the shopping? How much milk do you drink? Do you prefer the market or the supermarket? Do you like shopping for clothes?\n- Encourage me to use: a / an / some, a bottle of / a packet of, and the words: baker's, queue, receipt, How much is it?.\n- At the end, play a shop assistant and let me buy something.\n- Also try to make me use these phrases: How much is it? | Have you got…? | I'm just looking. | Can I pay by card? | Do you need a bag?\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (a / an / some, a bottle of / a packet of)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Список і оголошення",
+          "mode": "read",
+          "task": "Прочитай список покупок і оголошення в супермаркеті.",
+          "textId": "shoplist",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "How much milk is on the list?",
+                "options": [
+                  "one bottle",
+                  "two litres",
+                  "a carton"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How many eggs?",
+                "options": [
+                  "six",
+                  "twelve",
+                  "some"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What is the special offer this week?",
+                "options": [
+                  "free bread",
+                  "buy two bottles of juice, get one free",
+                  "cheap chocolate"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What should customers bring?",
+                "options": [
+                  "their own bags",
+                  "a receipt",
+                  "cash"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "When is the supermarket open?",
+                "options": [
+                  "every day, 7 a.m. – 10 p.m.",
+                  "Monday to Friday",
+                  "only in the morning"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Міри зі списку",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово зі списку.",
+            "items": [
+              {
+                "text": "a ___ of bread",
+                "answers": [
+                  "loaf"
+                ]
+              },
+              {
+                "text": "a ___ of olive oil",
+                "answers": [
+                  "bottle"
+                ]
+              },
+              {
+                "text": "a ___ of honey",
+                "answers": [
+                  "jar"
+                ]
+              },
+              {
+                "text": "a ___ of chocolate",
+                "answers": [
+                  "bar"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "купувати в магазині: How much is it?"
+          ]
+        }
+      ]
+    }
+  ]
+}

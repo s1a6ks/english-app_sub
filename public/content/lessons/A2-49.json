@@ -1,0 +1,650 @@
+{
+  "id": "A2-49",
+  "schemaVersion": 1,
+  "title": "Фразові дієслова",
+  "goal": "Тема слів: Фразові дієслова.",
+  "minutes": 40,
+  "texts": {
+    "evenings": [
+      {
+        "text": "What do you do when you get home?"
+      },
+      {
+        "speaker": "Lukas",
+        "voice": "airy",
+        "text": "When I get home, I take off my shoes and lie on the sofa for ten minutes. Then I put on some music and cook dinner. I never turn on the TV before eight."
+      },
+      {
+        "speaker": "Maryna",
+        "voice": "rounded",
+        "text": "When I get home, the kids are already there, so it's never quiet! I pick up the toys, help with homework and then we eat together. When they go to bed, I finally sit down."
+      },
+      {
+        "speaker": "Erik",
+        "voice": "glassy",
+        "text": "I work from home, so I don't really 'get home'. But when I finish work, I shut down my laptop and go out for a walk. It helps me switch off."
+      },
+      {
+        "speaker": "Sara",
+        "voice": "buttery",
+        "text": "When I get home, I check the post and then call my mum. She always wants to know about my day. After that I look for something to eat — usually pasta!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай сполучники й get.",
+            "items": [
+              {
+                "q": "It was raining, ___ we stayed in.",
+                "options": [
+                  "so",
+                  "because"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm learning English ___ I want a job.",
+                "options": [
+                  "because",
+                  "so"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I get ___ well with my boss.",
+                "options": [
+                  "on",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You'll get ___ to it.",
+                "options": [
+                  "used",
+                  "use"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: фразові дієслова",
+          "source": "English Vocabulary in Use: Elementary — Unit 46 Phrasal verbs",
+          "groups": [
+            {
+              "title": "Одяг",
+              "words": [
+                {
+                  "en": "put on / take off",
+                  "ua": "вдягати / знімати",
+                  "example": "Put on your coat — it's cold.",
+                  "exampleUa": "Вдягни пальто — холодно.",
+                  "core": true
+                },
+                {
+                  "en": "try on",
+                  "ua": "приміряти",
+                  "example": "Can I try on these jeans?",
+                  "exampleUa": "Можна приміряти ці джинси?",
+                  "core": true
+                },
+                {
+                  "en": "get dressed / get changed",
+                  "ua": "одягтися / переодягтися",
+                  "example": "I get changed after work.",
+                  "exampleUa": "Після роботи я переодягаюся."
+                }
+              ]
+            },
+            {
+              "title": "Техніка",
+              "words": [
+                {
+                  "en": "turn on / turn off",
+                  "ua": "вмикати / вимикати",
+                  "example": "Turn off the lights, please.",
+                  "exampleUa": "Вимкни, будь ласка, світло.",
+                  "core": true
+                },
+                {
+                  "en": "turn up / turn down",
+                  "ua": "зробити гучніше / тихіше",
+                  "example": "Turn down the music!",
+                  "exampleUa": "Зроби музику тихіше!",
+                  "core": true
+                },
+                {
+                  "en": "plug in / charge",
+                  "ua": "увімкнути в розетку / заряджати",
+                  "example": "Plug in your phone.",
+                  "exampleUa": "Постав телефон на зарядку.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Вдома",
+              "words": [
+                {
+                  "en": "wake up / get up",
+                  "ua": "прокинутися / встати",
+                  "example": "I wake up at six but get up at half past.",
+                  "exampleUa": "Я прокидаюся о шостій, а встаю о пів на сьому.",
+                  "core": true
+                },
+                {
+                  "en": "pick up",
+                  "ua": "підняти; забрати (когось)",
+                  "example": "Pick up your toys! I'll pick you up at five.",
+                  "exampleUa": "Збери іграшки! Я заберу тебе о п'ятій.",
+                  "core": true
+                },
+                {
+                  "en": "tidy up / clean up",
+                  "ua": "прибрати",
+                  "example": "Let's tidy up before the guests come.",
+                  "exampleUa": "Приберімо до приходу гостей.",
+                  "core": true
+                },
+                {
+                  "en": "throw away",
+                  "ua": "викинути",
+                  "example": "Don't throw away the box.",
+                  "exampleUa": "Не викидай коробку.",
+                  "core": true
+                },
+                {
+                  "en": "sit down / stand up",
+                  "ua": "сісти / встати",
+                  "example": "Please sit down.",
+                  "exampleUa": "Сідайте, будь ласка."
+                },
+                {
+                  "en": "lie down",
+                  "ua": "прилягти",
+                  "example": "I need to lie down for a minute.",
+                  "exampleUa": "Мені треба на хвилинку прилягти.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Пошук і рішення",
+              "words": [
+                {
+                  "en": "look for",
+                  "ua": "шукати",
+                  "example": "I'm looking for my keys.",
+                  "exampleUa": "Я шукаю ключі.",
+                  "core": true
+                },
+                {
+                  "en": "find out",
+                  "ua": "дізнатися",
+                  "example": "I found out the truth.",
+                  "exampleUa": "Я дізнався правду.",
+                  "core": true
+                },
+                {
+                  "en": "look after",
+                  "ua": "доглядати",
+                  "example": "Who looks after your kids?",
+                  "exampleUa": "Хто доглядає твоїх дітей?",
+                  "core": true
+                },
+                {
+                  "en": "give up",
+                  "ua": "кинути, здатися",
+                  "example": "Don't give up!",
+                  "exampleUa": "Не здавайся!",
+                  "core": true
+                },
+                {
+                  "en": "switch off",
+                  "ua": "«вимкнутися», відпочити від роботи",
+                  "example": "I can't switch off after work.",
+                  "exampleUa": "Я не можу відключитися після роботи."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Hold on!",
+                  "ua": "Зачекай!",
+                  "example": "Hold on, I'm coming!",
+                  "exampleUa": "Зачекай, іду!",
+                  "core": true
+                },
+                {
+                  "en": "Come on!",
+                  "ua": "Давай!",
+                  "example": "Come on, we're late!",
+                  "exampleUa": "Давай, ми запізнюємося!"
+                },
+                {
+                  "en": "Watch out!",
+                  "ua": "Обережно!",
+                  "example": "Watch out! There's a car!",
+                  "exampleUa": "Обережно! Машина!",
+                  "core": true
+                },
+                {
+                  "en": "Calm down.",
+                  "ua": "Заспокойся.",
+                  "example": "Calm down, it's not a problem.",
+                  "exampleUa": "Заспокойся, це не проблема."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I'm looking ___ my passport. Have you seen it?",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "Don't throw that box ___. I need it.",
+                "answers": [
+                  "away"
+                ]
+              },
+              {
+                "text": "I've tried to stop smoking, but I always give ___ after a week. (здаюся)",
+                "answers": [
+                  "up"
+                ]
+              },
+              {
+                "text": "Who looks ___ your dog when you travel?",
+                "answers": [
+                  "after"
+                ]
+              },
+              {
+                "text": "How did you find ___ about the party? It was a secret!",
+                "answers": [
+                  "out"
+                ]
+              },
+              {
+                "text": "Watch ___! There's a car coming!",
+                "answers": [
+                  "out"
+                ]
+              },
+              {
+                "text": "The lamp doesn't work because you haven't ___ it in! (увімкнув у розетку)",
+                "answers": [
+                  "plugged"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Фразові дієслова",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "It's cold. Put ___ your jacket.",
+                "options": [
+                  "on",
+                  "off",
+                  "up"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Please turn ___ the TV — I'm trying to sleep.",
+                "options": [
+                  "off",
+                  "on",
+                  "up"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm looking ___ my glasses. Have you seen them?",
+                "options": [
+                  "for",
+                  "at",
+                  "after"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Don't give ___! You can do it!",
+                "options": [
+                  "up",
+                  "off",
+                  "away"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Фразові дієслова",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "pick up",
+                "right": "підняти; забрати"
+              },
+              {
+                "left": "throw away",
+                "right": "викинути"
+              },
+              {
+                "left": "find out",
+                "right": "дізнатися"
+              },
+              {
+                "left": "look after",
+                "right": "доглядати"
+              },
+              {
+                "left": "try on",
+                "right": "приміряти"
+              },
+              {
+                "left": "tidy up",
+                "right": "прибрати"
+              },
+              {
+                "left": "wake up",
+                "right": "прокинутися"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Hold ___! I'm coming.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "Watch ___! There's a car!",
+                "answers": [
+                  "out"
+                ]
+              },
+              {
+                "text": "Calm ___, it's OK.",
+                "answers": [
+                  "down"
+                ]
+              },
+              {
+                "text": "I can't switch ___ after work.",
+                "answers": [
+                  "off"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Вимкни світло, будь ласка.",
+                "answers": [
+                  "Turn off the light, please.",
+                  "Please turn off the light.",
+                  "Turn the light off, please.",
+                  "Switch off the light, please."
+                ]
+              },
+              {
+                "ua": "Я шукаю свої ключі.",
+                "answers": [
+                  "I'm looking for my keys.",
+                  "I am looking for my keys."
+                ]
+              },
+              {
+                "ua": "Я заберу тебе о п'ятій.",
+                "answers": [
+                  "I'll pick you up at five.",
+                  "I will pick you up at five.",
+                  "I'll pick you up at 5."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твій вечір",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай фразові дієслова.",
+            "task": "Напиши 4 речення про свій вечір з фразовими дієсловами: take off, turn on, tidy up, lie down, switch off…",
+            "target": "Phrasal verbs; when.",
+            "count": 4,
+            "examples": [
+              "When I get home, I take off my shoes.",
+              "I turn on some music and cook dinner."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Що я роблю, коли приходжу додому",
+          "task": "Розкажи, що ти робиш, коли приходиш додому (when I get home…), перед сном (before I go to bed…) і що зробиш, коли прийдеш додому сьогодні.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What do you do when you get home?",
+            "What do you do before you go to bed?",
+            "What will you do when you get home today?",
+            "How do you switch off after work?",
+            "Who looks after your home when you're away?"
+          ],
+          "useGrammar": [
+            "when / before / after / until + present"
+          ],
+          "useWords": [
+            "take off",
+            "turn on",
+            "tidy up",
+            "switch off"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my evenings: what I do when I get home.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What do you do when you get home? What do you do before you go to bed? What will you do when you get home today? How do you switch off after work? Who looks after your home when you're away?\n- Encourage me to use: when / before / after / until + present, and the words: take off, turn on, tidy up, switch off.\n- Also try to make me use these phrases: Hold on! | Come on! | Watch out! | Calm down.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (when / before / after / until + present)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Мій вечір: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Хто з них працює вдома?",
+          "textId": "evenings",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Хто це?",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери людину.",
+            "items": [
+              {
+                "q": "Who lies on the sofa first?",
+                "options": [
+                  "Lukas",
+                  "Maryna",
+                  "Erik",
+                  "Sara"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who has children at home?",
+                "options": [
+                  "Lukas",
+                  "Maryna",
+                  "Erik",
+                  "Sara"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who works from home?",
+                "options": [
+                  "Lukas",
+                  "Maryna",
+                  "Erik",
+                  "Sara"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "Who calls a parent every evening?",
+                "options": [
+                  "Lukas",
+                  "Maryna",
+                  "Erik",
+                  "Sara"
+                ],
+                "answer": 3
+              },
+              {
+                "q": "Who goes for a walk to switch off?",
+                "options": [
+                  "Lukas",
+                  "Maryna",
+                  "Erik",
+                  "Sara"
+                ],
+                "answer": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди фразові дієслова.",
+          "textId": "evenings",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "When I get home, I take off my shoes."
+            },
+            {
+              "text": "I put on some music."
+            },
+            {
+              "text": "When they go to bed, I finally sit down."
+            },
+            {
+              "text": "It helps me switch off."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "фразові дієслова: put on, turn off, look for, pick up"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,708 @@
+{
+  "id": "A2-23",
+  "schemaVersion": 1,
+  "title": "Кіно",
+  "goal": "Тема слів: Кіно.",
+  "minutes": 40,
+  "texts": {
+    "films": [
+      {
+        "speaker": "Nina",
+        "voice": "airy",
+        "text": "What kind of films do you like, Sam?"
+      },
+      {
+        "speaker": "Sam",
+        "voice": "rounded",
+        "text": "I love action films. And science fiction. I hate romantic comedies — they're so boring!"
+      },
+      {
+        "speaker": "Nina",
+        "voice": "airy",
+        "text": "Really? I love romantic comedies! But I don't like horror films. They're too scary for me."
+      },
+      {
+        "speaker": "Sam",
+        "voice": "rounded",
+        "text": "Have you seen the new Batman film?"
+      },
+      {
+        "speaker": "Nina",
+        "voice": "airy",
+        "text": "Yes, last week. The music was great, but the story was a bit long. Three hours!"
+      },
+      {
+        "speaker": "Sam",
+        "voice": "rounded",
+        "text": "I want to see it. Are the actors good?"
+      },
+      {
+        "speaker": "Nina",
+        "voice": "airy",
+        "text": "Yes, the main actor is fantastic. But don't watch it with subtitles — the dialogue is very fast."
+      },
+      {
+        "speaker": "Sam",
+        "voice": "rounded",
+        "text": "OK. And what do you think of documentaries?"
+      },
+      {
+        "speaker": "Nina",
+        "voice": "airy",
+        "text": "I like documentaries about nature. Animals are so interesting."
+      },
+      {
+        "speaker": "Sam",
+        "voice": "rounded",
+        "text": "Let's go to the cinema on Friday, then. You choose the film!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай go to work/the cinema і спорт.",
+            "items": [
+              {
+                "q": "I go to ___ work by bus.",
+                "options": [
+                  "—",
+                  "the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's go to ___ cinema.",
+                "options": [
+                  "the",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ yoga.",
+                "options": [
+                  "do",
+                  "play"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ football.",
+                "options": [
+                  "play",
+                  "do"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: кіно",
+          "source": "English Vocabulary in Use: Elementary — Unit 24 Cinema",
+          "groups": [
+            {
+              "title": "Жанри",
+              "words": [
+                {
+                  "en": "comedy / romantic comedy",
+                  "ua": "комедія / романтична комедія",
+                  "example": "I love romantic comedies.",
+                  "exampleUa": "Я люблю романтичні комедії.",
+                  "core": true
+                },
+                {
+                  "en": "action film",
+                  "ua": "бойовик",
+                  "example": "Action films are exciting.",
+                  "exampleUa": "Бойовики захопливі."
+                },
+                {
+                  "en": "horror film / thriller",
+                  "ua": "фільм жахів / трилер",
+                  "example": "Horror films are too scary for me.",
+                  "exampleUa": "Фільми жахів для мене надто страшні.",
+                  "core": true
+                },
+                {
+                  "en": "science fiction (sci-fi)",
+                  "ua": "наукова фантастика",
+                  "example": "He loves sci-fi.",
+                  "exampleUa": "Він обожнює фантастику.",
+                  "core": true
+                },
+                {
+                  "en": "cartoon / animated film",
+                  "ua": "мультфільм",
+                  "example": "The kids watched a cartoon.",
+                  "exampleUa": "Діти дивилися мультик.",
+                  "core": true
+                },
+                {
+                  "en": "documentary",
+                  "ua": "документальний фільм",
+                  "example": "I watched a documentary about whales.",
+                  "exampleUa": "Я дивився документалку про китів.",
+                  "core": true
+                },
+                {
+                  "en": "drama / musical",
+                  "ua": "драма / мюзикл",
+                  "example": "It's a sad drama.",
+                  "exampleUa": "Це сумна драма."
+                }
+              ]
+            },
+            {
+              "title": "Люди й фільм",
+              "words": [
+                {
+                  "en": "actor / actress",
+                  "ua": "актор / акторка",
+                  "example": "Who's your favourite actor?",
+                  "exampleUa": "Хто твій улюблений актор?"
+                },
+                {
+                  "en": "director",
+                  "ua": "режисер",
+                  "example": "The director is from Sweden.",
+                  "exampleUa": "Режисер зі Швеції.",
+                  "core": true
+                },
+                {
+                  "en": "star",
+                  "ua": "зірка; грати головну роль",
+                  "collocation": "it stars…",
+                  "example": "The film stars Tom Hanks.",
+                  "exampleUa": "У фільмі грає Том Генкс."
+                },
+                {
+                  "en": "the story / the plot",
+                  "ua": "історія / сюжет",
+                  "example": "The story was boring.",
+                  "exampleUa": "Сюжет був нудний."
+                },
+                {
+                  "en": "the ending",
+                  "ua": "кінцівка",
+                  "example": "I didn't like the ending.",
+                  "exampleUa": "Мені не сподобалася кінцівка.",
+                  "core": true
+                },
+                {
+                  "en": "subtitles",
+                  "ua": "субтитри",
+                  "collocation": "watch with subtitles",
+                  "example": "I watch films with English subtitles.",
+                  "exampleUa": "Я дивлюся фільми з англійськими субтитрами.",
+                  "core": true
+                },
+                {
+                  "en": "a series / a season",
+                  "ua": "серіал / сезон",
+                  "collocation": "series — однина й множина однакові",
+                  "example": "I'm watching a new series.",
+                  "exampleUa": "Я дивлюся новий серіал."
+                }
+              ]
+            },
+            {
+              "title": "У кінотеатрі",
+              "words": [
+                {
+                  "en": "What's on?",
+                  "ua": "Що йде (в кіно)?",
+                  "example": "What's on at the cinema tonight?",
+                  "exampleUa": "Що сьогодні йде в кіно?"
+                },
+                {
+                  "en": "ticket / seat / screen",
+                  "ua": "квиток / місце / екран",
+                  "example": "Our seats are in row 7.",
+                  "exampleUa": "Наші місця в сьомому ряду."
+                },
+                {
+                  "en": "trailer",
+                  "ua": "трейлер",
+                  "example": "I watched the trailer — it looks great.",
+                  "exampleUa": "Я подивився трейлер — виглядає чудово.",
+                  "core": true
+                },
+                {
+                  "en": "popcorn",
+                  "ua": "попкорн",
+                  "example": "Let's get some popcorn.",
+                  "exampleUa": "Візьмімо попкорн."
+                }
+              ]
+            },
+            {
+              "title": "Враження",
+              "words": [
+                {
+                  "en": "exciting / boring",
+                  "ua": "захопливий / нудний",
+                  "example": "The film was exciting from start to finish.",
+                  "exampleUa": "Фільм захопливий від початку до кінця."
+                },
+                {
+                  "en": "funny / scary / sad",
+                  "ua": "смішний / страшний / сумний",
+                  "example": "It was so funny!",
+                  "exampleUa": "Було так смішно!"
+                },
+                {
+                  "en": "fantastic / terrible",
+                  "ua": "чудовий / жахливий",
+                  "example": "The acting was terrible.",
+                  "exampleUa": "Гра акторів жахлива."
+                },
+                {
+                  "en": "a review",
+                  "ua": "рецензія",
+                  "example": "The film got great reviews.",
+                  "exampleUa": "Фільм отримав чудові рецензії.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Have you seen…?",
+                  "ua": "Ти бачив…?",
+                  "example": "Have you seen the new Batman film?",
+                  "exampleUa": "Ти бачив новий фільм про Бетмена?",
+                  "core": true
+                },
+                {
+                  "en": "It's about…",
+                  "ua": "Він про…",
+                  "example": "It's about a family in Paris.",
+                  "exampleUa": "Він про сім'ю в Парижі.",
+                  "core": true
+                },
+                {
+                  "en": "I'd give it 8 out of 10.",
+                  "ua": "Я б поставив 8 з 10.",
+                  "example": "It was good. I'd give it 7 out of 10.",
+                  "exampleUa": "Непогано. Поставив би 7 з 10."
+                },
+                {
+                  "en": "Don't tell me the ending!",
+                  "ua": "Не розповідай кінцівку!",
+                  "example": "Stop! Don't tell me the ending!",
+                  "exampleUa": "Стоп! Не розповідай кінцівку!",
+                  "core": true
+                },
+                {
+                  "en": "What kind of films do you like?",
+                  "ua": "Які фільми ти любиш?",
+                  "example": "What kind of films do you like?",
+                  "exampleUa": "Які фільми тобі подобаються?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I watch films in English with Ukrainian ___.",
+                "answers": [
+                  "subtitles"
+                ]
+              },
+              {
+                "text": "Don't tell me the ___! I haven't finished it yet.",
+                "answers": [
+                  "ending"
+                ]
+              },
+              {
+                "text": "The ___ was better than the film itself. They showed all the best parts in two minutes.",
+                "answers": [
+                  "trailer"
+                ]
+              },
+              {
+                "text": "— What's it ___? — A boy who lives on Mars.",
+                "answers": [
+                  "about"
+                ]
+              },
+              {
+                "text": "She doesn't act any more. She's a ___ now and makes her own films.",
+                "answers": [
+                  "director"
+                ]
+              },
+              {
+                "text": "I never watch ___ films alone. I can't sleep after them. (жахи)",
+                "answers": [
+                  "horror"
+                ]
+              },
+              {
+                "text": "I read a bad ___ of the film, but I went to see it anyway. (рецензія)",
+                "answers": [
+                  "review"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Жанри",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери жанр.",
+            "items": [
+              {
+                "q": "A film that makes you laugh is a ___.",
+                "options": [
+                  "comedy",
+                  "horror film",
+                  "documentary"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A film about real life and nature is a ___.",
+                "options": [
+                  "documentary",
+                  "cartoon",
+                  "musical"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A scary film is a ___.",
+                "options": [
+                  "horror film",
+                  "romantic comedy",
+                  "drama"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A film for kids with drawings is a ___.",
+                "options": [
+                  "cartoon",
+                  "thriller",
+                  "series"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Кіно",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "director",
+                "right": "режисер"
+              },
+              {
+                "left": "subtitles",
+                "right": "субтитри"
+              },
+              {
+                "left": "trailer",
+                "right": "трейлер"
+              },
+              {
+                "left": "ending",
+                "right": "кінцівка"
+              },
+              {
+                "left": "plot",
+                "right": "сюжет"
+              },
+              {
+                "left": "review",
+                "right": "рецензія"
+              },
+              {
+                "left": "seat",
+                "right": "місце"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "— What's ___ at the cinema tonight? — The new Batman film.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "Have you ___ the new film?",
+                "answers": [
+                  "seen"
+                ]
+              },
+              {
+                "text": "It's ___ a family in Paris.",
+                "answers": [
+                  "about"
+                ]
+              },
+              {
+                "text": "Stop! Don't tell me the ___!",
+                "answers": [
+                  "ending"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Ти бачив цей фільм?",
+                "answers": [
+                  "Have you seen this film?",
+                  "Did you see this film?",
+                  "Have you seen this movie?"
+                ]
+              },
+              {
+                "ua": "Я дивлюся фільми з субтитрами.",
+                "answers": [
+                  "I watch films with subtitles.",
+                  "I watch movies with subtitles."
+                ]
+              },
+              {
+                "ua": "Поставив би 8 з 10.",
+                "answers": [
+                  "I'd give it 8 out of 10.",
+                  "I would give it 8 out of 10.",
+                  "I'd give it eight out of ten."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твій фільм",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про фільм, який ти нещодавно бачив: жанр, про що, хто грає, твоя оцінка.",
+            "target": "Cinema vocabulary; general vs specific the.",
+            "count": 4,
+            "examples": [
+              "Last week I saw a science fiction film.",
+              "It's about a man who lives on Mars."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Що я люблю й ненавиджу",
+          "task": "Розкажи, що ти любиш і ненавидиш загалом (music, films, sport, exams…), і про один конкретний фільм: the story, the actors, the ending.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What kind of films do you like?",
+            "What do you hate?",
+            "Have you seen a good film recently?",
+            "What was it about?",
+            "Would you recommend it?"
+          ],
+          "useGrammar": [
+            "general nouns without the",
+            "the + specific nouns"
+          ],
+          "useWords": [
+            "comedy",
+            "subtitles",
+            "the ending",
+            "I'd give it…"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: things I love and hate, and a film I saw.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What kind of films do you like? What do you hate? Have you seen a good film recently? What was it about? Would you recommend it?\n- Encourage me to use: general nouns without the, the + specific nouns, and the words: comedy, subtitles, the ending, I'd give it….\n- Also try to make me use these phrases: Have you seen…? | It's about… | I'd give it 8 out of 10. | Don't tell me the ending! | What kind of films do you like?\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (general nouns without the, the + specific nouns)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Розмова про фільми: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Які фільми любить Ніна і які Сем?",
+          "textId": "films",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What does Sam hate?",
+                "options": [
+                  "action films",
+                  "romantic comedies",
+                  "documentaries"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why doesn't Nina like horror films?",
+                "options": [
+                  "They're too scary.",
+                  "They're too long.",
+                  "They're boring."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What did Nina think of the Batman film?",
+                "options": [
+                  "Great music, but a long story.",
+                  "Terrible actors.",
+                  "Too funny."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How long is the Batman film?",
+                "options": [
+                  "two hours",
+                  "three hours",
+                  "ninety minutes"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What documentaries does Nina like?",
+                "options": [
+                  "about history",
+                  "about nature",
+                  "about sport"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди речення про загальне (без the) і про конкретне (з the).",
+          "textId": "films",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "What kind of films do you like?"
+            },
+            {
+              "text": "I hate romantic comedies."
+            },
+            {
+              "text": "The music was great, but the story was a bit long."
+            },
+            {
+              "text": "Let's go to the cinema on Friday."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "назвати жанри фільмів і обговорити фільм"
+          ]
+        }
+      ]
+    }
+  ]
+}

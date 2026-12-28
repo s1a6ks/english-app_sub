@@ -1,0 +1,744 @@
+{
+  "id": "A2-17",
+  "schemaVersion": 1,
+  "title": "Відпустка",
+  "goal": "Тема слів: Відпустка.",
+  "minutes": 40,
+  "texts": {
+    "packing": [
+      {
+        "speaker": "Mia",
+        "voice": "airy",
+        "text": "OK, are we ready? Have you packed your things?"
+      },
+      {
+        "speaker": "Leo",
+        "voice": "rounded",
+        "text": "Almost. I've got three T-shirts, two pairs of shorts, my swimming shorts and some socks."
+      },
+      {
+        "speaker": "Mia",
+        "voice": "airy",
+        "text": "Only three T-shirts? We're going for ten days!"
+      },
+      {
+        "speaker": "Leo",
+        "voice": "rounded",
+        "text": "There's a washing machine in the apartment. What about you?"
+      },
+      {
+        "speaker": "Mia",
+        "voice": "airy",
+        "text": "I have two dresses, four tops, my jeans and three pairs of shoes."
+      },
+      {
+        "speaker": "Leo",
+        "voice": "rounded",
+        "text": "Three pairs of shoes? For a beach holiday?"
+      },
+      {
+        "speaker": "Mia",
+        "voice": "airy",
+        "text": "Sandals for the beach, trainers for walking and nice shoes for the evenings! And I've packed the sun cream and my sunglasses."
+      },
+      {
+        "speaker": "Leo",
+        "voice": "rounded",
+        "text": "And the passports and the tickets?"
+      },
+      {
+        "speaker": "Mia",
+        "voice": "airy",
+        "text": "They're in my bag. Oh no — where are the children's swimsuits?"
+      },
+      {
+        "speaker": "Leo",
+        "voice": "rounded",
+        "text": "Relax. They're in the small suitcase, with their toys and books."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай a/an і телефон.",
+            "items": [
+              {
+                "q": "She's ___ engineer.",
+                "options": [
+                  "an",
+                  "a"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's ___ university.",
+                "options": [
+                  "a",
+                  "an"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's ___ a selfie!",
+                "options": [
+                  "take",
+                  "make"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My phone is ___. I need to charge it.",
+                "options": [
+                  "dead",
+                  "died"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: відпустка",
+          "source": "English Vocabulary in Use: Elementary — Unit 18 Holidays",
+          "groups": [
+            {
+              "title": "Види відпочинку",
+              "words": [
+                {
+                  "en": "go on holiday",
+                  "ua": "їхати у відпустку",
+                  "example": "We go on holiday every August.",
+                  "exampleUa": "Ми щосерпня їдемо у відпустку.",
+                  "core": true
+                },
+                {
+                  "en": "a beach holiday",
+                  "ua": "пляжний відпочинок",
+                  "example": "We had a beach holiday in Greece.",
+                  "exampleUa": "Ми відпочивали на пляжі в Греції."
+                },
+                {
+                  "en": "a city break",
+                  "ua": "поїздка в місто на кілька днів",
+                  "example": "We had a city break in Rome.",
+                  "exampleUa": "Ми їздили на кілька днів до Рима."
+                },
+                {
+                  "en": "abroad",
+                  "ua": "за кордон, за кордоном",
+                  "example": "Do you often travel abroad?",
+                  "exampleUa": "Ти часто їздиш за кордон?",
+                  "note": "Без to: go abroad.",
+                  "core": true
+                },
+                {
+                  "en": "a trip / a journey",
+                  "ua": "поїздка / подорож (дорога)",
+                  "example": "The journey took six hours.",
+                  "exampleUa": "Дорога зайняла шість годин.",
+                  "core": true
+                },
+                {
+                  "en": "a tourist",
+                  "ua": "турист",
+                  "example": "The town is full of tourists in summer.",
+                  "exampleUa": "Влітку місто повне туристів."
+                }
+              ]
+            },
+            {
+              "title": "Де жити",
+              "words": [
+                {
+                  "en": "hotel / hostel",
+                  "ua": "готель / хостел",
+                  "example": "We stayed in a cheap hostel.",
+                  "exampleUa": "Ми жили в дешевому хостелі."
+                },
+                {
+                  "en": "apartment / campsite",
+                  "ua": "апартаменти / кемпінг",
+                  "example": "We rented an apartment by the sea.",
+                  "exampleUa": "Ми зняли апартаменти біля моря.",
+                  "core": true
+                },
+                {
+                  "en": "book",
+                  "ua": "бронювати",
+                  "collocation": "book a hotel / flights",
+                  "example": "I booked the flights online.",
+                  "exampleUa": "Я забронював квитки онлайн.",
+                  "core": true
+                },
+                {
+                  "en": "stay (at / in)",
+                  "ua": "зупинитися (в)",
+                  "example": "We stayed at a small hotel.",
+                  "exampleUa": "Ми зупинилися в маленькому готелі.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Що взяти",
+              "words": [
+                {
+                  "en": "passport / ticket",
+                  "ua": "паспорт / квиток",
+                  "example": "Don't forget your passport!",
+                  "exampleUa": "Не забудь паспорт!",
+                  "core": true
+                },
+                {
+                  "en": "suitcase / luggage",
+                  "ua": "валіза / багаж",
+                  "collocation": "luggage — незлічуване",
+                  "example": "My suitcase is too heavy.",
+                  "exampleUa": "Моя валіза заважка.",
+                  "note": "~~luggages~~ ✗ — some luggage, two suitcases.",
+                  "core": true
+                },
+                {
+                  "en": "pack / unpack",
+                  "ua": "пакувати / розпаковувати",
+                  "collocation": "pack your bag",
+                  "example": "Have you packed yet?",
+                  "exampleUa": "Ти вже спакувався?",
+                  "core": true
+                },
+                {
+                  "en": "sun cream / sunglasses",
+                  "ua": "сонцезахисний крем / окуляри",
+                  "example": "Put on some sun cream.",
+                  "exampleUa": "Намаж сонцезахисним кремом.",
+                  "core": true
+                },
+                {
+                  "en": "swimsuit / swimming shorts",
+                  "ua": "купальник / плавки",
+                  "example": "Where's my swimsuit?",
+                  "exampleUa": "Де мій купальник?"
+                },
+                {
+                  "en": "map / guidebook",
+                  "ua": "карта / путівник",
+                  "example": "We bought a guidebook to Rome.",
+                  "exampleUa": "Ми купили путівник по Риму."
+                }
+              ]
+            },
+            {
+              "title": "Що там робити",
+              "words": [
+                {
+                  "en": "go sightseeing",
+                  "ua": "оглядати визначні місця",
+                  "example": "We went sightseeing in Prague.",
+                  "exampleUa": "Ми оглядали Прагу.",
+                  "core": true
+                },
+                {
+                  "en": "sunbathe / lie on the beach",
+                  "ua": "засмагати / лежати на пляжі",
+                  "example": "I just want to lie on the beach.",
+                  "exampleUa": "Я просто хочу лежати на пляжі."
+                },
+                {
+                  "en": "buy souvenirs",
+                  "ua": "купувати сувеніри",
+                  "example": "I always buy souvenirs for my family.",
+                  "exampleUa": "Я завжди купую сувеніри для родини.",
+                  "core": true
+                },
+                {
+                  "en": "take photos",
+                  "ua": "фотографувати",
+                  "example": "We took hundreds of photos.",
+                  "exampleUa": "Ми зробили сотні фото."
+                },
+                {
+                  "en": "relax",
+                  "ua": "відпочивати",
+                  "example": "On holiday I want to relax.",
+                  "exampleUa": "У відпустці я хочу відпочити."
+                }
+              ]
+            },
+            {
+              "title": "Однина й множина в темі",
+              "words": [
+                {
+                  "en": "a person / people",
+                  "ua": "людина / люди",
+                  "collocation": "people are",
+                  "example": "There were a lot of people on the beach.",
+                  "exampleUa": "На пляжі було багато людей.",
+                  "note": "people — множина: people are."
+                },
+                {
+                  "en": "a child / children",
+                  "ua": "дитина / діти",
+                  "example": "The children loved the pool.",
+                  "exampleUa": "Дітям сподобався басейн."
+                },
+                {
+                  "en": "a pair of shoes / jeans / sunglasses",
+                  "ua": "пара взуття / джинси / окуляри",
+                  "example": "I packed two pairs of shoes.",
+                  "exampleUa": "Я взяв дві пари взуття."
+                },
+                {
+                  "en": "a beach / beaches",
+                  "ua": "пляж / пляжі",
+                  "example": "The beaches are beautiful.",
+                  "exampleUa": "Пляжі чудові."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Have a great holiday!",
+                  "ua": "Гарної відпустки!",
+                  "example": "Bye! Have a great holiday!",
+                  "exampleUa": "Бувай! Гарної відпустки!"
+                },
+                {
+                  "en": "I can't wait!",
+                  "ua": "Не можу дочекатися!",
+                  "example": "We leave on Friday. I can't wait!",
+                  "exampleUa": "Їдемо в п'ятницю. Не можу дочекатися!",
+                  "core": true
+                },
+                {
+                  "en": "Don't forget…!",
+                  "ua": "Не забудь…!",
+                  "example": "Don't forget the tickets!",
+                  "exampleUa": "Не забудь квитки!"
+                },
+                {
+                  "en": "We had a wonderful time.",
+                  "ua": "Ми чудово провели час.",
+                  "example": "Thanks! We had a wonderful time.",
+                  "exampleUa": "Дякую! Ми чудово провели час."
+                },
+                {
+                  "en": "How was your holiday?",
+                  "ua": "Як відпустка?",
+                  "example": "— How was your holiday? — Amazing!",
+                  "exampleUa": "— Як відпустка? — Неймовірно!",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "My suitcase was so full that I couldn't close it. I always ___ too many clothes.",
+                "answers": [
+                  "pack"
+                ]
+              },
+              {
+                "text": "I've never been ___. This will be my first time outside Ukraine.",
+                "answers": [
+                  "abroad"
+                ]
+              },
+              {
+                "text": "Put on some sun ___ or you'll burn.",
+                "answers": [
+                  "cream"
+                ]
+              },
+              {
+                "text": "We'll ___ in a small apartment near the beach. (зупинимось)",
+                "answers": [
+                  "stay"
+                ]
+              },
+              {
+                "text": "Did you ___ the tickets, or do we have to buy them there?",
+                "answers": [
+                  "book"
+                ]
+              },
+              {
+                "text": "Only three days left! I can't ___!",
+                "answers": [
+                  "wait"
+                ]
+              },
+              {
+                "text": "We've never gone ___ holiday in winter before.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "It was a short business ___, only two days. (поїздка)",
+                "answers": [
+                  "trip"
+                ]
+              },
+              {
+                "text": "On the first day we went ___ and saw all the old churches. (оглядати місто)",
+                "answers": [
+                  "sightseeing"
+                ]
+              },
+              {
+                "text": "She always buys ___ for all her cousins. (сувеніри)",
+                "answers": [
+                  "souvenirs"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Види відпочинку й житло",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Three days in Paris is a nice ___.",
+                "options": [
+                  "city break",
+                  "beach holiday",
+                  "journey"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We never travel ___. We stay in Ukraine.",
+                "options": [
+                  "abroad",
+                  "to abroad",
+                  "foreign"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We ___ a small hotel near the beach.",
+                "options": [
+                  "stayed at",
+                  "stayed",
+                  "lived"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ the hotel online.",
+                "options": [
+                  "booked",
+                  "packed",
+                  "stayed"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Що взяти",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "suitcase",
+                "right": "валіза"
+              },
+              {
+                "left": "luggage",
+                "right": "багаж"
+              },
+              {
+                "left": "sun cream",
+                "right": "сонцезахисний крем"
+              },
+              {
+                "left": "guidebook",
+                "right": "путівник"
+              },
+              {
+                "left": "passport",
+                "right": "паспорт"
+              },
+              {
+                "left": "souvenir",
+                "right": "сувенір"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Що там робити",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "We went ___ in Rome — we saw the Colosseum.",
+                "answers": [
+                  "sightseeing"
+                ]
+              },
+              {
+                "text": "Have you ___ your suitcase yet?",
+                "answers": [
+                  "packed"
+                ]
+              },
+              {
+                "text": "— How was your holiday? — We had a wonderful ___.",
+                "answers": [
+                  "time"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Гарної відпустки!",
+                "answers": [
+                  "Have a great holiday!",
+                  "Have a nice holiday!",
+                  "Have a good holiday!"
+                ]
+              },
+              {
+                "ua": "Не забудь паспорт!",
+                "answers": [
+                  "Don't forget your passport!",
+                  "Do not forget your passport!"
+                ]
+              },
+              {
+                "ua": "Ми зупинилися в маленькому готелі.",
+                "answers": [
+                  "We stayed at a small hotel.",
+                  "We stayed in a small hotel."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твоя відпустка",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про свою останню або омріяну відпустку: де, де жили, що робили, що брали з собою.",
+            "target": "Holiday vocabulary; plural nouns; past simple.",
+            "count": 4,
+            "examples": [
+              "Last summer we went on a beach holiday to Croatia.",
+              "We stayed in a small apartment."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Що я беру у відпустку",
+          "task": "Розкажи, як ти пакуєшся у відпустку: що й скільки береш (two bags, three shirts), куди їдеш і що там робиш.",
+          "duration": "1–2 хв",
+          "questions": [
+            "Where do you like to go on holiday?",
+            "What do you always pack?",
+            "How many pairs of shoes do you take?",
+            "Do you travel with a big suitcase or a small bag?",
+            "What was your best holiday?"
+          ],
+          "useGrammar": [
+            "plural nouns",
+            "a pair of",
+            "there is / there are"
+          ],
+          "useWords": [
+            "suitcase",
+            "sun cream",
+            "go sightseeing",
+            "abroad"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: packing for a holiday and what I do on holiday.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Where do you like to go on holiday? What do you always pack? How many pairs of shoes do you take? Do you travel with a big suitcase or a small bag? What was your best holiday?\n- Encourage me to use: plural nouns, a pair of, there is / there are, and the words: suitcase, sun cream, go sightseeing, abroad.\n- Also try to make me use these phrases: Have a great holiday! | I can't wait! | Don't forget…! | We had a wonderful time. | How was your holiday?\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (plural nouns, a pair of, there is / there are)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Збори у відпустку: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Куди вони їдуть і на скільки?",
+          "textId": "packing",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "How long is their holiday?",
+                "options": [
+                  "a week",
+                  "ten days",
+                  "two weeks"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why does Leo pack only three T-shirts?",
+                "options": [
+                  "There's a washing machine.",
+                  "He doesn't like T-shirts.",
+                  "His bag is small."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How many pairs of shoes does Mia pack?",
+                "options": [
+                  "two",
+                  "three",
+                  "four"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where are the passports?",
+                "options": [
+                  "in Leo's bag",
+                  "in Mia's bag",
+                  "in the small suitcase"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where are the children's swimsuits?",
+                "options": [
+                  "in the small suitcase",
+                  "at home",
+                  "in Mia's bag"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі слова в множині.",
+          "textId": "packing",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "Have you packed your things?"
+            },
+            {
+              "text": "I've got three T-shirts and two pairs of shorts."
+            },
+            {
+              "text": "They're in the small suitcase."
+            },
+            {
+              "text": "Relax!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "говорити про відпустку"
+          ]
+        }
+      ]
+    }
+  ]
+}

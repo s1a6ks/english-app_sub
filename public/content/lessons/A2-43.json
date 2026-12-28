@@ -1,0 +1,558 @@
+{
+  "id": "A2-43",
+  "schemaVersion": 1,
+  "title": "Як обирати товар",
+  "goal": "Тема слів: Як обирати товар.",
+  "minutes": 35,
+  "texts": {
+    "reviews": [
+      {
+        "speaker": "Customer 1",
+        "voice": "airy",
+        "text": "I bought the X5 headphones last month. The sound is great, but they're too big for my head and they hurt after an hour. Two stars."
+      },
+      {
+        "speaker": "Customer 2",
+        "voice": "rounded",
+        "text": "These are the best headphones I've ever had. The battery lasts for thirty hours — long enough for a flight to Thailand and back! A bit expensive, but worth the money."
+      },
+      {
+        "speaker": "Customer 3",
+        "voice": "glassy",
+        "text": "The phone is fast and the camera is amazing. But the screen is too dark outside on sunny days, and there are too many apps you can't delete."
+      },
+      {
+        "speaker": "Customer 4",
+        "voice": "buttery",
+        "text": "I wanted a cheap phone for my mum. This one is perfect: big buttons, a loud ringtone, and it's not too complicated. She loves it!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай найвищий ступінь і do.",
+            "items": [
+              {
+                "q": "It was ___ day of my life.",
+                "options": [
+                  "the best",
+                  "the goodest"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He's the tallest ___ our team.",
+                "options": [
+                  "in",
+                  "of"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Could you do me a ___?",
+                "options": [
+                  "favour",
+                  "help"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You passed? Well ___!",
+                "options": [
+                  "done",
+                  "did"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: як обирати товар",
+          "source": "Тема уроку: порівняння товарів і відгуки",
+          "groups": [
+            {
+              "title": "Характеристики",
+              "words": [
+                {
+                  "en": "price / cost",
+                  "ua": "ціна / коштувати",
+                  "example": "How much does it cost?",
+                  "exampleUa": "Скільки це коштує?"
+                },
+                {
+                  "en": "quality",
+                  "ua": "якість",
+                  "example": "The quality is excellent.",
+                  "exampleUa": "Якість відмінна.",
+                  "core": true
+                },
+                {
+                  "en": "battery life",
+                  "ua": "час роботи батареї",
+                  "example": "The battery life is very good.",
+                  "exampleUa": "Батарея тримає дуже довго.",
+                  "core": true
+                },
+                {
+                  "en": "screen / camera / storage",
+                  "ua": "екран / камера / пам'ять",
+                  "example": "I need more storage.",
+                  "exampleUa": "Мені потрібно більше пам'яті.",
+                  "core": true
+                },
+                {
+                  "en": "size / weight",
+                  "ua": "розмір / вага",
+                  "example": "The size is perfect for travelling.",
+                  "exampleUa": "Розмір ідеальний для подорожей.",
+                  "core": true
+                },
+                {
+                  "en": "design",
+                  "ua": "дизайн",
+                  "example": "I love the design.",
+                  "exampleUa": "Мені дуже подобається дизайн."
+                }
+              ]
+            },
+            {
+              "title": "Оцінка",
+              "words": [
+                {
+                  "en": "reliable",
+                  "ua": "надійний",
+                  "example": "Is it reliable?",
+                  "exampleUa": "Він надійний?",
+                  "core": true
+                },
+                {
+                  "en": "value for money",
+                  "ua": "вигідна ціна (за якість)",
+                  "example": "It's good value for money.",
+                  "exampleUa": "Це вигідно за свої гроші.",
+                  "core": true
+                },
+                {
+                  "en": "worth it / worth the money",
+                  "ua": "варте того / варте грошей",
+                  "example": "It's expensive, but it's worth it.",
+                  "exampleUa": "Дорого, але воно того варте.",
+                  "core": true
+                },
+                {
+                  "en": "complicated / easy to use",
+                  "ua": "складний / простий у використанні",
+                  "example": "The app is easy to use.",
+                  "exampleUa": "Застосунок простий у використанні.",
+                  "core": true
+                },
+                {
+                  "en": "disappointed / satisfied",
+                  "ua": "розчарований / задоволений",
+                  "example": "I was disappointed with the camera.",
+                  "exampleUa": "Я був розчарований камерою.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Відгуки",
+              "words": [
+                {
+                  "en": "review / rating",
+                  "ua": "відгук / оцінка",
+                  "example": "It has a rating of four stars.",
+                  "exampleUa": "Оцінка — чотири зірки."
+                },
+                {
+                  "en": "recommend",
+                  "ua": "рекомендувати",
+                  "example": "I'd recommend it to anyone.",
+                  "exampleUa": "Я рекомендую його всім.",
+                  "core": true
+                },
+                {
+                  "en": "compare",
+                  "ua": "порівнювати",
+                  "example": "Compare the prices online first.",
+                  "exampleUa": "Спочатку порівняй ціни онлайн.",
+                  "core": true
+                },
+                {
+                  "en": "pros and cons",
+                  "ua": "плюси й мінуси",
+                  "example": "Let's look at the pros and cons.",
+                  "exampleUa": "Подивімося на плюси й мінуси."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "On the one hand… on the other hand…",
+                  "ua": "З одного боку… з іншого боку…",
+                  "example": "On the one hand it's cheap; on the other hand it's slow.",
+                  "exampleUa": "З одного боку, дешевий; з іншого — повільний."
+                },
+                {
+                  "en": "I'd go for…",
+                  "ua": "Я б обрав…",
+                  "example": "I'd go for the cheaper one.",
+                  "exampleUa": "Я б обрав дешевший.",
+                  "core": true
+                },
+                {
+                  "en": "It depends on…",
+                  "ua": "Залежить від…",
+                  "example": "It depends on how much money you have.",
+                  "exampleUa": "Залежить від того, скільки в тебе грошей.",
+                  "core": true
+                },
+                {
+                  "en": "In the end, I chose…",
+                  "ua": "Зрештою я обрав…",
+                  "example": "In the end, I chose the black one.",
+                  "exampleUa": "Зрештою я обрав чорний."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "It's cheap, but it broke in a week. The ___ is terrible. (якість)",
+                "answers": [
+                  "quality"
+                ]
+              },
+              {
+                "text": "My old car has never broken down. It's very ___. (надійна)",
+                "answers": [
+                  "reliable"
+                ]
+              },
+              {
+                "text": "Before you buy, ___ prices in different shops. (порівняй)",
+                "answers": [
+                  "compare"
+                ]
+              },
+              {
+                "text": "It cost a lot, but it was ___ it.",
+                "answers": [
+                  "worth"
+                ]
+              },
+              {
+                "text": "— Which one is better? — It ___ on what you need.",
+                "answers": [
+                  "depends"
+                ]
+              },
+              {
+                "text": "The phone is good, but the ___ life is short: six hours.",
+                "answers": [
+                  "battery"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Оцінка товару",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "It never breaks. It's very ___.",
+                "options": [
+                  "reliable",
+                  "complicated",
+                  "disappointed"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Good quality for a low price is good value for ___.",
+                "options": [
+                  "money",
+                  "price",
+                  "cost"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's expensive, but it's ___ it.",
+                "options": [
+                  "worth",
+                  "value",
+                  "cost"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The good and bad points are the pros and ___.",
+                "options": [
+                  "cons",
+                  "minus",
+                  "bads"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Характеристики",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "battery life",
+                "right": "час роботи батареї"
+              },
+              {
+                "left": "storage",
+                "right": "пам'ять"
+              },
+              {
+                "left": "weight",
+                "right": "вага"
+              },
+              {
+                "left": "rating",
+                "right": "оцінка"
+              },
+              {
+                "left": "recommend",
+                "right": "рекомендувати"
+              },
+              {
+                "left": "satisfied",
+                "right": "задоволений"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Я б обрав дешевший.",
+                "answers": [
+                  "I'd go for the cheaper one.",
+                  "I would go for the cheaper one.",
+                  "I'd choose the cheaper one."
+                ]
+              },
+              {
+                "ua": "Залежить від ціни.",
+                "answers": [
+                  "It depends on the price."
+                ]
+              },
+              {
+                "ua": "Дорого, але воно того варте.",
+                "answers": [
+                  "It's expensive, but it's worth it.",
+                  "It is expensive, but it is worth it.",
+                  "It's expensive but it's worth it."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Твоя покупка",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про річ, яку ти нещодавно купив: як обирав, плюси й мінуси, чи рекомендуєш.",
+            "target": "Product vocabulary; too / enough; comparatives.",
+            "count": 4,
+            "examples": [
+              "Last month I bought new headphones.",
+              "The battery life is great, but they're a bit too big."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Вибір із двох варіантів",
+          "task": "Обери між двома варіантами (два телефони, дві роботи, дві квартири): порівняй їх (cheaper, better, too…, not … enough, as … as) і поясни свій вибір.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What did you buy recently?",
+            "How did you choose?",
+            "Compare two phones or two jobs.",
+            "Which one would you go for and why?",
+            "Do you read reviews before you buy?"
+          ],
+          "useGrammar": [
+            "comparatives & superlatives",
+            "too / enough",
+            "as … as"
+          ],
+          "useWords": [
+            "value for money",
+            "reliable",
+            "worth it",
+            "I'd go for…"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: choosing between two options and giving reasons.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What did you buy recently? How did you choose? Compare two phones or two jobs. Which one would you go for and why? Do you read reviews before you buy?\n- Encourage me to use: comparatives & superlatives, too / enough, as … as, and the words: value for money, reliable, worth it, I'd go for….\n- Also try to make me use these phrases: On the one hand… on the other hand… | I'd go for… | It depends on… | In the end, I chose…\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (comparatives & superlatives, too / enough, as … as)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Відгуки про товари: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай чотири відгуки, не читаючи. Хто задоволений, а хто ні?",
+          "textId": "reviews",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What's the problem with the X5 headphones (Customer 1)?",
+                "options": [
+                  "The sound is bad.",
+                  "They're too big.",
+                  "The battery is short."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How long does the battery last (Customer 2)?",
+                "options": [
+                  "ten hours",
+                  "twenty hours",
+                  "thirty hours"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "What's wrong with the phone screen (Customer 3)?",
+                "options": [
+                  "It's too dark in the sun.",
+                  "It's too small.",
+                  "It breaks easily."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who did Customer 4 buy the phone for?",
+                "options": [
+                  "her son",
+                  "her mum",
+                  "herself"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Which customer is NOT happy?",
+                "options": [
+                  "Customer 1",
+                  "Customer 2",
+                  "Customer 4"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди too, enough і найвищий ступінь.",
+          "textId": "reviews",
+          "showTranscript": true
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "згадати й ужити слова цієї теми"
+          ]
+        }
+      ]
+    }
+  ]
+}

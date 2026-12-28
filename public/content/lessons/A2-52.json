@@ -1,0 +1,616 @@
+{
+  "id": "A2-52",
+  "schemaVersion": 1,
+  "title": "Переїзд",
+  "goal": "Тема слів: Переїзд.",
+  "minutes": 35,
+  "texts": {
+    "moving": [
+      {
+        "text": "Moving to a new flat: a checklist"
+      },
+      {
+        "text": "Moving house is one of the most stressful things that people do. Here's some advice from people who have done it many times."
+      },
+      {
+        "text": "1. Find a flat which is close to your work or a good bus line. A cheap flat that is far from everything isn't really cheap."
+      },
+      {
+        "text": "2. Meet the landlord before you sign anything. A landlord who answers your questions quickly will probably fix problems quickly too."
+      },
+      {
+        "text": "3. Take photos of everything that is broken or damaged when you move in. Then nobody can say it was you."
+      },
+      {
+        "text": "4. Book a removal company which has good reviews — or ask friends who have a big car!"
+      },
+      {
+        "text": "5. Pack a 'first night' box with the things that you'll need immediately: a kettle, cups, toilet paper, a phone charger and your favourite tea."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай if 2 і say/tell.",
+            "items": [
+              {
+                "q": "If I ___ rich, I'd travel.",
+                "options": [
+                  "were",
+                  "am"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "If I had time, I ___ help.",
+                "options": [
+                  "'d",
+                  "'ll"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can you ___ me the truth?",
+                "options": [
+                  "tell",
+                  "say"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's ___ the problem.",
+                "options": [
+                  "discuss",
+                  "discuss about"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: переїзд",
+          "source": "English Vocabulary in Use: Elementary — Unit 49 Moving",
+          "groups": [
+            {
+              "title": "Пошук житла",
+              "words": [
+                {
+                  "en": "rent a flat / rent",
+                  "ua": "орендувати квартиру / орендна плата",
+                  "example": "The rent is €900 a month.",
+                  "exampleUa": "Оренда — €900 на місяць.",
+                  "core": true
+                },
+                {
+                  "en": "landlord / landlady",
+                  "ua": "орендодавець / орендодавиця",
+                  "example": "Our landlord is very nice.",
+                  "exampleUa": "Наш орендодавець дуже приємний.",
+                  "core": true
+                },
+                {
+                  "en": "tenant",
+                  "ua": "орендар",
+                  "example": "The tenants pay the bills.",
+                  "exampleUa": "Орендарі платять за комуналку.",
+                  "core": true
+                },
+                {
+                  "en": "deposit",
+                  "ua": "застава",
+                  "example": "You pay a deposit of two months' rent.",
+                  "exampleUa": "Ви сплачуєте заставу у розмірі двох місяців оренди.",
+                  "core": true
+                },
+                {
+                  "en": "furnished / unfurnished",
+                  "ua": "мебльований / без меблів",
+                  "example": "It's a furnished flat.",
+                  "exampleUa": "Це мебльована квартира.",
+                  "core": true
+                },
+                {
+                  "en": "contract / sign",
+                  "ua": "договір / підписати",
+                  "example": "Read the contract before you sign it.",
+                  "exampleUa": "Прочитай договір, перш ніж підписувати.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Переїзд",
+              "words": [
+                {
+                  "en": "move house / move (to)",
+                  "ua": "переїжджати (до)",
+                  "example": "We moved to Lund last year.",
+                  "exampleUa": "Минулого року ми переїхали до Лунда.",
+                  "core": true
+                },
+                {
+                  "en": "pack / unpack",
+                  "ua": "пакувати / розпаковувати",
+                  "example": "I still haven't unpacked all the boxes.",
+                  "exampleUa": "Я досі не розпакував усі коробки.",
+                  "core": true
+                },
+                {
+                  "en": "boxes",
+                  "ua": "коробки",
+                  "example": "We needed fifty boxes!",
+                  "exampleUa": "Нам знадобилося п'ятдесят коробок!"
+                },
+                {
+                  "en": "removal company / van",
+                  "ua": "компанія з перевезення / фургон",
+                  "example": "We hired a removal van.",
+                  "exampleUa": "Ми найняли фургон для переїзду."
+                },
+                {
+                  "en": "move in / move out",
+                  "ua": "в'їхати / виїхати",
+                  "example": "We move in on Saturday.",
+                  "exampleUa": "Ми в'їжджаємо в суботу.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Нове місце",
+              "words": [
+                {
+                  "en": "neighbour / neighbourhood",
+                  "ua": "сусід / район",
+                  "example": "It's a quiet neighbourhood.",
+                  "exampleUa": "Це тихий район.",
+                  "core": true
+                },
+                {
+                  "en": "settle in",
+                  "ua": "облаштуватися, звикнути",
+                  "example": "Have you settled in yet?",
+                  "exampleUa": "Ти вже облаштувався?",
+                  "core": true
+                },
+                {
+                  "en": "bills",
+                  "ua": "рахунки (за комуналку)",
+                  "example": "Are the bills included in the rent?",
+                  "exampleUa": "Комуналка входить в оренду?",
+                  "core": true
+                },
+                {
+                  "en": "damaged",
+                  "ua": "пошкоджений",
+                  "example": "The floor was damaged.",
+                  "exampleUa": "Підлога була пошкоджена."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Is it available?",
+                  "ua": "Вона ще вільна (квартира)?",
+                  "example": "I saw your ad. Is the flat still available?",
+                  "exampleUa": "Я бачив оголошення. Квартира ще вільна?",
+                  "core": true
+                },
+                {
+                  "en": "Are pets allowed?",
+                  "ua": "Можна з тваринами?",
+                  "example": "Are pets allowed in the building?",
+                  "exampleUa": "У будинку можна тримати тварин?",
+                  "core": true
+                },
+                {
+                  "en": "When can I move in?",
+                  "ua": "Коли можна в'їхати?",
+                  "example": "When can I move in?",
+                  "exampleUa": "Коли можна в'їжджати?",
+                  "core": true
+                },
+                {
+                  "en": "Welcome to the neighbourhood!",
+                  "ua": "Ласкаво просимо в район!",
+                  "example": "Hi, I'm Anna from number 5. Welcome to the neighbourhood!",
+                  "exampleUa": "Привіт, я Анна з п'ятої. Ласкаво просимо!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "The ___ comes on the first of every month to get the money. (господар)",
+                "answers": [
+                  "landlord"
+                ]
+              },
+              {
+                "text": "Before you move in, you pay a ___ of two months' rent. (застава)",
+                "answers": [
+                  "deposit"
+                ]
+              },
+              {
+                "text": "Read the ___ carefully before you sign it.",
+                "answers": [
+                  "contract"
+                ]
+              },
+              {
+                "text": "The flat is ___: there's a bed, a table and a sofa. (мебльована)",
+                "answers": [
+                  "furnished"
+                ]
+              },
+              {
+                "text": "Are electricity and water included, or do we pay the ___ separately?",
+                "answers": [
+                  "bills"
+                ]
+              },
+              {
+                "text": "It took me a year to ___ in, but now this feels like home. (освоїтися)",
+                "answers": [
+                  "settle"
+                ]
+              },
+              {
+                "text": "Hello, I'm calling about the flat. Is it still ___? (вільна)",
+                "answers": [
+                  "available"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Оренда й переїзд",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "The person who owns the flat you rent is the ___.",
+                "options": [
+                  "landlord",
+                  "tenant",
+                  "neighbour"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Money you pay before you move in, and get back later, is a ___.",
+                "options": [
+                  "deposit",
+                  "rent",
+                  "bill"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A flat with a bed, a sofa and a table is ___.",
+                "options": [
+                  "furnished",
+                  "unfurnished",
+                  "damaged"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We move ___ on Saturday — our first night in the new flat!",
+                "options": [
+                  "in",
+                  "out",
+                  "on"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Переїзд",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "tenant",
+                "right": "орендар"
+              },
+              {
+                "left": "contract",
+                "right": "договір"
+              },
+              {
+                "left": "unpack",
+                "right": "розпаковувати"
+              },
+              {
+                "left": "removal van",
+                "right": "фургон для переїзду"
+              },
+              {
+                "left": "settle in",
+                "right": "облаштуватися"
+              },
+              {
+                "left": "bills",
+                "right": "рахунки за комуналку"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "I saw your ad. Is the flat still ___?",
+                "answers": [
+                  "available"
+                ]
+              },
+              {
+                "text": "Are pets ___ in the building?",
+                "answers": [
+                  "allowed"
+                ]
+              },
+              {
+                "text": "When can I move ___?",
+                "answers": [
+                  "in"
+                ]
+              },
+              {
+                "text": "Welcome to the ___!",
+                "answers": [
+                  "neighbourhood"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Ми переїхали минулого року.",
+                "answers": [
+                  "We moved last year.",
+                  "We moved house last year."
+                ]
+              },
+              {
+                "ua": "Комуналка входить в оренду?",
+                "answers": [
+                  "Are the bills included in the rent?",
+                  "Are bills included in the rent?"
+                ]
+              },
+              {
+                "ua": "Ти вже облаштувався?",
+                "answers": [
+                  "Have you settled in yet?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твій переїзд",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про свій переїзд (реальний або уявний): куди, як шукав житло, що було складно, які сусіди.",
+            "target": "Moving vocabulary; who/which/that.",
+            "count": 4,
+            "examples": [
+              "Two years ago we moved to Malmö.",
+              "We found a flat which was close to the station."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Опиши людину чи річ",
+          "task": "Пограймо в загадки: описуй людей і речі, не називаючи їх (It's a person who…, It's a thing which…). Потім розкажи про свій переїзд: квартира, яку…, люди, які…",
+          "duration": "1–2 хв",
+          "questions": [
+            "Describe a person who is important to you.",
+            "Describe a thing which you can't live without.",
+            "Have you ever moved house?",
+            "What was the flat like?",
+            "What kind of neighbours do you have?"
+          ],
+          "useGrammar": [
+            "who / which / that"
+          ],
+          "useWords": [
+            "landlord",
+            "move in",
+            "settle in",
+            "neighbourhood"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: describing people and things; moving house.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Describe a person who is important to you. Describe a thing which you can't live without. Have you ever moved house? What was the flat like? What kind of neighbours do you have?\n- Encourage me to use: who / which / that, and the words: landlord, move in, settle in, neighbourhood.\n- Start with a guessing game: you describe something with 'who' or 'which', I guess; then I describe, you guess.\n- Also try to make me use these phrases: Is it available? | Are pets allowed? | When can I move in? | Welcome to the neighbourhood!\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (who / which / that)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Переїзд: список порад",
+          "mode": "read",
+          "task": "Прочитай поради. Яка з них найкорисніша для тебе?",
+          "textId": "moving",
+          "showTranscript": true,
+          "before": "Ти колись переїжджав? Що було найскладніше?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Why isn't a cheap flat far from everything 'really cheap'?",
+                "options": [
+                  "You pay more for transport and time.",
+                  "The rent goes up.",
+                  "It's always damaged."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What does a quick landlord probably do?",
+                "options": [
+                  "fixes problems quickly",
+                  "asks for more money",
+                  "sells the flat"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Why take photos when you move in?",
+                "options": [
+                  "to remember the flat",
+                  "so nobody says you damaged things",
+                  "for the landlord"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What goes in the 'first night' box?",
+                "options": [
+                  "books and clothes",
+                  "things you need immediately",
+                  "the TV"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "who / which / that у тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "advice from people ___ have done it",
+                "answers": [
+                  "who"
+                ]
+              },
+              {
+                "text": "a flat ___ is close to your work",
+                "answers": [
+                  "which"
+                ]
+              },
+              {
+                "text": "A landlord ___ answers your questions quickly",
+                "answers": [
+                  "who"
+                ]
+              },
+              {
+                "text": "a removal company ___ has good reviews",
+                "answers": [
+                  "which"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "говорити про оренду й переїзд"
+          ]
+        }
+      ]
+    }
+  ]
+}

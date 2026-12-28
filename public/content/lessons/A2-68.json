@@ -1,0 +1,409 @@
+{
+  "id": "A2-68",
+  "schemaVersion": 1,
+  "title": "Повторення слів: етапи 4–7",
+  "goal": "Тема слів: Повторення слів: етапи 4–7.",
+  "minutes": 25,
+  "texts": {
+    "story68": [
+      {
+        "text": "The worst start to a holiday"
+      },
+      {
+        "text": "Last summer my husband and I decided to fly to Crete. We booked everything months before, and we were really excited."
+      },
+      {
+        "text": "On the day of the flight, we were having breakfast when my phone rang. It was the airline: our flight was cancelled because of a strike! We were shocked."
+      },
+      {
+        "text": "We didn't want to lose our holiday, so we found another flight — from a different airport, three hours away. We packed quickly, jumped in the car and drove like crazy."
+      },
+      {
+        "text": "While we were driving on the motorway, the car suddenly broke down. My husband called a taxi, and the driver took us to the airport just in time."
+      },
+      {
+        "text": "We used to think that travelling was relaxing. Not anymore! But the holiday itself was wonderful — and we still laugh about that day."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай теперішні часи.",
+            "items": [
+              {
+                "q": "She ___ in a bank.",
+                "options": [
+                  "works",
+                  "work"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Look! It ___.",
+                "options": [
+                  "'s raining",
+                  "rains"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ what you mean.",
+                "options": [
+                  "know",
+                  "'m knowing"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ she like tea?",
+                "options": [
+                  "Does",
+                  "Do"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "vr0",
+          "title": "Повторення лексики",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Нових слів немає — повторюємо лексику етапів 4–7. Якщо щось не пам'ятаєш, відкрий **Словник** або **Журнал помилок**."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Помилки з цього кроку автоматично потрапляють у журнал — переглянь їх перед фінальною перевіркою."
+            }
+          ],
+          "source": "Units 16–30"
+        },
+        {
+          "type": "exercise",
+          "id": "vr1",
+          "title": "Повторення: телефон, відпустка, покупки, готель",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Let's take a ___ and send it to Mum.",
+                "options": [
+                  "selfie",
+                  "photo shot",
+                  "picture make"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We stayed ___ a small hotel.",
+                "options": [
+                  "at",
+                  "on",
+                  "to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm just ___. (у магазині)",
+                "options": [
+                  "looking",
+                  "watching",
+                  "seeing"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Our room was on the fifth ___.",
+                "options": [
+                  "floor",
+                  "level up",
+                  "stage"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's out of ___ — we don't have it now.",
+                "options": [
+                  "stock",
+                  "order",
+                  "shop"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr2",
+          "title": "Повторення: ресторан, спорт, кіно, музика",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "starter",
+                "right": "закуска"
+              },
+              {
+                "left": "score a goal",
+                "right": "забити гол"
+              },
+              {
+                "left": "subtitles",
+                "right": "субтитри"
+              },
+              {
+                "left": "lyrics",
+                "right": "слова пісні"
+              },
+              {
+                "left": "tip",
+                "right": "чайові"
+              },
+              {
+                "left": "draw",
+                "right": "нічия"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr3",
+          "title": "Повторення: країни, погода, місто, село",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "He's from Sweden. He speaks ___.",
+                "answers": [
+                  "Swedish"
+                ]
+              },
+              {
+                "text": "What's the weather ___?",
+                "answers": [
+                  "like"
+                ]
+              },
+              {
+                "text": "Turn left at the traffic ___.",
+                "answers": [
+                  "lights"
+                ]
+              },
+              {
+                "text": "We went ___ in the mountains. (похід)",
+                "answers": [
+                  "hiking"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr4",
+          "title": "Твоє речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з повторення.",
+            "task": "Напиши 4 речення про свою останню поїздку чи вихідні в минулому часі зі словами з етапів 4–7.",
+            "target": "Review vocabulary.",
+            "count": 4,
+            "examples": [
+              "Last summer we stayed at a small hotel by the sea.",
+              "The weather was sunny every day."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Що сталося минулого тижня",
+          "task": "Розкажи історію з минулого тижня (або будь-яку пам'ятну історію) з початком, серединою й кінцем: що ти робив, коли щось сталося, що було далі, як закінчилося. Додай, що ти робив раніше, а тепер ні (used to).",
+          "duration": "1–2 хв",
+          "questions": [
+            "What happened last week?",
+            "What were you doing when it happened?",
+            "What did you do next?",
+            "How did it end?",
+            "What did you use to do as a child that you don't do now?"
+          ],
+          "useGrammar": [
+            "Past Simple / Past Continuous",
+            "used to",
+            "first / then / in the end"
+          ],
+          "useWords": [
+            "suddenly",
+            "just in time",
+            "in the end",
+            "break down"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: a story from last week with a beginning, middle and end.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What happened last week? What were you doing when it happened? What did you do next? How did it end? What did you use to do as a child that you don't do now?\n- Encourage me to use: Past Simple / Past Continuous, used to, first / then / in the end, and the words: suddenly, just in time, in the end, break down.\n- Help me structure the story: beginning, middle, end. At the end, point out any wrong past forms.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (Past Simple / Past Continuous, used to, first / then / in the end)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Найгірший початок відпустки",
+          "mode": "read",
+          "task": "Прочитай історію. Що пішло не так?",
+          "textId": "story68",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Why was the flight cancelled?",
+                "options": [
+                  "bad weather",
+                  "a strike",
+                  "a technical problem"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What were they doing when the phone rang?",
+                "options": [
+                  "packing",
+                  "having breakfast",
+                  "driving"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How far was the other airport?",
+                "options": [
+                  "one hour",
+                  "three hours",
+                  "five hours"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What happened on the motorway?",
+                "options": [
+                  "They got lost.",
+                  "The car broke down.",
+                  "They had an accident."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How was the holiday itself?",
+                "options": [
+                  "terrible",
+                  "wonderful",
+                  "boring"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Минулі часи в тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши дієслово з тексту.",
+            "items": [
+              {
+                "text": "we were ___ breakfast when my phone rang",
+                "answers": [
+                  "having"
+                ]
+              },
+              {
+                "text": "our flight ___ cancelled",
+                "answers": [
+                  "was"
+                ]
+              },
+              {
+                "text": "While we ___ driving",
+                "answers": [
+                  "were"
+                ]
+              },
+              {
+                "text": "We ___ to think that travelling was relaxing",
+                "answers": [
+                  "used"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "неправильні дієслова в минулому",
+            "розповідати історію з початком, серединою й кінцем"
+          ]
+        }
+      ]
+    }
+  ]
+}

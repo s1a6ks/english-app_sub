@@ -1,0 +1,126 @@
+{
+  "id": "A2-W3",
+  "schemaVersion": 1,
+  "title": "Письмо 3: близька людина",
+  "goal": "Описати близьку людину (≈80 слів).",
+  "minutes": 40,
+  "texts": {
+    "model3": [
+      {
+        "text": "My grandmother\n\nThe most important person in my life is my grandmother, Halyna. She's seventy-five, but she looks younger. She's short and a bit overweight, with grey curly hair and kind brown eyes.\n\nShe's very generous and funny, and she's never in a bad mood. She worked as a teacher for forty years, and she still loves books.\n\nWhen I was a child, I spent every summer at my grandparents' house. Now we talk on the phone every Sunday. I miss her a lot."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "prep",
+      "kind": "writing",
+      "title": "Підготовка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "p1",
+          "title": "Як описати людину",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Сьогодні ти описуєш **близьку людину** — приблизно **80 слів**.\n\nСтруктура:\n\n**1. Хто це** — ім'я, ким тобі доводиться, вік.\n\n**2. Зовнішність** — зріст, волосся, очі (Unit 5).\n\n**3. Характер і робота** — яка вона, чим займається.\n\n**4. Ви разом** — що ви робите разом, чому вона для тебе важлива."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Що потрібно",
+                "Корисні слова"
+              ],
+              "rows": [
+                [
+                  "Зовнішність",
+                  "tall / short, slim, curly hair, blue eyes, in her fifties, looks younger"
+                ],
+                [
+                  "Характер",
+                  "kind, funny, generous, hard-working, easy-going, shy"
+                ],
+                [
+                  "Займенники й 's",
+                  "her job, his hobby, my parents' house, my brother's wife"
+                ],
+                [
+                  "Зв'язки",
+                  "and, but, because, when"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Слідкуй за **he / she** і **his / her** — найчастіша помилка в цьому тексті. «Свій» → за власником: **her** job, **his** car."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "p2",
+          "title": "Зразок",
+          "mode": "read",
+          "task": "Прочитай зразок. Знайди чотири частини: хто, зовнішність, характер, ви разом.",
+          "textId": "model3",
+          "showTranscript": true
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Письмо",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "e1",
+          "title": "Близька людина",
+          "exercise": {
+            "kind": "essay",
+            "instruction": "Напиши свій текст — про реальну людину, не копіюй зразок.",
+            "task": "Опиши близьку тобі людину (приблизно 80 слів):\n\n• хто це і скільки йому/їй років;\n• як виглядає;\n• який характер і чим займається;\n• що ви робите разом і чому ця людина важлива для тебе.",
+            "level": "A2",
+            "words": {
+              "min": 70,
+              "max": 95
+            },
+            "checklist": [
+              "чотири частини: хто, зовнішність, характер/робота, ви разом",
+              "правильні he/she і his/her",
+              "щонайменше 4 слова з теми «опис людей»",
+              "хоча б одна форма з 's (my sister's…, my parents'…)",
+              "зв'язки and, but, because"
+            ],
+            "useLanguage": [
+              "The most important person in my life is…",
+              "He/She is in his/her…",
+              "He/She has… hair and… eyes",
+              "He/She works as…",
+              "We often…"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "описати людину: зовнішність, характер, робота",
+            "правильно вживати he/she, his/her і 's",
+            "з'єднувати речення через and, but, because"
+          ]
+        }
+      ]
+    }
+  ]
+}

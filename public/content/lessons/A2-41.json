@@ -1,0 +1,629 @@
+{
+  "id": "A2-41",
+  "schemaVersion": 1,
+  "title": "do — вирази",
+  "goal": "Тема слів: do — вирази.",
+  "minutes": 40,
+  "texts": {
+    "interview41": [
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "Our guest today is Maria Bondar, who ran her first marathon at the age of sixty. Maria, what was the best moment?"
+      },
+      {
+        "speaker": "Maria",
+        "voice": "rounded",
+        "text": "The best moment was the last kilometre. Everybody was shouting my name. It was the happiest day of my life — well, after my wedding day!"
+      },
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "And the hardest part?"
+      },
+      {
+        "speaker": "Maria",
+        "voice": "rounded",
+        "text": "Kilometre thirty. That was the worst. My legs hurt, it was the hottest day of the year, and I wanted to stop."
+      },
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "Why didn't you?"
+      },
+      {
+        "speaker": "Maria",
+        "voice": "rounded",
+        "text": "My granddaughter was there with a sign: 'Go, Grandma!' That was the most beautiful thing I've ever seen."
+      },
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "What's the most important advice for people who want to start running?"
+      },
+      {
+        "speaker": "Maria",
+        "voice": "rounded",
+        "text": "Start slowly. The first step is the most difficult one. And it's never too late!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай as … as і go.",
+            "items": [
+              {
+                "q": "She's as tall ___ me.",
+                "options": [
+                  "as",
+                  "than"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My bag is the same ___ yours.",
+                "options": [
+                  "as",
+                  "like"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The milk has gone ___.",
+                "options": [
+                  "off",
+                  "out"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How did it ___?",
+                "options": [
+                  "go",
+                  "went"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: do — вирази",
+          "source": "English Vocabulary in Use: Elementary — Unit 40 Do / did / done",
+          "groups": [
+            {
+              "title": "Домашні справи",
+              "words": [
+                {
+                  "en": "do the housework",
+                  "ua": "робити хатню роботу",
+                  "example": "We share the housework.",
+                  "exampleUa": "Ми ділимо хатню роботу.",
+                  "core": true
+                },
+                {
+                  "en": "do the ironing / the washing",
+                  "ua": "прасувати / прати",
+                  "example": "I do the ironing on Sundays.",
+                  "exampleUa": "По неділях я прасую."
+                },
+                {
+                  "en": "do the washing-up / the dishes",
+                  "ua": "мити посуд",
+                  "example": "It's your turn to do the dishes.",
+                  "exampleUa": "Твоя черга мити посуд.",
+                  "core": true
+                },
+                {
+                  "en": "do the cooking / the shopping",
+                  "ua": "готувати / робити покупки",
+                  "example": "My husband does the cooking.",
+                  "exampleUa": "Чоловік готує їсти.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Навчання й робота",
+              "words": [
+                {
+                  "en": "do a degree / a course",
+                  "ua": "здобувати ступінь / проходити курс",
+                  "example": "She's doing a degree in biology.",
+                  "exampleUa": "Вона навчається на біолога.",
+                  "core": true
+                },
+                {
+                  "en": "do an exam / a test",
+                  "ua": "складати іспит / тест",
+                  "example": "I'm doing my driving test next week.",
+                  "exampleUa": "Наступного тижня я складаю на права.",
+                  "core": true
+                },
+                {
+                  "en": "do business",
+                  "ua": "вести бізнес",
+                  "example": "They do business with China.",
+                  "exampleUa": "Вони ведуть бізнес з Китаєм."
+                },
+                {
+                  "en": "do overtime",
+                  "ua": "працювати понаднормово",
+                  "example": "I did overtime all week.",
+                  "exampleUa": "Я весь тиждень працював понаднормово.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "do = вдаватися",
+              "words": [
+                {
+                  "en": "do well / do badly",
+                  "ua": "досягти успіху / провалитися",
+                  "example": "She did very well in the exam.",
+                  "exampleUa": "Вона дуже добре склала іспит.",
+                  "core": true
+                },
+                {
+                  "en": "do your best",
+                  "ua": "робити все можливе",
+                  "example": "Don't worry, just do your best.",
+                  "exampleUa": "Не хвилюйся, просто зроби все можливе.",
+                  "core": true
+                },
+                {
+                  "en": "do somebody good",
+                  "ua": "піти на користь",
+                  "example": "A holiday will do you good.",
+                  "exampleUa": "Відпустка піде тобі на користь."
+                },
+                {
+                  "en": "do somebody a favour",
+                  "ua": "зробити послугу",
+                  "example": "Could you do me a favour?",
+                  "exampleUa": "Можеш зробити мені послугу?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Тіло й вигляд",
+              "words": [
+                {
+                  "en": "do exercise / do sport",
+                  "ua": "займатися спортом",
+                  "example": "I do exercise every morning.",
+                  "exampleUa": "Я щоранку роблю зарядку.",
+                  "core": true
+                },
+                {
+                  "en": "do your hair / your make-up",
+                  "ua": "робити зачіску / макіяж",
+                  "example": "She's doing her hair.",
+                  "exampleUa": "Вона робить зачіску."
+                },
+                {
+                  "en": "do a run / a marathon",
+                  "ua": "пробігти / пробігти марафон",
+                  "example": "She did her first marathon at 60.",
+                  "exampleUa": "Вона пробігла свій перший марафон у 60."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "What do you do?",
+                  "ua": "Ким ти працюєш?",
+                  "example": "— What do you do? — I'm a nurse.",
+                  "exampleUa": "— Ким ти працюєш? — Медсестрою.",
+                  "core": true
+                },
+                {
+                  "en": "How are you doing?",
+                  "ua": "Як справи?",
+                  "example": "Hi Tom! How are you doing?",
+                  "exampleUa": "Привіт, Томе! Як справи?",
+                  "core": true
+                },
+                {
+                  "en": "Well done!",
+                  "ua": "Молодець!",
+                  "example": "You passed? Well done!",
+                  "exampleUa": "Ти склав? Молодець!",
+                  "core": true
+                },
+                {
+                  "en": "That'll do.",
+                  "ua": "Цього вистачить.",
+                  "example": "Two kilos? That'll do, thanks.",
+                  "exampleUa": "Два кілограми? Вистачить, дякую."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I'm ___ an online course in design this month. (проходжу)",
+                "answers": [
+                  "doing"
+                ]
+              },
+              {
+                "text": "We're busy, so I have to do ___ this weekend. (понаднормово)",
+                "answers": [
+                  "overtime"
+                ]
+              },
+              {
+                "text": "Don't worry about the result. Just do your ___.",
+                "answers": [
+                  "best"
+                ]
+              },
+              {
+                "text": "Could you do me a ___ and post this letter?",
+                "answers": [
+                  "favour"
+                ]
+              },
+              {
+                "text": "— I passed! — Well ___!",
+                "answers": [
+                  "done"
+                ]
+              },
+              {
+                "text": "She did really ___ in her exams: all top marks.",
+                "answers": [
+                  "well"
+                ]
+              },
+              {
+                "text": "I'm ___ an exam tomorrow, so I can't go out tonight. (складаю)",
+                "answers": [
+                  "doing",
+                  "taking"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "do-вирази",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "It's your turn to do the ___.",
+                "options": [
+                  "washing-up",
+                  "bed",
+                  "mistake"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She did very ___ in her exams.",
+                "options": [
+                  "well",
+                  "good",
+                  "best"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Could you do me a ___?",
+                "options": [
+                  "favour",
+                  "help",
+                  "service"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A holiday will do you ___.",
+                "options": [
+                  "good",
+                  "well",
+                  "best"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "do + …",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай вираз з перекладом.",
+            "pairs": [
+              {
+                "left": "do your best",
+                "right": "зробити все можливе"
+              },
+              {
+                "left": "do overtime",
+                "right": "працювати понаднормово"
+              },
+              {
+                "left": "do exercise",
+                "right": "займатися спортом"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "You passed your test? Well ___!",
+                "answers": [
+                  "done"
+                ]
+              },
+              {
+                "text": "Hi! How are you ___?",
+                "answers": [
+                  "doing"
+                ]
+              },
+              {
+                "text": "— What do you ___? — I'm a driver.",
+                "answers": [
+                  "do"
+                ]
+              },
+              {
+                "text": "Two kilos? That'll ___, thanks.",
+                "answers": [
+                  "do"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Молодець!",
+                "answers": [
+                  "Well done!"
+                ]
+              },
+              {
+                "ua": "Можеш зробити мені послугу?",
+                "answers": [
+                  "Could you do me a favour?",
+                  "Can you do me a favour?"
+                ]
+              },
+              {
+                "ua": "Я ненавиджу прасувати.",
+                "answers": [
+                  "I hate doing the ironing.",
+                  "I hate ironing."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твої справи",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: які хатні справи ти робиш, які ненавидиш, чи робиш спорт, у чому ти досягав успіху.",
+            "target": "do-expressions; superlatives.",
+            "count": 4,
+            "examples": [
+              "I do the cooking and my wife does the shopping.",
+              "The worst job is the ironing."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Найкраще й найгірше в моєму житті",
+          "task": "Розкажи про найкращі й найгірші моменти свого життя: the best day, the most difficult thing I've ever done, the worst job, the most beautiful place I've ever seen.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What was the happiest day of your life?",
+            "What's the most difficult thing you've ever done?",
+            "What's the worst job you've ever had?",
+            "What's the most beautiful place you've ever seen?",
+            "Who is the most important person in your life?"
+          ],
+          "useGrammar": [
+            "superlatives: the best / the worst / the most…",
+            "the … I've ever…"
+          ],
+          "useWords": [
+            "do well",
+            "do your best",
+            "Well done!",
+            "do exercise"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: the best and worst moments of my life.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What was the happiest day of your life? What's the most difficult thing you've ever done? What's the worst job you've ever had? What's the most beautiful place you've ever seen? Who is the most important person in your life?\n- Encourage me to use: superlatives: the best / the worst / the most…, the … I've ever…, and the words: do well, do your best, Well done!, do exercise.\n- Also try to make me use these phrases: What do you do? | How are you doing? | Well done! | That'll do.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (superlatives: the best / the worst / the most…, the … I've ever…)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Інтерв'ю: марафон у 60: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Який момент був найкращим для Марії?",
+          "textId": "interview41",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "How old was Maria at her first marathon?",
+                "options": [
+                  "50",
+                  "60",
+                  "70"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What was the best moment?",
+                "options": [
+                  "the start",
+                  "the last kilometre",
+                  "kilometre thirty"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why was kilometre thirty the worst?",
+                "options": [
+                  "Her legs hurt and it was very hot.",
+                  "She got lost.",
+                  "It was raining."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who helped her not to stop?",
+                "options": [
+                  "her husband",
+                  "her granddaughter",
+                  "her coach"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is Maria's advice?",
+                "options": [
+                  "Start slowly.",
+                  "Run every day.",
+                  "Buy good shoes."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі форми найвищого ступеня.",
+          "textId": "interview41",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "It was the happiest day of my life."
+            },
+            {
+              "text": "That was the worst."
+            },
+            {
+              "text": "The first step is the most difficult one."
+            },
+            {
+              "text": "It's never too late!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "the best … I've ever seen; вирази з do"
+          ]
+        }
+      ]
+    }
+  ]
+}

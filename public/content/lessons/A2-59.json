@@ -1,0 +1,659 @@
+{
+  "id": "A2-59",
+  "schemaVersion": 1,
+  "title": "Незлічувані іменники",
+  "goal": "Тема слів: Незлічувані іменники.",
+  "minutes": 40,
+  "texts": {
+    "whereto": [
+      {
+        "speaker": "Host",
+        "voice": "airy",
+        "text": "Where do you go every week? Let's hear from our listeners."
+      },
+      {
+        "speaker": "Bohdan",
+        "voice": "rounded",
+        "text": "Every Tuesday I go to a Swedish class at the library. After that I usually go to the gym. I've been to the same gym for five years!"
+      },
+      {
+        "speaker": "Ingrid",
+        "voice": "glassy",
+        "text": "I go to the market on Saturdays. I love being at the market early, when it's quiet. In the afternoon I'm usually at home with my kids."
+      },
+      {
+        "speaker": "Ali",
+        "voice": "buttery",
+        "text": "I travel a lot for work. Last week I went to Oslo and then to Berlin. I arrived in Berlin at midnight and went straight to bed!"
+      },
+      {
+        "speaker": "Natalia",
+        "voice": "airy",
+        "text": "I don't go anywhere special. I go to work, I go home. But on Fridays I go to my parents' for dinner. I've never missed a Friday!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай in/at/on.",
+            "items": [
+              {
+                "q": "You look nice ___ this photo.",
+                "options": [
+                  "in",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I saw it ___ TV.",
+                "options": [
+                  "on",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I go to work ___ foot.",
+                "options": [
+                  "on",
+                  "by"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Sorry, I did it by ___.",
+                "options": [
+                  "mistake",
+                  "purpose"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: незлічувані іменники",
+          "source": "English Vocabulary in Use: Elementary — Unit 55 Common uncountable nouns",
+          "groups": [
+            {
+              "title": "Навчання й робота",
+              "words": [
+                {
+                  "en": "information",
+                  "ua": "інформація",
+                  "collocation": "a piece of information",
+                  "example": "Can you give me some information?",
+                  "exampleUa": "Можете дати трохи інформації?"
+                },
+                {
+                  "en": "advice",
+                  "ua": "порада, поради",
+                  "collocation": "a piece of advice",
+                  "example": "Let me give you some advice.",
+                  "exampleUa": "Дозволь дати тобі пораду.",
+                  "core": true
+                },
+                {
+                  "en": "homework / housework",
+                  "ua": "домашнє завдання / хатня робота",
+                  "example": "I have a lot of homework.",
+                  "exampleUa": "У мене багато домашки."
+                },
+                {
+                  "en": "research",
+                  "ua": "дослідження",
+                  "example": "She does research on climate.",
+                  "exampleUa": "Вона досліджує клімат.",
+                  "core": true
+                },
+                {
+                  "en": "knowledge / progress",
+                  "ua": "знання / прогрес",
+                  "example": "You've made a lot of progress!",
+                  "exampleUa": "Ти зробив великий прогрес!",
+                  "core": true
+                },
+                {
+                  "en": "work",
+                  "ua": "робота (як діяльність)",
+                  "collocation": "a job — посада",
+                  "example": "I have too much work.",
+                  "exampleUa": "У мене забагато роботи.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Подорожі",
+              "words": [
+                {
+                  "en": "luggage / baggage",
+                  "ua": "багаж",
+                  "example": "How much luggage do you have?",
+                  "exampleUa": "Скільки у вас багажу?"
+                },
+                {
+                  "en": "accommodation",
+                  "ua": "житло",
+                  "example": "Accommodation is expensive here.",
+                  "exampleUa": "Житло тут дороге.",
+                  "core": true
+                },
+                {
+                  "en": "traffic",
+                  "ua": "рух, затори",
+                  "example": "There was a lot of traffic.",
+                  "exampleUa": "Було багато машин.",
+                  "core": true
+                },
+                {
+                  "en": "transport",
+                  "ua": "транспорт",
+                  "example": "Public transport is good here.",
+                  "exampleUa": "Громадський транспорт тут хороший."
+                },
+                {
+                  "en": "weather",
+                  "ua": "погода",
+                  "collocation": "what nice weather!",
+                  "example": "What terrible weather!",
+                  "exampleUa": "Яка жахлива погода!",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Вдома",
+              "words": [
+                {
+                  "en": "furniture",
+                  "ua": "меблі",
+                  "collocation": "a piece of furniture",
+                  "example": "We bought some new furniture.",
+                  "exampleUa": "Ми купили нові меблі.",
+                  "core": true
+                },
+                {
+                  "en": "equipment",
+                  "ua": "обладнання, спорядження",
+                  "example": "The gym has new equipment.",
+                  "exampleUa": "У спортзалі нове обладнання.",
+                  "core": true
+                },
+                {
+                  "en": "rubbish",
+                  "ua": "сміття",
+                  "example": "Can you take out the rubbish?",
+                  "exampleUa": "Винесеш сміття?",
+                  "core": true
+                },
+                {
+                  "en": "toast",
+                  "ua": "тост, підсмажений хліб",
+                  "collocation": "a slice of toast",
+                  "example": "I had toast for breakfast.",
+                  "exampleUa": "На сніданок я їв тост."
+                }
+              ]
+            },
+            {
+              "title": "Інше",
+              "words": [
+                {
+                  "en": "money",
+                  "ua": "гроші",
+                  "collocation": "money is",
+                  "example": "Money isn't everything.",
+                  "exampleUa": "Гроші — це не все."
+                },
+                {
+                  "en": "news",
+                  "ua": "новини",
+                  "collocation": "the news is",
+                  "example": "The news is good!",
+                  "exampleUa": "Новини гарні!",
+                  "core": true
+                },
+                {
+                  "en": "fun",
+                  "ua": "веселощі",
+                  "collocation": "have fun",
+                  "example": "The party was great fun.",
+                  "exampleUa": "Вечірка була дуже веселою.",
+                  "core": true
+                },
+                {
+                  "en": "help",
+                  "ua": "допомога",
+                  "example": "Thanks for your help.",
+                  "exampleUa": "Дякую за допомогу."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "a piece of advice / information",
+                  "ua": "одна порада / одна інформація",
+                  "example": "Here's a piece of advice: sleep more.",
+                  "exampleUa": "Ось порада: більше спи.",
+                  "core": true
+                },
+                {
+                  "en": "How much…?",
+                  "ua": "Скільки…? (незлічуване)",
+                  "example": "How much luggage do you have?",
+                  "exampleUa": "Скільки у вас багажу?"
+                },
+                {
+                  "en": "Have fun!",
+                  "ua": "Розважайся!",
+                  "example": "Have fun at the party!",
+                  "exampleUa": "Гарно повеселися!"
+                },
+                {
+                  "en": "That's great news!",
+                  "ua": "Чудова новина!",
+                  "example": "You got the job? That's great news!",
+                  "exampleUa": "Ти отримав роботу? Чудова новина!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Let me give you a ___ of advice: don't sign anything today.",
+                "answers": [
+                  "piece"
+                ]
+              },
+              {
+                "text": "There was so much ___ that I walked home. (на дорогах)",
+                "answers": [
+                  "traffic"
+                ]
+              },
+              {
+                "text": "Have you heard the ___? They're getting married!",
+                "answers": [
+                  "news"
+                ]
+              },
+              {
+                "text": "We're doing some ___ on how people use their phones. (дослідження)",
+                "answers": [
+                  "research"
+                ]
+              },
+              {
+                "text": "It isn't easy to find cheap ___ in Stockholm. (житло)",
+                "answers": [
+                  "accommodation"
+                ]
+              },
+              {
+                "text": "We didn't win, but the game was great ___.",
+                "answers": [
+                  "fun"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Незлічувані",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "Can you give me some ___?",
+                "options": [
+                  "advice",
+                  "advices",
+                  "an advice"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How ___ luggage do you have?",
+                "options": [
+                  "much",
+                  "many"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We bought some new ___.",
+                "options": [
+                  "furniture",
+                  "furnitures",
+                  "a furniture"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The news ___ really good!",
+                "options": [
+                  "is",
+                  "are"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Незлічувані",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "accommodation",
+                "right": "житло"
+              },
+              {
+                "left": "equipment",
+                "right": "обладнання"
+              },
+              {
+                "left": "rubbish",
+                "right": "сміття"
+              },
+              {
+                "left": "research",
+                "right": "дослідження"
+              },
+              {
+                "left": "progress",
+                "right": "прогрес"
+              },
+              {
+                "left": "traffic",
+                "right": "рух, затори"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Here's a ___ of advice: sleep more.",
+                "answers": [
+                  "piece"
+                ]
+              },
+              {
+                "text": "You got the job? That's great ___!",
+                "answers": [
+                  "news"
+                ]
+              },
+              {
+                "text": "Have ___ at the party!",
+                "answers": [
+                  "fun"
+                ]
+              },
+              {
+                "text": "What terrible ___! It's raining again.",
+                "answers": [
+                  "weather"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Можна дати тобі пораду?",
+                "answers": [
+                  "Can I give you some advice?",
+                  "Can I give you a piece of advice?"
+                ]
+              },
+              {
+                "ua": "Скільки у вас багажу?",
+                "answers": [
+                  "How much luggage do you have?",
+                  "How much luggage have you got?"
+                ]
+              },
+              {
+                "ua": "Яка чудова погода!",
+                "answers": [
+                  "What lovely weather!",
+                  "What nice weather!",
+                  "What great weather!",
+                  "What beautiful weather!"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Ти і незлічувані",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення з незлічуваними: скільки в тебе роботи, яку пораду ти колись отримав, яке житло ти шукав, які були новини.",
+            "target": "Uncountable nouns; to/in/at.",
+            "count": 4,
+            "examples": [
+              "I have a lot of work this week.",
+              "My mum gave me some good advice."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Куди я ходжу й де буваю",
+          "task": "Розкажи, куди ти ходиш щотижня (go to…), де ти зазвичай буваєш (at home, at work, in the city centre), куди їздив і де бував (I've been to…).",
+          "duration": "1–2 хв",
+          "questions": [
+            "Where do you go every week?",
+            "Where are you usually on Saturday mornings?",
+            "Which countries have you been to?",
+            "When did you last arrive somewhere late at night?",
+            "Where would you like to go next?"
+          ],
+          "useGrammar": [
+            "to / in / at",
+            "arrive in / at",
+            "been to"
+          ],
+          "useWords": [
+            "accommodation",
+            "luggage",
+            "traffic",
+            "That's great news!"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: places I go to and where I usually am.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Where do you go every week? Where are you usually on Saturday mornings? Which countries have you been to? When did you last arrive somewhere late at night? Where would you like to go next?\n- Encourage me to use: to / in / at, arrive in / at, been to, and the words: accommodation, luggage, traffic, That's great news!.\n- Also try to make me use these phrases: a piece of advice / information | How much…? | Have fun! | That's great news!\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (to / in / at, arrive in / at, been to)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Куди ви ходите: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Хто багато подорожує?",
+          "textId": "whereto",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Хто це?",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери людину.",
+            "items": [
+              {
+                "q": "Who goes to a language class?",
+                "options": [
+                  "Bohdan",
+                  "Ingrid",
+                  "Ali",
+                  "Natalia"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who likes the market early?",
+                "options": [
+                  "Bohdan",
+                  "Ingrid",
+                  "Ali",
+                  "Natalia"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who arrived somewhere at midnight?",
+                "options": [
+                  "Bohdan",
+                  "Ingrid",
+                  "Ali",
+                  "Natalia"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "Who visits their parents every week?",
+                "options": [
+                  "Bohdan",
+                  "Ingrid",
+                  "Ali",
+                  "Natalia"
+                ],
+                "answer": 3
+              },
+              {
+                "q": "Who has gone to the same gym for five years?",
+                "options": [
+                  "Bohdan",
+                  "Ingrid",
+                  "Ali",
+                  "Natalia"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди to, in, at.",
+          "textId": "whereto",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "Every Tuesday I go to a Swedish class."
+            },
+            {
+              "text": "I love being at the market early."
+            },
+            {
+              "text": "I arrived in Berlin at midnight."
+            },
+            {
+              "text": "On Fridays I go to my parents' for dinner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "незлічувані: advice, information, luggage, furniture, news"
+          ]
+        }
+      ]
+    }
+  ]
+}

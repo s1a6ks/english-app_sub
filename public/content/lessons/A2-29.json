@@ -1,0 +1,636 @@
+{
+  "id": "A2-29",
+  "schemaVersion": 1,
+  "title": "У місті",
+  "goal": "Тема слів: У місті.",
+  "minutes": 40,
+  "texts": {
+    "mytown": [
+      {
+        "speaker": "Interviewer",
+        "voice": "airy",
+        "text": "So, Ruslan, tell me about your town."
+      },
+      {
+        "speaker": "Ruslan",
+        "voice": "rounded",
+        "text": "Well, it's a very small town in the mountains. About three thousand people live there. Everybody knows everybody!"
+      },
+      {
+        "speaker": "Interviewer",
+        "voice": "airy",
+        "text": "Is there much to do?"
+      },
+      {
+        "speaker": "Ruslan",
+        "voice": "rounded",
+        "text": "Not really. There's a supermarket, a post office, a school and a church. There's no cinema and no shopping centre. On Sunday evenings there's nothing to do."
+      },
+      {
+        "speaker": "Interviewer",
+        "voice": "airy",
+        "text": "What do young people do?"
+      },
+      {
+        "speaker": "Ruslan",
+        "voice": "rounded",
+        "text": "Nobody stays! Most young people go to the city to study and work. My friends and I went to Lviv."
+      },
+      {
+        "speaker": "Interviewer",
+        "voice": "airy",
+        "text": "Do you miss it?"
+      },
+      {
+        "speaker": "Ruslan",
+        "voice": "rounded",
+        "text": "Yes, I do. It's quiet and safe — nobody locks their doors. And the views are amazing. There's nowhere like it in the world."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай no/none і погоду.",
+            "items": [
+              {
+                "q": "There's ___ wind today.",
+                "options": [
+                  "no",
+                  "any"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There isn't ___ snow.",
+                "options": [
+                  "any",
+                  "no"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— How much rain? — ___.",
+                "options": [
+                  "None",
+                  "No"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What's the weather ___?",
+                "options": [
+                  "like",
+                  "as"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: у місті",
+          "source": "English Vocabulary in Use: Elementary — Unit 29 In the town",
+          "groups": [
+            {
+              "title": "Будівлі й місця",
+              "words": [
+                {
+                  "en": "town hall",
+                  "ua": "мерія",
+                  "example": "The town hall is in the main square.",
+                  "exampleUa": "Мерія на головній площі.",
+                  "core": true
+                },
+                {
+                  "en": "post office",
+                  "ua": "пошта",
+                  "example": "Is there a post office near here?",
+                  "exampleUa": "Тут поблизу є пошта?"
+                },
+                {
+                  "en": "police station / fire station",
+                  "ua": "поліцейський відділок / пожежна частина",
+                  "example": "The police station is next to the bank.",
+                  "exampleUa": "Відділок поліції поруч із банком."
+                },
+                {
+                  "en": "hospital / chemist's (pharmacy)",
+                  "ua": "лікарня / аптека",
+                  "example": "The chemist's is open until ten.",
+                  "exampleUa": "Аптека працює до десятої."
+                },
+                {
+                  "en": "library",
+                  "ua": "бібліотека",
+                  "example": "I borrowed this book from the library.",
+                  "exampleUa": "Я взяв цю книжку в бібліотеці."
+                },
+                {
+                  "en": "church / mosque / synagogue",
+                  "ua": "церква / мечеть / синагога",
+                  "example": "There's an old church in the centre.",
+                  "exampleUa": "У центрі стара церква.",
+                  "core": true
+                },
+                {
+                  "en": "car park / petrol station",
+                  "ua": "парковка / заправка",
+                  "example": "The car park is full.",
+                  "exampleUa": "Парковка заповнена.",
+                  "core": true
+                },
+                {
+                  "en": "shopping centre / market",
+                  "ua": "торговий центр / ринок",
+                  "example": "There's a market every Saturday.",
+                  "exampleUa": "Щосуботи працює ринок."
+                }
+              ]
+            },
+            {
+              "title": "Вулиці й транспорт",
+              "words": [
+                {
+                  "en": "main square",
+                  "ua": "головна площа",
+                  "example": "Let's meet in the main square.",
+                  "exampleUa": "Зустріньмося на головній площі.",
+                  "core": true
+                },
+                {
+                  "en": "pavement / pedestrian crossing",
+                  "ua": "тротуар / пішохідний перехід",
+                  "example": "Cross at the pedestrian crossing.",
+                  "exampleUa": "Переходь на пішохідному переході.",
+                  "core": true
+                },
+                {
+                  "en": "traffic lights",
+                  "ua": "світлофор",
+                  "example": "Turn left at the traffic lights.",
+                  "exampleUa": "На світлофорі поверни ліворуч.",
+                  "core": true
+                },
+                {
+                  "en": "bus stop / bus station",
+                  "ua": "автобусна зупинка / автовокзал",
+                  "example": "The bus stop is opposite the bank.",
+                  "exampleUa": "Зупинка навпроти банку."
+                },
+                {
+                  "en": "traffic / traffic jam",
+                  "ua": "рух / затор",
+                  "example": "There's a lot of traffic in the morning.",
+                  "exampleUa": "Вранці дуже великий рух.",
+                  "core": true
+                },
+                {
+                  "en": "pedestrian street",
+                  "ua": "пішохідна вулиця",
+                  "example": "The old town has pedestrian streets.",
+                  "exampleUa": "У старому місті пішохідні вулиці."
+                }
+              ]
+            },
+            {
+              "title": "Опис міста",
+              "words": [
+                {
+                  "en": "busy / quiet",
+                  "ua": "жвавий / тихий",
+                  "example": "The centre is very busy.",
+                  "exampleUa": "Центр дуже жвавий."
+                },
+                {
+                  "en": "safe / dangerous",
+                  "ua": "безпечний / небезпечний",
+                  "example": "It's a safe town.",
+                  "exampleUa": "Це безпечне місто.",
+                  "core": true
+                },
+                {
+                  "en": "clean / dirty",
+                  "ua": "чистий / брудний",
+                  "example": "The streets are very clean.",
+                  "exampleUa": "Вулиці дуже чисті."
+                },
+                {
+                  "en": "lively / boring",
+                  "ua": "жвавий, веселий / нудний",
+                  "example": "The town is lively at night.",
+                  "exampleUa": "Вночі місто жваве.",
+                  "core": true
+                },
+                {
+                  "en": "there's nothing to do",
+                  "ua": "нема чим зайнятися",
+                  "example": "There's nothing to do here in the evenings.",
+                  "exampleUa": "Вечорами тут нема чим зайнятися."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Excuse me, is there a … near here?",
+                  "ua": "Перепрошую, тут поблизу є…?",
+                  "example": "Excuse me, is there a chemist's near here?",
+                  "exampleUa": "Перепрошую, тут поблизу є аптека?",
+                  "core": true
+                },
+                {
+                  "en": "It's next to / opposite / between…",
+                  "ua": "Це поруч із / навпроти / між…",
+                  "example": "It's opposite the station.",
+                  "exampleUa": "Це навпроти вокзалу."
+                },
+                {
+                  "en": "Go straight on and turn left.",
+                  "ua": "Ідіть прямо й поверніть ліворуч.",
+                  "example": "Go straight on and turn left at the lights.",
+                  "exampleUa": "Ідіть прямо й на світлофорі поверніть ліворуч.",
+                  "core": true
+                },
+                {
+                  "en": "It's a five-minute walk.",
+                  "ua": "Це п'ять хвилин пішки.",
+                  "example": "The station? It's a five-minute walk.",
+                  "exampleUa": "Вокзал? П'ять хвилин пішки.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Sorry I'm late. I was in a traffic ___ for an hour.",
+                "answers": [
+                  "jam"
+                ]
+              },
+              {
+                "text": "Wait for the green light at the pedestrian ___.",
+                "answers": [
+                  "crossing"
+                ]
+              },
+              {
+                "text": "Go straight ___ and turn left after the church.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "Don't ride your bike on the ___! It's for people. (тротуар)",
+                "answers": [
+                  "pavement"
+                ]
+              },
+              {
+                "text": "We need petrol. Is there a petrol ___ near here?",
+                "answers": [
+                  "station"
+                ]
+              },
+              {
+                "text": "It's a very ___ area. There's music and people everywhere at night. (жвавий)",
+                "answers": [
+                  "lively"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Де це?",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери місце.",
+            "items": [
+              {
+                "q": "You need medicine. Go to the ___.",
+                "options": [
+                  "chemist's",
+                  "hospital",
+                  "butcher's"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You need petrol for the car. Go to the ___.",
+                "options": [
+                  "petrol station",
+                  "car park",
+                  "garage shop"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Вулиці",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "traffic lights",
+                "right": "світлофор"
+              },
+              {
+                "left": "pavement",
+                "right": "тротуар"
+              },
+              {
+                "left": "traffic jam",
+                "right": "затор"
+              },
+              {
+                "left": "pedestrian crossing",
+                "right": "пішохідний перехід"
+              },
+              {
+                "left": "main square",
+                "right": "головна площа"
+              },
+              {
+                "left": "town hall",
+                "right": "мерія"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Excuse me, is there a bank ___ here?",
+                "answers": [
+                  "near"
+                ]
+              },
+              {
+                "text": "It's ___ the station — just across the road.",
+                "answers": [
+                  "opposite"
+                ]
+              },
+              {
+                "text": "Go straight ___ and turn left.",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "It's a five-minute ___.",
+                "answers": [
+                  "walk"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Перепрошую, тут поблизу є аптека?",
+                "answers": [
+                  "Excuse me, is there a chemist's near here?",
+                  "Excuse me, is there a pharmacy near here?",
+                  "Excuse me, is there a chemist near here?"
+                ]
+              },
+              {
+                "ua": "Поверніть ліворуч на світлофорі.",
+                "answers": [
+                  "Turn left at the traffic lights."
+                ]
+              },
+              {
+                "ua": "Центр дуже жвавий.",
+                "answers": [
+                  "The centre is very busy.",
+                  "The centre is very lively.",
+                  "The city centre is very busy."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твій район",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про свій район: що там є, чого немає, який він (busy, quiet, safe).",
+            "target": "Town vocabulary; nobody/nothing.",
+            "count": 4,
+            "examples": [
+              "There's a library and a big supermarket in my area.",
+              "It's quiet and safe."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Чого немає в моєму місті",
+          "task": "Розкажи про своє місто: що там є, а чого немає (there's no cinema, there's nothing to do on Sundays, nobody…). Потім поясни дорогу від свого дому до якогось місця.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What is there in your town?",
+            "What isn't there?",
+            "Is there anything to do in the evenings?",
+            "Is it safe?",
+            "How do I get from your home to the nearest shop?"
+          ],
+          "useGrammar": [
+            "nobody / nothing / nowhere",
+            "not anybody / anything"
+          ],
+          "useWords": [
+            "town hall",
+            "traffic lights",
+            "quiet",
+            "It's opposite…"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: what there is and isn't in my town; giving directions.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What is there in your town? What isn't there? Is there anything to do in the evenings? Is it safe? How do I get from your home to the nearest shop?\n- Encourage me to use: nobody / nothing / nowhere, not anybody / anything, and the words: town hall, traffic lights, quiet, It's opposite….\n- Also try to make me use these phrases: Excuse me, is there a … near here? | It's next to / opposite / between… | Go straight on and turn left. | It's a five-minute walk.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (nobody / nothing / nowhere, not anybody / anything)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Маленьке місто: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Яке місто Руслана?",
+          "textId": "mytown",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "How many people live in Ruslan's town?",
+                "options": [
+                  "about 300",
+                  "about 3,000",
+                  "about 30,000"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What isn't there in the town?",
+                "options": [
+                  "a school",
+                  "a cinema",
+                  "a church"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What do most young people do?",
+                "options": [
+                  "They stay in the town.",
+                  "They go to the city.",
+                  "They work in the mountains."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where did Ruslan go?",
+                "options": [
+                  "Kyiv",
+                  "Lviv",
+                  "Odesa"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why is the town safe?",
+                "options": [
+                  "Nobody locks their doors.",
+                  "There are many police.",
+                  "It's small."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди nobody, nothing, nowhere, no.",
+          "textId": "mytown",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "Everybody knows everybody!"
+            },
+            {
+              "text": "There's nothing to do."
+            },
+            {
+              "text": "Nobody stays!"
+            },
+            {
+              "text": "There's nowhere like it in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "описати місто й пояснити дорогу"
+          ]
+        }
+      ]
+    }
+  ]
+}

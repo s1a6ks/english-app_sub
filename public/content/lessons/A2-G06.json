@@ -1,0 +1,2615 @@
+{
+  "id": "A2-G06",
+  "schemaVersion": 1,
+  "title": "this, one, some, any, no",
+  "goal": "Вказівні й неозначені слова разом: саме їх найлегше сплутати між собою.",
+  "minutes": 85,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u25",
+      "kind": "grammar",
+      "title": "this",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Близько чи далеко, одне чи багато",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Вказівні слова показують на щось. Вибір залежить від двох речей:\n\n**1. Відстань** — поруч зі мною (тут) чи далі (там).\n\n**2. Кількість** — одне чи багато."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "",
+                "Одне",
+                "Багато"
+              ],
+              "rows": [
+                [
+                  "**поруч** (тут)",
+                  "**this** — цей, ця, це",
+                  "**these** — ці"
+                ],
+                [
+                  "**далі** (там)",
+                  "**that** — той, та, те",
+                  "**those** — ті"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**This** phone is new.",
+                  "ua": "Цей телефон новий. (у мене в руці)"
+                },
+                {
+                  "en": "**That** house is very old.",
+                  "ua": "Той будинок дуже старий. (там, через дорогу)"
+                },
+                {
+                  "en": "**These** shoes are comfortable.",
+                  "ua": "Ці черевики зручні. (на мені)"
+                },
+                {
+                  "en": "Who are **those** people?",
+                  "ua": "Хто ті люди? (там)"
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Вимова: **this** [ðɪs] — коротке «і»; **these** [ðiːz] — довге «ії» і дзвінке z. Тренуй різницю — вона важлива: this shirt / these shirts."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 74"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "З іменником і без нього",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**this / that / these / those** можуть стояти **перед іменником** або **замість нього**, коли зрозуміло, про що мова."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "З іменником",
+                "Без іменника"
+              ],
+              "rows": [
+                [
+                  "**This** bag is mine.",
+                  "**This** is my bag."
+                ],
+                [
+                  "I like **those** shoes.",
+                  "I like **those**."
+                ],
+                [
+                  "How much is **that** jacket?",
+                  "How much is **that**?"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**This is** my sister, Olena.",
+                  "ua": "Це моя сестра Олена. (знайомимо)"
+                },
+                {
+                  "en": "**Is that** your car?",
+                  "ua": "Це твоя машина? (там)"
+                },
+                {
+                  "en": "**What's this?** — It's a charger.",
+                  "ua": "Що це? — Це зарядка."
+                },
+                {
+                  "en": "**These are** for you.",
+                  "ua": "Це тобі. (квіти, подарунки)"
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Знайомимо людей — **This is** (не ~~He is~~): **This is** my friend Tom. По телефону: Hi, **this is** Anna. — Привіт, це Анна."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "that = те, що сказали",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**that** також вказує на **те, що щойно сказали або сталося**: реакція на чужі слова."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "— I've got a new job! — **That's** great!",
+                  "ua": "— У мене нова робота! — Це чудово!"
+                },
+                {
+                  "en": "— I'm sorry I'm late. — **That's** OK.",
+                  "ua": "— Вибач, що запізнився. — Нічого страшного."
+                },
+                {
+                  "en": "— Thanks for your help. — **That's** all right.",
+                  "ua": "— Дякую за допомогу. — Нема за що."
+                },
+                {
+                  "en": "**That's** a good idea!",
+                  "ua": "Це гарна ідея!"
+                },
+                {
+                  "en": "Who was **that**? (на телефоні)",
+                  "ua": "Хто це був?"
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Українською ми кажемо «**це** чудово» — англійською в реакціях найчастіше **That's**…, а не ~~This is~~."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "This shoes are new.",
+                  "right": "**These** shoes are new.",
+                  "why": "Множина — these."
+                },
+                {
+                  "wrong": "Who are that people?",
+                  "right": "Who are **those** people?",
+                  "why": "people — множина."
+                },
+                {
+                  "wrong": "He is my friend Tom. (знайомлю)",
+                  "right": "**This is** my friend Tom.",
+                  "why": "Знайомимо — This is."
+                },
+                {
+                  "wrong": "— I passed! — This is great!",
+                  "right": "— I passed! — **That's** great!",
+                  "why": "Реакція — That's."
+                },
+                {
+                  "wrong": "These is my keys.",
+                  "right": "These **are** my keys.",
+                  "why": "these / those — are."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Поруч: **this** (одне) / **these** (багато)",
+                "Далі: **that** (одне) / **those** (багато)",
+                "Знайомимо: **This is** my friend",
+                "Реакція: **That's** great / OK / a good idea"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "this, that, these чи those",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "___ shoes are very comfortable. (на мені)",
+                "options": [
+                  "These",
+                  "This",
+                  "Those"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Look at ___ house over there!",
+                "options": [
+                  "that",
+                  "this",
+                  "these"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ is my brother, Tom. (знайомлю)",
+                "options": [
+                  "This",
+                  "These",
+                  "He"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who are ___ people over there?",
+                "options": [
+                  "those",
+                  "that",
+                  "these"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— I passed my exam! — ___ great!",
+                "options": [
+                  "That's",
+                  "This is",
+                  "These are"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Are ___ your keys? (на столі біля мене)",
+                "options": [
+                  "these",
+                  "this",
+                  "that"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How much is ___ T-shirt? (показую рукою на вітрину)",
+                "options": [
+                  "that",
+                  "those",
+                  "these"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Розбираємо речі",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "Look at ___ old photos! I found them in the box I'm holding.",
+                "answers": [
+                  "these"
+                ]
+              },
+              {
+                "text": "Is ___ you in the picture on the wall over there?",
+                "answers": [
+                  "that"
+                ]
+              },
+              {
+                "text": "Yes, and ___ was my first guitar, the one next to me. (тоді, у минулому)",
+                "answers": [
+                  "that"
+                ]
+              },
+              {
+                "text": "And what are ___ things on the top shelf? I can't see from here.",
+                "answers": [
+                  "those"
+                ]
+              },
+              {
+                "text": "I don't know. We haven't opened ___ cupboard for years. (ось цю, біля мене)",
+                "answers": [
+                  "this"
+                ]
+              },
+              {
+                "text": "___ days nobody plays board games any more. (у наші дні)",
+                "answers": [
+                  "These"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Do you remember these summer when we lived by the sea?",
+                "answers": [
+                  "Do you remember that summer when we lived by the sea?"
+                ],
+                "explain": "один, давно — that"
+              },
+              {
+                "wrong": "This headphones are better than the ones I had before.",
+                "answers": [
+                  "These headphones are better than the ones I had before."
+                ],
+                "explain": "множина — these"
+              },
+              {
+                "wrong": "Hello, that is Oksana speaking. Can I talk to Mark?",
+                "answers": [
+                  "Hello, this is Oksana speaking. Can I talk to Mark?"
+                ],
+                "explain": "про себе по телефону — this is"
+              },
+              {
+                "wrong": "I've never seen those film. Is it good?",
+                "answers": [
+                  "I've never seen that film. Is it good?"
+                ],
+                "explain": "однина — that"
+              },
+              {
+                "wrong": "That were the best days of my life.",
+                "answers": [
+                  "Those were the best days of my life."
+                ],
+                "explain": "множина — those"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Хто були ті люди, з якими ти розмовляв?",
+                "answers": [
+                  "Who were those people you were talking to?",
+                  "Who were the people you were talking to?"
+                ]
+              },
+              {
+                "ua": "Ці навушники не працюють відтоді, як упали.",
+                "answers": [
+                  "These headphones haven't worked since they fell.",
+                  "These headphones haven't worked since I dropped them."
+                ]
+              },
+              {
+                "ua": "Це була чудова ідея! Дякую.",
+                "answers": [
+                  "That was a great idea! Thank you.",
+                  "That was a great idea! Thanks."
+                ]
+              },
+              {
+                "ua": "Можна мені приміряти оті чоботи у вітрині?",
+                "answers": [
+                  "Can I try on those boots in the window?",
+                  "Can I try those boots on in the window?",
+                  "Could I try on those boots in the window?"
+                ]
+              },
+              {
+                "ua": "Цього тижня я працюю щодня, а того тижня відпочивав.",
+                "answers": [
+                  "This week I'm working every day, but last week I was off.",
+                  "I'm working every day this week, but last week I had a rest.",
+                  "This week I'm working every day, but last week I rested."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твоя кімната",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Покажи речі.",
+            "task": "Уяви, що показуєш другові свою кімнату. Напиши 4 речення з this / that / these / those.",
+            "target": "this/that/these/those for near/far, singular/plural.",
+            "count": 4,
+            "examples": [
+              "This is my desk.",
+              "Those are my books on the shelf."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u26",
+      "kind": "grammar",
+      "title": "one",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "one — щоб не повторювати",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Щоб не повторювати іменник, якого вже назвали, англійською кажуть **one** (однина) або **ones** (множина).\n\nУкраїнською ми просто пропускаємо слово: «Мені подобається червона». Англійською пропустити не можна — потрібно **the red one**."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Which bag do you want? — **The black one**.",
+                  "ua": "Яку сумку хочеш? — Чорну."
+                },
+                {
+                  "en": "I don't like these shoes. I prefer **those ones**.",
+                  "ua": "Мені не подобаються ці черевики. Мені більше ті."
+                },
+                {
+                  "en": "This phone is old. I need **a new one**.",
+                  "ua": "Цей телефон старий. Мені потрібен новий."
+                },
+                {
+                  "en": "— Which T-shirts? — **The blue ones**.",
+                  "ua": "— Які футболки? — Сині."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 75"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "a … one / the … one / ones",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Схема",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**a / an + прикметник + one**",
+                  "I need **a bigger one**. Is there **a cheaper one**?"
+                ],
+                [
+                  "**the + прикметник + one / ones**",
+                  "**the red one**, **the cheapest ones**"
+                ],
+                [
+                  "**the one + уточнення**",
+                  "**the one** on the left, **the one** with the long sleeves"
+                ],
+                [
+                  "**Which one? / Which ones?**",
+                  "**Which one** do you want?"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Can I try **a smaller one**?",
+                  "ua": "Можна приміряти менший?"
+                },
+                {
+                  "en": "I'll take **the one** on the left.",
+                  "ua": "Візьму той, що ліворуч."
+                },
+                {
+                  "en": "— **Which one** is your house? — **The one** with the red door.",
+                  "ua": "— Котрий твій будинок? — Той, що з червоними дверима."
+                },
+                {
+                  "en": "The new songs are OK, but I prefer **the old ones**.",
+                  "ua": "Нові пісні нормальні, але мені більше подобаються старі."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "В магазині це просто незамінно: **Have you got a bigger one?** — У вас є більший розмір / більша модель?"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Коли one не потрібен",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Не ставимо one",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "після **my, your, his…** — ставимо **mine, yours…**",
+                  "My car is old. **Yours** is new. (не ~~your one~~)"
+                ],
+                [
+                  "з **незлічуваними**",
+                  "I like white wine more than **red**. (не ~~red one~~)"
+                ],
+                [
+                  "після **this / that** — можна без one",
+                  "I'll take **this** (one). — обидва правильні"
+                ],
+                [
+                  "після **some / any / числа** — без ones у множині",
+                  "I need some batteries. Have you got **any**? I'll take **two**."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "— Do you need a pen? — No, I have **one**.",
+                  "ua": "— Тобі потрібна ручка? — Ні, у мене є. (= a pen)"
+                },
+                {
+                  "en": "— Is there a bank near here? — Yes, there's **one** in the next street.",
+                  "ua": "— Тут є банк? — Так, на сусідній вулиці."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "— Which shirt? — The blue.",
+                  "right": "— The blue **one**.",
+                  "why": "Після прикметника потрібен one."
+                },
+                {
+                  "wrong": "I want a new.",
+                  "right": "I want **a new one**.",
+                  "why": "a + прикметник + one."
+                },
+                {
+                  "wrong": "I don't like the green ones jeans.",
+                  "right": "I don't like the green **ones**. / the green jeans.",
+                  "why": "Або ones, або іменник."
+                },
+                {
+                  "wrong": "Which ones car is yours?",
+                  "right": "**Which** car is yours? / **Which one** is yours?",
+                  "why": "Не одночасно."
+                },
+                {
+                  "wrong": "This is my one.",
+                  "right": "This is **mine**.",
+                  "why": "Після my — mine."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "one (однина) / ones (множина) — замість повтору іменника",
+                "**a new one**, **the red one**, **the cheaper ones**",
+                "**the one** on the left / with…",
+                "Which one? Which ones?",
+                "Не з my/your — **mine, yours**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "one чи ones",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I don't like this shirt. I prefer the blue ___.",
+                "options": [
+                  "one",
+                  "ones",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "These shoes are too small. Have you got bigger ___?",
+                "options": [
+                  "ones",
+                  "one",
+                  "—"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My phone is very old. I need a new ___.",
+                "options": [
+                  "one",
+                  "ones",
+                  "it"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— Which guitar is yours? — The black ___.",
+                "options": [
+                  "one",
+                  "ones",
+                  "it"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I like these songs more than the old ___.",
+                "options": [
+                  "ones",
+                  "one",
+                  "it"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— Is this your bag? — No, ___ is red.",
+                "options": [
+                  "mine",
+                  "my one",
+                  "my"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: У музичному магазині",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "— I'm looking for a guitar. — A new one or a used ___?",
+                "answers": [
+                  "one"
+                ]
+              },
+              {
+                "text": "— Used. The new ___ are too expensive for me.",
+                "answers": [
+                  "ones"
+                ]
+              },
+              {
+                "text": "— What about this ___? A student sold it to us last week.",
+                "answers": [
+                  "one"
+                ]
+              },
+              {
+                "text": "— It's nice, but I prefer the two brown ___ on the wall.",
+                "answers": [
+                  "ones"
+                ]
+              },
+              {
+                "text": "— Which ___ did you play when you were at school? (одна)",
+                "answers": [
+                  "one"
+                ]
+              },
+              {
+                "text": "— A very old ___. My grandfather had made it himself.",
+                "answers": [
+                  "one"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "My headphones broke, so I bought new one.",
+                "answers": [
+                  "My headphones broke, so I bought new ones."
+                ],
+                "explain": "множина — ones"
+              },
+              {
+                "wrong": "I don't like this song. Can you play other one?",
+                "answers": [
+                  "I don't like this song. Can you play another one?"
+                ],
+                "explain": "another one"
+              },
+              {
+                "wrong": "These trainers are dirty. I'll wear the clean.",
+                "answers": [
+                  "These trainers are dirty. I'll wear the clean ones."
+                ],
+                "explain": "потрібне ones"
+              },
+              {
+                "wrong": "We need a flat. We've already seen one, but it was a small.",
+                "answers": [
+                  "We need a flat. We've already seen one, but it was a small one."
+                ],
+                "explain": "потрібне one"
+              },
+              {
+                "wrong": "Which ones is yours, the black bag or the grey one?",
+                "answers": [
+                  "Which one is yours, the black bag or the grey one?"
+                ],
+                "explain": "одна — one"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Мій велосипед старий, тож я збираюся купити новий.",
+                "answers": [
+                  "My bike is old, so I'm going to buy a new one."
+                ]
+              },
+              {
+                "ua": "Перші пісні були нудні, але останні мені сподобалися.",
+                "answers": [
+                  "The first songs were boring, but I liked the last ones.",
+                  "The first songs were boring, but I liked the last one."
+                ]
+              },
+              {
+                "ua": "Якщо ці ключі не підходять, спробуй інші.",
+                "answers": [
+                  "If these keys don't fit, try the other ones.",
+                  "If these keys don't work, try the other ones.",
+                  "If these keys don't fit, try the others."
+                ]
+              },
+              {
+                "ua": "Котрий із цих двох фільмів ти вже бачив?",
+                "answers": [
+                  "Which one of these two films have you already seen?",
+                  "Which of these two films have you seen?"
+                ]
+              },
+              {
+                "ua": "Квартира, у якій ми жили раніше, була більша за цю.",
+                "answers": [
+                  "The flat we lived in before was bigger than this one.",
+                  "The flat we used to live in was bigger than this one."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "У магазині",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Обираєш річ.",
+            "task": "Напиши 4 речення: ти в магазині й обираєш навушники або гітару — з one / ones (the black one, a cheaper one, the ones on the left).",
+            "target": "one/ones to avoid repeating a noun.",
+            "count": 4,
+            "examples": [
+              "I don't like the white headphones. Can I see the black ones?",
+              "Is there a cheaper one?"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u27",
+      "kind": "grammar",
+      "title": "some",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "some і any: базове правило",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**some** і **any** означають «трохи, кілька, якась кількість». Ставимо їх з **множиною** або **незлічуваними**.\n\nУкраїнською часто нічого не кажемо: «У мене є яблука», «Є молоко?». Англійською зазвичай потрібно **some** або **any**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Тип речення",
+                "Слово",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**ствердження** (+)",
+                  "**some**",
+                  "I have **some** apples. There's **some** milk."
+                ],
+                [
+                  "**заперечення** (–)",
+                  "**any**",
+                  "I don't have **any** apples. There isn't **any** milk."
+                ],
+                [
+                  "**запитання** (?)",
+                  "**any**",
+                  "Do you have **any** apples? Is there **any** milk?"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "We need **some** bread.",
+                  "ua": "Нам потрібен хліб."
+                },
+                {
+                  "en": "I didn't buy **any** bread.",
+                  "ua": "Я не купив хліба."
+                },
+                {
+                  "en": "Are there **any** good restaurants here?",
+                  "ua": "Тут є хороші ресторани?"
+                },
+                {
+                  "en": "Have you got **any** brothers or sisters?",
+                  "ua": "У тебе є брати чи сестри?"
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 76"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "some у запитаннях",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Іноді **some** стоїть у запитанні. Це коли ми **пропонуємо** або **просимо** і чекаємо відповіді «так»."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Ситуація",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "пропозиція",
+                  "Would you like **some** coffee?"
+                ],
+                [
+                  "прохання",
+                  "Can I have **some** water, please?"
+                ],
+                [
+                  "очікуємо «так»",
+                  "Did you buy **some** milk? (думаю, що купив)"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Would you like **some** cake?",
+                  "ua": "Хочеш торта?"
+                },
+                {
+                  "en": "Could you give me **some** advice?",
+                  "ua": "Можеш дати пораду?"
+                },
+                {
+                  "en": "Can I borrow **some** money?",
+                  "ua": "Можна позичити трохи грошей?"
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Правило: **Would you like…? / Can I have…? / Could you…?** — завжди **some**."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "any = будь-який",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "У ствердженні **any** має інше значення — **будь-який, хоч який**."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "You can take **any** bus — they all go to the centre.",
+                  "ua": "Можеш сісти на будь-який автобус."
+                },
+                {
+                  "en": "Call me **any** time.",
+                  "ua": "Дзвони будь-коли."
+                },
+                {
+                  "en": "**Any** doctor will tell you that.",
+                  "ua": "Будь-який лікар тобі це скаже."
+                }
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "Також **some / any** можуть стояти **без іменника**, коли зрозуміло, про що мова:"
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "— Is there any milk? — Yes, there's **some** in the fridge.",
+                  "ua": "— Є молоко? — Так, у холодильнику."
+                },
+                {
+                  "en": "I wanted some bread, but there wasn't **any**.",
+                  "ua": "Я хотів хліба, але його не було."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I don't have some money.",
+                  "right": "I don't have **any** money.",
+                  "why": "Заперечення — any."
+                },
+                {
+                  "wrong": "Is there some milk? (просто питаю)",
+                  "right": "Is there **any** milk?",
+                  "why": "Звичайне запитання — any."
+                },
+                {
+                  "wrong": "Would you like any tea?",
+                  "right": "Would you like **some** tea?",
+                  "why": "Пропозиція — some."
+                },
+                {
+                  "wrong": "I have any friends here.",
+                  "right": "I have **some** friends here.",
+                  "why": "Ствердження — some."
+                },
+                {
+                  "wrong": "There are some milk.",
+                  "right": "There **is** some milk.",
+                  "why": "milk — незлічуване: is."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**+** some: I have **some** time",
+                "**– / ?** any: I don't have **any**; Do you have **any**?",
+                "Пропозиція і прохання — **some**: Would you like **some** tea?",
+                "any у ствердженні — **будь-який**: any bus, any time"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "some чи any",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "I have ___ friends in Sweden.",
+                "options": [
+                  "some",
+                  "any"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I don't speak ___ French.",
+                "options": [
+                  "any",
+                  "some"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Do you know ___ good restaurants here?",
+                "options": [
+                  "any",
+                  "some"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Would you like ___ coffee?",
+                "options": [
+                  "some",
+                  "any"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There aren't ___ Ukrainian shops in my town.",
+                "options": [
+                  "any",
+                  "some"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can I have ___ water, please?",
+                "options": [
+                  "some",
+                  "any"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You can take ___ bus. They all go to the centre.",
+                "options": [
+                  "any",
+                  "some"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Нова колега",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "We've got ___ new people at work this month.",
+                "answers": [
+                  "some"
+                ]
+              },
+              {
+                "text": "One of them is from Turkey. She doesn't speak ___ Swedish yet.",
+                "answers": [
+                  "any"
+                ]
+              },
+              {
+                "text": "I said, “Would you like ___ help with the documents?”",
+                "answers": [
+                  "some"
+                ]
+              },
+              {
+                "text": "She said she hadn't had ___ problems so far.",
+                "answers": [
+                  "any"
+                ]
+              },
+              {
+                "text": "At lunch I asked, “Can I have ___ of that bread?”",
+                "answers": [
+                  "some"
+                ]
+              },
+              {
+                "text": "If you have ___ questions about Turkey, ask her!",
+                "answers": [
+                  "any"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "I haven't got some free time until Friday.",
+                "answers": [
+                  "I haven't got any free time until Friday."
+                ],
+                "explain": "заперечення — any"
+              },
+              {
+                "wrong": "Did you meet some interesting people? — No, I didn't meet some.",
+                "answers": [
+                  "Did you meet any interesting people? — No, I didn't meet any."
+                ],
+                "explain": "питання й заперечення — any"
+              },
+              {
+                "wrong": "Would you like any more soup? There's a lot left. (пропозиція)",
+                "answers": [
+                  "Would you like some more soup? There's a lot left."
+                ],
+                "explain": "пропозиція — some"
+              },
+              {
+                "wrong": "She left without saying some words.",
+                "answers": [
+                  "She left without saying any words."
+                ],
+                "explain": "without + any"
+              },
+              {
+                "wrong": "There were any Germans in our hotel, about ten.",
+                "answers": [
+                  "There were some Germans in our hotel, about ten."
+                ],
+                "explain": "ствердження — some"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Якщо в тебе є якісь фото з подорожі, покажи мені.",
+                "answers": [
+                  "If you have any photos from the trip, show me.",
+                  "If you have any photos from the trip, show me them.",
+                  "If you've got any pictures from the trip, show me."
+                ]
+              },
+              {
+                "ua": "Мені потрібно купити трохи хліба, але я не маю готівки.",
+                "answers": [
+                  "I need to buy some bread, but I don't have any cash.",
+                  "I need to buy some bread, but I haven't got any cash.",
+                  "I need to buy some bread, but I have no cash."
+                ]
+              },
+              {
+                "ua": "Ми не отримували від них жодних новин відтоді, як вони поїхали.",
+                "answers": [
+                  "We haven't had any news from them since they left.",
+                  "We haven't got any news from them since they left."
+                ]
+              },
+              {
+                "ua": "Можна мені трохи води? Я щойно бігав.",
+                "answers": [
+                  "Can I have some water? I've just been running.",
+                  "Can I have some water? I've just been for a run.",
+                  "Could I have some water? I've just been running."
+                ]
+              },
+              {
+                "ua": "Вона вивчила кілька шведських слів, поки чекала на потяг.",
+                "answers": [
+                  "She learned some Swedish words while she was waiting for the train.",
+                  "She learnt some Swedish words while she was waiting for the train."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твоя країна",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Що є і чого немає.",
+            "task": "Напиши 4 речення про свою країну чи місто: що там є (some…) і чого немає (not any…), плюс одне запитання з any.",
+            "target": "some in positive, any in negative and questions.",
+            "count": 4,
+            "examples": [
+              "There are some beautiful old churches in my town.",
+              "There aren't any mountains near Kyiv."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u28",
+      "kind": "grammar",
+      "title": "no",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "not any = no",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Сказати «немає» можна двома способами — значення **однакове**:\n\n**not … any** — дієслово в запереченні: There **isn't any** snow.\n\n**no** — дієслово стверджувальне, заперечення в **no**: There's **no** snow."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "not … any",
+                "no"
+              ],
+              "rows": [
+                [
+                  "There **aren't any** buses today.",
+                  "There are **no** buses today."
+                ],
+                [
+                  "I **haven't got any** money.",
+                  "I've got **no** money."
+                ],
+                [
+                  "We **don't have any** time.",
+                  "We have **no** time."
+                ],
+                [
+                  "There **isn't any** wind.",
+                  "There's **no** wind."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**no** звучить трохи сильніше й частіше після **there is / have got**. У розмові з іншими дієсловами природніше **not any**: I **didn't buy any** bread."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 77"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Одне заперечення в реченні",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "В українській ми кажемо «Я **нічого не** маю», «Там **ніхто не** був» — два заперечення. В англійській **заперечення має бути тільки одне**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "❌ Подвійне заперечення",
+                "✅ Правильно"
+              ],
+              "rows": [
+                [
+                  "There ~~isn't no~~ snow.",
+                  "There **isn't any** snow. / There's **no** snow."
+                ],
+                [
+                  "I ~~don't have no~~ money.",
+                  "I **don't have any** money. / I have **no** money."
+                ],
+                [
+                  "We ~~didn't see no~~ animals.",
+                  "We **didn't see any** animals."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Правило: **no** вже містить «не». Тому з **no** — дієслово **без not**."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "none — замість іменника",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**no** завжди стоїть **з іменником**: no snow, no money.\n\n**none** — **без іменника**, як коротка відповідь або коли іменник уже названо."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "— How much snow is there? — **None**.",
+                  "ua": "— Скільки снігу? — Нема зовсім."
+                },
+                {
+                  "en": "— How many people came? — **None**.",
+                  "ua": "— Скільки людей прийшло? — Жодного."
+                },
+                {
+                  "en": "I wanted some cake, but there was **none** left.",
+                  "ua": "Я хотів торта, але нічого не залишилося."
+                },
+                {
+                  "en": "**None of** my friends speak Swedish.",
+                  "ua": "Ніхто з моїх друзів не говорить шведською."
+                }
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "no + іменник",
+                "none (без іменника)"
+              ],
+              "rows": [
+                [
+                  "There's **no** milk.",
+                  "— Is there any milk? — **None**."
+                ],
+                [
+                  "I have **no** time.",
+                  "How much time do you have? **None**."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "There isn't no snow.",
+                  "right": "There **isn't any** snow. / There's **no** snow.",
+                  "why": "Одне заперечення."
+                },
+                {
+                  "wrong": "I have none money.",
+                  "right": "I have **no** money.",
+                  "why": "З іменником — no."
+                },
+                {
+                  "wrong": "— How many? — No.",
+                  "right": "— How many? — **None**.",
+                  "why": "Без іменника — none."
+                },
+                {
+                  "wrong": "Nobody didn't come.",
+                  "right": "Nobody **came**.",
+                  "why": "З no-словом — дієслово без not."
+                },
+                {
+                  "wrong": "I didn't buy no bread.",
+                  "right": "I didn't buy **any** bread.",
+                  "why": "not + any."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**not … any** = **no**: There isn't any wind = There's no wind",
+                "Одне заперечення: ~~isn't no~~",
+                "**no + іменник**: no snow, no time",
+                "**none** — без іменника: How many? — None. / none of…"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "any, no чи none",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "There isn't ___ snow today.",
+                "options": [
+                  "any",
+                  "no"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There's ___ wind today.",
+                "options": [
+                  "no",
+                  "any",
+                  "none"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— How much rain did you have? — ___.",
+                "options": [
+                  "None",
+                  "No",
+                  "Any"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I've got ___ money left.",
+                "options": [
+                  "no",
+                  "none",
+                  "any"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We didn't see ___ sun all week.",
+                "options": [
+                  "any",
+                  "no"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ of my friends like winter.",
+                "options": [
+                  "None",
+                  "No",
+                  "Any"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There are ___ clouds in the sky.",
+                "options": [
+                  "no",
+                  "none",
+                  "any"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Зимова ніч",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "There was ___ snow in November, not even a little.",
+                "answers": [
+                  "no"
+                ]
+              },
+              {
+                "text": "In January the storm came, and we had ___ electricity for two days.",
+                "answers": [
+                  "no"
+                ]
+              },
+              {
+                "text": "The shops were closed, so we couldn't buy ___ candles.",
+                "answers": [
+                  "any"
+                ]
+              },
+              {
+                "text": "— How many candles have we got? — ___. (жодної)",
+                "answers": [
+                  "None"
+                ]
+              },
+              {
+                "text": "There were ___ buses either, so I walked to work.",
+                "answers": [
+                  "no"
+                ]
+              },
+              {
+                "text": "None ___ my colleagues had managed to come.",
+                "answers": [
+                  "of"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "We haven't no time to wait for the next bus.",
+                "answers": [
+                  "We have no time to wait for the next bus.",
+                  "We haven't any time to wait for the next bus.",
+                  "We don't have any time to wait for the next bus."
+                ],
+                "explain": "одне заперечення"
+              },
+              {
+                "wrong": "I looked for warm gloves, but there were no any in the shop.",
+                "answers": [
+                  "I looked for warm gloves, but there were none in the shop.",
+                  "I looked for warm gloves, but there weren't any in the shop."
+                ],
+                "explain": "none або not … any"
+              },
+              {
+                "wrong": "No of the windows were open.",
+                "answers": [
+                  "None of the windows were open.",
+                  "None of the windows was open."
+                ],
+                "explain": "none of"
+              },
+              {
+                "wrong": "There isn't no reason to be angry.",
+                "answers": [
+                  "There's no reason to be angry.",
+                  "There isn't any reason to be angry."
+                ],
+                "explain": "одне заперечення"
+              },
+              {
+                "wrong": "How much money do you have? — No.",
+                "answers": [
+                  "How much money do you have? — None."
+                ],
+                "explain": "одне слово — None"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "У нас не буде вибору, якщо почнеться буря.",
+                "answers": [
+                  "We'll have no choice if a storm starts.",
+                  "We won't have any choice if the storm starts.",
+                  "We'll have no choice if there's a storm."
+                ]
+              },
+              {
+                "ua": "Ніхто з них не знав, як увімкнути опалення.",
+                "answers": [
+                  "None of them knew how to turn on the heating.",
+                  "None of them knew how to switch on the heating."
+                ]
+              },
+              {
+                "ua": "Там не було вільних місць, тому ми стояли.",
+                "answers": [
+                  "There were no free seats, so we stood.",
+                  "There were no free seats there, so we had to stand.",
+                  "There weren't any free seats, so we stood."
+                ]
+              },
+              {
+                "ua": "У мене немає братів, але є дві сестри.",
+                "answers": [
+                  "I have no brothers, but I have two sisters.",
+                  "I don't have any brothers, but I have two sisters.",
+                  "I've got no brothers, but I've got two sisters."
+                ]
+              },
+              {
+                "ua": "Я не бачив жодних хмар уже тиждень.",
+                "answers": [
+                  "I haven't seen any clouds for a week."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Прогноз погоди",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Склади прогноз.",
+            "task": "Напиши короткий прогноз погоди на завтра для свого міста (4 речення) з no / not any / none.",
+            "target": "not any / no / none; one negative only.",
+            "count": 4,
+            "examples": [
+              "Tomorrow there will be no rain.",
+              "There won't be any wind."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u29",
+      "kind": "grammar",
+      "title": "nobody",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "nobody, nothing, nowhere",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "З **no** утворюються слова-заперечення:"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Слово",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**nobody / no one**",
+                  "ніхто",
+                  "**Nobody** lives in that house."
+                ],
+                [
+                  "**nothing**",
+                  "ніщо, нічого",
+                  "There's **nothing** to do here."
+                ],
+                [
+                  "**nowhere**",
+                  "ніде, нікуди",
+                  "There's **nowhere** to park."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**Nobody** called.",
+                  "ua": "Ніхто не дзвонив."
+                },
+                {
+                  "en": "I know **nothing** about it.",
+                  "ua": "Я нічого про це не знаю."
+                },
+                {
+                  "en": "We had **nowhere** to sleep.",
+                  "ua": "Нам не було де спати."
+                },
+                {
+                  "en": "— What did you buy? — **Nothing**.",
+                  "ua": "— Що ти купив? — Нічого."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 78"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "not + anybody = nobody",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Як і з any / no — є два способи сказати те саме:"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "not + any-…",
+                "no-… (дієслово без not)"
+              ],
+              "rows": [
+                [
+                  "I **didn't see anybody**.",
+                  "I saw **nobody**."
+                ],
+                [
+                  "There **isn't anything** in the fridge.",
+                  "There's **nothing** in the fridge."
+                ],
+                [
+                  "We **don't go anywhere** at weekends.",
+                  "We go **nowhere** at weekends."
+                ],
+                [
+                  "She **didn't say anything**.",
+                  "She said **nothing**."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "У розмові частіше кажуть **not + anything / anybody**: I didn't say anything. Але **на початку речення** — тільки **nobody / nothing**: **Nobody** knows. (не ~~Anybody doesn't know~~)"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Одне заперечення!",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Українською: «**Ніхто нічого не** сказав» — три заперечення. Англійською — **тільки одне**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Українською",
+                "❌",
+                "✅"
+              ],
+              "rows": [
+                [
+                  "Ніхто не прийшов.",
+                  "~~Nobody didn't come.~~",
+                  "**Nobody came.**"
+                ],
+                [
+                  "Я нічого не бачив.",
+                  "~~I didn't see nothing.~~",
+                  "I **didn't see anything**. / I saw **nothing**."
+                ],
+                [
+                  "Ніхто нічого не сказав.",
+                  "~~Nobody didn't say nothing.~~",
+                  "**Nobody said anything.**"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Після **nobody / nothing** як підмета — дієслово в **однині**: Nobody **knows**. Nothing **is** impossible."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "Nobody didn't come.",
+                  "right": "Nobody **came**.",
+                  "why": "Без другого заперечення."
+                },
+                {
+                  "wrong": "I didn't see nothing.",
+                  "right": "I didn't see **anything**.",
+                  "why": "not + anything."
+                },
+                {
+                  "wrong": "Anybody doesn't know.",
+                  "right": "**Nobody** knows.",
+                  "why": "На початку — nobody."
+                },
+                {
+                  "wrong": "There isn't nowhere to go.",
+                  "right": "There's **nowhere** to go. / There isn't **anywhere** to go.",
+                  "why": "Одне заперечення."
+                },
+                {
+                  "wrong": "Nobody know the answer.",
+                  "right": "Nobody **knows** the answer.",
+                  "why": "Однина."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**nobody / no one** — ніхто; **nothing** — нічого; **nowhere** — ніде",
+                "**not + anybody / anything / anywhere** = nobody / nothing / nowhere",
+                "Тільки **одне** заперечення в реченні",
+                "Nobody **knows** — однина"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "nobody, nothing, nowhere",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "There's ___ to do here on Sundays.",
+                "options": [
+                  "nothing",
+                  "nobody",
+                  "nowhere"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ lives in that old house.",
+                "options": [
+                  "Nobody",
+                  "Nothing",
+                  "Nowhere"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There's ___ to park in the centre.",
+                "options": [
+                  "nowhere",
+                  "nothing",
+                  "nobody"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I didn't see ___ in the street.",
+                "options": [
+                  "anybody",
+                  "nobody"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— What did you buy? — ___.",
+                "options": [
+                  "Nothing",
+                  "Anything"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Nobody ___ the answer.",
+                "options": [
+                  "knows",
+                  "know",
+                  "doesn't know"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She didn't say ___.",
+                "options": [
+                  "anything",
+                  "nothing"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Порожнє місто",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "When I arrived, there was ___ in the street. (нікого)",
+                "answers": [
+                  "nobody",
+                  "no one"
+                ]
+              },
+              {
+                "text": "I didn't know ___ in that town.",
+                "answers": [
+                  "anybody",
+                  "anyone"
+                ]
+              },
+              {
+                "text": "I wanted to eat, but ___ was open. (нічого)",
+                "answers": [
+                  "nothing"
+                ]
+              },
+              {
+                "text": "There was ___ to sit, so I walked around. (ніде)",
+                "answers": [
+                  "nowhere"
+                ]
+              },
+              {
+                "text": "I hadn't eaten ___ since breakfast.",
+                "answers": [
+                  "anything"
+                ]
+              },
+              {
+                "text": "Then a woman said, “Haven't you got ___ to stay?” and invited me in.",
+                "answers": [
+                  "anywhere"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "I didn't say nothing to him about it.",
+                "answers": [
+                  "I didn't say anything to him about it.",
+                  "I said nothing to him about it."
+                ],
+                "explain": "одне заперечення"
+              },
+              {
+                "wrong": "Nobody didn't come to the meeting yesterday.",
+                "answers": [
+                  "Nobody came to the meeting yesterday."
+                ],
+                "explain": "після nobody — без not"
+              },
+              {
+                "wrong": "Nothing have changed here since I was a child.",
+                "answers": [
+                  "Nothing has changed here since I was a child."
+                ],
+                "explain": "nothing — однина"
+              },
+              {
+                "wrong": "We couldn't find the cat nowhere.",
+                "answers": [
+                  "We couldn't find the cat anywhere."
+                ],
+                "explain": "not … anywhere"
+              },
+              {
+                "wrong": "There's anyone at home. I'll call later.",
+                "answers": [
+                  "There's no one at home. I'll call later.",
+                  "There's nobody at home. I'll call later.",
+                  "There isn't anyone at home. I'll call later."
+                ],
+                "explain": "нікого — no one"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Ніхто не знає, що станеться завтра.",
+                "answers": [
+                  "Nobody knows what will happen tomorrow.",
+                  "No one knows what will happen tomorrow.",
+                  "Nobody knows what's going to happen tomorrow."
+                ]
+              },
+              {
+                "ua": "Я нікому не казав, що звільняюся.",
+                "answers": [
+                  "I didn't tell anybody that I was leaving.",
+                  "I haven't told anyone that I'm quitting.",
+                  "I haven't told anybody that I'm leaving my job.",
+                  "I didn't tell anyone I was quitting."
+                ]
+              },
+              {
+                "ua": "Нам нікуди йти, поки йде дощ.",
+                "answers": [
+                  "We have nowhere to go while it's raining.",
+                  "We've got nowhere to go while it's raining."
+                ]
+              },
+              {
+                "ua": "Якщо ніхто не допоможе, я зроблю це сам.",
+                "answers": [
+                  "If nobody helps, I'll do it myself.",
+                  "If no one helps me, I'll do it myself."
+                ]
+              },
+              {
+                "ua": "Він нічого не їв, бо погано почувався.",
+                "answers": [
+                  "He didn't eat anything because he was feeling ill.",
+                  "He ate nothing because he felt ill.",
+                  "He hasn't eaten anything because he isn't feeling well.",
+                  "He didn't eat anything because he wasn't feeling well."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твоє місто",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Чого немає?",
+            "task": "Напиши 4 речення про своє місто чи район з nobody / nothing / nowhere або not … anybody / anything / anywhere.",
+            "target": "nobody/nothing/nowhere; one negative only.",
+            "count": 4,
+            "examples": [
+              "There's nothing to do here on Sunday evenings.",
+              "Nobody walks in the park at night."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u30",
+      "kind": "grammar",
+      "title": "someone",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "some- / any- / no- / every-",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Від **some, any, no, every** утворюються слова для людей, речей і місць. Система проста — якщо знаєш some / any, знаєш і їх."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "",
+                "людина",
+                "річ",
+                "місце"
+              ],
+              "rows": [
+                [
+                  "**some-**",
+                  "somebody / someone (хтось)",
+                  "something (щось)",
+                  "somewhere (десь)"
+                ],
+                [
+                  "**any-**",
+                  "anybody / anyone (хтось? / будь-хто)",
+                  "anything (щось? / будь-що)",
+                  "anywhere (десь? / будь-де)"
+                ],
+                [
+                  "**no-**",
+                  "nobody / no one (ніхто)",
+                  "nothing (нічого)",
+                  "nowhere (ніде)"
+                ],
+                [
+                  "**every-**",
+                  "everybody / everyone (усі)",
+                  "everything (усе)",
+                  "everywhere (скрізь)"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**-body** і **-one** однакові: somebody = someone, anybody = anyone. Обирай будь-яке."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 79"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "some- чи any-",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Правило те саме, що для **some / any**:"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Речення",
+                "Слово",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**ствердження**",
+                  "some-",
+                  "There's **somebody** at the door. I want to go **somewhere** quiet."
+                ],
+                [
+                  "**заперечення**",
+                  "any-",
+                  "I don't know **anybody** here. I didn't buy **anything**."
+                ],
+                [
+                  "**запитання**",
+                  "any-",
+                  "Did **anyone** call? Are you going **anywhere** this summer?"
+                ],
+                [
+                  "**пропозиція / прохання**",
+                  "some-",
+                  "Would you like **something** to drink? Can **someone** help me?"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**Somebody** stole my bike!",
+                  "ua": "Хтось украв мій велосипед!"
+                },
+                {
+                  "en": "Let's go **somewhere** quiet.",
+                  "ua": "Ходімо кудись, де тихо."
+                },
+                {
+                  "en": "Is there **anything** to eat?",
+                  "ua": "Є щось поїсти?"
+                },
+                {
+                  "en": "I can't see **anything**.",
+                  "ua": "Я нічого не бачу."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "any- = будь-хто, будь-що",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "У ствердженні **any-** означає **будь-хто, будь-що, будь-де** — неважливо хто / що / де."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**Anybody** can learn to swim.",
+                  "ua": "Будь-хто може навчитися плавати."
+                },
+                {
+                  "en": "You can sit **anywhere**.",
+                  "ua": "Можеш сідати будь-де."
+                },
+                {
+                  "en": "I'll do **anything** for you.",
+                  "ua": "Я зроблю для тебе будь-що."
+                }
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "Після цих слів часто стоїть **to + дієслово** або **прикметник**:"
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**something to eat / to drink / to read**",
+                  "ua": "щось поїсти / попити / почитати"
+                },
+                {
+                  "en": "**somewhere to stay / to park**",
+                  "ua": "де зупинитися / де припаркуватися"
+                },
+                {
+                  "en": "**somewhere quiet**, **something new**, **anything interesting**",
+                  "ua": "прикметник стоїть **після** слова"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I don't know somebody here.",
+                  "right": "I don't know **anybody** here.",
+                  "why": "Заперечення — any-."
+                },
+                {
+                  "wrong": "Would you like anything to drink?",
+                  "right": "Would you like **something** to drink?",
+                  "why": "Пропозиція — some-."
+                },
+                {
+                  "wrong": "Let's go to somewhere quiet.",
+                  "right": "Let's go **somewhere** quiet.",
+                  "why": "somewhere — без to."
+                },
+                {
+                  "wrong": "I want interesting something.",
+                  "right": "I want **something interesting**.",
+                  "why": "Прикметник — після something."
+                },
+                {
+                  "wrong": "Somebody are at the door.",
+                  "right": "Somebody **is** at the door.",
+                  "why": "Однина."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**some-** у ствердженні: somebody, something, somewhere",
+                "**any-** у запереченні й запитанні: anybody? anything? anywhere?",
+                "Пропозиції — **some-**: something to drink?",
+                "any- у ствердженні = будь-хто / будь-що / будь-де",
+                "something **to eat**, somewhere **quiet**; без to: go somewhere"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "some- чи any-",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "There's ___ at the door. Can you open it?",
+                "options": [
+                  "somebody",
+                  "anybody"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Did ___ call me while I was out?",
+                "options": [
+                  "anybody",
+                  "somebody"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm hungry. I want ___ to eat.",
+                "options": [
+                  "something",
+                  "anything"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I can't find my keys ___.",
+                "options": [
+                  "anywhere",
+                  "somewhere"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Would you like ___ to drink?",
+                "options": [
+                  "something",
+                  "anything"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's go ___ quiet this summer.",
+                "options": [
+                  "somewhere",
+                  "anywhere"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You can sit ___ you like.",
+                "options": [
+                  "anywhere",
+                  "somewhere"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Звуки вночі",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "We were sleeping in the tent when ___ made a noise outside. (щось)",
+                "answers": [
+                  "something"
+                ]
+              },
+              {
+                "text": "“Is ___ there?” my wife whispered.",
+                "answers": [
+                  "anybody",
+                  "anyone",
+                  "somebody",
+                  "someone"
+                ]
+              },
+              {
+                "text": "Nobody answered, but I was sure ___ was walking near us. (хтось)",
+                "answers": [
+                  "somebody",
+                  "someone"
+                ]
+              },
+              {
+                "text": "I didn't have ___ in my hands, only a torch.",
+                "answers": [
+                  "anything"
+                ]
+              },
+              {
+                "text": "“Let's go ___ safe,” she said. “Back to the car!”",
+                "answers": [
+                  "somewhere"
+                ]
+              },
+              {
+                "text": "It was a cow. It was looking for ___ to eat.",
+                "answers": [
+                  "something"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Has somebody seen my jacket? I can't find it nowhere.",
+                "answers": [
+                  "Has anybody seen my jacket? I can't find it anywhere.",
+                  "Has anyone seen my jacket? I can't find it anywhere.",
+                  "Has somebody seen my jacket? I can't find it anywhere."
+                ],
+                "explain": "not … anywhere"
+              },
+              {
+                "wrong": "I'd like to live nowhere quiet, near a forest.",
+                "answers": [
+                  "I'd like to live somewhere quiet, near a forest."
+                ],
+                "explain": "ствердження — somewhere"
+              },
+              {
+                "wrong": "Would you like to drink something cold? — No, I don't want something.",
+                "answers": [
+                  "Would you like to drink something cold? — No, I don't want anything."
+                ],
+                "explain": "заперечення — anything"
+              },
+              {
+                "wrong": "Someone have left the gate open again.",
+                "answers": [
+                  "Someone has left the gate open again."
+                ],
+                "explain": "someone — однина"
+              },
+              {
+                "wrong": "There's wrong something with my bike.",
+                "answers": [
+                  "There's something wrong with my bike."
+                ],
+                "explain": "something + прикметник"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Хтось дзвонив тобі, поки ти спав.",
+                "answers": [
+                  "Somebody called you while you were sleeping.",
+                  "Someone called you while you were asleep.",
+                  "Someone called you while you were sleeping."
+                ]
+              },
+              {
+                "ua": "Ми шукали якесь тихе місце, щоб поговорити.",
+                "answers": [
+                  "We were looking for somewhere quiet to talk.",
+                  "We were looking for a quiet place to talk.",
+                  "We looked for somewhere quiet to talk."
+                ]
+              },
+              {
+                "ua": "Якщо хтось прийде, скажи, що мене немає вдома.",
+                "answers": [
+                  "If anybody comes, say I'm not at home.",
+                  "If anyone comes, tell them I'm not at home.",
+                  "If someone comes, say I'm not at home."
+                ]
+              },
+              {
+                "ua": "Ти вже щось їв чи приготувати тобі щось?",
+                "answers": [
+                  "Have you eaten anything or shall I make you something?",
+                  "Have you already eaten something, or shall I cook something for you?",
+                  "Have you eaten anything yet, or should I make you something?"
+                ]
+              },
+              {
+                "ua": "Мені треба розповісти тобі щось важливе.",
+                "answers": [
+                  "I need to tell you something important.",
+                  "I have to tell you something important."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твоя відпустка",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Хтось, десь, щось.",
+            "task": "Напиши 4 речення про відпустку, яку ти хотів би: куди (somewhere…), що робити (something…), чого не треба (not anything / anybody).",
+            "target": "some-/any- compounds; something to do, somewhere quiet.",
+            "count": 4,
+            "examples": [
+              "I'd like to go somewhere warm.",
+              "I don't want to do anything — just relax."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Кінець",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "обирати this / that / these / those за відстанню й кількістю",
+            "знайомити: This is…",
+            "вживати one / ones замість повтору: the red one, the new ones",
+            "казати a cheaper one, the one on the left",
+            "вживати some у ствердженні, any у запереченні й запитаннях",
+            "казати Would you like some…?",
+            "казати not any = no: There isn't any wind = There's no wind",
+            "не ставити два заперечення",
+            "вживати nobody / nothing / nowhere",
+            "казати not + anybody / anything = nobody / nothing",
+            "вживати somebody / something / somewhere у ствердженнях і пропозиціях",
+            "вживати anybody / anything / anywhere у запереченнях і запитаннях"
+          ]
+        }
+      ]
+    }
+  ]
+}

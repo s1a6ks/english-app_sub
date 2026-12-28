@@ -1,0 +1,688 @@
+{
+  "id": "A2-22",
+  "schemaVersion": 1,
+  "title": "Спорт",
+  "goal": "Тема слів: Спорт.",
+  "minutes": 35,
+  "texts": {
+    "timetable": [
+      {
+        "text": "CITY SPORTS CLUB — Weekly timetable"
+      },
+      {
+        "text": "Monday and Wednesday: Yoga for beginners, 7–8 a.m. (Studio 1). Football for adults, 7–9 p.m. (outdoor pitch)."
+      },
+      {
+        "text": "Tuesday and Thursday: Swimming lessons for children, 4–5 p.m. (swimming pool). Spinning, 6–7 p.m. (Studio 2)."
+      },
+      {
+        "text": "Friday: Basketball, 6–8 p.m. (sports hall). Free entry for members."
+      },
+      {
+        "text": "Saturday: Tennis courts open 8 a.m. – 6 p.m. Book online. Family swimming, 10 a.m. – 12 p.m."
+      },
+      {
+        "text": "Sunday: Closed."
+      },
+      {
+        "text": "New members: your first week is free! Come to reception with a photo ID. Lockers and showers are free; towels cost €2."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай the і ресторан.",
+            "items": [
+              {
+                "q": "I watch ___ TV every evening.",
+                "options": [
+                  "—",
+                  "the"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It's ___ best café in town.",
+                "options": [
+                  "the",
+                  "a"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Could we have the ___, please?",
+                "options": [
+                  "bill",
+                  "check out"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "For a ___, I'll have the soup.",
+                "options": [
+                  "starter",
+                  "dessert"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: спорт",
+          "source": "English Vocabulary in Use: Elementary — Unit 23 Sports",
+          "groups": [
+            {
+              "title": "Види спорту",
+              "words": [
+                {
+                  "en": "football / basketball / volleyball",
+                  "ua": "футбол / баскетбол / волейбол",
+                  "example": "I play football on Fridays.",
+                  "exampleUa": "По п'ятницях я граю у футбол."
+                },
+                {
+                  "en": "tennis / table tennis",
+                  "ua": "теніс / настільний теніс",
+                  "example": "Do you play tennis?",
+                  "exampleUa": "Граєш у теніс?",
+                  "core": true
+                },
+                {
+                  "en": "swimming / running / cycling",
+                  "ua": "плавання / біг / велоспорт",
+                  "example": "Cycling is popular in Sweden.",
+                  "exampleUa": "Велоспорт популярний у Швеції.",
+                  "core": true
+                },
+                {
+                  "en": "skiing / skating",
+                  "ua": "лижі / ковзани",
+                  "example": "We go skiing in Norway every winter.",
+                  "exampleUa": "Щозими ми їздимо кататися на лижах у Норвегію.",
+                  "core": true
+                },
+                {
+                  "en": "yoga / karate",
+                  "ua": "йога / карате",
+                  "example": "She does yoga twice a week.",
+                  "exampleUa": "Вона займається йогою двічі на тиждень."
+                },
+                {
+                  "en": "the gym",
+                  "ua": "спортзал",
+                  "example": "I go to the gym after work.",
+                  "exampleUa": "Я ходжу в спортзал після роботи.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "play / go / do",
+              "words": [
+                {
+                  "en": "play + гра з м'ячем",
+                  "ua": "грати",
+                  "collocation": "play football / tennis",
+                  "example": "They play basketball at school.",
+                  "exampleUa": "Вони грають у баскетбол у школі."
+                },
+                {
+                  "en": "go + -ing",
+                  "ua": "займатися (рух)",
+                  "collocation": "go swimming / running / skiing",
+                  "example": "I go running every morning.",
+                  "exampleUa": "Я бігаю щоранку."
+                },
+                {
+                  "en": "do + інше",
+                  "ua": "займатися",
+                  "collocation": "do yoga / karate / exercise",
+                  "example": "I do exercise at home.",
+                  "exampleUa": "Я займаюся вдома."
+                }
+              ]
+            },
+            {
+              "title": "Гра й змагання",
+              "words": [
+                {
+                  "en": "team / player",
+                  "ua": "команда / гравець",
+                  "example": "There are eleven players in a football team.",
+                  "exampleUa": "У футбольній команді одинадцять гравців."
+                },
+                {
+                  "en": "coach",
+                  "ua": "тренер",
+                  "example": "Our coach is very strict.",
+                  "exampleUa": "Наш тренер дуже суворий.",
+                  "core": true
+                },
+                {
+                  "en": "match / game",
+                  "ua": "матч / гра",
+                  "example": "Did you watch the match last night?",
+                  "exampleUa": "Дивився вчора матч?",
+                  "core": true
+                },
+                {
+                  "en": "win / lose",
+                  "ua": "виграти / програти",
+                  "collocation": "win – won; lose – lost",
+                  "example": "We won 3–1!",
+                  "exampleUa": "Ми виграли 3:1!",
+                  "core": true
+                },
+                {
+                  "en": "score a goal",
+                  "ua": "забити гол",
+                  "example": "He scored two goals.",
+                  "exampleUa": "Він забив два голи.",
+                  "core": true
+                },
+                {
+                  "en": "a draw",
+                  "ua": "нічия",
+                  "example": "The match was a draw, 2–2.",
+                  "exampleUa": "Матч закінчився внічию, 2:2.",
+                  "core": true
+                },
+                {
+                  "en": "fan",
+                  "ua": "фанат, уболівальник",
+                  "example": "I'm a big fan of Shakhtar.",
+                  "exampleUa": "Я великий фанат «Шахтаря»."
+                }
+              ]
+            },
+            {
+              "title": "Де займаються",
+              "words": [
+                {
+                  "en": "stadium",
+                  "ua": "стадіон",
+                  "example": "The stadium was full.",
+                  "exampleUa": "Стадіон був повний."
+                },
+                {
+                  "en": "pitch / court",
+                  "ua": "поле / корт",
+                  "collocation": "a football pitch, a tennis court",
+                  "example": "We booked a tennis court.",
+                  "exampleUa": "Ми забронювали тенісний корт.",
+                  "core": true
+                },
+                {
+                  "en": "swimming pool",
+                  "ua": "басейн",
+                  "example": "The swimming pool is open until nine.",
+                  "exampleUa": "Басейн працює до дев'ятої."
+                },
+                {
+                  "en": "changing room / locker",
+                  "ua": "роздягальня / шафка",
+                  "example": "Leave your things in the locker.",
+                  "exampleUa": "Залиш речі в шафці.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Форма",
+              "words": [
+                {
+                  "en": "keep fit",
+                  "ua": "тримати форму",
+                  "example": "I swim to keep fit.",
+                  "exampleUa": "Я плаваю, щоб тримати форму.",
+                  "core": true
+                },
+                {
+                  "en": "work out",
+                  "ua": "тренуватися",
+                  "example": "I work out three times a week.",
+                  "exampleUa": "Я тренуюся тричі на тиждень.",
+                  "core": true
+                },
+                {
+                  "en": "join a club / a gym",
+                  "ua": "вступити в клуб / записатися в спортзал",
+                  "example": "I joined a gym last month.",
+                  "exampleUa": "Минулого місяця я записався в спортзал.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "Who won?",
+                  "ua": "Хто виграв?",
+                  "example": "— Who won? — Real Madrid, 2–0.",
+                  "exampleUa": "— Хто виграв? — «Реал», 2:0."
+                },
+                {
+                  "en": "What's the score?",
+                  "ua": "Який рахунок?",
+                  "example": "What's the score now?",
+                  "exampleUa": "Який зараз рахунок?"
+                },
+                {
+                  "en": "Come on!",
+                  "ua": "Давай! Вперед!",
+                  "example": "Come on, you can do it!",
+                  "exampleUa": "Давай, ти зможеш!"
+                },
+                {
+                  "en": "Good game!",
+                  "ua": "Гарна гра!",
+                  "example": "Good game, everyone!",
+                  "exampleUa": "Гарна гра, усім!"
+                },
+                {
+                  "en": "I'm not very sporty.",
+                  "ua": "Я не дуже спортивний.",
+                  "example": "To be honest, I'm not very sporty.",
+                  "exampleUa": "Чесно кажучи, я не дуже спортивний."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "Nobody won. It was a ___, one all.",
+                "answers": [
+                  "draw"
+                ]
+              },
+              {
+                "text": "I want to get fit, so I've ___ a gym. (записався)",
+                "answers": [
+                  "joined"
+                ]
+              },
+              {
+                "text": "Our ___ makes us run for an hour before every match. (тренер)",
+                "answers": [
+                  "coach"
+                ]
+              },
+              {
+                "text": "We were winning, but we ___ in the last minute. (програли)",
+                "answers": [
+                  "lost"
+                ]
+              },
+              {
+                "text": "My things are in the ___ room.",
+                "answers": [
+                  "changing"
+                ]
+              },
+              {
+                "text": "She ___ two goals yesterday! (забила)",
+                "answers": [
+                  "scored"
+                ]
+              },
+              {
+                "text": "I used to ___ out in the gym three times a week. (тренуватися)",
+                "answers": [
+                  "work"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "play / go / do",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне дієслово.",
+            "items": [
+              {
+                "q": "I ___ football with my friends.",
+                "options": [
+                  "play",
+                  "go",
+                  "do"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She ___ swimming every morning.",
+                "options": [
+                  "goes",
+                  "plays",
+                  "does"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ yoga twice a week.",
+                "options": [
+                  "do",
+                  "play",
+                  "go"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We ___ skiing in Norway.",
+                "options": [
+                  "go",
+                  "play",
+                  "do"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Do you ___ tennis?",
+                "options": [
+                  "play",
+                  "go",
+                  "do"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Гра й місця",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "coach",
+                "right": "тренер"
+              },
+              {
+                "left": "draw",
+                "right": "нічия"
+              },
+              {
+                "left": "score a goal",
+                "right": "забити гол"
+              },
+              {
+                "left": "pitch",
+                "right": "поле"
+              },
+              {
+                "left": "court",
+                "right": "корт"
+              },
+              {
+                "left": "changing room",
+                "right": "роздягальня"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Форма й фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "I swim to keep ___.",
+                "answers": [
+                  "fit"
+                ]
+              },
+              {
+                "text": "I ___ out at the gym three times a week.",
+                "answers": [
+                  "work"
+                ]
+              },
+              {
+                "text": "— Who ___? — We did! 3–1!",
+                "answers": [
+                  "won"
+                ]
+              },
+              {
+                "text": "What's the ___? — 2–2.",
+                "answers": [
+                  "score"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Я займаюся йогою.",
+                "answers": [
+                  "I do yoga."
+                ]
+              },
+              {
+                "ua": "Ми виграли 2:1.",
+                "answers": [
+                  "We won 2-1.",
+                  "We won two-one.",
+                  "We won 2–1.",
+                  "We won 2:1."
+                ]
+              },
+              {
+                "ua": "Я записався в спортзал.",
+                "answers": [
+                  "I joined a gym.",
+                  "I've joined a gym.",
+                  "I joined the gym."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Ти і спорт",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: який спорт ти любиш, чим займаєшся, де і як часто, чи вболіваєш за якусь команду.",
+            "target": "Sports vocabulary; play/go/do; frequency.",
+            "count": 4,
+            "examples": [
+              "I go running three times a week.",
+              "I'm a big fan of Dynamo Kyiv."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Мій тиждень",
+          "task": "Розкажи про свій тиждень: де ти буваєш і куди ходиш (work, home, the gym, the cinema), яким спортом займаєшся.",
+          "duration": "1–2 хв",
+          "questions": [
+            "Where do you go every day?",
+            "Do you do any sport?",
+            "How often do you go to the gym?",
+            "Do you watch football or other sports?",
+            "What did you do last weekend?"
+          ],
+          "useGrammar": [
+            "go to work / go home",
+            "go to the gym / the cinema",
+            "play / go / do"
+          ],
+          "useWords": [
+            "keep fit",
+            "work out",
+            "team",
+            "win / lose"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my week: places I go to and the sports I do.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Where do you go every day? Do you do any sport? How often do you go to the gym? Do you watch football or other sports? What did you do last weekend?\n- Encourage me to use: go to work / go home, go to the gym / the cinema, play / go / do, and the words: keep fit, work out, team, win / lose.\n- Also try to make me use these phrases: Who won? | What's the score? | Come on! | Good game! | I'm not very sporty.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (go to work / go home, go to the gym / the cinema, play / go / do)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Розклад спортклубу",
+          "mode": "read",
+          "task": "Прочитай розклад. Знайди, коли можна поплавати.",
+          "textId": "timetable",
+          "showTranscript": true,
+          "before": "Який спорт тобі цікавий?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "When is yoga for beginners?",
+                "options": [
+                  "Monday and Wednesday mornings",
+                  "Tuesday evenings",
+                  "Saturday"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "When can children have swimming lessons?",
+                "options": [
+                  "Tuesday and Thursday, 4–5 p.m.",
+                  "Saturday morning",
+                  "every day"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How can you book a tennis court?",
+                "options": [
+                  "at reception",
+                  "online",
+                  "by phone"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "When is the club closed?",
+                "options": [
+                  "Saturday",
+                  "Sunday",
+                  "Friday"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What do new members need?",
+                "options": [
+                  "a towel",
+                  "a photo ID",
+                  "€2"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Відповіді повними реченнями",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Відповідай повними реченнями.",
+            "task": "1) What can adults do on Monday evenings? 2) What is free for new members? 3) Який день і заняття підійшли б тобі й чому?",
+            "target": "Full-sentence answers; days and times; sports verbs.",
+            "count": 3,
+            "examples": [
+              "On Monday evenings adults can play football."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "розрізняти play / go / do зі спортом",
+            "розуміти розклад і оголошення спортклубу"
+          ]
+        }
+      ]
+    }
+  ]
+}

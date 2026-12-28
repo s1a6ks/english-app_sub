@@ -1,0 +1,542 @@
+{
+  "id": "A2-66",
+  "schemaVersion": 1,
+  "title": "Фразові дієслова з додатком",
+  "goal": "Тема слів: Фразові дієслова з додатком.",
+  "minutes": 30,
+  "texts": {
+    "messages": [
+      {
+        "speaker": "Ira, 18:02",
+        "voice": "airy",
+        "text": "Hi! Are you coming to the cinema tonight? The film starts at 8. I can pick you up at 7:30 if you want."
+      },
+      {
+        "speaker": "Mark, 18:10",
+        "voice": "rounded",
+        "text": "Yes please! I'm still at work, but I'll leave soon. Can you bring back my blue jacket? I left it at your place last week."
+      },
+      {
+        "speaker": "Ira, 18:12",
+        "voice": "glassy",
+        "text": "Sure, I'll put it in the car. Don't forget to turn off your phone in the cinema this time 😄"
+      },
+      {
+        "speaker": "Mark, 18:15",
+        "voice": "buttery",
+        "text": "Ha ha. OK. Oh, and I've looked up the reviews — everybody says it's great."
+      },
+      {
+        "speaker": "Ira, 19:40",
+        "voice": "airy",
+        "text": "I'm outside. Hurry up!"
+      },
+      {
+        "speaker": "Mark, 19:41",
+        "voice": "rounded",
+        "text": "Coming! Just putting my shoes on."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай фразові дієслова без додатка.",
+            "items": [
+              {
+                "q": "What time do you get ___?",
+                "options": [
+                  "up",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'll be ___ in five minutes.",
+                "options": [
+                  "back",
+                  "away"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Our car broke ___.",
+                "options": [
+                  "down",
+                  "up"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Hurry ___!",
+                "options": [
+                  "up",
+                  "on"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: фразові дієслова з додатком",
+          "source": "Повторення: фразові дієслова з додатком",
+          "groups": [
+            {
+              "title": "Одяг",
+              "words": [
+                {
+                  "en": "put on / take off",
+                  "ua": "вдягати / знімати",
+                  "example": "Take your shoes off, please.",
+                  "exampleUa": "Зніміть, будь ласка, взуття.",
+                  "core": true
+                },
+                {
+                  "en": "try on",
+                  "ua": "приміряти",
+                  "example": "Can I try it on?",
+                  "exampleUa": "Можна приміряти?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Техніка",
+              "words": [
+                {
+                  "en": "turn on / turn off",
+                  "ua": "вмикати / вимикати",
+                  "example": "Turn it off!",
+                  "exampleUa": "Вимкни це!",
+                  "core": true
+                },
+                {
+                  "en": "turn up / turn down",
+                  "ua": "гучніше / тихіше",
+                  "example": "Can you turn it down?",
+                  "exampleUa": "Можеш зробити тихіше?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Речі",
+              "words": [
+                {
+                  "en": "pick up",
+                  "ua": "підняти; забрати когось",
+                  "example": "I'll pick you up at 7:30.",
+                  "exampleUa": "Я заберу тебе о 7:30.",
+                  "core": true
+                },
+                {
+                  "en": "put away",
+                  "ua": "прибрати на місце",
+                  "example": "Put your toys away!",
+                  "exampleUa": "Прибери іграшки!",
+                  "core": true
+                },
+                {
+                  "en": "throw away",
+                  "ua": "викинути",
+                  "example": "Don't throw it away!",
+                  "exampleUa": "Не викидай!",
+                  "core": true
+                },
+                {
+                  "en": "give back / bring back",
+                  "ua": "повернути / принести назад",
+                  "example": "Can you bring back my jacket?",
+                  "exampleUa": "Можеш принести мою куртку?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Інформація",
+              "words": [
+                {
+                  "en": "fill in",
+                  "ua": "заповнити",
+                  "example": "Fill in this form, please.",
+                  "exampleUa": "Заповніть цю форму.",
+                  "core": true
+                },
+                {
+                  "en": "look up",
+                  "ua": "пошукати (в словнику, інтернеті)",
+                  "example": "I looked it up online.",
+                  "exampleUa": "Я пошукав це в інтернеті.",
+                  "core": true
+                },
+                {
+                  "en": "write down",
+                  "ua": "записати",
+                  "example": "Write it down!",
+                  "exampleUa": "Запиши!",
+                  "core": true
+                },
+                {
+                  "en": "call back",
+                  "ua": "передзвонити",
+                  "example": "I'll call you back later.",
+                  "exampleUa": "Передзвоню пізніше.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "vr0",
+          "title": "Повторення лексики",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Повторюємо слова другої половини A2: тварини, подорожі, британська культура, злочин, медіа, проблеми вдома, глобальні проблеми, переїзд, розмова, місця, слова, які плутають."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Якщо щось забув — загляни у **Словник** або **Журнал помилок**."
+            }
+          ],
+          "source": "Units 31–60 · уроки 31–64"
+        },
+        {
+          "type": "exercise",
+          "id": "vr1",
+          "title": "Повторення: тварини, подорожі, злочин",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "A doctor for animals is a ___.",
+                "options": [
+                  "vet",
+                  "farmer",
+                  "keeper"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A ticket there and back is a ___ ticket.",
+                "options": [
+                  "return",
+                  "double",
+                  "single"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Somebody ___ my wallet!",
+                "options": [
+                  "stole",
+                  "robbed",
+                  "took off"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "British people stand in a ___.",
+                "options": [
+                  "queue",
+                  "row",
+                  "line-up"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr2",
+          "title": "Повторення: проблеми, глобальні теми, переїзд",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "The kitchen tap is ___.",
+                "options": [
+                  "leaking",
+                  "crashing",
+                  "breaking"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We must ___ plastic and paper.",
+                "options": [
+                  "recycle",
+                  "reduce up",
+                  "repair"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The person who owns your rented flat is the ___.",
+                "options": [
+                  "landlord",
+                  "tenant",
+                  "neighbour"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's ___ the problem.",
+                "options": [
+                  "discuss",
+                  "discuss about",
+                  "talk"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr3",
+          "title": "Повторення: слова, які плутають",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Can you ___ me €10?",
+                "options": [
+                  "lend",
+                  "borrow"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Please ___ me to buy milk.",
+                "options": [
+                  "remind",
+                  "remember"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ the bus — it left without me.",
+                "options": [
+                  "missed",
+                  "lost"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The film was really ___. I laughed a lot.",
+                "options": [
+                  "funny",
+                  "fun"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vr4",
+          "title": "Твоя розповідь",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з різних тем.",
+            "task": "Напиши 4 речення про свій тиждень з різними словами з A2 (дім, робота, місто, люди) і 2 фразовими дієсловами з додатком.",
+            "target": "Review vocabulary; phrasal verbs with object.",
+            "count": 4,
+            "examples": [
+              "On Monday the washing machine broke down.",
+              "I looked it up online and fixed it myself."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Події мого тижня",
+          "task": "Розкажи 2 хвилини про свій тиждень — без пауз. Використовуй фразові дієслова (get up, go out, pick up, turn off, look up, call back) і слова з різних тем A2.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What did you do on Monday?",
+            "Did you go out this week?",
+            "Did anything break down?",
+            "Who did you call or meet?",
+            "What are your plans for the weekend?"
+          ],
+          "useGrammar": [
+            "phrasal verbs (with and without object)",
+            "past simple"
+          ],
+          "useWords": [
+            "pick up",
+            "go out",
+            "look up",
+            "call back"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: the events of my week — try to speak for 2 minutes without stopping.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What did you do on Monday? Did you go out this week? Did anything break down? Who did you call or meet? What are your plans for the weekend?\n- Encourage me to use: phrasal verbs (with and without object), past simple, and the words: pick up, go out, look up, call back.\n- First let me speak for 2 minutes without interrupting. Then ask follow-up questions.\n- Also try to make me use these phrases: fill in | look up | write down | call back\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (phrasal verbs (with and without object), past simple)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Повідомлення",
+          "mode": "read",
+          "task": "Прочитай листування. Що планують Іра й Марк?",
+          "textId": "messages",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Where are Ira and Mark going?",
+                "options": [
+                  "to a restaurant",
+                  "to the cinema",
+                  "to a party"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What time will Ira pick Mark up?",
+                "options": [
+                  "7:00",
+                  "7:30",
+                  "8:00"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does Mark ask Ira to bring back?",
+                "options": [
+                  "his phone",
+                  "his blue jacket",
+                  "his shoes"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What did Mark look up?",
+                "options": [
+                  "the cinema address",
+                  "the reviews",
+                  "the bus times"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is Mark doing at 19:41?",
+                "options": [
+                  "putting his shoes on",
+                  "turning off his phone",
+                  "looking for his jacket"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Фразові дієслова в тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши частку з тексту.",
+            "items": [
+              {
+                "text": "I can pick you ___ at 7:30",
+                "answers": [
+                  "up"
+                ]
+              },
+              {
+                "text": "Can you bring ___ my blue jacket?",
+                "answers": [
+                  "back"
+                ]
+              },
+              {
+                "text": "turn ___ your phone in the cinema",
+                "answers": [
+                  "off"
+                ]
+              },
+              {
+                "text": "Just putting my shoes ___",
+                "answers": [
+                  "on"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "згадати й ужити слова цієї теми"
+          ]
+        }
+      ]
+    }
+  ]
+}

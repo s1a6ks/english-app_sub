@@ -1,0 +1,125 @@
+{
+  "id": "A2-W9",
+  "schemaVersion": 1,
+  "title": "Письмо 9: маршрут і розклад",
+  "goal": "Написати лист з маршрутом і планом дня (близько 100 слів).",
+  "minutes": 45,
+  "texts": {
+    "model9": [
+      {
+        "text": "Hi Daniel,\n\nI'm so happy you're coming on Saturday! Here's how to get to my flat.\n\nYour train arrives at the central station at 10:15. Go out of the station and turn left. Walk along the main street for about five minutes, past a big supermarket. Then go through the small park and across the bridge. My building is on the corner, opposite a bakery. I live on the third floor, flat 12.\n\nIn the afternoon we can go to the old town by bus, and in the evening there's a concert at 8 in the main square. The last train back is at 23:40, so don't worry!\n\nSee you on Saturday,\nOlena"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "prep",
+      "kind": "writing",
+      "title": "Підготовка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "p1",
+          "title": "Як написати маршрут і розклад",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Сьогодні ти пишеш **лист другові**, який приїжджає в гості. Ти пояснюєш, **як дійти** до тебе, і пропонуєш **план дня**. Обсяг **близько 100 слів** (90–110).\n\nСтруктура:\n\n**1. Привітання** — радість від приїзду.\n\n**2. Маршрут** — від вокзалу / зупинки до твого дому.\n\n**3. План дня** — що ви робитимете й коли.\n\n**4. Завершення**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Що потрібно",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "Прийменники руху",
+                  "go out of, along, past, through, across, round the corner"
+                ],
+                [
+                  "Прийменники місця",
+                  "on the corner, opposite, next to, on the third floor"
+                ],
+                [
+                  "Прийменники часу",
+                  "at 10:15, on Saturday, in the afternoon"
+                ],
+                [
+                  "Транспорт",
+                  "by bus, on foot"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Мета — прийменники **етапів 13 і 14**. Використай щонайменше 4 прийменники руху, 3 місця й 3 часу. Перевір кожен!"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "p2",
+          "title": "Зразок",
+          "mode": "read",
+          "task": "Прочитай зразок. Знайди прийменники руху, місця й часу.",
+          "textId": "model9",
+          "showTranscript": true
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Письмо",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "e1",
+          "title": "Маршрут і розклад",
+          "exercise": {
+            "kind": "essay",
+            "instruction": "Напиши лист другові про реальний маршрут до твого дому.",
+            "task": "Друг приїжджає до тебе в гості. Напиши йому (близько 100 слів):\n\n• як дістатися від вокзалу чи зупинки до твого дому;\n• де саме ти живеш (будинок, поверх);\n• план на день — що й коли робитимете.",
+            "level": "A2",
+            "words": {
+              "min": 90,
+              "max": 120
+            },
+            "checklist": [
+              "структура листа: привітання, маршрут, план, завершення",
+              "щонайменше 4 прийменники руху (along, across, through, past…)",
+              "щонайменше 3 прийменники місця (opposite, next to, on the … floor)",
+              "щонайменше 3 прийменники часу (at, on, in)",
+              "обсяг близько 100 слів"
+            ],
+            "useLanguage": [
+              "Go out of… and turn left.",
+              "Walk along… / Go through… / Go across…",
+              "My building is opposite… / on the corner…",
+              "In the afternoon we can… / At 8 there's…"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "пояснити маршрут у листі",
+            "вживати прийменники руху, місця й часу",
+            "скласти план дня"
+          ]
+        }
+      ]
+    }
+  ]
+}

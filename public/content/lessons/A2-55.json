@@ -1,0 +1,633 @@
+{
+  "id": "A2-55",
+  "schemaVersion": 1,
+  "title": "Дні, місяці, пори року",
+  "goal": "Тема слів: Дні, місяці, пори року.",
+  "minutes": 40,
+  "texts": {
+    "workweek": [
+      {
+        "speaker": "Ania",
+        "voice": "airy",
+        "text": "So, how's the new job going?"
+      },
+      {
+        "speaker": "Pavlo",
+        "voice": "rounded",
+        "text": "Good! I've worked there for three weeks now. I work from Monday to Thursday, from eight until four."
+      },
+      {
+        "speaker": "Ania",
+        "voice": "airy",
+        "text": "Only four days? Lucky you!"
+      },
+      {
+        "speaker": "Pavlo",
+        "voice": "rounded",
+        "text": "Yes, I've wanted a four-day week since I started working! But the days are long. And on Fridays I study."
+      },
+      {
+        "speaker": "Ania",
+        "voice": "airy",
+        "text": "What are you studying?"
+      },
+      {
+        "speaker": "Pavlo",
+        "voice": "rounded",
+        "text": "Swedish. I've been in the course since September. It finishes in June."
+      },
+      {
+        "speaker": "Ania",
+        "voice": "airy",
+        "text": "And what do you do at the weekend?"
+      },
+      {
+        "speaker": "Pavlo",
+        "voice": "rounded",
+        "text": "In winter I mostly stay at home. But I can't wait until spring — I want to go cycling again. Spring is my favourite season."
+      },
+      {
+        "speaker": "Ania",
+        "voice": "airy",
+        "text": "Mine is autumn. September and October are beautiful here."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай at/on/in.",
+            "items": [
+              {
+                "q": "See you ___ Monday.",
+                "options": [
+                  "on",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I was born ___ May.",
+                "options": [
+                  "in",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm busy ___ the moment.",
+                "options": [
+                  "at",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ it was cold, we swam.",
+                "options": [
+                  "Although",
+                  "However"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: дні, місяці, пори року",
+          "source": "English Vocabulary in Use: Elementary — Unit 51 Days, months, seasons",
+          "groups": [
+            {
+              "title": "Дні",
+              "words": [
+                {
+                  "en": "weekday / weekend",
+                  "ua": "будній день / вихідні",
+                  "example": "On weekdays I get up at six.",
+                  "exampleUa": "У будні я встаю о шостій.",
+                  "core": true
+                },
+                {
+                  "en": "Monday … Sunday",
+                  "ua": "понеділок … неділя",
+                  "collocation": "з великої літери!",
+                  "example": "My busiest day is Monday.",
+                  "exampleUa": "Мій найзайнятіший день — понеділок."
+                },
+                {
+                  "en": "the day before yesterday",
+                  "ua": "позавчора",
+                  "example": "I saw her the day before yesterday.",
+                  "exampleUa": "Я бачив її позавчора.",
+                  "core": true
+                },
+                {
+                  "en": "the day after tomorrow",
+                  "ua": "післязавтра",
+                  "example": "We're leaving the day after tomorrow.",
+                  "exampleUa": "Ми їдемо післязавтра.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Місяці й дати",
+              "words": [
+                {
+                  "en": "January … December",
+                  "ua": "січень … грудень",
+                  "collocation": "з великої літери!",
+                  "example": "My birthday is in October.",
+                  "exampleUa": "Мій день народження в жовтні."
+                },
+                {
+                  "en": "the 3rd of May / May 3rd",
+                  "ua": "3 травня (як читати дату)",
+                  "example": "The party is on the 3rd of May.",
+                  "exampleUa": "Вечірка 3 травня."
+                },
+                {
+                  "en": "a fortnight",
+                  "ua": "два тижні",
+                  "example": "We're going away for a fortnight.",
+                  "exampleUa": "Ми їдемо на два тижні.",
+                  "core": true
+                },
+                {
+                  "en": "the beginning / middle / end of",
+                  "ua": "початок / середина / кінець",
+                  "example": "at the end of June",
+                  "exampleUa": "наприкінці червня",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Пори року",
+              "words": [
+                {
+                  "en": "spring / summer / autumn / winter",
+                  "ua": "весна / літо / осінь / зима",
+                  "example": "Spring is my favourite season.",
+                  "exampleUa": "Весна — моя улюблена пора року.",
+                  "core": true
+                },
+                {
+                  "en": "the days are getting longer / shorter",
+                  "ua": "дні довшають / коротшають",
+                  "example": "In autumn the days get shorter.",
+                  "exampleUa": "Восени дні коротшають.",
+                  "core": true
+                },
+                {
+                  "en": "a heatwave / a cold spell",
+                  "ua": "спека / похолодання",
+                  "example": "There was a heatwave in July.",
+                  "exampleUa": "У липні була спека."
+                }
+              ]
+            },
+            {
+              "title": "Робочий тиждень",
+              "words": [
+                {
+                  "en": "a day off",
+                  "ua": "вихідний (день)",
+                  "example": "Tomorrow is my day off.",
+                  "exampleUa": "Завтра в мене вихідний.",
+                  "core": true
+                },
+                {
+                  "en": "full-time / part-time",
+                  "ua": "повний / неповний робочий день",
+                  "example": "She works part-time.",
+                  "exampleUa": "Вона працює неповний день.",
+                  "core": true
+                },
+                {
+                  "en": "a four-day week",
+                  "ua": "чотириденний тиждень",
+                  "example": "Some companies have a four-day week.",
+                  "exampleUa": "У деяких компаніях чотириденний тиждень."
+                },
+                {
+                  "en": "shift",
+                  "ua": "зміна",
+                  "example": "I work the night shift.",
+                  "exampleUa": "Я працюю в нічну зміну.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "What's the date today?",
+                  "ua": "Яке сьогодні число?",
+                  "example": "— What's the date today? — It's the fifth.",
+                  "exampleUa": "— Яке сьогодні число? — П'яте.",
+                  "core": true
+                },
+                {
+                  "en": "I can't wait until…",
+                  "ua": "Не можу дочекатися…",
+                  "example": "I can't wait until summer!",
+                  "exampleUa": "Не можу дочекатися літа!",
+                  "core": true
+                },
+                {
+                  "en": "Lucky you!",
+                  "ua": "Щасливчик!",
+                  "example": "— I have Fridays off. — Lucky you!",
+                  "exampleUa": "— У мене вільні п'ятниці. — Щасливчик!"
+                },
+                {
+                  "en": "Time flies!",
+                  "ua": "Час летить!",
+                  "example": "It's December already. Time flies!",
+                  "exampleUa": "Вже грудень. Час летить!",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I worked on Saturday, so I've got a day ___ on Monday.",
+                "answers": [
+                  "off"
+                ]
+              },
+              {
+                "text": "Today is Tuesday, so the day after ___ is Thursday.",
+                "answers": [
+                  "tomorrow"
+                ]
+              },
+              {
+                "text": "They were in Italy for a ___, from the 1st to the 14th.",
+                "answers": [
+                  "fortnight"
+                ]
+              },
+              {
+                "text": "I can't believe she's ten already! Time ___!",
+                "answers": [
+                  "flies"
+                ]
+              },
+              {
+                "text": "She works ___-time, only three days a week.",
+                "answers": [
+                  "part"
+                ]
+              },
+              {
+                "text": "At the ___ of the month I'm always rich, and at the end I'm poor. (на початку)",
+                "answers": [
+                  "beginning"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Дні й дати",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Two weeks = a ___.",
+                "options": [
+                  "fortnight",
+                  "fortweek",
+                  "double week"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Saturday and Sunday are the ___.",
+                "options": [
+                  "weekend",
+                  "weekdays",
+                  "days off week"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She works ___ — only 20 hours a week.",
+                "options": [
+                  "part-time",
+                  "full-time",
+                  "shift"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Пори року й робота",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "day off",
+                "right": "вихідний"
+              },
+              {
+                "left": "shift",
+                "right": "зміна"
+              },
+              {
+                "left": "heatwave",
+                "right": "спека"
+              },
+              {
+                "left": "weekday",
+                "right": "будній день"
+              },
+              {
+                "left": "the end of June",
+                "right": "кінець червня"
+              },
+              {
+                "left": "Time flies!",
+                "right": "Час летить!"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "What's the ___ today? — It's the fifth.",
+                "answers": [
+                  "date"
+                ]
+              },
+              {
+                "text": "I can't ___ until summer!",
+                "answers": [
+                  "wait"
+                ]
+              },
+              {
+                "text": "— I have Fridays off. — ___ you!",
+                "answers": [
+                  "Lucky"
+                ]
+              },
+              {
+                "text": "In autumn the days get ___.",
+                "answers": [
+                  "shorter"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Завтра в мене вихідний.",
+                "answers": [
+                  "Tomorrow is my day off.",
+                  "I have a day off tomorrow.",
+                  "Tomorrow's my day off."
+                ]
+              },
+              {
+                "ua": "Яке сьогодні число?",
+                "answers": [
+                  "What's the date today?",
+                  "What is the date today?"
+                ]
+              },
+              {
+                "ua": "Ми їдемо післязавтра.",
+                "answers": [
+                  "We're leaving the day after tomorrow.",
+                  "We are leaving the day after tomorrow."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твій рік",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: яка твоя улюблена пора року й місяць, який день тижня найважчий, що ти робиш у вихідні.",
+            "target": "Days, months, seasons; since/for.",
+            "count": 4,
+            "examples": [
+              "My favourite season is spring.",
+              "Monday is my busiest day."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Мій тиждень і пора року",
+          "task": "Розкажи про свій робочий тиждень (from … to, until), як довго ти щось робиш (for, since) і про свою улюблену пору року.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What are your working hours?",
+            "How long have you lived where you live now?",
+            "How long have you studied English?",
+            "What's your favourite season and why?",
+            "What do you do on your day off?"
+          ],
+          "useGrammar": [
+            "from…to / until / since / for"
+          ],
+          "useWords": [
+            "weekday",
+            "day off",
+            "fortnight",
+            "I can't wait until…"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my working week and my favourite season.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What are your working hours? How long have you lived where you live now? How long have you studied English? What's your favourite season and why? What do you do on your day off?\n- Encourage me to use: from…to / until / since / for, and the words: weekday, day off, fortnight, I can't wait until….\n- Also try to make me use these phrases: What's the date today? | I can't wait until… | Lucky you! | Time flies!\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (from…to / until / since / for)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Нова робота Павла: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Скільки днів на тиждень працює Павло?",
+          "textId": "workweek",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "How long has Pavlo worked at the new job?",
+                "options": [
+                  "three days",
+                  "three weeks",
+                  "three months"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What are his working hours?",
+                "options": [
+                  "8 to 4",
+                  "9 to 5",
+                  "8 to 6"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What does he do on Fridays?",
+                "options": [
+                  "works",
+                  "studies Swedish",
+                  "goes cycling"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "When does the course finish?",
+                "options": [
+                  "in September",
+                  "in June",
+                  "in December"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What's Ania's favourite season?",
+                "options": [
+                  "spring",
+                  "summer",
+                  "autumn"
+                ],
+                "answer": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди from, until, since, for.",
+          "textId": "workweek",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "I've worked there for three weeks."
+            },
+            {
+              "text": "I work from Monday to Thursday."
+            },
+            {
+              "text": "I've been in the course since September."
+            },
+            {
+              "text": "I can't wait until spring."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "дні, місяці, пори року"
+          ]
+        }
+      ]
+    }
+  ]
+}

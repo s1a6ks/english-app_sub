@@ -1,0 +1,2189 @@
+{
+  "id": "A2-G07",
+  "schemaVersion": 1,
+  "title": "all, both, much, few",
+  "goal": "Слова кількості й частки.",
+  "minutes": 70,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u31",
+      "kind": "grammar",
+      "title": "every / all",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "every + однина",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**every** — кожен, усі (з одного боку на всіх). Стоїть з **одниною** іменника, і дієслово теж в **однині**."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**Every** student **has** a laptop.",
+                  "ua": "Кожен студент має ноутбук."
+                },
+                {
+                  "en": "I go to the gym **every** day.",
+                  "ua": "Я ходжу в спортзал щодня."
+                },
+                {
+                  "en": "**Every** room in the hotel **has** a balcony.",
+                  "ua": "У кожному номері готелю є балкон."
+                },
+                {
+                  "en": "She calls her mum **every** evening.",
+                  "ua": "Вона щовечора дзвонить мамі."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "~~every days~~, ~~every students~~ ✗ — після every **тільки однина**: every day, every student."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 80"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "every day чи all day",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Дуже часта плутанина. Різниця принципова:\n\n**every day** — **щодня**, кожного дня (як часто?)\n\n**all day** — **увесь день**, цілий день (як довго?)"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "every — як часто",
+                "all — як довго"
+              ],
+              "rows": [
+                [
+                  "**every day** — щодня",
+                  "**all day** — увесь день"
+                ],
+                [
+                  "**every morning** — щоранку",
+                  "**all morning** — увесь ранок"
+                ],
+                [
+                  "**every week** — щотижня",
+                  "**all week** — увесь тиждень"
+                ],
+                [
+                  "**every summer** — щоліта",
+                  "**all summer** — усе літо"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I work **every day**.",
+                  "ua": "Я працюю щодня."
+                },
+                {
+                  "en": "I worked **all day** yesterday.",
+                  "ua": "Учора я працював увесь день."
+                },
+                {
+                  "en": "It rained **all week**.",
+                  "ua": "Увесь тиждень ішов дощ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "everybody, everything, everywhere",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Слово",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**everybody / everyone**",
+                  "усі (люди)",
+                  "**Everybody** likes her."
+                ],
+                [
+                  "**everything**",
+                  "усе",
+                  "**Everything is** OK."
+                ],
+                [
+                  "**everywhere**",
+                  "скрізь, усюди",
+                  "I looked **everywhere**."
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "Ці слова теж з **одниною**: Everybody **is** here. Everything **was** great."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Is **everyone** ready?",
+                  "ua": "Усі готові?"
+                },
+                {
+                  "en": "Thanks for **everything**!",
+                  "ua": "Дякую за все!"
+                },
+                {
+                  "en": "There are dogs **everywhere** in this town.",
+                  "ua": "У цьому місті собаки всюди."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**all** самостійно в значенні «усе» звучить книжно. У розмові — **everything**: I lost **everything** (не ~~I lost all~~). Але **all** = «єдине, що»: **All** I want is sleep."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I go to work every days.",
+                  "right": "I go to work **every day**.",
+                  "why": "every + однина."
+                },
+                {
+                  "wrong": "Everybody are happy.",
+                  "right": "Everybody **is** happy.",
+                  "why": "Однина."
+                },
+                {
+                  "wrong": "I worked every day yesterday.",
+                  "right": "I worked **all day** yesterday.",
+                  "why": "Тривалість — all day."
+                },
+                {
+                  "wrong": "All is OK.",
+                  "right": "**Everything** is OK.",
+                  "why": "У розмові — everything."
+                },
+                {
+                  "wrong": "Every students have a book.",
+                  "right": "Every **student has** a book.",
+                  "why": "Однина."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**every + однина**: every day, every student — дієслово в однині",
+                "**every day** — щодня; **all day** — увесь день",
+                "everybody / everything / everywhere — **однина**: Everybody is…",
+                "«усе» в розмові — **everything**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "every чи all",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I walk my dog ___ morning.",
+                "options": [
+                  "every",
+                  "all"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My cats sleep ___ day.",
+                "options": [
+                  "all",
+                  "every"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ student has a laptop.",
+                "options": [
+                  "Every",
+                  "All"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Everybody ___ here. Let's start.",
+                "options": [
+                  "is",
+                  "are"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It rained ___ week. We stayed at home.",
+                "options": [
+                  "all",
+                  "every"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Thanks for ___!",
+                "options": [
+                  "everything",
+                  "all"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I go to the gym every ___.",
+                "options": [
+                  "day",
+                  "days"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Собака Макс",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "We got Max two years ago, and ___ day since then has been fun.",
+                "answers": [
+                  "every"
+                ]
+              },
+              {
+                "text": "He used to bark ___ night, but now he sleeps well. (усю ніч)",
+                "answers": [
+                  "all"
+                ]
+              },
+              {
+                "text": "He eats ___ he finds: socks, books, even my homework. (все)",
+                "answers": [
+                  "everything"
+                ]
+              },
+              {
+                "text": "___ in our street knows him. (усі люди)",
+                "answers": [
+                  "Everybody",
+                  "Everyone"
+                ]
+              },
+              {
+                "text": "We've looked ___ for a good hotel that takes dogs. (скрізь)",
+                "answers": [
+                  "everywhere"
+                ]
+              },
+              {
+                "text": "___ the hotels we called said no!",
+                "answers": [
+                  "All"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Every dogs need to be outside at least once a day.",
+                "answers": [
+                  "Every dog needs to be outside at least once a day."
+                ],
+                "explain": "every + однина"
+              },
+              {
+                "wrong": "I've lived here all my life, and all is different now.",
+                "answers": [
+                  "I've lived here all my life, and everything is different now."
+                ],
+                "explain": "«все» — everything"
+              },
+              {
+                "wrong": "Everybody were waiting for us when we arrived.",
+                "answers": [
+                  "Everybody was waiting for us when we arrived."
+                ],
+                "explain": "однина — was"
+              },
+              {
+                "wrong": "We were at the beach every day. We came home at nine in the evening. (увесь день)",
+                "answers": [
+                  "We were at the beach all day. We came home at nine in the evening."
+                ],
+                "explain": "увесь день — all day"
+              },
+              {
+                "wrong": "All student in my group has passed the exam.",
+                "answers": [
+                  "All the students in my group have passed the exam.",
+                  "Every student in my group has passed the exam.",
+                  "All students in my group have passed the exam."
+                ],
+                "explain": "all + множина"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Кожного разу, коли я йду повз цей будинок, собака гавкає.",
+                "answers": [
+                  "Every time I walk past this house, the dog barks.",
+                  "Every time I go past this house, the dog barks."
+                ]
+              },
+              {
+                "ua": "Усі були вдома, бо весь день ішов дощ.",
+                "answers": [
+                  "Everyone was at home because it rained all day.",
+                  "Everybody was at home because it was raining all day."
+                ]
+              },
+              {
+                "ua": "Якщо все буде добре, ми візьмемо кошеня навесні.",
+                "answers": [
+                  "If everything goes well, we'll get a kitten in spring.",
+                  "If everything is OK, we'll get a kitten in spring.",
+                  "If everything is fine, we'll take a kitten in the spring."
+                ]
+              },
+              {
+                "ua": "Вона знає все про тварин.",
+                "answers": [
+                  "She knows everything about animals."
+                ]
+              },
+              {
+                "ua": "Ми годуємо їх двічі на день, щоранку й щовечора.",
+                "answers": [
+                  "We feed them twice a day, every morning and every evening."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Тварини й ти",
+          "exercise": {
+            "kind": "free",
+            "instruction": "every і all.",
+            "task": "Напиши 4 речення про тварин у твоєму житті з every і all: every day, all day, everybody in my family…",
+            "target": "every + singular; every day vs all day; everybody is.",
+            "count": 4,
+            "examples": [
+              "I feed my cat every morning.",
+              "My dog sleeps all afternoon."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u32",
+      "kind": "grammar",
+      "title": "most",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Скільки з усіх: шкала",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Ці слова показують **частку**: яка частина людей чи речей."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Слово",
+                "Частка",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**all**",
+                  "100%, усі",
+                  "**All** children like ice cream."
+                ],
+                [
+                  "**most**",
+                  "більшість",
+                  "**Most** people have a phone."
+                ],
+                [
+                  "**some**",
+                  "деякі",
+                  "**Some** people don't eat meat."
+                ],
+                [
+                  "**any**",
+                  "будь-які / жодні (у запереченні)",
+                  "I don't like **any** horror films."
+                ],
+                [
+                  "**no / none**",
+                  "0%, жоден",
+                  "**No** tourists come here in winter."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Тут **most** — без the! ~~The most people~~ ✗ → **Most** people. (The most — це найвищий ступінь: the most beautiful.)"
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 81"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Загалом чи з конкретної групи",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Є два варіанти:\n\n**Загалом** — просто + іменник: **Most people** like music. (люди взагалі)\n\n**З конкретної групи** — **of + the / my / these…**: **Most of my friends** live in Kyiv. (з моїх друзів)"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Загалом",
+                "З конкретної групи"
+              ],
+              "rows": [
+                [
+                  "**All** cats like fish.",
+                  "**All of** my cats are black."
+                ],
+                [
+                  "**Most** tourists visit the castle.",
+                  "**Most of the** tourists were German."
+                ],
+                [
+                  "**Some** people are rude.",
+                  "**Some of** my colleagues are rude."
+                ],
+                [
+                  "**No** shops are open.",
+                  "**None of the** shops are open."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**of** обов'язкове перед **the / my / these / us / them**: most **of** the people, some **of** us, none **of** them. А без них — **без of**: most people."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "all of / none of + займенники",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "З займенниками",
+                "Значення"
+              ],
+              "rows": [
+                [
+                  "**all of us / you / them**",
+                  "усі ми / ви / вони"
+                ],
+                [
+                  "**most of us**",
+                  "більшість із нас"
+                ],
+                [
+                  "**some of them**",
+                  "деякі з них"
+                ],
+                [
+                  "**none of them**",
+                  "жоден із них"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**All of us** went to the party.",
+                  "ua": "Ми всі пішли на вечірку."
+                },
+                {
+                  "en": "**Most of my friends** speak English.",
+                  "ua": "Більшість моїх друзів говорить англійською."
+                },
+                {
+                  "en": "**Some of the** hotels were full.",
+                  "ua": "Деякі з готелів були заповнені."
+                },
+                {
+                  "en": "**None of them** called me.",
+                  "ua": "Жоден із них мені не подзвонив."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "The most people like travelling.",
+                  "right": "**Most** people like travelling.",
+                  "why": "Без the."
+                },
+                {
+                  "wrong": "Most of people speak English.",
+                  "right": "**Most** people / **Most of the** people…",
+                  "why": "of — тільки перед the / my."
+                },
+                {
+                  "wrong": "All my friends of…",
+                  "right": "**All (of) my** friends…",
+                  "why": "all my = all of my."
+                },
+                {
+                  "wrong": "None of the shops weren't open.",
+                  "right": "None of the shops **were** open.",
+                  "why": "none вже заперечення."
+                },
+                {
+                  "wrong": "Some people of my class…",
+                  "right": "**Some of the** people in my class…",
+                  "why": "some of the."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "all → most → some → none: шкала частки",
+                "Загалом: **most people**, **some tourists**",
+                "З групи: **most of the / my / these…**",
+                "**most** без the!",
+                "all of us, some of them, none of them"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "all / most / some / none",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "___ people in my country have a mobile phone.",
+                "options": [
+                  "Most",
+                  "The most",
+                  "Most of"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ my friends live in Kyiv.",
+                "options": [
+                  "Most of",
+                  "Most",
+                  "The most of"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ of the hostels were expensive. They were all cheap.",
+                "options": [
+                  "None",
+                  "No",
+                  "Any"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ of us went to the museum.",
+                "options": [
+                  "All",
+                  "Every"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ of the trains were late, but most were on time.",
+                "options": [
+                  "Some",
+                  "None",
+                  "Every"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I liked ___ the cities we visited.",
+                "options": [
+                  "all",
+                  "every"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ tourists visit the castle.",
+                "options": [
+                  "Most",
+                  "Most of"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Групова поїздка",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "There were thirty of us, and ___ of us had never flown before. (більшість)",
+                "answers": [
+                  "most"
+                ]
+              },
+              {
+                "text": "___ the passengers were asleep when the pilot spoke. (усі)",
+                "answers": [
+                  "All"
+                ]
+              },
+              {
+                "text": "None of ___ understood what he had said. (ми)",
+                "answers": [
+                  "us"
+                ]
+              },
+              {
+                "text": "Some ___ the bags didn't arrive with us.",
+                "answers": [
+                  "of"
+                ]
+              },
+              {
+                "text": "___ people get angry in situations like this, but our guide was laughing. (більшість людей взагалі)",
+                "answers": [
+                  "Most"
+                ]
+              },
+              {
+                "text": "By the evening we had found all of ___. (вони)",
+                "answers": [
+                  "them"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Most of people here speak English.",
+                "answers": [
+                  "Most people here speak English."
+                ],
+                "explain": "взагалі — most без of"
+              },
+              {
+                "wrong": "The most of the shops were closed when we arrived.",
+                "answers": [
+                  "Most of the shops were closed when we arrived."
+                ],
+                "explain": "без the перед most"
+              },
+              {
+                "wrong": "None of my friends doesn't drive.",
+                "answers": [
+                  "None of my friends drive.",
+                  "None of my friends drives."
+                ],
+                "explain": "одне заперечення"
+              },
+              {
+                "wrong": "I've read some of this books, but not all of them.",
+                "answers": [
+                  "I've read some of these books, but not all of them."
+                ],
+                "explain": "множина — these"
+              },
+              {
+                "wrong": "All of we were tired after the journey.",
+                "answers": [
+                  "All of us were tired after the journey.",
+                  "We were all tired after the journey."
+                ],
+                "explain": "after of — us"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Більшість моїх колег їздять на роботу велосипедом.",
+                "answers": [
+                  "Most of my colleagues cycle to work.",
+                  "Most of my colleagues go to work by bike.",
+                  "Most of my colleagues ride a bike to work."
+                ]
+              },
+              {
+                "ua": "Деякі з наших рейсів скасували через туман. (пасив)",
+                "answers": [
+                  "Some of our flights were cancelled because of the fog.",
+                  "Some of our flights were cancelled because of fog."
+                ]
+              },
+              {
+                "ua": "Ніхто з них не помітив, що потяг уже рушив.",
+                "answers": [
+                  "None of them noticed that the train had already left.",
+                  "None of them noticed that the train had left."
+                ]
+              },
+              {
+                "ua": "Усі гроші, які я взяв, уже закінчилися.",
+                "answers": [
+                  "All the money I took has gone.",
+                  "All the money I brought is gone.",
+                  "All of the money I took is already gone."
+                ]
+              },
+              {
+                "ua": "Більшість людей не люблять чекати.",
+                "answers": [
+                  "Most people don't like waiting.",
+                  "Most people don't like to wait.",
+                  "Most people hate waiting."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Люди в моїй країні",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Звички людей.",
+            "task": "Напиши 4 речення про звички людей у твоїй країні: Most people…, Some people…, None of my friends…, All of us…",
+            "target": "all / most / some / none (of).",
+            "count": 4,
+            "examples": [
+              "Most people in Ukraine drink tea.",
+              "Some of my friends travel a lot."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u33",
+      "kind": "grammar",
+      "title": "both",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Коли їх саме двоє",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Ці слова говорять **тільки про двох** — двох людей, два місця, дві речі."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Слово",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**both**",
+                  "обидва, і той, і той",
+                  "**Both** restaurants are good."
+                ],
+                [
+                  "**either**",
+                  "будь-який з двох, той чи той",
+                  "You can take **either** bus."
+                ],
+                [
+                  "**neither**",
+                  "жоден з двох, ні той, ні той",
+                  "**Neither** restaurant is open."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**Both** my parents are teachers.",
+                  "ua": "Обоє моїх батьків — вчителі."
+                },
+                {
+                  "en": "— Tea or coffee? — **Either**. I don't mind.",
+                  "ua": "— Чай чи кава? — Будь-що. Мені все одно."
+                },
+                {
+                  "en": "— London or Paris? — **Neither**. I prefer Rome.",
+                  "ua": "— Лондон чи Париж? — Ні те, ні інше. Мені більше Рим."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Якщо їх **більше двох** — інші слова: **all** (усі), **any** (будь-який), **none** (жоден)."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 82"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Граматика: однина чи множина",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Слово",
+                "Іменник",
+                "Дієслово",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**both**",
+                  "множина",
+                  "множина",
+                  "**Both** cities **are** beautiful."
+                ],
+                [
+                  "**either**",
+                  "однина",
+                  "однина",
+                  "**Either** day **is** fine."
+                ],
+                [
+                  "**neither**",
+                  "однина",
+                  "однина",
+                  "**Neither** hotel **was** cheap."
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "З **the / my / these** і займенниками — через **of**:"
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**Both of** my brothers live in Lviv.",
+                  "ua": "Обидва мої брати живуть у Львові."
+                },
+                {
+                  "en": "**Neither of** them speaks English.",
+                  "ua": "Жоден із них не говорить англійською."
+                },
+                {
+                  "en": "You can use **either of** these rooms.",
+                  "ua": "Можеш скористатися будь-якою з цих кімнат."
+                },
+                {
+                  "en": "**Both of us** were tired.",
+                  "ua": "Ми обоє були втомлені."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "both … and / either … or / neither … nor",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Схема",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**both A and B**",
+                  "і A, і B",
+                  "**Both** Anna **and** Tom are coming."
+                ],
+                [
+                  "**either A or B**",
+                  "або A, або B",
+                  "We can go **either** today **or** tomorrow."
+                ],
+                [
+                  "**neither A nor B**",
+                  "ні A, ні B",
+                  "**Neither** my wife **nor** I like jazz."
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "**neither** — вже заперечення. Тому дієслово **без not**: Neither of them **came** (не ~~didn't come~~). Якщо хочеш з not — **not … either**: I **didn't** like **either** of them."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I like **both** of them.",
+                  "ua": "Мені подобаються обидва."
+                },
+                {
+                  "en": "I **don't** like **either** of them.",
+                  "ua": "Мені не подобається жоден. (= I like neither.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "Both restaurant is good.",
+                  "right": "Both **restaurants are** good.",
+                  "why": "both + множина."
+                },
+                {
+                  "wrong": "Neither of them didn't come.",
+                  "right": "Neither of them **came**.",
+                  "why": "Одне заперечення."
+                },
+                {
+                  "wrong": "Neither cities are cheap.",
+                  "right": "Neither **city is** cheap.",
+                  "why": "neither + однина."
+                },
+                {
+                  "wrong": "Both of cities are nice.",
+                  "right": "Both **(of the)** cities are nice.",
+                  "why": "of — тільки перед the/my."
+                },
+                {
+                  "wrong": "Either Tom and Anna can help.",
+                  "right": "Either Tom **or** Anna can help.",
+                  "why": "either … or."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Тільки про **двох**",
+                "**both** — обидва (+ множина); **either** — будь-який з двох; **neither** — жоден (+ однина)",
+                "both of / either of / neither of + the / my / them",
+                "both … **and**, either … **or**, neither … **nor**",
+                "neither — без not"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "both, either чи neither",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "I tried tea with milk and without. I like ___.",
+                "options": [
+                  "both",
+                  "either",
+                  "neither"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— Tea or coffee? — ___. I don't mind.",
+                "options": [
+                  "Either",
+                  "Both",
+                  "Neither"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— London or Paris? — ___. I prefer Rome.",
+                "options": [
+                  "Neither",
+                  "Either",
+                  "Both"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ my parents are teachers.",
+                "options": [
+                  "Both",
+                  "Either",
+                  "Neither"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Neither of them ___ English.",
+                "options": [
+                  "speaks",
+                  "doesn't speak"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Both cities ___ beautiful.",
+                "options": [
+                  "are",
+                  "is"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We can go ___ today or tomorrow.",
+                "options": [
+                  "either",
+                  "neither",
+                  "both"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Два варіанти",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "We looked at two flats, but ___ of them had a balcony. (жодна з двох)",
+                "answers": [
+                  "neither"
+                ]
+              },
+              {
+                "text": "___ of them were too small for us. (обидві)",
+                "answers": [
+                  "Both"
+                ]
+              },
+              {
+                "text": "The agent said we could take ___ of them today. (будь-яку з двох)",
+                "answers": [
+                  "either"
+                ]
+              },
+              {
+                "text": "My husband and I ___ work from home, so we need two rooms. (обоє)",
+                "answers": [
+                  "both"
+                ]
+              },
+              {
+                "text": "We've seen two more since then. ___ one was cheap either. (жодна)",
+                "answers": [
+                  "Neither"
+                ]
+              },
+              {
+                "text": "I hope that one of these two will be ___ quiet and light. (і…, і…)",
+                "answers": [
+                  "both"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Both my brother is taller than me.",
+                "answers": [
+                  "Both my brothers are taller than me."
+                ],
+                "explain": "both + множина"
+              },
+              {
+                "wrong": "I called him twice, but he didn't answer neither time.",
+                "answers": [
+                  "I called him twice, but he didn't answer either time."
+                ],
+                "explain": "одне заперечення — either"
+              },
+              {
+                "wrong": "Neither of the films weren't in English.",
+                "answers": [
+                  "Neither of the films was in English.",
+                  "Neither of the films were in English."
+                ],
+                "explain": "neither вже заперечує"
+              },
+              {
+                "wrong": "You can pay in cash or by card. Both is fine. (одне з двох)",
+                "answers": [
+                  "You can pay in cash or by card. Either is fine."
+                ],
+                "explain": "будь-який із двох — either"
+              },
+              {
+                "wrong": "Both of they had already been to Scotland.",
+                "answers": [
+                  "Both of them had already been to Scotland.",
+                  "They had both already been to Scotland."
+                ],
+                "explain": "of them"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Обидва мої дідусі були вчителями.",
+                "answers": [
+                  "Both my grandfathers were teachers.",
+                  "Both of my grandfathers were teachers."
+                ]
+              },
+              {
+                "ua": "Ми можемо поїхати в суботу або в неділю. Обидва дні підходять. (будь-який)",
+                "answers": [
+                  "We can go on Saturday or Sunday. Either day is fine.",
+                  "We can go on Saturday or on Sunday. Either is fine."
+                ]
+              },
+              {
+                "ua": "Жоден із нас двох не вміє плавати.",
+                "answers": [
+                  "Neither of us can swim."
+                ]
+              },
+              {
+                "ua": "Він говорить і шведською, і англійською.",
+                "answers": [
+                  "He speaks both Swedish and English."
+                ]
+              },
+              {
+                "ua": "Вона подзвонила обом сестрам, але жодна не відповіла.",
+                "answers": [
+                  "She called both her sisters, but neither answered.",
+                  "She called both sisters, but neither of them answered.",
+                  "She called both of her sisters, but neither of them answered."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Порівняй два місця",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Два міста.",
+            "task": "Порівняй два міста чи країни (4 речення): що спільного (both…), чого немає в жодному (neither…), що можна обрати (either…).",
+            "target": "both / either / neither for two things.",
+            "count": 4,
+            "examples": [
+              "Both Lviv and Krakow have beautiful old towns.",
+              "Neither city is very expensive."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u34",
+      "kind": "grammar",
+      "title": "much",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "much чи many",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**much** і **many** — «багато». Вибір залежить від іменника:\n\n**many** — зі **злічуваними** в множині: many people, many cars.\n\n**much** — з **незлічуваними**: much money, much time."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "many + множина",
+                "much + незлічуване"
+              ],
+              "rows": [
+                [
+                  "**many** friends",
+                  "**much** money"
+                ],
+                [
+                  "**many** cars",
+                  "**much** traffic"
+                ],
+                [
+                  "**many** problems",
+                  "**much** crime"
+                ],
+                [
+                  "**many** tourists",
+                  "**much** time"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**How many** people live in your town?",
+                  "ua": "Скільки людей живе у твоєму місті?"
+                },
+                {
+                  "en": "**How much** is it?",
+                  "ua": "Скільки це коштує?"
+                },
+                {
+                  "en": "**How much** time do we have?",
+                  "ua": "Скільки в нас часу?"
+                },
+                {
+                  "en": "There aren't **many** shops here.",
+                  "ua": "Тут небагато магазинів."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 83"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "a lot of — універсальне",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**a lot of / lots of** — «багато» і зі злічуваними, і з незлічуваними. У розмові в **ствердних** реченнях це найприродніший варіант."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Тип речення",
+                "Природно",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**ствердження** (+)",
+                  "**a lot of**",
+                  "We have **a lot of** time. There are **a lot of** tourists."
+                ],
+                [
+                  "**заперечення** (–)",
+                  "**much / many** (або a lot of)",
+                  "We **don't** have **much** time. There **aren't many** tourists."
+                ],
+                [
+                  "**запитання** (?)",
+                  "**much / many**",
+                  "Do you have **much** time? Are there **many** tourists?"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "~~We have much time.~~ звучить книжно. Кажи **We have a lot of time.** А в запереченні — **not much**: We don't have much time."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Без іменника і з дієсловом",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Як",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**a lot** (без of!) — без іменника",
+                  "— Do you have any friends there? — Yes, **a lot**."
+                ],
+                [
+                  "**a lot** після дієслова = багато, часто",
+                  "She talks **a lot**. I travel **a lot**."
+                ],
+                [
+                  "**not much** після дієслова",
+                  "I **don't** eat **much**. He **doesn't** go out **much**."
+                ],
+                [
+                  "**so much / too many**",
+                  "Thank you **so much**! There are **too many** cars."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I like her **a lot**.",
+                  "ua": "Вона мені дуже подобається."
+                },
+                {
+                  "en": "We walked **a lot** in Rome.",
+                  "ua": "У Римі ми багато ходили пішки."
+                },
+                {
+                  "en": "I don't sleep **much**.",
+                  "ua": "Я мало сплю."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "How much people…?",
+                  "right": "How **many** people…?",
+                  "why": "people — злічуване."
+                },
+                {
+                  "wrong": "There are much cars.",
+                  "right": "There are **a lot of** cars.",
+                  "why": "cars — множина; у ствердженні — a lot of."
+                },
+                {
+                  "wrong": "I don't have many money.",
+                  "right": "I don't have **much** money.",
+                  "why": "money — незлічуване."
+                },
+                {
+                  "wrong": "She talks a lot of.",
+                  "right": "She talks **a lot**.",
+                  "why": "Без іменника — без of."
+                },
+                {
+                  "wrong": "How many costs it?",
+                  "right": "How **much** is it?",
+                  "why": "Ціна — How much."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**many** + множина; **much** + незлічуване",
+                "How **many** people? How **much** money / time? How **much** is it?",
+                "Ствердження — **a lot of**; заперечення й запитання — **much / many**",
+                "Без іменника: **a lot** (без of); I don't … **much**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "much, many чи a lot of",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "How ___ people live in your town?",
+                "options": [
+                  "many",
+                  "much"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There isn't ___ crime here.",
+                "options": [
+                  "much",
+                  "many"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We have ___ time. Let's have a coffee.",
+                "options": [
+                  "a lot of",
+                  "much"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How ___ is this jacket?",
+                "options": [
+                  "much",
+                  "many"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There aren't ___ police officers at night.",
+                "options": [
+                  "many",
+                  "much"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She talks ___.",
+                "options": [
+                  "a lot",
+                  "a lot of",
+                  "much of"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Do you have ___ homework?",
+                "options": [
+                  "much",
+                  "many"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Крадіжка в поїзді",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "There weren't ___ people on the train that night.",
+                "answers": [
+                  "many"
+                ]
+              },
+              {
+                "text": "I had ___ of luggage, so I put it by the door. (багато — 2 слова)",
+                "answers": [
+                  "a lot",
+                  "lots"
+                ]
+              },
+              {
+                "text": "I didn't pay ___ attention to the man next to me.",
+                "answers": [
+                  "much"
+                ]
+              },
+              {
+                "text": "How ___ money was in the wallet? About fifty euros.",
+                "answers": [
+                  "much"
+                ]
+              },
+              {
+                "text": "The police asked me how ___ bags I'd had.",
+                "answers": [
+                  "many"
+                ]
+              },
+              {
+                "text": "They've helped me ___, but they haven't found him yet. (дуже — 2 слова)",
+                "answers": [
+                  "a lot"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "There was much noise in the street last night.",
+                "answers": [
+                  "There was a lot of noise in the street last night.",
+                  "There was lots of noise in the street last night."
+                ],
+                "explain": "у ствердженні — a lot of"
+              },
+              {
+                "wrong": "How much times have you been robbed?",
+                "answers": [
+                  "How many times have you been robbed?"
+                ],
+                "explain": "times — злічуване"
+              },
+              {
+                "wrong": "She doesn't earn many money, but she's happy.",
+                "answers": [
+                  "She doesn't earn much money, but she's happy."
+                ],
+                "explain": "money — much"
+              },
+              {
+                "wrong": "I like a lot this city.",
+                "answers": [
+                  "I like this city a lot."
+                ],
+                "explain": "a lot — у кінці"
+              },
+              {
+                "wrong": "We haven't got a lot informations about the thief.",
+                "answers": [
+                  "We haven't got a lot of information about the thief.",
+                  "We haven't got much information about the thief."
+                ],
+                "explain": "a lot of + information"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Тут раніше було багато злочинів, а тепер безпечно.",
+                "answers": [
+                  "There used to be a lot of crime here, but now it's safe.",
+                  "There was a lot of crime here before, but now it's safe."
+                ]
+              },
+              {
+                "ua": "Скільки разів я просив тебе замикати двері?",
+                "answers": [
+                  "How many times have I asked you to lock the door?",
+                  "How many times did I ask you to lock the door?"
+                ]
+              },
+              {
+                "ua": "У нас не так багато часу, тож ходімо.",
+                "answers": [
+                  "We don't have much time, so let's go.",
+                  "We haven't got much time, so let's go."
+                ]
+              },
+              {
+                "ua": "Вона багато подорожувала, коли була молодою.",
+                "answers": [
+                  "She travelled a lot when she was young.",
+                  "She used to travel a lot when she was young."
+                ]
+              },
+              {
+                "ua": "Якщо буде забагато людей, підемо в інше місце.",
+                "answers": [
+                  "If there are too many people, we'll go somewhere else.",
+                  "If there are too many people, we'll go to another place."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твоє місто в числах",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Скільки чого?",
+            "task": "Напиши 4 речення про своє місто з how much / how many / a lot of / not much / not many.",
+            "target": "many + plural, much + uncountable, a lot of in positive sentences.",
+            "count": 4,
+            "examples": [
+              "About a million people live in my city.",
+              "There isn't much crime, but there's a lot of traffic."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u35",
+      "kind": "grammar",
+      "title": "few / little",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "little і few",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**little** і **few** — «мало». Розподіл той самий, що в much / many:\n\n**few** — зі **злічуваними** (множина): few people, few shops.\n\n**little** — з **незлічуваними**: little money, little time."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "few + множина",
+                "little + незлічуване"
+              ],
+              "rows": [
+                [
+                  "**few** friends",
+                  "**little** money"
+                ],
+                [
+                  "**few** shops",
+                  "**little** time"
+                ],
+                [
+                  "**few** tourists",
+                  "**little** traffic"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Порівняй: **many / few** — злічувані; **much / little** — незлічувані. Пари легко запам'ятати: many ↔ few, much ↔ little."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 84"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "a few / a little: позитивне «трохи»",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Тут найважливіше. Слово **a** повністю змінює настрій:\n\n**a few / a little** = **трохи, кілька** — є, і цього **достатньо**. 🙂\n\n**few / little** (без a) = **мало, майже немає** — **недостатньо**. 🙁"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "З a — є трохи 🙂",
+                "Без a — майже немає 🙁"
+              ],
+              "rows": [
+                [
+                  "I have **a few** friends here. (кілька, мені добре)",
+                  "I have **few** friends here. (мало, мені самотньо)"
+                ],
+                [
+                  "We have **a little** time. Let's have a coffee.",
+                  "We have **little** time. Hurry up!"
+                ],
+                [
+                  "**A few** people came. (кілька прийшли)",
+                  "**Few** people came. (майже ніхто)"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Can I ask you **a few** questions?",
+                  "ua": "Можна поставити кілька запитань?"
+                },
+                {
+                  "en": "I speak **a little** Swedish.",
+                  "ua": "Я трохи говорю шведською."
+                },
+                {
+                  "en": "Wait **a few** minutes.",
+                  "ua": "Зачекай кілька хвилин."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Як говорять у розмові",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**few / little** без a звучать книжно. У розмові «мало» частіше кажуть через **not many / not much**:"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Книжно",
+                "Розмовно"
+              ],
+              "rows": [
+                [
+                  "There are **few** shops.",
+                  "There **aren't many** shops."
+                ],
+                [
+                  "I have **little** money.",
+                  "I **don't have much** money."
+                ],
+                [
+                  "**Few** people know it.",
+                  "**Not many** people know it."
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "А **a few / a little** — дуже розмовні, вживай сміливо. Також **very few / very little** — дуже мало:"
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "**Very few** tourists come here in winter.",
+                  "ua": "Взимку сюди приїжджає дуже мало туристів."
+                },
+                {
+                  "en": "There's **very little** crime in my town.",
+                  "ua": "У моєму місті дуже мало злочинів."
+                },
+                {
+                  "en": "I only need **a little** sugar.",
+                  "ua": "Мені треба лише трохи цукру."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I have a little friends.",
+                  "right": "I have **a few** friends.",
+                  "why": "friends — злічуване."
+                },
+                {
+                  "wrong": "There is a few milk.",
+                  "right": "There is **a little** milk.",
+                  "why": "milk — незлічуване."
+                },
+                {
+                  "wrong": "I speak few English.",
+                  "right": "I speak **a little** English.",
+                  "why": "Незлічуване + позитивне «трохи»."
+                },
+                {
+                  "wrong": "Few people came, it was great!",
+                  "right": "**A few** people came, it was great!",
+                  "why": "Позитивно — з a."
+                },
+                {
+                  "wrong": "We have a few time.",
+                  "right": "We have **a little** time.",
+                  "why": "time — незлічуване."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**few** + множина; **little** + незлічуване",
+                "**a few / a little** — трохи, достатньо 🙂",
+                "**few / little** — мало, недостатньо 🙁",
+                "У розмові «мало»: **not many / not much**",
+                "very few / very little — дуже мало"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "a few, a little, few, little",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I have ___ friends here. I'm happy.",
+                "options": [
+                  "a few",
+                  "a little"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can I have ___ milk in my tea?",
+                "options": [
+                  "a little",
+                  "a few"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There are ___ green spaces in the centre. It's a problem.",
+                "options": [
+                  "very few",
+                  "a few"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I speak ___ Swedish — enough for the shop.",
+                "options": [
+                  "a little",
+                  "a few",
+                  "few"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "There's ___ parking in the centre. You can never find a place.",
+                "options": [
+                  "very little",
+                  "a little"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Wait ___ minutes, please.",
+                "options": [
+                  "a few",
+                  "a little"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ people came, so the party was boring.",
+                "options": [
+                  "Few",
+                  "A few"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Наш район",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "When we moved here, there were very ___ shops. (мало)",
+                "answers": [
+                  "few"
+                ]
+              },
+              {
+                "text": "We had ___ furniture and slept on the floor. (мало)",
+                "answers": [
+                  "little"
+                ]
+              },
+              {
+                "text": "Luckily, we had ___ friends nearby who helped us. (кілька — 2 слова)",
+                "answers": [
+                  "a few"
+                ]
+              },
+              {
+                "text": "In the last ___ years a lot has changed. (кілька)",
+                "answers": [
+                  "few"
+                ]
+              },
+              {
+                "text": "Now there's ___ traffic at night, so it's quiet. (мало)",
+                "answers": [
+                  "little"
+                ]
+              },
+              {
+                "text": "If you have ___ time, I'll show you the new park. (трохи — 2 слова)",
+                "answers": [
+                  "a little"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "I speak little Swedish, so I can order a coffee. (трохи вмію)",
+                "answers": [
+                  "I speak a little Swedish, so I can order a coffee."
+                ],
+                "explain": "трохи — a little"
+              },
+              {
+                "wrong": "We've got a few time before the bus comes.",
+                "answers": [
+                  "We've got a little time before the bus comes."
+                ],
+                "explain": "time — a little"
+              },
+              {
+                "wrong": "Few of friends came to see me off, and I was happy.",
+                "answers": [
+                  "A few friends came to see me off, and I was happy."
+                ],
+                "explain": "кілька — a few"
+              },
+              {
+                "wrong": "There were a very few people in the park because of the rain.",
+                "answers": [
+                  "There were very few people in the park because of the rain."
+                ],
+                "explain": "very few — без a"
+              },
+              {
+                "wrong": "She's lived here for few months.",
+                "answers": [
+                  "She's lived here for a few months."
+                ],
+                "explain": "a few months"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Мало хто знає, що тут колись була фабрика.",
+                "answers": [
+                  "Few people know there used to be a factory here.",
+                  "Few people know that there was a factory here.",
+                  "Very few people know there used to be a factory here."
+                ]
+              },
+              {
+                "ua": "Залишилося трохи супу, якщо ти голодний.",
+                "answers": [
+                  "There's a little soup left if you're hungry.",
+                  "There is a little soup left if you are hungry."
+                ]
+              },
+              {
+                "ua": "Я був там кілька разів, коли жив у Мальме.",
+                "answers": [
+                  "I was there a few times when I lived in Malmö.",
+                  "I went there a few times when I lived in Malmö."
+                ]
+              },
+              {
+                "ua": "У неї мало вільного часу, бо вона працює на двох роботах.",
+                "answers": [
+                  "She has little free time because she has two jobs.",
+                  "She has very little free time because she has two jobs.",
+                  "She has little free time because she works two jobs."
+                ]
+              },
+              {
+                "ua": "Кілька днів тому відкрили новий парк.",
+                "answers": [
+                  "They opened a new park a few days ago.",
+                  "A new park was opened a few days ago.",
+                  "A new park opened a few days ago."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твоє місто",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Чого багато, чого мало.",
+            "task": "Напиши 4 речення про своє місто з a few / a little / very few / very little / not many / not much.",
+            "target": "few/little; a few/a little; very few/very little.",
+            "count": 4,
+            "examples": [
+              "There are a few nice cafés in my street.",
+              "There's very little parking in the centre."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "казати every day (щодня) і all day (увесь день)",
+            "вживати every + однина, everybody is",
+            "вживати all / most / some / none для частки",
+            "казати most people (без the) і most of the / my…",
+            "вживати both / either / neither, коли їх двоє",
+            "both + множина; either / neither + однина",
+            "вживати many + множина, much + незлічуване",
+            "казати a lot of у ствердженнях, much / many у запереченнях і запитаннях",
+            "розрізняти a few / a little (трохи 🙂) і few / little (мало 🙁)",
+            "few + множина, little + незлічуване"
+          ]
+        }
+      ]
+    }
+  ]
+}

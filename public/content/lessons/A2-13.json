@@ -1,0 +1,683 @@
+{
+  "id": "A2-13",
+  "schemaVersion": 1,
+  "title": "Школа й університет",
+  "goal": "Тема слів: Школа й університет.",
+  "minutes": 40,
+  "texts": {
+    "study": [
+      {
+        "speaker": "Sofia",
+        "voice": "airy",
+        "text": "Hi, I'm Sofia. I'm in my second year at university in Lund. I study medicine, and it's really hard work!"
+      },
+      {
+        "speaker": "Sofia",
+        "voice": "airy",
+        "text": "My group is small — there are only twelve of us, and we help each other a lot. Our favourite teacher is Dr Berg. Her lectures are never boring, and she always answers our questions."
+      },
+      {
+        "speaker": "Sofia",
+        "voice": "airy",
+        "text": "My best friend at uni is Jonas. His notes are amazing — much better than mine! Before exams we revise together in the library."
+      },
+      {
+        "speaker": "Sofia",
+        "voice": "airy",
+        "text": "Last semester I failed my chemistry exam, so I had to take it again. This time I passed. Now I'm studying for my biology exam — it's next Friday. Wish me luck!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай mine/yours і професії.",
+            "items": [
+              {
+                "q": "Is this phone ___?",
+                "options": [
+                  "yours",
+                  "your"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ is this jacket?",
+                "options": [
+                  "Whose",
+                  "Who's"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She works ___ a nurse.",
+                "options": [
+                  "as",
+                  "like"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I have a new ___.",
+                "options": [
+                  "job",
+                  "work"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: школа й університет",
+          "source": "English Vocabulary in Use: Elementary — Unit 15 At school and university",
+          "groups": [
+            {
+              "title": "Предмети",
+              "words": [
+                {
+                  "en": "maths / science",
+                  "ua": "математика / природничі науки",
+                  "example": "I was good at maths at school.",
+                  "exampleUa": "У школі я добре знав математику.",
+                  "core": true
+                },
+                {
+                  "en": "biology / chemistry / physics",
+                  "ua": "біологія / хімія / фізика",
+                  "example": "Chemistry was my favourite subject.",
+                  "exampleUa": "Хімія була моїм улюбленим предметом."
+                },
+                {
+                  "en": "history / geography",
+                  "ua": "історія / географія",
+                  "example": "We have history on Mondays.",
+                  "exampleUa": "У понеділок у нас історія.",
+                  "core": true
+                },
+                {
+                  "en": "languages / literature",
+                  "ua": "мови / література",
+                  "example": "She teaches languages.",
+                  "exampleUa": "Вона викладає мови."
+                },
+                {
+                  "en": "IT / art / PE",
+                  "ua": "інформатика / мистецтво / фізкультура",
+                  "collocation": "PE = physical education",
+                  "example": "I hated PE at school.",
+                  "exampleUa": "Я ненавидів фізкультуру в школі."
+                },
+                {
+                  "en": "subject",
+                  "ua": "предмет",
+                  "example": "What's your favourite subject?",
+                  "exampleUa": "Який твій улюблений предмет?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Люди й місця",
+              "words": [
+                {
+                  "en": "pupil / student",
+                  "ua": "учень / студент",
+                  "example": "There are 25 pupils in the class.",
+                  "exampleUa": "У класі 25 учнів.",
+                  "core": true
+                },
+                {
+                  "en": "teacher / lecturer",
+                  "ua": "вчитель / викладач (у ВНЗ)",
+                  "example": "Our lecturer is very strict.",
+                  "exampleUa": "Наш викладач дуже суворий."
+                },
+                {
+                  "en": "classmate",
+                  "ua": "однокласник, одногрупник",
+                  "example": "I'm still friends with my classmates.",
+                  "exampleUa": "Я досі дружу з однокласниками.",
+                  "core": true
+                },
+                {
+                  "en": "classroom / library",
+                  "ua": "клас (кімната) / бібліотека",
+                  "example": "We study in the library.",
+                  "exampleUa": "Ми вчимося в бібліотеці."
+                },
+                {
+                  "en": "canteen",
+                  "ua": "їдальня",
+                  "example": "Let's have lunch in the canteen.",
+                  "exampleUa": "Пообідаймо в їдальні."
+                },
+                {
+                  "en": "primary / secondary school",
+                  "ua": "початкова / середня школа",
+                  "example": "My son goes to primary school.",
+                  "exampleUa": "Мій син ходить у початкову школу.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Навчання",
+              "words": [
+                {
+                  "en": "study / learn",
+                  "ua": "вчитися, вивчати / вивчити (засвоїти)",
+                  "example": "I study English. I learned ten new words today.",
+                  "exampleUa": "Я вивчаю англійську. Сьогодні вивчив десять слів.",
+                  "note": "study — процес; learn — отримати знання чи навичку."
+                },
+                {
+                  "en": "revise",
+                  "ua": "повторювати (перед іспитом)",
+                  "collocation": "revise for an exam",
+                  "example": "I'm revising for my exam.",
+                  "exampleUa": "Я готуюся до іспиту.",
+                  "core": true
+                },
+                {
+                  "en": "take notes",
+                  "ua": "конспектувати",
+                  "example": "Take notes during the lecture.",
+                  "exampleUa": "Конспектуй на лекції.",
+                  "core": true
+                },
+                {
+                  "en": "lesson / lecture",
+                  "ua": "урок / лекція",
+                  "example": "The lecture starts at nine.",
+                  "exampleUa": "Лекція починається о дев'ятій."
+                },
+                {
+                  "en": "homework",
+                  "ua": "домашнє завдання",
+                  "collocation": "do homework",
+                  "example": "I haven't done my homework.",
+                  "exampleUa": "Я не зробив домашнє.",
+                  "note": "homework — незлічуване: ~~homeworks~~",
+                  "core": true
+                },
+                {
+                  "en": "go to school / university",
+                  "ua": "ходити до школи / вчитися в університеті",
+                  "example": "She goes to university in Lund.",
+                  "exampleUa": "Вона навчається в університеті в Лунді."
+                }
+              ]
+            },
+            {
+              "title": "Іспити",
+              "words": [
+                {
+                  "en": "take an exam",
+                  "ua": "складати іспит",
+                  "collocation": "not «pass» = складати!",
+                  "example": "I'm taking an exam tomorrow.",
+                  "exampleUa": "Завтра я складаю іспит.",
+                  "note": "take an exam — складати; pass — скласти успішно.",
+                  "core": true
+                },
+                {
+                  "en": "pass / fail",
+                  "ua": "скласти / провалити",
+                  "example": "I passed my driving test!",
+                  "exampleUa": "Я склав іспит з водіння!",
+                  "core": true
+                },
+                {
+                  "en": "results / marks",
+                  "ua": "результати / оцінки",
+                  "collocation": "get good marks",
+                  "example": "I got good marks in English.",
+                  "exampleUa": "Я отримав гарні оцінки з англійської.",
+                  "core": true
+                },
+                {
+                  "en": "a degree",
+                  "ua": "диплом, ступінь",
+                  "collocation": "get a degree in medicine",
+                  "example": "She has a degree in biology.",
+                  "exampleUa": "У неї диплом з біології.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "I'm in my second year.",
+                  "ua": "Я на другому курсі.",
+                  "example": "I'm in my second year at university.",
+                  "exampleUa": "Я на другому курсі університету."
+                },
+                {
+                  "en": "I'm good / bad at…",
+                  "ua": "Я добре / погано знаю…",
+                  "example": "I'm good at languages but bad at maths.",
+                  "exampleUa": "Мені добре даються мови, але погано — математика.",
+                  "core": true
+                },
+                {
+                  "en": "Wish me luck!",
+                  "ua": "Побажай мені удачі!",
+                  "example": "My exam is tomorrow. Wish me luck!",
+                  "exampleUa": "Іспит завтра. Побажай удачі!"
+                },
+                {
+                  "en": "I'll keep my fingers crossed.",
+                  "ua": "Триматиму кулаки.",
+                  "example": "Your interview is today? I'll keep my fingers crossed!",
+                  "exampleUa": "Співбесіда сьогодні? Триматиму кулаки!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I didn't study at all, so I ___ the exam. (не склав)",
+                "answers": [
+                  "failed"
+                ]
+              },
+              {
+                "text": "When do we get the exam ___?",
+                "answers": [
+                  "results"
+                ]
+              },
+              {
+                "text": "You should ___ notes when the teacher is talking.",
+                "answers": [
+                  "take"
+                ]
+              },
+              {
+                "text": "She has a ___ in biology, but she works in a bank.",
+                "answers": [
+                  "degree"
+                ]
+              },
+              {
+                "text": "I can't go out tonight. I have to ___ for the test. (повторювати)",
+                "answers": [
+                  "revise"
+                ]
+              },
+              {
+                "text": "What was your favourite ___ at school?",
+                "answers": [
+                  "subject"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Предмети",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай предмет з перекладом.",
+            "pairs": [
+              {
+                "left": "maths",
+                "right": "математика"
+              },
+              {
+                "left": "chemistry",
+                "right": "хімія"
+              },
+              {
+                "left": "geography",
+                "right": "географія"
+              },
+              {
+                "left": "PE",
+                "right": "фізкультура"
+              },
+              {
+                "left": "history",
+                "right": "історія"
+              },
+              {
+                "left": "physics",
+                "right": "фізика"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Навчання й іспити",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "I'm ___ an exam tomorrow. I'm nervous.",
+                "options": [
+                  "taking",
+                  "passing",
+                  "making"
+                ],
+                "answer": 0,
+                "explain": "складати — take; скласти — pass"
+              },
+              {
+                "q": "Great news — I ___ my driving test!",
+                "options": [
+                  "passed",
+                  "took",
+                  "failed"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm ___ for my exam this week.",
+                "options": [
+                  "revising",
+                  "learning up",
+                  "teaching"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I have a lot of ___ tonight.",
+                "options": [
+                  "homework",
+                  "homeworks"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Our ___ at university is very strict.",
+                "options": [
+                  "lecturer",
+                  "pupil",
+                  "classmate"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "I'm in my second ___ at university.",
+                "answers": [
+                  "year"
+                ]
+              },
+              {
+                "text": "I'm good ___ languages.",
+                "answers": [
+                  "at"
+                ]
+              },
+              {
+                "text": "My exam is tomorrow. Wish me ___!",
+                "answers": [
+                  "luck"
+                ]
+              },
+              {
+                "text": "Please take ___ during the lecture.",
+                "answers": [
+                  "notes"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Я складаю іспит у п'ятницю.",
+                "answers": [
+                  "I'm taking an exam on Friday.",
+                  "I am taking an exam on Friday.",
+                  "I have an exam on Friday.",
+                  "I'm taking my exam on Friday."
+                ]
+              },
+              {
+                "ua": "Мені погано дається математика.",
+                "answers": [
+                  "I'm bad at maths.",
+                  "I am bad at maths.",
+                  "I'm not good at maths."
+                ]
+              },
+              {
+                "ua": "Вона склала всі іспити.",
+                "answers": [
+                  "She passed all her exams.",
+                  "She passed all the exams.",
+                  "She passed all exams."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твоє навчання",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: де ти вчився, які предмети любив і не любив, який іспит пам'ятаєш.",
+            "target": "School/university vocabulary; past simple; take/pass/fail an exam.",
+            "count": 4,
+            "examples": [
+              "At school I was good at history.",
+              "I failed my first driving test."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Моє навчання",
+          "task": "Розкажи про своє навчання: де вчився або вчишся, твоя група чи клас, улюблений вчитель, найважчий іспит.",
+          "duration": "1–2 хв",
+          "questions": [
+            "Where did you study?",
+            "What were your favourite subjects?",
+            "Who was your favourite teacher? Why?",
+            "Tell me about your classmates.",
+            "Have you ever failed an exam?"
+          ],
+          "useGrammar": [
+            "my / our / his / her / their",
+            "me / us / them",
+            "mine / ours"
+          ],
+          "useWords": [
+            "subject",
+            "classmate",
+            "take an exam",
+            "pass / fail"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my school or university, my group and my teachers.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Where did you study? What were your favourite subjects? Who was your favourite teacher? Why? Tell me about your classmates. Have you ever failed an exam?\n- Encourage me to use: my / our / his / her / their, me / us / them, mine / ours, and the words: subject, classmate, take an exam, pass / fail.\n- Also try to make me use these phrases: I'm in my second year. | I'm good / bad at… | Wish me luck! | I'll keep my fingers crossed.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (my / our / his / her / their, me / us / them, mine / ours)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Софія про навчання: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Що вивчає Софія і де?",
+          "textId": "study",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What does Sofia study?",
+                "options": [
+                  "chemistry",
+                  "medicine",
+                  "biology"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How many students are in her group?",
+                "options": [
+                  "twelve",
+                  "twenty",
+                  "two"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What does she say about Dr Berg?",
+                "options": [
+                  "Her lectures are boring.",
+                  "She always answers their questions.",
+                  "She is strict."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Whose notes are better?",
+                "options": [
+                  "Sofia's",
+                  "Jonas's",
+                  "Dr Berg's"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What happened with her chemistry exam?",
+                "options": [
+                  "She passed it the first time.",
+                  "She failed it, then passed.",
+                  "She didn't take it."
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Підкресли подумки всі займенники: my, our, her, his, mine…",
+          "textId": "study",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "I'm in my second year at university."
+            },
+            {
+              "text": "Her lectures are never boring."
+            },
+            {
+              "text": "His notes are much better than mine."
+            },
+            {
+              "text": "Wish me luck!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "розповісти про своє навчання",
+            "розрізняти take / pass / fail an exam",
+            "розуміти розповідь студента на слух"
+          ]
+        }
+      ]
+    }
+  ]
+}

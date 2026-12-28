@@ -1,0 +1,952 @@
+{
+  "id": "A2-02",
+  "schemaVersion": 1,
+  "title": "Як описати людину",
+  "goal": "Тема слів: Як описати людину.",
+  "minutes": 40,
+  "texts": {
+    "marta": [
+      {
+        "text": "Meet Marta. She is twenty-eight and she lives in Gothenburg with her husband and their cat."
+      },
+      {
+        "text": "Marta is tall and slim, with long curly hair. She is friendly and quite hard-working, but she is a bit shy when she meets new people."
+      },
+      {
+        "text": "She works in a hospital as a nurse. She can speak three languages: Ukrainian, English and Swedish. At the moment she is learning Spanish, because she wants to work in Spain one day."
+      },
+      {
+        "text": "In her free time Marta loves cooking and swimming. She can't drive, but she is going to take driving lessons next month."
+      },
+      {
+        "text": "\"I don't like sitting at home,\" she says. \"I'd like to travel more. Next summer we are going to visit my relatives in Kyiv.\""
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай непряму мову й слова з попередньої теми.",
+            "items": [
+              {
+                "q": "\"I'm busy.\" → He said he ___ busy.",
+                "options": [
+                  "were",
+                  "was",
+                  "be"
+                ],
+                "answer": 1,
+                "explain": "Без зсуву теж можна, якщо це досі правда — але тут тренуємо зсув."
+              },
+              {
+                "q": "She ___ me that she was late.",
+                "options": [
+                  "said",
+                  "told"
+                ],
+                "answer": 1,
+                "explain": "told + людина"
+              },
+              {
+                "q": "My parents got married ___ 1995.",
+                "options": [
+                  "in",
+                  "on",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I grew ___ in a small town.",
+                "options": [
+                  "up",
+                  "on",
+                  "off"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: як описати людину",
+          "source": "English Vocabulary in Use: Elementary — Unit 5 Describing people",
+          "groups": [
+            {
+              "title": "Зріст і статура",
+              "words": [
+                {
+                  "en": "tall / short",
+                  "ua": "високий / низький",
+                  "example": "My brother is very tall.",
+                  "exampleUa": "Мій брат дуже високий."
+                },
+                {
+                  "en": "medium height",
+                  "ua": "середнього зросту",
+                  "collocation": "be of medium height",
+                  "example": "My dad is of medium height.",
+                  "exampleUa": "Мій тато середнього зросту."
+                },
+                {
+                  "en": "slim",
+                  "ua": "стрункий",
+                  "example": "She's tall and slim.",
+                  "exampleUa": "Вона висока й струнка.",
+                  "note": "Компліментарно.",
+                  "core": true
+                },
+                {
+                  "en": "thin",
+                  "ua": "худий",
+                  "example": "He's very thin — he doesn't eat much.",
+                  "exampleUa": "Він дуже худий — мало їсть.",
+                  "note": "Може звучати як «худющий»."
+                },
+                {
+                  "en": "a bit overweight",
+                  "ua": "трохи повний",
+                  "example": "He's a bit overweight, so he goes to the gym.",
+                  "exampleUa": "Він трохи повний, тому ходить у спортзал.",
+                  "note": "Ввічливіше, ніж fat."
+                },
+                {
+                  "en": "well-built",
+                  "ua": "кремезний, міцної статури",
+                  "example": "Her husband is tall and well-built.",
+                  "exampleUa": "Її чоловік високий і кремезний.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Волосся, обличчя, очі",
+              "words": [
+                {
+                  "en": "dark / fair hair",
+                  "ua": "темне / світле волосся",
+                  "collocation": "dark-haired, fair-haired",
+                  "example": "She has long dark hair.",
+                  "exampleUa": "У неї довге темне волосся."
+                },
+                {
+                  "en": "blonde / red / grey hair",
+                  "ua": "біляве / руде / сиве волосся",
+                  "example": "My grandpa has grey hair.",
+                  "exampleUa": "У мого дідуся сиве волосся."
+                },
+                {
+                  "en": "long / short hair",
+                  "ua": "довге / коротке волосся",
+                  "example": "He has short hair.",
+                  "exampleUa": "У нього коротке волосся."
+                },
+                {
+                  "en": "curly / straight / wavy hair",
+                  "ua": "кучеряве / пряме / хвилясте волосся",
+                  "collocation": "long curly dark hair",
+                  "example": "Marta has long curly hair.",
+                  "exampleUa": "У Марти довге кучеряве волосся.",
+                  "note": "Порядок: довжина → форма → колір.",
+                  "core": true
+                },
+                {
+                  "en": "bald",
+                  "ua": "лисий",
+                  "example": "My uncle is bald.",
+                  "exampleUa": "Мій дядько лисий.",
+                  "core": true
+                },
+                {
+                  "en": "beard / moustache",
+                  "ua": "борода / вуса",
+                  "collocation": "have a beard",
+                  "example": "My dad has a grey beard.",
+                  "exampleUa": "У мого тата сива борода.",
+                  "core": true
+                },
+                {
+                  "en": "blue / brown / green eyes",
+                  "ua": "блакитні / карі / зелені очі",
+                  "example": "She has big brown eyes.",
+                  "exampleUa": "У неї великі карі очі."
+                },
+                {
+                  "en": "wear glasses",
+                  "ua": "носити окуляри",
+                  "example": "My mum wears glasses for reading.",
+                  "exampleUa": "Мама носить окуляри для читання."
+                }
+              ]
+            },
+            {
+              "title": "Вік і зовнішність загалом",
+              "words": [
+                {
+                  "en": "young / old",
+                  "ua": "молодий / старий",
+                  "example": "He looks young for his age.",
+                  "exampleUa": "Він виглядає молодо як на свій вік."
+                },
+                {
+                  "en": "elderly",
+                  "ua": "літній",
+                  "example": "An elderly man helped me.",
+                  "exampleUa": "Мені допоміг літній чоловік.",
+                  "note": "Ввічливіше, ніж old.",
+                  "core": true
+                },
+                {
+                  "en": "in his/her twenties",
+                  "ua": "йому/їй за двадцять",
+                  "collocation": "in her early / late thirties",
+                  "example": "My boss is in her forties.",
+                  "exampleUa": "Моїй начальниці за сорок.",
+                  "core": true
+                },
+                {
+                  "en": "middle-aged",
+                  "ua": "середнього віку",
+                  "example": "A middle-aged woman opened the door.",
+                  "exampleUa": "Двері відчинила жінка середнього віку.",
+                  "core": true
+                },
+                {
+                  "en": "good-looking",
+                  "ua": "симпатичний, гарний",
+                  "example": "Her husband is very good-looking.",
+                  "exampleUa": "Її чоловік дуже симпатичний."
+                },
+                {
+                  "en": "attractive",
+                  "ua": "привабливий",
+                  "example": "She's an attractive woman.",
+                  "exampleUa": "Вона приваблива жінка."
+                },
+                {
+                  "en": "pretty / beautiful",
+                  "ua": "гарненька / красива",
+                  "collocation": "a pretty girl, a beautiful woman",
+                  "example": "What a beautiful baby!",
+                  "exampleUa": "Яке гарне маля!",
+                  "note": "pretty — зазвичай про жінок і дітей."
+                },
+                {
+                  "en": "handsome",
+                  "ua": "гарний (про чоловіка)",
+                  "example": "He's tall and handsome.",
+                  "exampleUa": "Він високий і вродливий."
+                }
+              ]
+            },
+            {
+              "title": "Характер: хороші риси",
+              "words": [
+                {
+                  "en": "friendly",
+                  "ua": "привітний, дружній",
+                  "example": "Our neighbours are very friendly.",
+                  "exampleUa": "Наші сусіди дуже привітні."
+                },
+                {
+                  "en": "kind",
+                  "ua": "добрий",
+                  "example": "It's very kind of you!",
+                  "exampleUa": "Це дуже люб'язно з твого боку!"
+                },
+                {
+                  "en": "funny",
+                  "ua": "смішний, з гумором",
+                  "example": "He's so funny — he always makes me laugh.",
+                  "exampleUa": "Він такий смішний — завжди мене смішить."
+                },
+                {
+                  "en": "clever",
+                  "ua": "розумний",
+                  "example": "She's very clever — she speaks four languages.",
+                  "exampleUa": "Вона дуже розумна — говорить чотирма мовами."
+                },
+                {
+                  "en": "hard-working",
+                  "ua": "працьовитий",
+                  "example": "She's very hard-working.",
+                  "exampleUa": "Вона дуже працьовита.",
+                  "core": true
+                },
+                {
+                  "en": "easy-going",
+                  "ua": "легкий у спілкуванні",
+                  "example": "My boss is very easy-going.",
+                  "exampleUa": "Мій начальник дуже легкий у спілкуванні.",
+                  "core": true
+                },
+                {
+                  "en": "confident",
+                  "ua": "впевнений у собі",
+                  "example": "She's confident when she speaks in public.",
+                  "exampleUa": "Вона впевнена, коли виступає.",
+                  "core": true
+                },
+                {
+                  "en": "generous",
+                  "ua": "щедрий",
+                  "example": "My uncle is very generous.",
+                  "exampleUa": "Мій дядько дуже щедрий.",
+                  "core": true
+                },
+                {
+                  "en": "polite",
+                  "ua": "ввічливий",
+                  "example": "The children were very polite.",
+                  "exampleUa": "Діти були дуже ввічливі."
+                },
+                {
+                  "en": "honest",
+                  "ua": "чесний",
+                  "example": "I like him because he's honest.",
+                  "exampleUa": "Він мені подобається, бо чесний.",
+                  "note": "h не читається: /ˈɒnɪst/."
+                }
+              ]
+            },
+            {
+              "title": "Характер: складні риси",
+              "words": [
+                {
+                  "en": "shy",
+                  "ua": "сором'язливий",
+                  "example": "He's a bit shy with new people.",
+                  "exampleUa": "Він трохи сором'язливий з новими людьми."
+                },
+                {
+                  "en": "quiet",
+                  "ua": "тихий, небагатослівний",
+                  "example": "She's quiet but very kind.",
+                  "exampleUa": "Вона тиха, але дуже добра."
+                },
+                {
+                  "en": "lazy",
+                  "ua": "лінивий",
+                  "example": "He never helps at home. He's so lazy.",
+                  "exampleUa": "Він ніколи не допомагає вдома. Такий лінивий."
+                },
+                {
+                  "en": "rude",
+                  "ua": "грубий",
+                  "example": "Don't be rude to the waiter.",
+                  "exampleUa": "Не грубіянь офіціанту.",
+                  "core": true
+                },
+                {
+                  "en": "mean",
+                  "ua": "скупий; злий",
+                  "example": "He's so mean — he never pays for coffee.",
+                  "exampleUa": "Він такий скупий — ніколи не платить за каву.",
+                  "core": true
+                },
+                {
+                  "en": "impatient",
+                  "ua": "нетерплячий",
+                  "example": "Don't be so impatient!",
+                  "exampleUa": "Не будь таким нетерплячим!",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Питання й фрази для опису",
+              "words": [
+                {
+                  "en": "What does he/she look like?",
+                  "ua": "Як він/вона виглядає?",
+                  "example": "— What does your brother look like? — He's tall and dark.",
+                  "exampleUa": "— Як виглядає твій брат? — Він високий і темноволосий.",
+                  "note": "Про зовнішність."
+                },
+                {
+                  "en": "What is he/she like?",
+                  "ua": "Яка він/вона людина?",
+                  "example": "— What's your new boss like? — She's friendly.",
+                  "exampleUa": "— Яка твоя нова начальниця? — Привітна.",
+                  "note": "Про характер.",
+                  "core": true
+                },
+                {
+                  "en": "look like somebody",
+                  "ua": "бути схожим на когось (зовні)",
+                  "example": "You look like your dad.",
+                  "exampleUa": "Ти схожий на тата.",
+                  "core": true
+                },
+                {
+                  "en": "She's the kind of person who…",
+                  "ua": "Вона з тих людей, які…",
+                  "example": "She's the kind of person who always helps.",
+                  "exampleUa": "Вона з тих, хто завжди допомагає."
+                },
+                {
+                  "en": "What I like about him is…",
+                  "ua": "Що мені в ньому подобається…",
+                  "example": "What I like about him is his sense of humour.",
+                  "exampleUa": "Що мені в ньому подобається — почуття гумору."
+                },
+                {
+                  "en": "He's really good at…",
+                  "ua": "Він дуже добре вміє…",
+                  "collocation": "good at + noun / -ing",
+                  "example": "He's really good at cooking.",
+                  "exampleUa": "Він дуже добре готує."
+                },
+                {
+                  "en": "To be honest, …",
+                  "ua": "Чесно кажучи, …",
+                  "example": "To be honest, she can be a bit lazy.",
+                  "exampleUa": "Чесно кажучи, вона буває трохи лінива."
+                },
+                {
+                  "en": "We get on well.",
+                  "ua": "Ми добре ладнаємо.",
+                  "collocation": "get on well with somebody",
+                  "example": "I get on well with my sister.",
+                  "exampleUa": "Я добре ладнаю з сестрою.",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "My uncle lost all his hair when he was thirty. He's ___.",
+                "answers": [
+                  "bald"
+                ]
+              },
+              {
+                "text": "He never says “please” or “thank you”. He's so ___.",
+                "answers": [
+                  "rude"
+                ]
+              },
+              {
+                "text": "Our neighbour always pays for everyone. She's very ___. (щедра)",
+                "answers": [
+                  "generous"
+                ]
+              },
+              {
+                "text": "I'm terrible at waiting. I'm very ___.",
+                "answers": [
+                  "impatient"
+                ]
+              },
+              {
+                "text": "— What's your new boss ___? — Strict, but fair.",
+                "answers": [
+                  "like"
+                ]
+              },
+              {
+                "text": "We argued a lot when we were kids, but now we ___ on well.",
+                "answers": [
+                  "get"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Зріст і статура",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "He's not fat, he's just a bit ___.",
+                "options": [
+                  "overweight",
+                  "thin",
+                  "short"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She isn't tall or short. She's of ___ height.",
+                "options": [
+                  "medium",
+                  "middle",
+                  "normal"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He goes to the gym every day. He's tall and ___.",
+                "options": [
+                  "well-built",
+                  "thin",
+                  "bald"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She's tall and ___ — she looks like a model.",
+                "options": [
+                  "slim",
+                  "overweight",
+                  "bald"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Волосся й обличчя",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "My uncle has no hair. He's ___.",
+                "answers": [
+                  "bald"
+                ]
+              },
+              {
+                "text": "He doesn't shave. He has a long ___.",
+                "answers": [
+                  "beard"
+                ]
+              },
+              {
+                "text": "Her hair isn't straight. It's ___.",
+                "answers": [
+                  "curly",
+                  "wavy"
+                ]
+              },
+              {
+                "text": "He can't read without glasses. He ___ glasses.",
+                "answers": [
+                  "wears"
+                ]
+              },
+              {
+                "text": "She has big brown ___.",
+                "answers": [
+                  "eyes"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Вік і враження",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "My grandmother is in her ___.",
+                "options": [
+                  "seventies",
+                  "seventy",
+                  "seventieth"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "An ___ lady asked me for help with her bag.",
+                "options": [
+                  "elderly",
+                  "old-aged",
+                  "middle"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She's 45. She's ___.",
+                "options": [
+                  "middle-aged",
+                  "elderly",
+                  "in her twenties"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Характер",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "generous",
+                "right": "щедрий"
+              },
+              {
+                "left": "easy-going",
+                "right": "легкий у спілкуванні"
+              },
+              {
+                "left": "rude",
+                "right": "грубий"
+              },
+              {
+                "left": "mean",
+                "right": "скупий"
+              },
+              {
+                "left": "confident",
+                "right": "впевнений у собі"
+              },
+              {
+                "left": "impatient",
+                "right": "нетерплячий"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Питання й фрази",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне.",
+            "items": [
+              {
+                "q": "— What ___ she look like? — She's tall with dark hair.",
+                "options": [
+                  "does",
+                  "is"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— What ___ he like? — He's kind and funny.",
+                "options": [
+                  "is",
+                  "does"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You ___ your mum — you have the same smile.",
+                "options": [
+                  "look like",
+                  "are like",
+                  "take like"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He's really good ___ football.",
+                "options": [
+                  "at",
+                  "in",
+                  "on"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx6",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Як виглядає твоя сестра?",
+                "answers": [
+                  "What does your sister look like?"
+                ]
+              },
+              {
+                "ua": "Він високий і стрункий.",
+                "answers": [
+                  "He is tall and slim.",
+                  "He's tall and slim."
+                ]
+              },
+              {
+                "ua": "У неї коротке пряме волосся.",
+                "answers": [
+                  "She has short straight hair.",
+                  "She's got short straight hair."
+                ]
+              },
+              {
+                "ua": "Яка вона людина?",
+                "answers": [
+                  "What is she like?",
+                  "What's she like?"
+                ]
+              },
+              {
+                "ua": "Мій начальник дуже працьовитий і чесний.",
+                "answers": [
+                  "My boss is very hard-working and honest."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx7",
+          "title": "Опиши людину",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Опиши 4 реченнями когось, кого знаєш: зовнішність (look like) і характер (be like).",
+            "target": "Describing people: height, build, hair, face, age, character adjectives.",
+            "count": 4,
+            "examples": [
+              "My best friend is in his late twenties.",
+              "He's tall and slim, with short dark hair.",
+              "He's friendly and funny, but a bit lazy."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Опиши людину",
+          "task": "Опиши близьку людину: як вона виглядає, яка вона, що вміє, що робить зараз і що збирається робити.",
+          "duration": "1–2 хв",
+          "questions": [
+            "Who is an important person in your life?",
+            "What does he or she look like?",
+            "What is he or she like?",
+            "What can he or she do well?",
+            "What is he or she doing these days?",
+            "What is he or she going to do next year?"
+          ],
+          "useGrammar": [
+            "can + verb",
+            "is …ing",
+            "want to / going to",
+            "look like / be like"
+          ],
+          "useWords": [
+            "slim",
+            "medium height",
+            "curly/straight hair",
+            "friendly",
+            "shy",
+            "hard-working",
+            "She's in her late twenties.",
+            "He looks a bit like…",
+            "She's the kind of person who…"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: describing a person I know — appearance, character, abilities and plans.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Who is an important person in your life? What does he or she look like? What is he or she like? What can he or she do well? What is he or she doing these days? What is he or she going to do next year?\n- Encourage me to use: can + verb, is …ing, want to / going to, look like / be like, and the words: slim, medium height, curly/straight hair, friendly, shy, hard-working.\n- Also try to make me use these phrases: What does he/she look like? | What is he/she like? | look like somebody | She's the kind of person who… | What I like about him is… | He's really good at… | To be honest, … | We get on well.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (can + verb, is …ing, want to / going to, look like / be like)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Профіль: Marta",
+          "mode": "read",
+          "task": "Прочитай текст один раз, не перекладаючи кожне слово. Яка головна думка?",
+          "textId": "marta",
+          "showTranscript": true,
+          "before": "Подивись на назву. Як ти думаєш, що ми дізнаємось про Марту?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Головна думка",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери відповідь.",
+            "items": [
+              {
+                "q": "What is the text mainly about?",
+                "options": [
+                  "Marta's job in a hospital",
+                  "Marta: her appearance, character, skills and plans",
+                  "How to learn Spanish"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Деталі",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What does Marta look like?",
+                "options": [
+                  "short with straight hair",
+                  "tall and slim with curly hair",
+                  "medium height and blonde"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is she learning at the moment?",
+                "options": [
+                  "Swedish",
+                  "driving",
+                  "Spanish"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "Why is she learning it?",
+                "options": [
+                  "She wants to work in Spain.",
+                  "Her husband is Spanish.",
+                  "For a holiday."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What is she going to do next month?",
+                "options": [
+                  "visit Kyiv",
+                  "take driving lessons",
+                  "start a new job"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "words",
+          "id": "r4",
+          "title": "Корисні слова з тексту",
+          "words": [
+            {
+              "en": "at the moment",
+              "ua": "зараз, на даний момент",
+              "example": "At the moment she is learning Spanish.",
+              "exampleUa": "Зараз вона вчить іспанську."
+            },
+            {
+              "en": "one day",
+              "ua": "колись (у майбутньому)",
+              "example": "She wants to work in Spain one day.",
+              "exampleUa": "Колись вона хоче працювати в Іспанії."
+            },
+            {
+              "en": "in her free time",
+              "ua": "у вільний час",
+              "example": "In her free time Marta loves cooking.",
+              "exampleUa": "У вільний час Марта любить готувати."
+            },
+            {
+              "en": "take driving lessons",
+              "ua": "брати уроки водіння",
+              "example": "She is going to take driving lessons.",
+              "exampleUa": "Вона збирається брати уроки водіння."
+            },
+            {
+              "en": "I'd like to",
+              "ua": "я хотів би",
+              "example": "I'd like to travel more.",
+              "exampleUa": "Я хотіла б більше подорожувати."
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "r5",
+          "title": "Відповіді повними реченнями",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Відповідай повними реченнями, як у тексті.",
+            "task": "Дай відповіді повними реченнями: 1) What languages can Marta speak? 2) What is she like? 3) What would she like to do? 4) Перекажи текст одним-двома реченнями.",
+            "target": "Full-sentence answers; can + verb, is + -ing, would like to, going to.",
+            "count": 4,
+            "examples": [
+              "Marta can speak three languages: Ukrainian, English and Swedish."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "описати зовнішність (look like) і характер (be like)",
+            "розповісти про людину: що вміє, що робить зараз і що планує"
+          ]
+        }
+      ]
+    }
+  ]
+}

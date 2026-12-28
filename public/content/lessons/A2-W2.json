@@ -1,0 +1,126 @@
+{
+  "id": "A2-W2",
+  "schemaVersion": 1,
+  "title": "Письмо 2: мій звичайний день",
+  "goal": "Описати свій звичайний день (≈80 слів).",
+  "minutes": 40,
+  "texts": {
+    "model2": [
+      {
+        "text": "My normal working day\n\nOn weekdays I get up at half past six. First, I have a shower and make a quick breakfast — usually eggs and coffee. Then I go to work by bus. I get to the office at eight.\n\nAt work I make a lot of phone calls and do a lot of paperwork. At one o'clock I have lunch with my colleagues. I finish work at five and get home at six.\n\nIn the evening I make dinner, do the washing-up and relax. Sometimes I go for a walk. I usually go to bed at eleven."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "prep",
+      "kind": "writing",
+      "title": "Підготовка",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "p1",
+          "title": "Як описати свій день",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Сьогодні ти описуєш **свій звичайний день** — приблизно **80 слів**.\n\nСтруктура:\n\n**1. Ранок** — коли встаєш, що робиш, як добираєшся.\n\n**2. День** — робота чи навчання, обід.\n\n**3. Вечір** — що робиш удома, коли лягаєш спати."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Що потрібно",
+                "Корисні слова"
+              ],
+              "rows": [
+                [
+                  "Послідовність",
+                  "First… Then… After that… Finally…"
+                ],
+                [
+                  "Час",
+                  "at seven, at half past six, in the morning, in the evening"
+                ],
+                [
+                  "Частота",
+                  "always, usually, often, sometimes, never (перед дієсловом)"
+                ],
+                [
+                  "Вирази з етапу 2",
+                  "get up, get to work, get home, have breakfast, make dinner, do the shopping, go for a walk"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Пиши в **present simple**: I get up, she works. Не забувай **-s** у третій особі."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "p2",
+          "title": "Зразок",
+          "mode": "read",
+          "task": "Прочитай зразок. Знайди слова послідовності й вирази з get, have, do, make, go.",
+          "textId": "model2",
+          "showTranscript": true
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Письмо",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "e1",
+          "title": "Мій звичайний день",
+          "exercise": {
+            "kind": "essay",
+            "instruction": "Напиши свій текст — про свій реальний день, не копіюй зразок.",
+            "task": "Опиши свій звичайний робочий або навчальний день (приблизно 80 слів):\n\n• ранок: коли встаєш, що робиш, як добираєшся;\n• день: робота чи навчання, обід;\n• вечір: що робиш, коли лягаєш спати.",
+            "level": "A2",
+            "words": {
+              "min": 70,
+              "max": 95
+            },
+            "checklist": [
+              "три частини: ранок, день, вечір",
+              "слова послідовності: First, Then, After that",
+              "щонайменше 4 вирази з get / have / do / make / go",
+              "прислівники частоти: usually, often, sometimes",
+              "present simple, -s у третій особі, якщо пишеш про когось"
+            ],
+            "useLanguage": [
+              "I get up at…",
+              "First… Then…",
+              "I get to work at…",
+              "I have lunch…",
+              "In the evening I usually…"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "описати свій день у present simple",
+            "використовувати First / Then / After that",
+            "правильно вживати get, have, do, make, go у виразах"
+          ]
+        }
+      ]
+    }
+  ]
+}

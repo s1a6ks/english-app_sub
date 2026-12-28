@@ -1,0 +1,973 @@
+{
+  "id": "A2-05",
+  "schemaVersion": 1,
+  "title": "Місця в місті й справи",
+  "goal": "Тема слів: Місця в місті й справи.",
+  "minutes": 45,
+  "texts": {
+    "five": [
+      {
+        "speaker": "1 — Man",
+        "voice": "rounded",
+        "text": "Hi! Where are you going?"
+      },
+      {
+        "speaker": "1 — Woman",
+        "voice": "airy",
+        "text": "To the chemist's. I need to buy something for my headache."
+      },
+      {
+        "speaker": "2 — Woman",
+        "voice": "airy",
+        "text": "Are you going to the gym?"
+      },
+      {
+        "speaker": "2 — Man",
+        "voice": "rounded",
+        "text": "Not today. I'm going to the library to return some books, and then to the post office to send a parcel to my mum."
+      },
+      {
+        "speaker": "3 — Man",
+        "voice": "rounded",
+        "text": "Why are you at the station so early?"
+      },
+      {
+        "speaker": "3 — Woman",
+        "voice": "airy",
+        "text": "I came to meet my sister. Her train arrives at eight."
+      },
+      {
+        "speaker": "4 — Woman",
+        "voice": "airy",
+        "text": "Let's go to the café for lunch."
+      },
+      {
+        "speaker": "4 — Man",
+        "voice": "rounded",
+        "text": "Sorry, I can't. I'm going to the bank to open an account. Maybe tomorrow?"
+      },
+      {
+        "speaker": "5 — Man",
+        "voice": "rounded",
+        "text": "Did you go to the market?"
+      },
+      {
+        "speaker": "5 — Woman",
+        "voice": "airy",
+        "text": "Yes, I went for some fresh vegetables, but it was closed. So I went to the supermarket instead."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай want somebody to і почуття.",
+            "items": [
+              {
+                "q": "I want ___ me tomorrow.",
+                "options": [
+                  "you call",
+                  "you to call"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "She told me ___ late.",
+                "options": [
+                  "not to be",
+                  "don't be"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm worried ___ my exam.",
+                "options": [
+                  "about",
+                  "of"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I live alone and sometimes I feel ___.",
+                "options": [
+                  "lonely",
+                  "alone"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: місця в місті й справи",
+          "source": "Тематичні списки A2 Key: Places, Services, Shopping",
+          "groups": [
+            {
+              "title": "Місця й будівлі",
+              "words": [
+                {
+                  "en": "bank",
+                  "ua": "банк",
+                  "example": "The bank closes at five.",
+                  "exampleUa": "Банк зачиняється о п'ятій."
+                },
+                {
+                  "en": "post office",
+                  "ua": "пошта",
+                  "example": "I went to the post office.",
+                  "exampleUa": "Я ходив на пошту.",
+                  "core": true
+                },
+                {
+                  "en": "the chemist's / pharmacy",
+                  "ua": "аптека",
+                  "example": "Is there a chemist's near here?",
+                  "exampleUa": "Тут поблизу є аптека?"
+                },
+                {
+                  "en": "supermarket / market",
+                  "ua": "супермаркет / ринок",
+                  "example": "I buy vegetables at the market.",
+                  "exampleUa": "Овочі я купую на ринку."
+                },
+                {
+                  "en": "library",
+                  "ua": "бібліотека",
+                  "example": "I'm going to the library.",
+                  "exampleUa": "Я йду в бібліотеку.",
+                  "note": "Книгарня — bookshop.",
+                  "core": true
+                },
+                {
+                  "en": "hairdresser's",
+                  "ua": "перукарня",
+                  "example": "I'm going to the hairdresser's.",
+                  "exampleUa": "Я йду в перукарню.",
+                  "core": true
+                },
+                {
+                  "en": "police station",
+                  "ua": "поліцейська дільниця",
+                  "example": "Where's the police station?",
+                  "exampleUa": "Де поліцейська дільниця?"
+                },
+                {
+                  "en": "station / bus stop",
+                  "ua": "вокзал / зупинка",
+                  "example": "Wait for me at the bus stop.",
+                  "exampleUa": "Почекай мене на зупинці."
+                },
+                {
+                  "en": "car park",
+                  "ua": "парковка",
+                  "example": "The car park is behind the shop.",
+                  "exampleUa": "Парковка за магазином."
+                },
+                {
+                  "en": "city centre",
+                  "ua": "центр міста",
+                  "example": "I work in the city centre.",
+                  "exampleUa": "Я працюю в центрі міста."
+                },
+                {
+                  "en": "sports centre",
+                  "ua": "спорткомплекс",
+                  "example": "There's a pool at the sports centre.",
+                  "exampleUa": "У спорткомплексі є басейн."
+                }
+              ]
+            },
+            {
+              "title": "Справи",
+              "words": [
+                {
+                  "en": "do the shopping",
+                  "ua": "купувати продукти",
+                  "example": "I usually do the shopping on Saturday.",
+                  "exampleUa": "Зазвичай я купую продукти в суботу.",
+                  "core": true
+                },
+                {
+                  "en": "take out money",
+                  "ua": "зняти гроші",
+                  "collocation": "from a cash machine",
+                  "example": "I need to take out some money.",
+                  "exampleUa": "Мені треба зняти гроші.",
+                  "core": true
+                },
+                {
+                  "en": "open a bank account",
+                  "ua": "відкрити рахунок",
+                  "example": "I went to the bank to open an account.",
+                  "exampleUa": "Я ходив у банк відкрити рахунок.",
+                  "core": true
+                },
+                {
+                  "en": "send / pick up a parcel",
+                  "ua": "відправити / забрати посилку",
+                  "example": "I need to pick up a parcel today.",
+                  "exampleUa": "Мені треба забрати посилку.",
+                  "core": true
+                },
+                {
+                  "en": "return books",
+                  "ua": "повернути книжки",
+                  "example": "I'm going to return some books.",
+                  "exampleUa": "Іду повертати книжки."
+                },
+                {
+                  "en": "book a table",
+                  "ua": "забронювати столик",
+                  "collocation": "book a table for two",
+                  "example": "Let's book a table for Friday.",
+                  "exampleUa": "Забронюймо столик на п'ятницю."
+                },
+                {
+                  "en": "pick somebody up",
+                  "ua": "зустріти, забрати (когось)",
+                  "example": "I'll pick you up at eight.",
+                  "exampleUa": "Я заберу тебе о восьмій."
+                },
+                {
+                  "en": "get a haircut",
+                  "ua": "підстригтися",
+                  "example": "I need to get a haircut.",
+                  "exampleUa": "Мені треба підстригтися.",
+                  "core": true
+                },
+                {
+                  "en": "pay a bill",
+                  "ua": "оплатити рахунок",
+                  "example": "I paid the electricity bill online.",
+                  "exampleUa": "Я оплатив рахунок за світло онлайн.",
+                  "core": true
+                },
+                {
+                  "en": "run errands",
+                  "ua": "бігати у справах",
+                  "example": "I spent the morning running errands.",
+                  "exampleUa": "Я весь ранок бігав у справах."
+                },
+                {
+                  "en": "go for a walk",
+                  "ua": "піти прогулятися",
+                  "example": "Let's go for a walk in the park.",
+                  "exampleUa": "Ходімо прогуляємося в парку."
+                }
+              ]
+            },
+            {
+              "title": "Покупки й гроші",
+              "words": [
+                {
+                  "en": "price / cost",
+                  "ua": "ціна / коштувати",
+                  "collocation": "How much does it cost?",
+                  "example": "The price is too high.",
+                  "exampleUa": "Ціна зависока."
+                },
+                {
+                  "en": "cheap / expensive",
+                  "ua": "дешевий / дорогий",
+                  "example": "This phone is too expensive.",
+                  "exampleUa": "Цей телефон задорогий."
+                },
+                {
+                  "en": "pay (for)",
+                  "ua": "платити (за)",
+                  "collocation": "pay for the tickets, pay by card",
+                  "example": "Can I pay by card?",
+                  "exampleUa": "Можна заплатити карткою?",
+                  "note": "pay for something — заплатити за щось."
+                },
+                {
+                  "en": "cash / credit card",
+                  "ua": "готівка / кредитна картка",
+                  "collocation": "pay in cash",
+                  "example": "Do you take cash?",
+                  "exampleUa": "Ви приймаєте готівку?",
+                  "core": true
+                },
+                {
+                  "en": "receipt",
+                  "ua": "чек",
+                  "collocation": "Can I have a receipt?",
+                  "example": "Keep the receipt.",
+                  "exampleUa": "Збережи чек.",
+                  "note": "p не читається: /rɪˈsiːt/.",
+                  "core": true
+                },
+                {
+                  "en": "change",
+                  "ua": "решта",
+                  "collocation": "Here's your change.",
+                  "example": "Keep the change.",
+                  "exampleUa": "Решти не треба.",
+                  "core": true
+                },
+                {
+                  "en": "shop assistant / customer",
+                  "ua": "продавець / покупець",
+                  "example": "The shop assistant was very helpful.",
+                  "exampleUa": "Продавець дуже допоміг."
+                },
+                {
+                  "en": "open / closed",
+                  "ua": "відчинено / зачинено",
+                  "example": "The shop is closed on Sundays.",
+                  "exampleUa": "Магазин зачинений у неділю."
+                }
+              ]
+            },
+            {
+              "title": "Фрази для розмови",
+              "words": [
+                {
+                  "en": "I'm just popping out to…",
+                  "ua": "Я на хвилинку вискочу до/в…",
+                  "collocation": "pop out (розмовне)",
+                  "example": "I'm just popping out to the shop.",
+                  "exampleUa": "Я на хвилинку в магазин."
+                },
+                {
+                  "en": "I need to get some…",
+                  "ua": "Мені треба купити / взяти…",
+                  "example": "I need to get some bread.",
+                  "exampleUa": "Мені треба купити хліба."
+                },
+                {
+                  "en": "I'm on my way to…",
+                  "ua": "Я зараз іду / їду до…",
+                  "example": "I'm on my way to the station.",
+                  "exampleUa": "Я вже йду на вокзал.",
+                  "core": true
+                },
+                {
+                  "en": "Do you need anything from the shop?",
+                  "ua": "Тобі щось купити?",
+                  "example": "I'm going out. Do you need anything from the shop?",
+                  "exampleUa": "Я виходжу. Тобі щось купити?"
+                },
+                {
+                  "en": "I'll be back in ten minutes.",
+                  "ua": "Повернуся за десять хвилин.",
+                  "example": "Wait here, I'll be back in five minutes.",
+                  "exampleUa": "Почекай, повернуся за п'ять хвилин."
+                },
+                {
+                  "en": "See you later!",
+                  "ua": "Побачимося!",
+                  "example": "OK, I'm going. See you later!",
+                  "exampleUa": "Добре, я пішов. Побачимося!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I need to go to the post office to pick up a ___. (посилка)",
+                "answers": [
+                  "parcel"
+                ]
+              },
+              {
+                "text": "Your hair is too long. You should get a ___.",
+                "answers": [
+                  "haircut"
+                ]
+              },
+              {
+                "text": "I'm on my ___! I'll be there in five minutes.",
+                "answers": [
+                  "way"
+                ]
+              },
+              {
+                "text": "You gave me too much ___. It cost £8, not £6. (решта)",
+                "answers": [
+                  "change"
+                ]
+              },
+              {
+                "text": "Keep the ___ in case the shoes are too small. (чек)",
+                "answers": [
+                  "receipt"
+                ]
+              },
+              {
+                "text": "I've never paid this ___ online. Can you show me how? (рахунок за світло)",
+                "answers": [
+                  "bill"
+                ]
+              },
+              {
+                "text": "We usually do the ___ on Saturdays, when the market is open.",
+                "answers": [
+                  "shopping"
+                ]
+              },
+              {
+                "text": "You need your passport if you want to open a bank ___.",
+                "answers": [
+                  "account"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Місця",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Куди треба піти?",
+            "items": [
+              {
+                "q": "You need to send a parcel. Go to the ___.",
+                "options": [
+                  "post office",
+                  "library",
+                  "bank"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You need some medicine. Go to the ___.",
+                "options": [
+                  "chemist's",
+                  "hairdresser's",
+                  "car park"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You want to borrow a book. Go to the ___.",
+                "options": [
+                  "library",
+                  "bookshop",
+                  "bank"
+                ],
+                "answer": 0,
+                "explain": "bookshop — купити, library — взяти почитати"
+              },
+              {
+                "q": "Your hair is too long. Go to the ___.",
+                "options": [
+                  "hairdresser's",
+                  "chemist's",
+                  "sports centre"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Справи",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне дієслово.",
+            "items": [
+              {
+                "q": "I need some cash. I'm going to ___ some money.",
+                "options": [
+                  "take out",
+                  "pick up",
+                  "book"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can you ___ me up from the airport?",
+                "options": [
+                  "pick",
+                  "take",
+                  "get"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's ___ a table at the Italian restaurant.",
+                "options": [
+                  "book",
+                  "make",
+                  "take"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I went to the library to ___ some books.",
+                "options": [
+                  "return",
+                  "send",
+                  "pick"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I usually ___ the shopping on Saturday.",
+                "options": [
+                  "do",
+                  "make",
+                  "go"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Покупки й гроші",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Can I pay by credit ___?",
+                "answers": [
+                  "card"
+                ]
+              },
+              {
+                "text": "— How much does it ___? — Ten euros.",
+                "answers": [
+                  "cost"
+                ]
+              },
+              {
+                "text": "Here's your ___ — five euros back.",
+                "answers": [
+                  "change"
+                ]
+              },
+              {
+                "text": "Can I have a ___, please? I might return it.",
+                "answers": [
+                  "receipt"
+                ]
+              },
+              {
+                "text": "Sorry, we're ___ on Sundays.",
+                "answers": [
+                  "closed"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Мені треба зняти гроші.",
+                "answers": [
+                  "I need to take out some money.",
+                  "I need to take out money.",
+                  "I need to get some money.",
+                  "I need to withdraw some money."
+                ]
+              },
+              {
+                "ua": "Я заберу тебе о восьмій.",
+                "answers": [
+                  "I'll pick you up at eight.",
+                  "I will pick you up at eight.",
+                  "I'll pick you up at 8."
+                ]
+              },
+              {
+                "ua": "Можна заплатити карткою?",
+                "answers": [
+                  "Can I pay by card?",
+                  "Can I pay by credit card?",
+                  "Could I pay by card?"
+                ]
+              },
+              {
+                "ua": "Магазин зачинений у неділю.",
+                "answers": [
+                  "The shop is closed on Sunday.",
+                  "The shop is closed on Sundays."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "v1",
+          "title": "Повторення Units 5–7",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "hard-working",
+                "right": "працьовитий"
+              },
+              {
+                "left": "bald",
+                "right": "лисий"
+              },
+              {
+                "left": "a prescription",
+                "right": "рецепт на ліки"
+              },
+              {
+                "left": "get better",
+                "right": "одужувати"
+              },
+              {
+                "left": "upset",
+                "right": "засмучений"
+              },
+              {
+                "left": "miss",
+                "right": "сумувати за"
+              },
+              {
+                "left": "medium height",
+                "right": "середнього зросту"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "v2",
+          "title": "Яке слово підходить?",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово, яке підходить за змістом.",
+            "items": [
+              {
+                "q": "She doesn't like talking to new people. She's ___.",
+                "options": [
+                  "shy",
+                  "rude",
+                  "bald"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ate too much and now I feel ___.",
+                "options": [
+                  "sick",
+                  "proud",
+                  "shy"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My grandparents live far away and I ___ them.",
+                "options": [
+                  "miss",
+                  "hurt",
+                  "worry"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He's not fat, just a bit ___.",
+                "options": [
+                  "overweight",
+                  "thin",
+                  "short"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I need to make an ___ with the dentist.",
+                "options": [
+                  "appointment",
+                  "prescription",
+                  "temperature"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "v3",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Яка вона людина?",
+                "answers": [
+                  "What is she like?",
+                  "What's she like?"
+                ]
+              },
+              {
+                "ua": "У мене температура.",
+                "answers": [
+                  "I have a temperature.",
+                  "I've got a temperature."
+                ]
+              },
+              {
+                "ua": "Він сердиться на мене.",
+                "answers": [
+                  "He is angry with me.",
+                  "He's angry with me."
+                ]
+              },
+              {
+                "ua": "Вона струнка, з довгим світлим волоссям.",
+                "answers": [
+                  "She is slim with long fair hair.",
+                  "She's slim with long fair hair.",
+                  "She is slim, with long fair hair.",
+                  "She's slim, with long fair hair.",
+                  "She is slim with long blonde hair.",
+                  "She's slim with long blonde hair."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Куди й навіщо я ходжу",
+          "task": "Розкажи, куди ти ходиш протягом тижня і навіщо: магазин, банк, спортзал, лікар, кафе, бібліотека. Додай, куди ти ходив учора і навіщо.",
+          "duration": "1–2 хв",
+          "questions": [
+            "Where do you usually go on Saturdays? Why?",
+            "Why did you go to the shop last time?",
+            "Do you go to the gym? Why?",
+            "Why are you learning English?",
+            "Where are you going to go tomorrow, and why?"
+          ],
+          "useGrammar": [
+            "to + verb (purpose)",
+            "for + noun",
+            "went to … to …"
+          ],
+          "useWords": [
+            "chemist's",
+            "see a doctor",
+            "get better",
+            "friendly",
+            "worried",
+            "I'm just popping out to…",
+            "I need to get some…",
+            "I'm on my way to…"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: places I go to and why (purpose: I went to the bank to get money).\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Where do you usually go on Saturdays? Why? Why did you go to the shop last time? Do you go to the gym? Why? Why are you learning English? Where are you going to go tomorrow, and why?\n- Encourage me to use: to + verb (purpose), for + noun, went to … to …, and the words: chemist's, see a doctor, get better, friendly, worried.\n- Also try to make me use these phrases: I'm just popping out to… | I need to get some… | I'm on my way to… | Do you need anything from the shop? | I'll be back in ten minutes. | See you later!\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (to + verb (purpose), for + noun, went to … to …)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "П'ять коротких діалогів",
+          "mode": "listen",
+          "task": "Формат A2 Key Listening Part 1: п'ять коротких розмов. Послухай усі, не читаючи. Куди йдуть люди і навіщо?",
+          "textId": "five",
+          "showTranscript": false,
+          "before": "На іспиті кожен діалог звучить двічі. Тут теж можна послухати двічі."
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "A2 Key Listening Part 1",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Для кожного діалогу обери правильну відповідь. Можна прослухати ще раз.",
+            "items": [
+              {
+                "q": "1. Why is the woman going to the chemist's?",
+                "options": [
+                  "to buy something for her headache",
+                  "to get a prescription",
+                  "to meet a friend"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "2. Where is the man going first?",
+                "options": [
+                  "to the gym",
+                  "to the library",
+                  "to the post office"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "3. Why is the woman at the station?",
+                "options": [
+                  "to buy a ticket",
+                  "to meet her sister",
+                  "to take a train"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "4. Why is the man going to the bank?",
+                "options": [
+                  "to get some money",
+                  "to open an account",
+                  "to meet his manager"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "5. Where did the woman get the vegetables?",
+                "options": [
+                  "at the market",
+                  "at the supermarket",
+                  "she didn't get any"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі фрази з to + дієслово і for + іменник.",
+          "textId": "five",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "l4",
+          "title": "Перекажи: навіщо вони пішли",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши to + дієслово або for.",
+            "items": [
+              {
+                "text": "The woman went to the chemist's ___ (buy) something for her headache.",
+                "answers": [
+                  "to buy"
+                ]
+              },
+              {
+                "text": "The man went to the library ___ (return) some books.",
+                "answers": [
+                  "to return"
+                ]
+              },
+              {
+                "text": "The woman came to the station ___ (meet) her sister.",
+                "answers": [
+                  "to meet"
+                ]
+              },
+              {
+                "text": "The man is going to the bank ___ (open) an account.",
+                "answers": [
+                  "to open"
+                ]
+              },
+              {
+                "text": "The woman went to the market ___ some fresh vegetables.",
+                "answers": [
+                  "for"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "shadowing",
+          "id": "l5",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "I need to buy something for my headache."
+            },
+            {
+              "text": "I'm going to the library to return some books."
+            },
+            {
+              "text": "I came to meet my sister."
+            },
+            {
+              "text": "Let's go to the café for lunch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "зрозуміти короткі діалоги у форматі A2 Key Listening Part 1"
+          ]
+        }
+      ]
+    }
+  ]
+}

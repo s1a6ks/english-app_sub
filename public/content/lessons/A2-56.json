@@ -1,0 +1,626 @@
+{
+  "id": "A2-56",
+  "schemaVersion": 1,
+  "title": "Слова часу",
+  "goal": "Тема слів: Слова часу.",
+  "minutes": 35,
+  "texts": {
+    "dayoflife": [
+      {
+        "text": "A day in my life: Oleh, bus driver in Gothenburg"
+      },
+      {
+        "text": "My alarm rings at 4:30. Before I leave home, I have a quick shower and a big cup of coffee. I don't eat breakfast — I'm never hungry that early."
+      },
+      {
+        "text": "My shift starts at 5:30. During the morning rush, the bus is full of people going to work and school. While I'm driving, I can't use my phone, of course, so I listen to the radio."
+      },
+      {
+        "text": "I have a break at ten. During my break, I eat a sandwich and call my wife. After lunch, it's quieter — mostly older people and tourists."
+      },
+      {
+        "text": "I finish at two. After finishing work, I pick up my daughter from school. In the evening we cook together while my son does his homework. I'm in bed by ten — early, but that's life!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай since/for.",
+            "items": [
+              {
+                "q": "I've lived here ___ 2020.",
+                "options": [
+                  "since",
+                  "for"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I've worked here ___ two years.",
+                "options": [
+                  "for",
+                  "since"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Wait ___ I come back.",
+                "options": [
+                  "until",
+                  "for"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Two weeks = a ___.",
+                "options": [
+                  "fortnight",
+                  "fortweek"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: слова часу",
+          "source": "English Vocabulary in Use: Elementary — Unit 52 Time words",
+          "groups": [
+            {
+              "title": "Минуле",
+              "words": [
+                {
+                  "en": "ago",
+                  "ua": "тому",
+                  "example": "I moved here two years ago.",
+                  "exampleUa": "Я переїхав сюди два роки тому.",
+                  "core": true
+                },
+                {
+                  "en": "recently / lately",
+                  "ua": "нещодавно / останнім часом",
+                  "example": "I've been very busy lately.",
+                  "exampleUa": "Останнім часом я дуже зайнятий.",
+                  "core": true
+                },
+                {
+                  "en": "in the past",
+                  "ua": "у минулому, раніше",
+                  "example": "In the past, people wrote letters.",
+                  "exampleUa": "Раніше люди писали листи.",
+                  "core": true
+                },
+                {
+                  "en": "once / twice / three times",
+                  "ua": "один раз / двічі / тричі",
+                  "example": "I've been to Paris twice.",
+                  "exampleUa": "Я двічі був у Парижі.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Тепер і майбутнє",
+              "words": [
+                {
+                  "en": "at the moment / right now",
+                  "ua": "зараз",
+                  "example": "I'm busy at the moment.",
+                  "exampleUa": "Я зараз зайнятий.",
+                  "core": true
+                },
+                {
+                  "en": "nowadays / these days",
+                  "ua": "нині, у наш час",
+                  "example": "Nowadays everyone has a phone.",
+                  "exampleUa": "Нині в кожного є телефон.",
+                  "core": true
+                },
+                {
+                  "en": "soon / later",
+                  "ua": "скоро / пізніше",
+                  "example": "See you later!",
+                  "exampleUa": "Побачимося пізніше!",
+                  "core": true
+                },
+                {
+                  "en": "in the future",
+                  "ua": "у майбутньому",
+                  "example": "In the future, I want to live by the sea.",
+                  "exampleUa": "У майбутньому хочу жити біля моря.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Вчасно чи ні",
+              "words": [
+                {
+                  "en": "on time",
+                  "ua": "вчасно (за розкладом)",
+                  "example": "The train was on time.",
+                  "exampleUa": "Потяг прийшов вчасно.",
+                  "core": true
+                },
+                {
+                  "en": "in time",
+                  "ua": "вчасно (не запізнитися)",
+                  "example": "We arrived just in time for dinner.",
+                  "exampleUa": "Ми якраз встигли на вечерю.",
+                  "core": true
+                },
+                {
+                  "en": "early / late",
+                  "ua": "рано / пізно",
+                  "example": "Sorry I'm late!",
+                  "exampleUa": "Вибач, що запізнився!"
+                },
+                {
+                  "en": "by (ten)",
+                  "ua": "до (десятої), не пізніше",
+                  "example": "I'm in bed by ten.",
+                  "exampleUa": "До десятої я вже в ліжку.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Скільки часу",
+              "words": [
+                {
+                  "en": "a quarter of an hour / half an hour",
+                  "ua": "чверть години / пів години",
+                  "example": "It takes half an hour.",
+                  "exampleUa": "Це займає пів години.",
+                  "core": true
+                },
+                {
+                  "en": "a couple of days / weeks",
+                  "ua": "кілька днів / тижнів",
+                  "example": "I'll be back in a couple of days.",
+                  "exampleUa": "Я повернуся за кілька днів.",
+                  "core": true
+                },
+                {
+                  "en": "all day / all night",
+                  "ua": "увесь день / усю ніч",
+                  "example": "It rained all day.",
+                  "exampleUa": "Увесь день ішов дощ."
+                },
+                {
+                  "en": "for ages",
+                  "ua": "цілу вічність",
+                  "example": "I haven't seen you for ages!",
+                  "exampleUa": "Сто років тебе не бачив!",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "It's time to go.",
+                  "ua": "Час іти.",
+                  "example": "It's late. It's time to go.",
+                  "exampleUa": "Пізно. Час іти.",
+                  "core": true
+                },
+                {
+                  "en": "Take your time.",
+                  "ua": "Не поспішай.",
+                  "example": "Take your time, there's no hurry.",
+                  "exampleUa": "Не поспішай, часу досить."
+                },
+                {
+                  "en": "Just in time!",
+                  "ua": "Якраз вчасно!",
+                  "example": "You're here! Just in time!",
+                  "exampleUa": "Ти тут! Якраз вчасно!",
+                  "core": true
+                },
+                {
+                  "en": "Long time no see!",
+                  "ua": "Сто років не бачилися!",
+                  "example": "Hi Olga! Long time no see!",
+                  "exampleUa": "Привіт, Ольго! Сто років не бачилися!",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I haven't seen you for ___! Where have you been?",
+                "answers": [
+                  "ages"
+                ]
+              },
+              {
+                "text": "We got to the station just in ___. The train left a minute later.",
+                "answers": [
+                  "time"
+                ]
+              },
+              {
+                "text": "They moved here three years ___.",
+                "answers": [
+                  "ago"
+                ]
+              },
+              {
+                "text": "I need this report ___ five o'clock, not later.",
+                "answers": [
+                  "by"
+                ]
+              },
+              {
+                "text": "She's not at her desk at the ___. Can I take a message?",
+                "answers": [
+                  "moment"
+                ]
+              },
+              {
+                "text": "I've been to Paris ___: in 2015 and last year. (двічі)",
+                "answers": [
+                  "twice"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Слова часу",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "I moved here two years ___.",
+                "options": [
+                  "ago",
+                  "before",
+                  "later"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The train was ___ time — exactly 8:15.",
+                "options": [
+                  "on",
+                  "in",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We arrived just ___ time for dinner.",
+                "options": [
+                  "in",
+                  "on",
+                  "at"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I haven't seen you for ___!",
+                "options": [
+                  "ages",
+                  "long",
+                  "times"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Слова часу",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай з перекладом.",
+            "pairs": [
+              {
+                "left": "recently",
+                "right": "нещодавно"
+              },
+              {
+                "left": "nowadays",
+                "right": "нині"
+              },
+              {
+                "left": "twice",
+                "right": "двічі"
+              },
+              {
+                "left": "half an hour",
+                "right": "пів години"
+              },
+              {
+                "left": "a couple of days",
+                "right": "кілька днів"
+              },
+              {
+                "left": "in the future",
+                "right": "у майбутньому"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "Hi Olga! Long time no ___!",
+                "answers": [
+                  "see"
+                ]
+              },
+              {
+                "text": "It's late. It's ___ to go.",
+                "answers": [
+                  "time"
+                ]
+              },
+              {
+                "text": "Take your ___, there's no hurry.",
+                "answers": [
+                  "time"
+                ]
+              },
+              {
+                "text": "I'm in bed ___ ten — never later.",
+                "answers": [
+                  "by"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Я переїхав сюди три роки тому.",
+                "answers": [
+                  "I moved here three years ago."
+                ]
+              },
+              {
+                "ua": "Потяг прийшов вчасно.",
+                "answers": [
+                  "The train was on time.",
+                  "The train arrived on time."
+                ]
+              },
+              {
+                "ua": "Останнім часом я дуже зайнятий.",
+                "answers": [
+                  "I've been very busy lately.",
+                  "I've been very busy recently.",
+                  "I have been very busy lately."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Тоді й тепер",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова часу.",
+            "task": "Напиши 4 речення: що ти робив кілька років тому, що робиш нині, що планую в майбутньому, чи часто запізнюєшся.",
+            "target": "Time words; before/after/while.",
+            "count": 4,
+            "examples": [
+              "Five years ago I lived in Kharkiv.",
+              "Nowadays I work from home."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Мій день",
+          "task": "Розкажи про свій день: що ти робиш before work, during your break, after work, while you're cooking/driving…",
+          "duration": "1–2 хв",
+          "questions": [
+            "What do you do before work?",
+            "What do you do during your lunch break?",
+            "What do you do while you're travelling to work?",
+            "What do you do after work?",
+            "Are you usually on time?"
+          ],
+          "useGrammar": [
+            "before / after / during / while"
+          ],
+          "useWords": [
+            "ago",
+            "on time / in time",
+            "nowadays",
+            "take your time"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my day with before, after, during, while.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What do you do before work? What do you do during your lunch break? What do you do while you're travelling to work? What do you do after work? Are you usually on time?\n- Encourage me to use: before / after / during / while, and the words: ago, on time / in time, nowadays, take your time.\n- Also try to make me use these phrases: It's time to go. | Take your time. | Just in time! | Long time no see!\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (before / after / during / while)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "День водія автобуса",
+          "mode": "read",
+          "task": "Прочитай текст. Що Олег робить під час перерви?",
+          "textId": "dayoflife",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What does Oleh do before he leaves home?",
+                "options": [
+                  "has breakfast",
+                  "has a shower and coffee",
+                  "walks the dog"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why does he listen to the radio?",
+                "options": [
+                  "He can't use his phone while driving.",
+                  "He likes music.",
+                  "The passengers ask."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "When is his break?",
+                "options": [
+                  "at 8",
+                  "at 10",
+                  "at 12"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Who travels on the bus after lunch?",
+                "options": [
+                  "students",
+                  "older people and tourists",
+                  "workers"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does he do after work?",
+                "options": [
+                  "goes to the gym",
+                  "picks up his daughter",
+                  "sleeps"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "before / during / while у тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "___ I leave home, I have a quick shower",
+                "answers": [
+                  "Before"
+                ]
+              },
+              {
+                "text": "___ the morning rush, the bus is full",
+                "answers": [
+                  "During"
+                ]
+              },
+              {
+                "text": "___ I'm driving, I can't use my phone",
+                "answers": [
+                  "While"
+                ]
+              },
+              {
+                "text": "___ finishing work, I pick up my daughter",
+                "answers": [
+                  "After"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "слова часу: ago, on time / in time, nowadays"
+          ]
+        }
+      ]
+    }
+  ]
+}

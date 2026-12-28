@@ -1,0 +1,2647 @@
+{
+  "id": "A2-G01",
+  "schemaVersion": 1,
+  "title": "Непряма мова, to чи -ing",
+  "goal": "Переказувати чужі слова й обирати форму дієслова: to do чи doing.",
+  "minutes": 80,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u01",
+      "kind": "grammar",
+      "title": "said that",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Пряма й непряма мова",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Є два способи передати чужі слова.\n\n**Пряма мова** — цитуємо дослівно, в лапках: Anna said, **\"I'm tired.\"**\n\n**Непряма мова** (reported speech) — переказуємо своїми словами: **Anna said (that) she was tired.**\n\nУ розмові ми майже завжди переказуємо, а не цитуємо: «Він сказав, що запізниться», «Вона казала, що любить каву»."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "\"I'm tired,\" Anna said.",
+                  "ua": "«Я втомилася», — сказала Анна. (пряма)"
+                },
+                {
+                  "en": "Anna said she was tired.",
+                  "ua": "Анна сказала, що втомилася. (непряма)"
+                },
+                {
+                  "en": "He said **that** he was busy. = He said he was busy.",
+                  "ua": "that можна пропустити — обидва правильні"
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Українською ми просто кажемо «сказала, що **втомилася**» і час не змінюємо. В англійській — змінюємо. Про це наступний екран."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 50"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Зсув часу: крок у минуле",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Людина говорила **в минулому** (said), тому її слова ми зазвичай **зсуваємо на крок у минуле**. Це головне правило непрямої мови."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Людина сказала",
+                "Ми переказуємо"
+              ],
+              "rows": [
+                [
+                  "\"I **am** tired.\"",
+                  "She said she **was** tired."
+                ],
+                [
+                  "\"We **are** at home.\"",
+                  "They said they **were** at home."
+                ],
+                [
+                  "\"I **work** in a bank.\"",
+                  "He said he **worked** in a bank."
+                ],
+                [
+                  "\"I **don't like** tea.\"",
+                  "She said she **didn't like** tea."
+                ],
+                [
+                  "\"I'**m watching** TV.\"",
+                  "He said he **was watching** TV."
+                ],
+                [
+                  "\"I **have** a car.\"",
+                  "She said she **had** a car."
+                ],
+                [
+                  "\"I **can** swim.\"",
+                  "He said he **could** swim."
+                ],
+                [
+                  "\"I'**ll** call you.\"",
+                  "She said she **would** call me."
+                ]
+              ],
+              "title": "am/is → was, are → were, work → worked, can → could, will → would"
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Якщо сказане **досі правда** і ми говоримо одразу після цього, можна не зсувати: Tom said he **is** from Lviv. Але зсув — завжди правильний, тому на рівні A2 **краще завжди зсувати**."
+            },
+            {
+              "kind": "text",
+              "text": "**Минулий час** у словах людини (\"I **went**…\", \"I **saw**…\") у розмові зазвичай **лишаємо як є**: \"I went to Oslo.\" → He said he **went** to Oslo. Повний зсув (he **had gone**) — це вже рівень B1."
+            },
+            {
+              "kind": "text",
+              "text": "Якщо переказуєш **пізніше, в інший день**, змінюються й слова часу та місця:"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Сказали",
+                "Переказуємо пізніше"
+              ],
+              "rows": [
+                [
+                  "**today**",
+                  "**that day**"
+                ],
+                [
+                  "**tomorrow**",
+                  "**the next day**"
+                ],
+                [
+                  "**yesterday**",
+                  "**the day before**"
+                ],
+                [
+                  "**now**",
+                  "**then**"
+                ],
+                [
+                  "**here**",
+                  "**there**"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "\"I'll call you **tomorrow**.\" (сказав у понеділок) → He said he would call me **the next day**.",
+                  "ua": "переказуєш у середу"
+                },
+                {
+                  "en": "\"I'll call you tomorrow.\" (сказав 5 хвилин тому) → He said he would call me **tomorrow**.",
+                  "ua": "переказуєш того ж дня — tomorrow лишається"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Займенники теж змінюються",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Переказуємо **ми**, а не та людина. Тому **I, my, we, our** змінюються на тих, про кого говоримо."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "\"I'm hungry,\" Tom said. → Tom said **he** was hungry.",
+                  "ua": "I → he"
+                },
+                {
+                  "en": "\"**My** car is old,\" Kate said. → Kate said **her** car was old.",
+                  "ua": "my → her"
+                },
+                {
+                  "en": "\"**We** love Sweden,\" they said. → They said **they** loved Sweden.",
+                  "ua": "we → they"
+                },
+                {
+                  "en": "\"I'll call **you**,\" she said to me. → She said she would call **me**.",
+                  "ua": "you → me"
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Перевір: хто говорить зараз? Якщо ти переказуєш слова Анни — Анна стає **she**, її речі — **her**."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "say чи tell",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Обидва означають «сказати», але **tell** завжди потребує людини: **кому** сказали. **say** — без людини."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "✅ Правильно",
+                "❌ Неправильно"
+              ],
+              "rows": [
+                [
+                  "He **told me** (that) he was ill.",
+                  "He ~~said me~~ that he was ill."
+                ],
+                [
+                  "He **said** (that) he was ill.",
+                  "He ~~told that~~ he was ill."
+                ],
+                [
+                  "She **said to me** that she was late.",
+                  "She ~~told to me~~ that she was late."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "My boss **told me** the meeting was at ten.",
+                  "ua": "Начальник сказав мені, що нарада о десятій."
+                },
+                {
+                  "en": "Olena **said** she couldn't come.",
+                  "ua": "Олена сказала, що не може прийти."
+                },
+                {
+                  "en": "What did the doctor **say**?",
+                  "ua": "Що сказав лікар?"
+                },
+                {
+                  "en": "**Tell** me about your trip!",
+                  "ua": "Розкажи мені про свою поїздку!"
+                }
+              ]
+            },
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "He said me that he was ill.",
+                  "right": "He **told me** / He **said** that he was ill.",
+                  "why": "said me — найчастіша помилка (бо «сказав мені»)."
+                },
+                {
+                  "wrong": "She said she is tired. (вчора)",
+                  "right": "She said she **was** tired.",
+                  "why": "Зсув часу: is → was."
+                },
+                {
+                  "wrong": "Tom said that I was hungry. (про Тома)",
+                  "right": "Tom said that **he** was hungry.",
+                  "why": "Займенник змінюється."
+                },
+                {
+                  "wrong": "He told that he was busy.",
+                  "right": "He **said** that he was busy.",
+                  "why": "tell — тільки з людиною."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Переказ: **said (that) + зсув часу**",
+                "am/is → **was**, are → **were**, do → **did**, can → **could**, will → **would**",
+                "I / my → **he / she / his / her**",
+                "**tell + людина**: told **me**; **say** без людини або **say to me**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g3",
+          "title": "Say чи tell",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери said або told (say / tell).",
+            "items": [
+              {
+                "q": "Tom ___ me that he was busy.",
+                "options": [
+                  "said",
+                  "told"
+                ],
+                "answer": 1,
+                "explain": "Після дієслова стоїть людина (me) → told."
+              },
+              {
+                "q": "She ___ that she was hungry.",
+                "options": [
+                  "said",
+                  "told"
+                ],
+                "answer": 0,
+                "explain": "Людини після дієслова немає → said."
+              },
+              {
+                "q": "Can you ___ me your phone number?",
+                "options": [
+                  "say",
+                  "tell"
+                ],
+                "answer": 1,
+                "explain": "tell me — скажи мені."
+              },
+              {
+                "q": "They ___ us they were late.",
+                "options": [
+                  "said",
+                  "told"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What did he ___ to you?",
+                "options": [
+                  "say",
+                  "tell"
+                ],
+                "answer": 0,
+                "explain": "say to somebody — з прийменником to."
+              },
+              {
+                "q": "I ___ hello and left the room.",
+                "options": [
+                  "said",
+                  "told"
+                ],
+                "answer": 0,
+                "explain": "say hello, say goodbye — сталі вирази з say."
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g4",
+          "title": "Зсув часу",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Оберіть правильну форму в непрямій мові.",
+            "items": [
+              {
+                "q": "\"I'm tired.\" → She said she ___ tired.",
+                "options": [
+                  "were",
+                  "was",
+                  "be"
+                ],
+                "answer": 1,
+                "explain": "Без зсуву теж можна, якщо це досі правда — але тут тренуємо зсув."
+              },
+              {
+                "q": "\"We live in Lviv.\" → They said they ___ in Lviv.",
+                "options": [
+                  "living",
+                  "lived",
+                  "lives"
+                ],
+                "answer": 1,
+                "explain": "Без зсуву теж можна, якщо це досі правда — але тут тренуємо зсув."
+              },
+              {
+                "q": "\"I can swim.\" → He said he ___ swim.",
+                "options": [
+                  "would",
+                  "could",
+                  "should"
+                ],
+                "answer": 1,
+                "explain": "can → could. Без зсуву теж можна, якщо це досі правда — але тут тренуємо зсув."
+              },
+              {
+                "q": "\"I'll call you.\" → She said she ___ call me.",
+                "options": [
+                  "should",
+                  "would",
+                  "did"
+                ],
+                "answer": 1,
+                "explain": "will → would. Без зсуву теж можна, якщо це досі правда — але тут тренуємо зсув."
+              },
+              {
+                "q": "\"I'm working.\" → He said he ___ working.",
+                "options": [
+                  "were",
+                  "was",
+                  "be"
+                ],
+                "answer": 1,
+                "explain": "am working → was working. Без зсуву теж можна, якщо це досі правда — але тут тренуємо зсув."
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Дзвінок від сестри",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "Marta called last night. She said she ___ a new job. (find — про минуле в розмові)",
+                "answers": [
+                  "had found",
+                  "found"
+                ],
+                "explain": "found у розмові теж нормально"
+              },
+              {
+                "text": "She told me that she ___ really tired, but happy. (be)",
+                "answers": [
+                  "was"
+                ]
+              },
+              {
+                "text": "I asked about money, and she said they ___ her more than before. (pay — зараз, ці дні)",
+                "answers": [
+                  "were paying",
+                  "are paying",
+                  "paid",
+                  "pay"
+                ],
+                "explain": "are paying → were paying"
+              },
+              {
+                "text": "She also said she ___ to move closer to the office. (have)",
+                "answers": [
+                  "had",
+                  "has"
+                ],
+                "explain": "have to → had to"
+              },
+              {
+                "text": "Then she told me that Dad ___ use his new phone. (can — заперечення)",
+                "answers": [
+                  "couldn't",
+                  "could not",
+                  "can't"
+                ],
+                "explain": "can't → couldn't"
+              },
+              {
+                "text": "Before she hung up, she promised that she ___ us at Christmas. (visit)",
+                "answers": [
+                  "would visit",
+                  "will visit"
+                ],
+                "explain": "will → would"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "She said me she was moving to Oslo in March.",
+                "answers": [
+                  "She told me she was moving to Oslo in March.",
+                  "She told me that she was moving to Oslo in March.",
+                  "She said she was moving to Oslo in March."
+                ],
+                "explain": "said без людини, told + людина"
+              },
+              {
+                "wrong": "My boss told that nobody had to work on Friday.",
+                "answers": [
+                  "My boss said that nobody had to work on Friday.",
+                  "My boss told us that nobody had to work on Friday."
+                ],
+                "explain": "після told потрібна людина"
+              },
+              {
+                "wrong": "Kate said she will help me, but she never came.",
+                "answers": [
+                  "Kate said she would help me, but she never came."
+                ],
+                "explain": "обіцянка вже не правда: лише would"
+              },
+              {
+                "wrong": "He told me that he can't come because he was working late.",
+                "answers": [
+                  "He told me that he couldn't come because he was working late."
+                ],
+                "explain": "can't → couldn't"
+              },
+              {
+                "wrong": "The driver said us the bus was full.",
+                "answers": [
+                  "The driver told us the bus was full.",
+                  "The driver said the bus was full."
+                ],
+                "explain": "told us"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Він сказав, що шукає роботу, але ще нічого не знайшов.",
+                "answers": [
+                  "He said he was looking for a job, but he hadn't found anything yet.",
+                  "He said he was looking for a job but hasn't found anything yet.",
+                  "He said he is looking for a job, but he hasn't found anything yet."
+                ]
+              },
+              {
+                "ua": "Вона сказала мені, що їм не потрібно платити за квартиру.",
+                "answers": [
+                  "She told me they didn't have to pay for the flat.",
+                  "She told me that they didn't have to pay for the flat.",
+                  "She told me they don't have to pay for the flat."
+                ]
+              },
+              {
+                "ua": "Лікар сказав, що мені скоро стане краще.",
+                "answers": [
+                  "The doctor said I would feel better soon.",
+                  "The doctor said that I would feel better soon.",
+                  "The doctor said I would get better soon."
+                ]
+              },
+              {
+                "ua": "Ти сказав, що вмієш водити!",
+                "answers": [
+                  "You said you could drive!",
+                  "You said you can drive!",
+                  "You said that you could drive!"
+                ]
+              },
+              {
+                "ua": "Мій брат сказав, що чекає на нас біля станції.",
+                "answers": [
+                  "My brother said he was waiting for us near the station.",
+                  "My brother said that he was waiting for us at the station.",
+                  "My brother said he was waiting for us at the station."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g9",
+          "title": "Переказуємо пізніше",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "\"I'll see you tomorrow,\" she said on Monday. On Wednesday you say: She said she would see me ___.",
+                "options": [
+                  "the next day",
+                  "tomorrow",
+                  "yesterday"
+                ],
+                "answer": 0,
+                "explain": "Переказуєш в інший день: tomorrow → the next day."
+              },
+              {
+                "q": "\"I went to the gym,\" Tom said. → Tom said he ___ to the gym.",
+                "options": [
+                  "went",
+                  "goes",
+                  "go"
+                ],
+                "answer": 0,
+                "explain": "Минулий час у розмові лишаємо: went."
+              },
+              {
+                "q": "\"I'm here!\" Ann called from the café. You tell a friend: Ann said she was ___.",
+                "options": [
+                  "there",
+                  "here",
+                  "that"
+                ],
+                "answer": 0,
+                "explain": "here → there, бо ти в іншому місці."
+              },
+              {
+                "q": "\"I'll call you tomorrow,\" Dan said five minutes ago. → Dan said he would call me ___.",
+                "options": [
+                  "tomorrow",
+                  "the next day",
+                  "the day before"
+                ],
+                "answer": 0,
+                "explain": "Той самий день — tomorrow не змінюється."
+              },
+              {
+                "q": "\"I saw Max yesterday,\" Kate told me last week. → Kate told me she saw Max ___.",
+                "options": [
+                  "the day before",
+                  "yesterday",
+                  "tomorrow"
+                ],
+                "answer": 0,
+                "explain": "Переказуєш пізніше: yesterday → the day before."
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g8",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши речення про реальних людей зі свого життя.",
+            "task": "Згадай, що тобі казали люди цього тижня: друг, колега, хтось із родини, лікар чи продавець. Напиши 4 речення з said (that) або told me (that).",
+            "target": "Reported speech: said (that) / told somebody (that); backshift am/is → was, are → were, can → could, will → would.",
+            "count": 4,
+            "examples": [
+              "My boss told me that the meeting was at ten.",
+              "My sister said she was busy on Sunday."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u02",
+      "kind": "grammar",
+      "title": "форми",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Три форми одного дієслова",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "В англійській у дієслова є кілька форм. Яку обрати, вирішує **слово перед ним** — а не зміст речення."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Форма",
+                "Назва",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**work**",
+                  "проста форма (інфінітив без to)",
+                  "I can **work**."
+                ],
+                [
+                  "**working**",
+                  "форма з -ing",
+                  "I'm **working**."
+                ],
+                [
+                  "**to work**",
+                  "інфінітив з to",
+                  "I want **to work**."
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "Українською ми в усіх трьох випадках скажемо «працювати / працюю». Англійською — три різні форми, і плутати їх не можна."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I can **swim**.",
+                  "ua": "Я вмію плавати."
+                },
+                {
+                  "en": "I'm **swimming**.",
+                  "ua": "Я зараз плаваю."
+                },
+                {
+                  "en": "I want **to swim**.",
+                  "ua": "Я хочу поплавати."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 51"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Проста форма: після модальних і do",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Без to і без -ing** — після модальних дієслів і після **do / does / did** у запитаннях та запереченнях."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Перед дієсловом",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "**can / could**",
+                  "I **can speak** English. **Could** you **help** me?"
+                ],
+                [
+                  "**will / would**",
+                  "I'**ll call** you. **Would** you **like**…?"
+                ],
+                [
+                  "**must / should / might**",
+                  "You **should go** home. It **might rain**."
+                ],
+                [
+                  "**do / does / did**",
+                  "**Do** you **work** here? She **doesn't like** fish. **Did** you **see** it?"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Після **does / doesn't** і **did / didn't** дієслово вже **без -s і без -ed**: She doesn't **work** (не ~~works~~). Did you **go** (не ~~went~~)? «Робоча» форма вже є в does/did."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "-ing і to + дієслово",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Перед дієсловом",
+                "Форма",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "**am / is / are / was / were**",
+                  "**-ing**",
+                  "I'**m working**. They **were sleeping**."
+                ],
+                [
+                  "**want, need, have, would like, decide, plan…**",
+                  "**to + дієслово**",
+                  "I **want to go**. I **need to call** him. I **have to work**."
+                ],
+                [
+                  "**be going**",
+                  "**to + дієслово**",
+                  "I'**m going to buy** a car."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Anna **is cooking** dinner.",
+                  "ua": "Анна готує вечерю."
+                },
+                {
+                  "en": "I **need to go** to the bank.",
+                  "ua": "Мені треба в банк."
+                },
+                {
+                  "en": "We'**re going to visit** our relatives.",
+                  "ua": "Ми збираємося відвідати родичів."
+                },
+                {
+                  "en": "I'**d like to** order a pizza.",
+                  "ua": "Я хотів би замовити піцу."
+                },
+                {
+                  "en": "You **have to** wear a helmet.",
+                  "ua": "Ти мусиш надягати шолом."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I can to swim.",
+                  "right": "I can **swim**.",
+                  "why": "Після can — без to."
+                },
+                {
+                  "wrong": "I want go home.",
+                  "right": "I want **to go** home.",
+                  "why": "want + to."
+                },
+                {
+                  "wrong": "She doesn't works here.",
+                  "right": "She doesn't **work** here.",
+                  "why": "Після doesn't — без -s."
+                },
+                {
+                  "wrong": "I'm work now.",
+                  "right": "I'm **working** now.",
+                  "why": "am + -ing."
+                },
+                {
+                  "wrong": "Did you went there?",
+                  "right": "Did you **go** there?",
+                  "why": "Після did — проста форма."
+                },
+                {
+                  "wrong": "You must to stay.",
+                  "right": "You must **stay**.",
+                  "why": "Після must — без to."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "can / will / must / should / might + **work**",
+                "do / does / did + **work** (без -s, без -ed)",
+                "am / is / are / was / were + **working**",
+                "want / need / have / would like / going + **to work**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Обери форму",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну форму дієслова.",
+            "items": [
+              {
+                "q": "I can ___ three languages.",
+                "options": [
+                  "speak",
+                  "speaking",
+                  "to speak"
+                ],
+                "answer": 0,
+                "explain": "can + проста форма"
+              },
+              {
+                "q": "She's ___ a book right now.",
+                "options": [
+                  "read",
+                  "reading",
+                  "to read"
+                ],
+                "answer": 1,
+                "explain": "is + -ing"
+              },
+              {
+                "q": "I want ___ a new phone.",
+                "options": [
+                  "buy",
+                  "buying",
+                  "to buy"
+                ],
+                "answer": 2,
+                "explain": "want + to"
+              },
+              {
+                "q": "Did you ___ the film yesterday?",
+                "options": [
+                  "see",
+                  "seeing",
+                  "to see"
+                ],
+                "answer": 0,
+                "explain": "did + проста форма"
+              },
+              {
+                "q": "We're going ___ our grandparents on Sunday.",
+                "options": [
+                  "visit",
+                  "visiting",
+                  "to visit"
+                ],
+                "answer": 2,
+                "explain": "be going + to"
+              },
+              {
+                "q": "You should ___ more water.",
+                "options": [
+                  "drink",
+                  "drinking",
+                  "to drink"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "They were ___ when I called.",
+                "options": [
+                  "sleep",
+                  "sleeping",
+                  "to sleep"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Перший тиждень на роботі",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "Sorry, I can't talk now. I'm ___ a customer. (help)",
+                "answers": [
+                  "helping"
+                ]
+              },
+              {
+                "text": "Yesterday I had to ___ until nine. (stay)",
+                "answers": [
+                  "stay"
+                ]
+              },
+              {
+                "text": "My manager doesn't ___ much, but she's kind. (smile)",
+                "answers": [
+                  "smile"
+                ]
+              },
+              {
+                "text": "Next week I'm going to ___ how the coffee machine works. (learn)",
+                "answers": [
+                  "learn"
+                ]
+              },
+              {
+                "text": "Did they ___ you a contract? (give)",
+                "answers": [
+                  "give"
+                ]
+              },
+              {
+                "text": "They promised ___ me more hours in summer. (give)",
+                "answers": [
+                  "to give"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Did you found your keys yesterday?",
+                "answers": [
+                  "Did you find your keys yesterday?"
+                ],
+                "explain": "після did — перша форма"
+              },
+              {
+                "wrong": "I might to be late tonight, so don't wait for me.",
+                "answers": [
+                  "I might be late tonight, so don't wait for me."
+                ],
+                "explain": "might без to"
+              },
+              {
+                "wrong": "She must be work, her car isn't here.",
+                "answers": [
+                  "She must be working, her car isn't here.",
+                  "She must be at work, her car isn't here."
+                ],
+                "explain": "be + -ing"
+              },
+              {
+                "wrong": "We needed buy a new fridge last month.",
+                "answers": [
+                  "We needed to buy a new fridge last month."
+                ],
+                "explain": "need + to"
+              },
+              {
+                "wrong": "What are you do this weekend?",
+                "answers": [
+                  "What are you doing this weekend?"
+                ],
+                "explain": "are + -ing"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Тобі варто відпочити, а роботу можеш закінчити завтра.",
+                "answers": [
+                  "You should rest, and you can finish the work tomorrow.",
+                  "You should rest. You can finish the work tomorrow.",
+                  "You should get some rest, and you can finish work tomorrow."
+                ]
+              },
+              {
+                "ua": "Я намагався тобі подзвонити, коли чекав на автобус.",
+                "answers": [
+                  "I tried to call you when I was waiting for the bus.",
+                  "I tried to call you while I was waiting for the bus."
+                ]
+              },
+              {
+                "ua": "Вона не хотіла розмовляти, бо готувала вечерю.",
+                "answers": [
+                  "She didn't want to talk because she was cooking dinner.",
+                  "She didn't want to talk because she was making dinner."
+                ]
+              },
+              {
+                "ua": "Нам, можливо, доведеться переїхати наступного року.",
+                "answers": [
+                  "We might have to move next year.",
+                  "We may have to move next year."
+                ]
+              },
+              {
+                "ua": "Ти збираєшся купити той велосипед чи все ще думаєш?",
+                "answers": [
+                  "Are you going to buy that bike or are you still thinking?",
+                  "Are you going to buy that bike, or are you still thinking about it?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши про людину, яку добре знаєш.",
+            "task": "Напиши 4 речення про друга чи когось із родини: що ця людина вміє (can), що робить зараз (is …ing), що хоче або збирається зробити (wants to / is going to).",
+            "target": "Verb forms after auxiliaries: can + verb, is + -ing, want to / going to + verb.",
+            "count": 4,
+            "examples": [
+              "My sister can play the piano.",
+              "At the moment she is working in a café.",
+              "She wants to study medicine."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u03",
+      "kind": "grammar",
+      "title": "to / -ing",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Дієслово + дієслово",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Коли одне дієслово стоїть одразу після іншого (хочу **поїхати**, люблю **готувати**), друге має форму **to + дієслово** або **-ing**.\n\nЯку саме — залежить **від першого дієслова**. Логічного правила немає: це треба запам'ятати разом зі словом, як пару."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I **want to learn** Spanish.",
+                  "ua": "want → to"
+                },
+                {
+                  "en": "I **enjoy cooking**.",
+                  "ua": "enjoy → -ing"
+                },
+                {
+                  "en": "I **like swimming** / I **like to swim**.",
+                  "ua": "like → обидва"
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 52"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Після цих — to",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Ці дієслова часто про **майбутнє, наміри, плани**: хочу, планую, вирішив, сподіваюся, обіцяю."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Дієслово",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "want, would like",
+                  "I **want to** go home. I'**d like to** see you."
+                ],
+                [
+                  "need",
+                  "I **need to** see a doctor."
+                ],
+                [
+                  "decide, plan",
+                  "She **decided to** stay. We **plan to** move."
+                ],
+                [
+                  "hope, promise",
+                  "We **hope to** visit you. He **promised to** call."
+                ],
+                [
+                  "learn, forget, try",
+                  "I'm **learning to** drive. Don't **forget to** lock the door. **Try to** relax."
+                ],
+                [
+                  "agree, refuse, offer",
+                  "He **agreed to** help. She **refused to** pay."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "We **hope to** visit you soon.",
+                  "ua": "Ми сподіваємося скоро до вас приїхати."
+                },
+                {
+                  "en": "Don't **forget to** call Mum.",
+                  "ua": "Не забудь подзвонити мамі."
+                },
+                {
+                  "en": "He **promised to** fix my bike.",
+                  "ua": "Він пообіцяв полагодити мій велосипед."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "**try to do** — намагатися зробити щось важке: I **tried to** call you, but my phone died. **try doing** — спробувати як варіант, «а раптом допоможе»: Try **drinking** more water. Обидва правильні, сенс трохи різний."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Після цих — -ing",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Ці дієслова часто про **саму дію, процес, досвід**: подобається робити, закінчив робити, перестав."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Дієслово",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "enjoy",
+                  "I **enjoy cooking**."
+                ],
+                [
+                  "finish",
+                  "Have you **finished reading** the book?"
+                ],
+                [
+                  "stop",
+                  "He **stopped smoking** last year."
+                ],
+                [
+                  "mind (не проти)",
+                  "Do you **mind waiting** a minute?"
+                ],
+                [
+                  "suggest",
+                  "She **suggested going** to the cinema."
+                ],
+                [
+                  "keep (продовжувати)",
+                  "He **kept talking**."
+                ],
+                [
+                  "imagine, practise",
+                  "**Practise speaking** every day."
+                ]
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Обидва варіанти",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "like, love, hate",
+                  "I **like swimming** = I **like to swim**."
+                ],
+                [
+                  "start, begin",
+                  "It **started raining** = It **started to rain**."
+                ]
+              ],
+              "title": "Можна і так, і так"
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Але **would like** — тільки **to**: I'**d like to** go (не ~~I'd like going~~). **like + -ing** — про те, що подобається взагалі."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I enjoy to travel.",
+                  "right": "I enjoy **travelling**.",
+                  "why": "enjoy + -ing."
+                },
+                {
+                  "wrong": "He wants going home.",
+                  "right": "He wants **to go** home.",
+                  "why": "want + to."
+                },
+                {
+                  "wrong": "She stopped to smoke. (кинула)",
+                  "right": "She stopped **smoking**.",
+                  "why": "stop + -ing = перестати робити."
+                },
+                {
+                  "wrong": "Do you mind to open the window?",
+                  "right": "Do you mind **opening** the window?",
+                  "why": "mind + -ing."
+                },
+                {
+                  "wrong": "I'd like going out.",
+                  "right": "I'd like **to go** out.",
+                  "why": "would like + to."
+                },
+                {
+                  "wrong": "I decided staying.",
+                  "right": "I decided **to stay**.",
+                  "why": "decide + to."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**to**: want, would like, need, decide, plan, hope, promise, learn, forget, try",
+                "**-ing**: enjoy, finish, stop, mind, suggest, keep, practise",
+                "**обидва**: like, love, hate, start, begin",
+                "would like — **тільки to**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "To чи -ing",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну форму.",
+            "items": [
+              {
+                "q": "I enjoy ___ in the morning.",
+                "options": [
+                  "to run",
+                  "running"
+                ],
+                "answer": 1,
+                "explain": "enjoy + -ing"
+              },
+              {
+                "q": "She decided ___ a new job.",
+                "options": [
+                  "to find",
+                  "finding"
+                ],
+                "answer": 0,
+                "explain": "decide + to"
+              },
+              {
+                "q": "Please stop ___ so much noise!",
+                "options": [
+                  "to make",
+                  "making"
+                ],
+                "answer": 1,
+                "explain": "stop + -ing"
+              },
+              {
+                "q": "I'd like ___ a coffee, please.",
+                "options": [
+                  "to have",
+                  "having"
+                ],
+                "answer": 0,
+                "explain": "would like + to"
+              },
+              {
+                "q": "We hope ___ you again soon.",
+                "options": [
+                  "to see",
+                  "seeing"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Have you finished ___ dinner?",
+                "options": [
+                  "to cook",
+                  "cooking"
+                ],
+                "answer": 1,
+                "explain": "finish + -ing"
+              },
+              {
+                "q": "Don't forget ___ your mum.",
+                "options": [
+                  "to call",
+                  "calling"
+                ],
+                "answer": 0,
+                "explain": "forget + to — не забудь зробити"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Кинув і почав",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "When I was twenty, I wanted ___ a chef. (become)",
+                "answers": [
+                  "to become"
+                ]
+              },
+              {
+                "text": "I stopped ___ about it when I got a job in an office. (think)",
+                "answers": [
+                  "thinking"
+                ]
+              },
+              {
+                "text": "Last year I decided ___ something new. (try)",
+                "answers": [
+                  "to try"
+                ]
+              },
+              {
+                "text": "I didn't mind ___ up at five, because I loved the work. (get)",
+                "answers": [
+                  "getting"
+                ]
+              },
+              {
+                "text": "My friends kept ___ me the same question: why? (ask)",
+                "answers": [
+                  "asking"
+                ]
+              },
+              {
+                "text": "Now I'm hoping ___ my own place one day. (open)",
+                "answers": [
+                  "to open"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "She suggested to take the later train.",
+                "answers": [
+                  "She suggested taking the later train."
+                ],
+                "explain": "suggest + -ing"
+              },
+              {
+                "wrong": "He refused helping us move the sofa.",
+                "answers": [
+                  "He refused to help us move the sofa."
+                ],
+                "explain": "refuse + to"
+              },
+              {
+                "wrong": "We've finished to paint the kitchen, so you can come in.",
+                "answers": [
+                  "We've finished painting the kitchen, so you can come in."
+                ],
+                "explain": "finish + -ing"
+              },
+              {
+                "wrong": "I'd like seeing the flat before I sign anything.",
+                "answers": [
+                  "I'd like to see the flat before I sign anything."
+                ],
+                "explain": "would like + to"
+              },
+              {
+                "wrong": "Don't forget calling the landlord tonight.",
+                "answers": [
+                  "Don't forget to call the landlord tonight."
+                ],
+                "explain": "не забудь зробити — to"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Я б хотів навчитися готувати, перш ніж переїду від батьків.",
+                "answers": [
+                  "I'd like to learn to cook before I move out.",
+                  "I'd like to learn how to cook before I move out.",
+                  "I'd like to learn to cook before I leave my parents' home."
+                ]
+              },
+              {
+                "ua": "Ти не проти помінятися місцями?",
+                "answers": [
+                  "Do you mind changing places?",
+                  "Would you mind changing places?",
+                  "Do you mind swapping seats?"
+                ]
+              },
+              {
+                "ua": "Вона пообіцяла не запізнюватися, але знову запізнилась.",
+                "answers": [
+                  "She promised not to be late, but she was late again."
+                ]
+              },
+              {
+                "ua": "Він продовжував говорити, хоча ніхто не слухав.",
+                "answers": [
+                  "He kept talking, although nobody was listening.",
+                  "He kept talking although nobody was listening.",
+                  "He kept talking, but nobody was listening."
+                ]
+              },
+              {
+                "ua": "Ми вирішили не їхати, бо ніхто не захотів вести машину.",
+                "answers": [
+                  "We decided not to go because nobody wanted to drive."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши про себе.",
+            "task": "Напиши 4 речення про свої звички: що ти любиш робити (enjoy / like -ing), що хочеш чи плануєш (want / plan to), що перестав робити (stopped -ing).",
+            "target": "Verb patterns: enjoy/stop/finish + -ing; want/need/decide/plan/would like + to.",
+            "count": 4,
+            "examples": [
+              "I enjoy cooking at the weekend.",
+              "I stopped drinking coffee in the evening.",
+              "I want to start going to the gym."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u04",
+      "kind": "grammar",
+      "title": "want you",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Хочу, щоб ти…",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Українською: «Я хочу, **щоб ти** допоміг». В англійській **немає «щоб» і немає that** — конструкція інша:\n\n**want + людина + to + дієслово**\n\nI **want you to help** me."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Українською",
+                "Англійською"
+              ],
+              "rows": [
+                [
+                  "Я хочу, щоб **ти** прийшов.",
+                  "I want **you to come**."
+                ],
+                [
+                  "Я хотів би, щоб **вони** почекали.",
+                  "I'd like **them to wait**."
+                ],
+                [
+                  "Вона хоче, щоб **я** їй допоміг.",
+                  "She wants **me to help** her."
+                ],
+                [
+                  "Ти хочеш, щоб **я** тобі допоміг?",
+                  "Do you want **me to help** you?"
+                ],
+                [
+                  "Батьки хочуть, щоб **я** вчився.",
+                  "My parents want **me to study**."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "~~I want that you come.~~ — дослівний переклад з української. Після want **ніколи не буває that**."
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 53"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Людина — у формі me / him / them",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Після want / ask / tell людина стоїть у формі **об'єкта**: **me, you, him, her, it, us, them**. Не ~~I, he, she, we, they~~."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Не так",
+                "А так"
+              ],
+              "rows": [
+                [
+                  "I want ~~he~~ to stay.",
+                  "I want **him** to stay."
+                ],
+                [
+                  "She asked ~~I~~ to wait.",
+                  "She asked **me** to wait."
+                ],
+                [
+                  "They told ~~we~~ to go.",
+                  "They told **us** to go."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I'd like **her** to meet my parents.",
+                  "ua": "Я б хотів, щоб вона познайомилася з моїми батьками."
+                },
+                {
+                  "en": "The teacher wants **us** to read more.",
+                  "ua": "Учитель хоче, щоб ми більше читали."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "ask і tell: прохання й накази",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Та сама схема з **ask** (попросити) і **tell** (сказати, наказати). Так ми переказуємо прохання й накази."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Пряма мова",
+                "Переказ"
+              ],
+              "rows": [
+                [
+                  "\"Please close the door,\" she said to me.",
+                  "She **asked me to close** the door."
+                ],
+                [
+                  "\"Sit down,\" the doctor said to him.",
+                  "The doctor **told him to sit** down."
+                ],
+                [
+                  "\"Can you call me back?\" he asked.",
+                  "He **asked me to call** him back."
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "**Заперечення** — **not** перед to: **not to**."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "\"Don't touch it!\" the teacher said. → The teacher told us **not to touch** it.",
+                  "ua": "не ~~told us don't touch~~"
+                },
+                {
+                  "en": "She asked me **not to be** late.",
+                  "ua": "Вона попросила мене не запізнюватися."
+                },
+                {
+                  "en": "My doctor told me **not to eat** sugar.",
+                  "ua": "Лікар сказав мені не їсти цукор."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Ще дієслова за цією схемою + let і make",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "За схемою **дієслово + людина + to** працюють ще кілька частих дієслів:"
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Дієслово",
+                "Значення",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**remind**",
+                  "нагадати",
+                  "**Remind me to** buy milk."
+                ],
+                [
+                  "**advise**",
+                  "порадити",
+                  "The doctor **advised him to** rest."
+                ],
+                [
+                  "**invite**",
+                  "запросити",
+                  "They **invited us to** stay for dinner."
+                ],
+                [
+                  "**expect**",
+                  "очікувати",
+                  "I **expect you to** be on time."
+                ],
+                [
+                  "**help**",
+                  "допомогти (to можна пропустити)",
+                  "Can you **help me (to) carry** this?"
+                ]
+              ]
+            },
+            {
+              "kind": "text",
+              "text": "А **let** (дозволити) і **make** (змусити) — **без to**: дієслово + людина + **дієслово**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Схема",
+                "Приклад"
+              ],
+              "rows": [
+                [
+                  "**let** + людина + дієслово",
+                  "My boss **let me leave** early. **Let me help** you!"
+                ],
+                [
+                  "**make** + людина + дієслово",
+                  "The film **made me cry**. Don't **make me wait**!"
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "~~let me to go~~, ~~made me to cry~~ ✗ — після let і make **ніколи не буває to**."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t5",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I want that you help me.",
+                  "right": "I want **you to help** me.",
+                  "why": "Без that."
+                },
+                {
+                  "wrong": "She told me don't be late.",
+                  "right": "She told me **not to be** late.",
+                  "why": "not to."
+                },
+                {
+                  "wrong": "My parents want I study.",
+                  "right": "My parents want **me to study**.",
+                  "why": "me + to."
+                },
+                {
+                  "wrong": "He asked me call him.",
+                  "right": "He asked me **to call** him.",
+                  "why": "Не забувай to."
+                },
+                {
+                  "wrong": "I'd like you come.",
+                  "right": "I'd like you **to come**.",
+                  "why": "would like + людина + to."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**want / would like / ask / tell + людина + to + дієслово**",
+                "так само: **remind, advise, invite, expect** + людина + to",
+                "людина: **me, you, him, her, us, them**",
+                "заперечення: **told me not to** go",
+                "**let / make** + людина + дієслово **без to**: let me go, made me cry",
+                "без that: ~~want that~~"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Обери правильний варіант",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну форму.",
+            "items": [
+              {
+                "q": "I want ___ me tomorrow.",
+                "options": [
+                  "you call",
+                  "you to call",
+                  "that you call"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "My boss told me ___ the report.",
+                "options": [
+                  "finish",
+                  "to finish",
+                  "finishing"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "She asked ___ to help her.",
+                "options": [
+                  "me",
+                  "I",
+                  "my"
+                ],
+                "answer": 0,
+                "explain": "Після ask — me, him, her…"
+              },
+              {
+                "q": "Mum told us ___ late.",
+                "options": [
+                  "not to be",
+                  "to not be",
+                  "don't be"
+                ],
+                "answer": 0,
+                "explain": "not стоїть перед to"
+              },
+              {
+                "q": "Would you like me ___ the window?",
+                "options": [
+                  "open",
+                  "to open",
+                  "opening"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "They want ___ to the party.",
+                "options": [
+                  "we come",
+                  "us to come",
+                  "that we come"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Новий начальник",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "Our old boss let us ___ from home on Fridays. (work)",
+                "answers": [
+                  "work"
+                ]
+              },
+              {
+                "text": "The new one wants everybody ___ in the office by nine. (be)",
+                "answers": [
+                  "to be"
+                ]
+              },
+              {
+                "text": "Last week he asked ___ a report in one day. (я / write — 3 слова)",
+                "answers": [
+                  "me to write"
+                ]
+              },
+              {
+                "text": "I told him ___ worry, but he called me three times. (не)",
+                "answers": [
+                  "not to"
+                ]
+              },
+              {
+                "text": "He made my colleague ___ everything again. (do)",
+                "answers": [
+                  "do"
+                ]
+              },
+              {
+                "text": "I hope he won't expect ___ at weekends too. (ми / work — 3 слова)",
+                "answers": [
+                  "us to work"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Do you want that I pick you up after work?",
+                "answers": [
+                  "Do you want me to pick you up after work?"
+                ],
+                "explain": "want + me + to"
+              },
+              {
+                "wrong": "The noise made us to close the window.",
+                "answers": [
+                  "The noise made us close the window."
+                ],
+                "explain": "make без to"
+              },
+              {
+                "wrong": "My parents have never let me to travel alone.",
+                "answers": [
+                  "My parents have never let me travel alone."
+                ],
+                "explain": "let без to"
+              },
+              {
+                "wrong": "She reminded me don't forget the tickets.",
+                "answers": [
+                  "She reminded me not to forget the tickets."
+                ],
+                "explain": "заперечення: not to"
+              },
+              {
+                "wrong": "We invited they to stay with us for a week.",
+                "answers": [
+                  "We invited them to stay with us for a week."
+                ],
+                "explain": "об'єктна форма: them"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Сусіди попросили нас не вмикати музику після десятої.",
+                "answers": [
+                  "The neighbours asked us not to play music after ten.",
+                  "The neighbours asked us not to turn on music after ten.",
+                  "Our neighbours asked us not to play music after ten."
+                ]
+              },
+              {
+                "ua": "Якщо хочеш, щоб він прийшов, запроси його сам.",
+                "answers": [
+                  "If you want him to come, invite him yourself."
+                ]
+              },
+              {
+                "ua": "Мій тренер порадив мені більше спати.",
+                "answers": [
+                  "My coach advised me to sleep more.",
+                  "My coach told me to sleep more."
+                ]
+              },
+              {
+                "ua": "Вона ніколи не дозволяє дітям гратися з її телефоном.",
+                "answers": [
+                  "She never lets the children play with her phone.",
+                  "She never lets her children play with her phone.",
+                  "She never lets kids play with her phone."
+                ]
+              },
+              {
+                "ua": "Нагадай мені подзвонити їм, коли ми повернемося.",
+                "answers": [
+                  "Remind me to call them when we get back.",
+                  "Remind me to call them when we come back."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g7",
+          "title": "remind, advise, let, make",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "My parents didn't let me ___ out late.",
+                "options": [
+                  "go",
+                  "to go",
+                  "going"
+                ],
+                "answer": 0,
+                "explain": "let + людина + дієслово без to."
+              },
+              {
+                "q": "Can you remind me ___ the bills?",
+                "options": [
+                  "to pay",
+                  "pay",
+                  "paying"
+                ],
+                "answer": 0,
+                "explain": "remind + людина + to."
+              },
+              {
+                "q": "The doctor advised me ___ more.",
+                "options": [
+                  "to walk",
+                  "walk",
+                  "walking"
+                ],
+                "answer": 0,
+                "explain": "advise + людина + to."
+              },
+              {
+                "q": "This song always makes me ___.",
+                "options": [
+                  "smile",
+                  "to smile",
+                  "smiling"
+                ],
+                "answer": 0,
+                "explain": "make + людина + дієслово без to."
+              },
+              {
+                "q": "They invited us ___ dinner with them.",
+                "options": [
+                  "to have",
+                  "have",
+                  "having"
+                ],
+                "answer": 0,
+                "explain": "invite + людина + to."
+              },
+              {
+                "q": "___ me carry that bag for you.",
+                "options": [
+                  "Let",
+                  "Make",
+                  "Want"
+                ],
+                "answer": 0,
+                "explain": "Let me… — дозволь мені, я допоможу."
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши про реальні ситуації.",
+            "task": "Напиши 4 речення: чого ти хочеш від інших (I want my… to…), про що тебе просили або що казали зробити (… asked me to / told me (not) to …).",
+            "target": "want/would like/ask/tell + object + (not) to + verb.",
+            "count": 4,
+            "examples": [
+              "I want my brother to visit me in Stockholm.",
+              "My mum always told me not to eat too much sugar."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u05",
+      "kind": "grammar",
+      "title": "мета: to",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Навіщо? — to + дієслово",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Щоб сказати, **навіщо** ми щось робимо, ставимо **to + дієслово**. Українське «щоб» тут перекладається просто як **to** — без for і без that."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I went to the shop **to buy** some bread.",
+                  "ua": "Я пішов у магазин, щоб купити хліба."
+                },
+                {
+                  "en": "I'm saving money **to buy** a car.",
+                  "ua": "Я відкладаю гроші, щоб купити машину."
+                },
+                {
+                  "en": "We went to Kyiv **to see** our relatives.",
+                  "ua": "Ми їздили до Києва, щоб побачитися з родичами."
+                },
+                {
+                  "en": "She called **to invite** me to her party.",
+                  "ua": "Вона подзвонила, щоб запросити мене на вечірку."
+                },
+                {
+                  "en": "I'm learning English **to get** a better job.",
+                  "ua": "Я вчу англійську, щоб отримати кращу роботу."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 54"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Коротка відповідь на Why?",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "На запитання **Why…?** про мету можна відповісти коротко — просто **To + дієслово**. Це звучить природно в розмові."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Запитання",
+                "Відповідь"
+              ],
+              "rows": [
+                [
+                  "Why did you go to the bank?",
+                  "**To get** some money."
+                ],
+                [
+                  "Why are you learning English?",
+                  "**To find** a better job."
+                ],
+                [
+                  "Why did you go out?",
+                  "**To buy** some milk."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Якщо причина, а не мета — **because**: Why are you tired? — **Because** I didn't sleep. А мета — **to**: Why did you get up early? — **To catch** the train."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "to + дієслово чи for + іменник",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**for** ставимо, коли після нього **іменник** (річ), а не дія."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "to + дієслово (дія)",
+                "for + іменник (річ)"
+              ],
+              "rows": [
+                [
+                  "I went to the shop **to buy** some bread.",
+                  "I went to the shop **for** some bread."
+                ],
+                [
+                  "Let's go out **to have** a coffee.",
+                  "Let's go out **for** a coffee."
+                ],
+                [
+                  "He went to the doctor's **to have** a check-up.",
+                  "He went to the doctor's **for** a check-up."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Let's go out **for** dinner.",
+                  "ua": "Ходімо повечеряти."
+                },
+                {
+                  "en": "I went **for** a walk.",
+                  "ua": "Я пішов погуляти."
+                },
+                {
+                  "en": "She went to the chemist's **for** some medicine.",
+                  "ua": "Вона пішла в аптеку по ліки."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "warn",
+              "text": "Правило перевірки: коли кажеш, **навіщо людина щось робить**, перед дієсловом — тільки **to**. ~~I went out for buy / for to buy / for buying bread~~ ✗"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "something to eat, time to go",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**to + дієслово** часто стоїть і після **іменника** чи слів **something, nothing, anything**: що саме можна чи треба зробити."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Схема",
+                "Приклад",
+                "Переклад"
+              ],
+              "rows": [
+                [
+                  "**something / anything to** + дієслово",
+                  "Would you like **something to drink**?",
+                  "Хочеш щось випити?"
+                ],
+                [
+                  "**nothing to** + дієслово",
+                  "There's **nothing to do** here.",
+                  "Тут нічого робити."
+                ],
+                [
+                  "**time / money to** + дієслово",
+                  "I don't have **time to cook**.",
+                  "У мене немає часу готувати."
+                ],
+                [
+                  "**a place / a way to** + дієслово",
+                  "It's a good **place to live**.",
+                  "Це гарне місце для життя."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I need **something to eat**.",
+                  "ua": "Мені треба щось поїсти."
+                },
+                {
+                  "en": "Have you got **anything to read**?",
+                  "ua": "У тебе є що почитати?"
+                },
+                {
+                  "en": "It's **time to go**.",
+                  "ua": "Час іти."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "А **for + -ing** вживаємо, коли кажемо, **для чого річ**: a knife **for cutting** bread, a bag **for carrying** shopping. Про мету людини — тільки **to**."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t5",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I went to the shop for buy bread.",
+                  "right": "I went to the shop **to buy** bread.",
+                  "why": "Дієслово — тільки після to."
+                },
+                {
+                  "wrong": "I came here for to learn.",
+                  "right": "I came here **to learn**.",
+                  "why": "Просто to."
+                },
+                {
+                  "wrong": "She went out for buying a present.",
+                  "right": "She went out **to buy** a present.",
+                  "why": "Мета — to + дієслово."
+                },
+                {
+                  "wrong": "Let's go out to a coffee.",
+                  "right": "Let's go out **for** a coffee.",
+                  "why": "Іменник — for."
+                },
+                {
+                  "wrong": "I'm learning English for that I can travel.",
+                  "right": "I'm learning English **to** travel.",
+                  "why": "Без for that."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "Мета дії: **to + дієслово** (= «щоб»)",
+                "Why…? — **To get** some money.",
+                "**for + іменник**: for a coffee, for some bread, for a walk",
+                "**something / nothing / time to** + дієслово: something to eat, time to go",
+                "~~for buy~~, ~~for to buy~~ ✗"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "To чи for",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I went to the shop ___ some milk.",
+                "options": [
+                  "to buy",
+                  "for buy",
+                  "for buying"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's go out ___ a pizza.",
+                "options": [
+                  "to",
+                  "for"
+                ],
+                "answer": 1,
+                "explain": "for + іменник"
+              },
+              {
+                "q": "She's learning Swedish ___ a job in Stockholm.",
+                "options": [
+                  "to find",
+                  "for find",
+                  "for finding"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I called the hotel ___ a room.",
+                "options": [
+                  "to book",
+                  "for book"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We stopped at the café ___ a coffee.",
+                "options": [
+                  "to",
+                  "for"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "He went to the gym ___ fit.",
+                "options": [
+                  "to get",
+                  "for getting"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Суботній ранок",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "I got up early ___ the bus. (catch)",
+                "answers": [
+                  "to catch"
+                ]
+              },
+              {
+                "text": "On the way I stopped at a café ___ a coffee.",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "Then I went to the bank ___ about a new card. (ask)",
+                "answers": [
+                  "to ask"
+                ]
+              },
+              {
+                "text": "There was nowhere ___, so I stood for forty minutes. (sit)",
+                "answers": [
+                  "to sit"
+                ]
+              },
+              {
+                "text": "I had nothing ___, and my phone was dead. (read)",
+                "answers": [
+                  "to read"
+                ]
+              },
+              {
+                "text": "In the end I called my friend, just ___ that I would be late. (say)",
+                "answers": [
+                  "to say"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "He took a second job for pay his debts.",
+                "answers": [
+                  "He took a second job to pay his debts."
+                ],
+                "explain": "мета: to + дієслово"
+              },
+              {
+                "wrong": "She has moved to Sweden for to be closer to her sister.",
+                "answers": [
+                  "She has moved to Sweden to be closer to her sister."
+                ],
+                "explain": "без for"
+              },
+              {
+                "wrong": "We didn't have enough time for finish the test.",
+                "answers": [
+                  "We didn't have enough time to finish the test."
+                ],
+                "explain": "time to + дієслово"
+              },
+              {
+                "wrong": "Is there anything for eat in the fridge?",
+                "answers": [
+                  "Is there anything to eat in the fridge?"
+                ],
+                "explain": "anything to eat"
+              },
+              {
+                "wrong": "He went out to a walk half an hour ago.",
+                "answers": [
+                  "He went out for a walk half an hour ago."
+                ],
+                "explain": "for + іменник"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Я подзвонив у готель, щоб скасувати бронювання.",
+                "answers": [
+                  "I called the hotel to cancel the reservation.",
+                  "I called the hotel to cancel my booking.",
+                  "I phoned the hotel to cancel the booking."
+                ]
+              },
+              {
+                "ua": "Нам потрібне місце, де пожити до травня. (= місце, щоб жити)",
+                "answers": [
+                  "We need a place to live until May.",
+                  "We need somewhere to live until May."
+                ]
+              },
+              {
+                "ua": "Вона вимкнула телефон, щоб нормально виспатися.",
+                "answers": [
+                  "She turned off her phone to get a good sleep.",
+                  "She switched off her phone to sleep well.",
+                  "She turned her phone off to get some sleep."
+                ]
+              },
+              {
+                "ua": "У мене ще багато роботи, тож немає часу дивитися фільм.",
+                "answers": [
+                  "I still have a lot of work to do, so I don't have time to watch a film.",
+                  "I still have a lot of work, so I don't have time to watch a film.",
+                  "I still have a lot of work, so I have no time to watch the film."
+                ]
+              },
+              {
+                "ua": "Він приїхав у Стокгольм на співбесіду.",
+                "answers": [
+                  "He came to Stockholm for a job interview.",
+                  "He came to Stockholm for an interview."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g7",
+          "title": "something to eat, time to go",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши to + дієслово з дужок.",
+            "items": [
+              {
+                "text": "Would you like something ___? (drink)",
+                "answers": [
+                  "to drink"
+                ]
+              },
+              {
+                "text": "There's nothing ___ in this village. (do)",
+                "answers": [
+                  "to do"
+                ]
+              },
+              {
+                "text": "I don't have time ___ today. (cook)",
+                "answers": [
+                  "to cook"
+                ]
+              },
+              {
+                "text": "Stockholm is a nice place ___. (live)",
+                "answers": [
+                  "to live",
+                  "to live in"
+                ]
+              },
+              {
+                "text": "It's late. It's time ___ home. (go)",
+                "answers": [
+                  "to go"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши про свої дії.",
+            "task": "Напиши 4 речення: куди ти ходив цього тижня і навіщо (to + дієслово), і чому ти вчиш англійську.",
+            "target": "Infinitive of purpose: to + verb; for + noun.",
+            "count": 4,
+            "examples": [
+              "Yesterday I went to the shop to buy some fruit.",
+              "I'm learning English to work in Sweden."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "переказати чужі слова з said (that) і told me (that)",
+            "змінювати am/is → was, are → were, can → could, will → would",
+            "вибирати форму: can work / is working / want to work",
+            "не ставити to після can, must, should",
+            "розрізняти дієслова + to (want, need, decide) і + -ing (enjoy, stop, finish)",
+            "казати I'd like to…, але I enjoy …ing",
+            "казати I want you to… (а не I want that you…)",
+            "переказувати прохання й накази: asked me to, told me not to",
+            "пояснювати мету дії: I went to the bank to get money",
+            "розрізняти to + дієслово і for + іменник"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,634 @@
+{
+  "id": "A2-D2",
+  "schemaVersion": 1,
+  "title": "Діагностика 2: Units 15–24",
+  "goal": "Перевірити present perfect і passive та пройти лексику Unit 2 (події життя).",
+  "minutes": 75,
+  "texts": {
+    "family": [
+      {
+        "speaker": "Olga",
+        "voice": "airy",
+        "text": "Hello, I'm Olga. I was born in Odesa in 1990. My parents met at university, and they got married when they were very young. I grew up by the sea, and I still miss it."
+      },
+      {
+        "speaker": "Olga",
+        "voice": "airy",
+        "text": "Ten years ago I moved to Berlin for work. I met my husband there, and we got married in 2019. Last year we had a baby — a little girl called Maya."
+      },
+      {
+        "speaker": "Ben",
+        "voice": "rounded",
+        "text": "Hi, I'm Ben. I'm from a small village in Scotland. My grandparents had a farm there, and I spent every summer with them when I was a child."
+      },
+      {
+        "speaker": "Ben",
+        "voice": "rounded",
+        "text": "My grandfather died two years ago, and my grandmother lives with my parents now. I'm not married yet — I'm single — but my brother is getting married next month. The wedding is in our village."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "grammar",
+      "kind": "test",
+      "title": "Діагностика",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "d0",
+          "title": "Як проходить діагностика",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Мета діагностики — **не вивчати заново**, а перевірити, що з граматики Units 1–49 вже засвоєно.\n\nСьогодні два тести: T3 (Units 15–20) і T4 (Units 21–24). У кожному — **10 завдань** на розуміння і **5 власних речень**.\n\nПісля тестів побачиш результат по кожному: **добре засвоєно**, **потрібне закріплення** або **потрібне повторне опрацювання**."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Не підглядай у книгу й не поспішай. Помилки — це добре: вони показують, до яких юнітів повернутися. Неправильні відповіді можна одразу додати в журнал помилок."
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "t3a",
+          "title": "Тест T3: вибір",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Units 15–20 · present perfect, just/already/yet, ever, for/since/ago, present perfect vs past. Обери правильний варіант. Не підглядай у книгу — тест показує, що вже засвоєно.",
+            "items": [
+              {
+                "q": "I ___ my keys. I can't find them.",
+                "options": [
+                  "have lost",
+                  "lose",
+                  "am losing"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She has ___ finished — she's free now.",
+                "options": [
+                  "just",
+                  "yet",
+                  "ago"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Have you finished your homework ___?",
+                "options": [
+                  "yet",
+                  "already",
+                  "just"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ you ever been to London?",
+                "options": [
+                  "Have",
+                  "Did",
+                  "Are"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I've lived here ___ 2020.",
+                "options": [
+                  "since",
+                  "for",
+                  "ago"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We've known each other ___ ten years.",
+                "options": [
+                  "for",
+                  "since",
+                  "ago"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I met her three years ___.",
+                "options": [
+                  "ago",
+                  "for",
+                  "since"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ to Spain last summer.",
+                "options": [
+                  "went",
+                  "have been",
+                  "have gone"
+                ],
+                "answer": 0,
+                "explain": "last summer — минулий час: went"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t3b",
+          "title": "Тест T3: впиши",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Units 15–20. Впиши пропущене слово або форму.",
+            "items": [
+              {
+                "text": "How long ___ you lived in Sweden?",
+                "answers": [
+                  "have"
+                ]
+              },
+              {
+                "text": "I've never ___ (eat) sushi.",
+                "answers": [
+                  "eaten"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t3c",
+          "title": "Тест T3: власні речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши 5 речень самостійно.",
+            "task": "Напиши 5 речень: що ти вже зробив цього тижня, що ще не зробив (yet), де ти ніколи не був, як довго ти живеш у своєму місті (for/since).",
+            "target": "Present perfect with just/already/yet/ever/never, for/since, present perfect vs past simple.",
+            "count": 5,
+            "examples": [
+              "I've already done the shopping this week.",
+              "I've lived in Stockholm since 2023."
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t4a",
+          "title": "Тест T4: вибір",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Units 21–24 · passive (is done / was done / is being done / has been done), be/have/do, irregular verbs. Обери правильний варіант. Не підглядай у книгу — тест показує, що вже засвоєно.",
+            "items": [
+              {
+                "q": "English ___ in many countries.",
+                "options": [
+                  "is spoken",
+                  "speaks",
+                  "is speaking"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "This house ___ in 1900.",
+                "options": [
+                  "was built",
+                  "is built",
+                  "built"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The road ___ at the moment, so we can't use it.",
+                "options": [
+                  "is being repaired",
+                  "is repairing",
+                  "has repaired"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Oh no! My bike ___!",
+                "options": [
+                  "has been stolen",
+                  "has stolen",
+                  "is stealing"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ you working at six yesterday?",
+                "options": [
+                  "Were",
+                  "Did",
+                  "Was"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What ___ you do yesterday evening?",
+                "options": [
+                  "did",
+                  "were",
+                  "have"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Past simple of «bring»:",
+                "options": [
+                  "brought",
+                  "bringed",
+                  "brang"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Past participle of «write»:",
+                "options": [
+                  "written",
+                  "wrote",
+                  "writed"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t4b",
+          "title": "Тест T4: впиши",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Units 21–24. Впиши пропущене слово або форму.",
+            "items": [
+              {
+                "text": "The letters ___ (deliver) every morning.",
+                "answers": [
+                  "are delivered"
+                ]
+              },
+              {
+                "text": "Where ___ you born?",
+                "answers": [
+                  "were"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t4c",
+          "title": "Тест T4: власні речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши 5 речень самостійно.",
+            "task": "Напиши 5 речень у пасиві про своє місто, роботу чи дім: що там робиться, що було зроблено або збудовано, що зараз ремонтується.",
+            "target": "Passive: is/are done, was/were done, is being done, has been done.",
+            "count": 5,
+            "examples": [
+              "My flat was built in the 1970s.",
+              "Our street is being repaired now."
+            ]
+          }
+        },
+        {
+          "type": "testReport",
+          "id": "rep",
+          "title": "Результат діагностики",
+          "tests": [
+            {
+              "title": "Тест T3",
+              "units": "Units 15–20",
+              "parts": [
+                "grammar.t3a",
+                "grammar.t3b",
+                "grammar.t3c"
+              ]
+            },
+            {
+              "title": "Тест T4",
+              "units": "Units 21–24",
+              "parts": [
+                "grammar.t4a",
+                "grammar.t4b",
+                "grammar.t4c"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: події життя",
+          "groups": [
+            {
+              "title": "Події життя",
+              "words": [
+                {
+                  "en": "be born",
+                  "ua": "народитися",
+                  "collocation": "born in 1998 / in May / in Lviv; born on 3 May",
+                  "example": "I was born in a small town near Kharkiv.",
+                  "exampleUa": "Я народився в маленькому місті біля Харкова.",
+                  "note": "in + рік, місяць, місто; on + дата."
+                },
+                {
+                  "en": "birthday",
+                  "ua": "день народження",
+                  "collocation": "Happy birthday!",
+                  "example": "When is your birthday?",
+                  "exampleUa": "Коли в тебе день народження?"
+                },
+                {
+                  "en": "grow up",
+                  "ua": "вирости",
+                  "collocation": "grow up in a village",
+                  "example": "I grew up in Kharkiv.",
+                  "exampleUa": "Я виріс у Харкові.",
+                  "note": "grow – grew – grown"
+                },
+                {
+                  "en": "get married (to)",
+                  "ua": "одружитися (з)",
+                  "collocation": "get married to somebody",
+                  "example": "My cousin got married to her colleague.",
+                  "exampleUa": "Моя двоюрідна сестра вийшла заміж за колегу.",
+                  "note": "married to, не with"
+                },
+                {
+                  "en": "wedding",
+                  "ua": "весілля",
+                  "collocation": "go to a wedding",
+                  "example": "We're going to a wedding in June.",
+                  "exampleUa": "Ми йдемо на весілля в червні.",
+                  "note": "wedding — подія; marriage — шлюб."
+                },
+                {
+                  "en": "single",
+                  "ua": "неодружений",
+                  "collocation": "be single",
+                  "example": "He's thirty and still single.",
+                  "exampleUa": "Йому тридцять, і він досі неодружений."
+                },
+                {
+                  "en": "divorced",
+                  "ua": "розлучений",
+                  "collocation": "get divorced",
+                  "example": "My uncle is divorced.",
+                  "exampleUa": "Мій дядько розлучений."
+                },
+                {
+                  "en": "pregnant",
+                  "ua": "вагітна",
+                  "example": "My sister is pregnant with her first baby.",
+                  "exampleUa": "Моя сестра вагітна першою дитиною."
+                },
+                {
+                  "en": "have a baby",
+                  "ua": "народити дитину",
+                  "example": "They had a baby last month.",
+                  "exampleUa": "Минулого місяця в них народилася дитина."
+                },
+                {
+                  "en": "die",
+                  "ua": "померти",
+                  "collocation": "die in 2015",
+                  "example": "My grandfather died when I was ten.",
+                  "exampleUa": "Мій дідусь помер, коли мені було десять."
+                },
+                {
+                  "en": "funeral",
+                  "ua": "похорон",
+                  "example": "The funeral is on Friday.",
+                  "exampleUa": "Похорон у п'ятницю."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "v1",
+          "title": "Події життя",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "I was ___ in 1995.",
+                "answers": [
+                  "born"
+                ]
+              },
+              {
+                "text": "They got ___ last summer.",
+                "answers": [
+                  "married"
+                ]
+              },
+              {
+                "text": "We ___ up in the same town.",
+                "answers": [
+                  "grew"
+                ]
+              },
+              {
+                "text": "Their ___ was in a beautiful old church.",
+                "answers": [
+                  "wedding"
+                ]
+              },
+              {
+                "text": "He isn't married. He's ___.",
+                "answers": [
+                  "single",
+                  "divorced"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vf",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова теми.",
+            "task": "Напиши 3 речення про важливі події у твоїй родині: хто де народився, хто коли одружився.",
+            "target": "Topic vocabulary from the unit; present and past simple.",
+            "count": 3,
+            "examples": [
+              "My parents got married in 1990.",
+              "My sister had a baby last year."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Події в моїй родині",
+          "task": "Розкажи про важливі події в житті твоєї родини: народження, весілля, переїзди. Що змінилося останнім часом?",
+          "duration": "1–2 хв",
+          "questions": [
+            "Where and when were you born?",
+            "Where did you grow up?",
+            "When did your parents get married?",
+            "Has anyone in your family had a baby recently?",
+            "Have you been to a wedding this year?"
+          ],
+          "useGrammar": [
+            "past simple",
+            "present perfect",
+            "was born"
+          ],
+          "useWords": [
+            "be born",
+            "grow up",
+            "get married",
+            "wedding"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: important events in my family's life: births, weddings, moving.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Where and when were you born? Where did you grow up? When did your parents get married? Has anyone in your family had a baby recently? Have you been to a wedding this year?\n- Encourage me to use: past simple, present perfect, was born, and the words: be born, grow up, get married, wedding.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (past simple, present perfect, was born)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "Олга і Бен: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Хто з них одружений?",
+          "textId": "family",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Who is married?",
+                "options": [
+                  "Olga",
+                  "Ben",
+                  "both"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where did Olga grow up?",
+                "options": [
+                  "in Berlin",
+                  "by the sea in Odesa",
+                  "on a farm"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "When did Olga have a baby?",
+                "options": [
+                  "last year",
+                  "in 2019",
+                  "ten years ago"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where did Ben spend his summers?",
+                "options": [
+                  "in Berlin",
+                  "at his grandparents' farm",
+                  "by the sea"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is happening next month?",
+                "options": [
+                  "Ben's wedding",
+                  "Ben's brother's wedding",
+                  "Olga's move"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі слова з теми «Події життя».",
+          "textId": "family",
+          "showTranscript": true
+        },
+        {
+          "type": "shadowing",
+          "id": "l4",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "I was born in Odesa in 1990."
+            },
+            {
+              "text": "I grew up by the sea, and I still miss it."
+            },
+            {
+              "text": "My brother is getting married next month."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "з'ясувати рівень з T3 (Units 15–20) і T4 (Units 21–24)",
+            "розповісти про події в житті родини",
+            "зрозуміти на слух розповідь про себе й родину"
+          ]
+        }
+      ]
+    }
+  ]
+}

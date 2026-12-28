@@ -1,0 +1,600 @@
+{
+  "id": "A2-46",
+  "schemaVersion": 1,
+  "title": "bring — вирази",
+  "goal": "Тема слів: bring — вирази.",
+  "minutes": 35,
+  "texts": {
+    "todo": [
+      {
+        "text": "Hi Mark,\n\nJust a quick update on the party plans. I've already booked the room at the café — it's ours from 7 to 11 on Saturday. I've also sent the invitations, and 25 people have already said yes!\n\nBut there are still a few things to do. I haven't ordered the cake yet — can you bring some ideas tomorrow? And we still don't have a playlist. Have you asked Olya about the music yet?\n\nI've just checked the weather: it's going to rain, so we can't use the garden. Never mind!\n\nOh, and Dad still doesn't know anything about it. It's a surprise, so don't tell him!\n\nLove,\nNina"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай прислівники частоти й take.",
+            "items": [
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "I always get up early.",
+                  "I get always up early."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Обери правильне:",
+                "options": [
+                  "He is often late.",
+                  "He often is late."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It ___ ten minutes.",
+                "options": [
+                  "takes",
+                  "makes"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Bye! Take ___!",
+                "options": [
+                  "care",
+                  "care of"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: bring — вирази",
+          "source": "English Vocabulary in Use: Elementary — Unit 44 Bring / brought / brought",
+          "groups": [
+            {
+              "title": "bring і take",
+              "words": [
+                {
+                  "en": "bring — сюди (до мовця)",
+                  "ua": "принести (сюди)",
+                  "example": "Can you bring me a glass of water?",
+                  "exampleUa": "Можеш принести мені склянку води?",
+                  "core": true
+                },
+                {
+                  "en": "take — туди (від мовця)",
+                  "ua": "віднести, взяти (туди)",
+                  "example": "Take this letter to the post office.",
+                  "exampleUa": "Віднеси цей лист на пошту.",
+                  "note": "bring — як come (до мене); take — як go (від мене)."
+                },
+                {
+                  "en": "bring — brought — brought",
+                  "ua": "приносити — приніс",
+                  "example": "She brought a cake to the party.",
+                  "exampleUa": "Вона принесла торт на вечірку."
+                }
+              ]
+            },
+            {
+              "title": "Що принести",
+              "words": [
+                {
+                  "en": "bring a friend",
+                  "ua": "привести друга",
+                  "example": "Can I bring a friend to the party?",
+                  "exampleUa": "Можна прийти з другом?",
+                  "core": true
+                },
+                {
+                  "en": "bring something to eat / drink",
+                  "ua": "принести щось поїсти / випити",
+                  "example": "Everybody brought something to eat.",
+                  "exampleUa": "Кожен приніс щось поїсти.",
+                  "core": true
+                },
+                {
+                  "en": "bring your own…",
+                  "ua": "приносити своє…",
+                  "example": "Bring your own towel.",
+                  "exampleUa": "Візьміть власний рушник.",
+                  "core": true
+                },
+                {
+                  "en": "bring an umbrella / your ID",
+                  "ua": "мати з собою парасольку / посвідчення",
+                  "example": "Please bring your ID to the exam.",
+                  "exampleUa": "Візьміть посвідчення на іспит."
+                }
+              ]
+            },
+            {
+              "title": "bring = спричинити",
+              "words": [
+                {
+                  "en": "bring back (memories)",
+                  "ua": "повертати (спогади)",
+                  "example": "This song brings back memories.",
+                  "exampleUa": "Ця пісня навіває спогади.",
+                  "core": true
+                },
+                {
+                  "en": "bring back (a thing)",
+                  "ua": "принести назад, повернути",
+                  "example": "Can you bring back my book tomorrow?",
+                  "exampleUa": "Можеш завтра повернути мою книжку?"
+                },
+                {
+                  "en": "bring up (a child)",
+                  "ua": "виховувати",
+                  "example": "She was brought up by her grandparents.",
+                  "exampleUa": "Її виховували бабуся з дідусем.",
+                  "core": true
+                },
+                {
+                  "en": "bring good luck",
+                  "ua": "приносити удачу",
+                  "example": "This ring brings me good luck.",
+                  "exampleUa": "Ця каблучка приносить мені удачу.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Підготовка до події",
+              "words": [
+                {
+                  "en": "invitation / invite",
+                  "ua": "запрошення / запросити",
+                  "example": "I've sent the invitations.",
+                  "exampleUa": "Я розіслав запрошення.",
+                  "core": true
+                },
+                {
+                  "en": "book a room / a table",
+                  "ua": "забронювати зал / столик",
+                  "example": "Have you booked the room yet?",
+                  "exampleUa": "Ти вже забронював зал?"
+                },
+                {
+                  "en": "order a cake / food",
+                  "ua": "замовити торт / їжу",
+                  "example": "We still haven't ordered the food.",
+                  "exampleUa": "Ми досі не замовили їжу."
+                },
+                {
+                  "en": "a to-do list",
+                  "ua": "список справ",
+                  "example": "I've made a to-do list.",
+                  "exampleUa": "Я склав список справ.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "What shall I bring?",
+                  "ua": "Що мені принести?",
+                  "example": "— Come to dinner on Friday! — Great! What shall I bring?",
+                  "exampleUa": "— Приходь на вечерю в п'ятницю! — Чудово! Що принести?",
+                  "core": true
+                },
+                {
+                  "en": "Just bring yourself!",
+                  "ua": "Нічого не треба, просто приходь!",
+                  "example": "You don't need to bring anything. Just bring yourself!",
+                  "exampleUa": "Нічого не треба, просто приходь!",
+                  "core": true
+                },
+                {
+                  "en": "Never mind.",
+                  "ua": "Нічого страшного / Не зважай.",
+                  "example": "It's raining? Never mind, we'll go tomorrow.",
+                  "exampleUa": "Дощ? Нічого, підемо завтра."
+                },
+                {
+                  "en": "It's still on.",
+                  "ua": "Усе в силі.",
+                  "example": "Is the party still on? — Yes, it's still on!",
+                  "exampleUa": "Вечірка в силі? — Так!",
+                  "core": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "This song brings ___ memories of my first summer here.",
+                "answers": [
+                  "back"
+                ]
+              },
+              {
+                "text": "Her aunt brought her ___ after her parents moved abroad. (виховала)",
+                "answers": [
+                  "up"
+                ]
+              },
+              {
+                "text": "You don't need to buy anything. Just ___ yourself!",
+                "answers": [
+                  "bring"
+                ]
+              },
+              {
+                "text": "I've put it on my to-do ___.",
+                "answers": [
+                  "list"
+                ]
+              },
+              {
+                "text": "People say a black cat brings bad ___.",
+                "answers": [
+                  "luck"
+                ]
+              },
+              {
+                "text": "Have you sent the ___ for the wedding yet?",
+                "answers": [
+                  "invitations"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "bring чи take",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне дієслово.",
+            "items": [
+              {
+                "q": "Can you ___ me a glass of water? (сюди)",
+                "options": [
+                  "bring",
+                  "take"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Please ___ this letter to the post office. (туди)",
+                "options": [
+                  "take",
+                  "bring"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can I ___ a friend to your party?",
+                "options": [
+                  "bring",
+                  "take"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Don't forget to ___ an umbrella when you go out.",
+                "options": [
+                  "take",
+                  "bring"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "bring + …",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай вираз з перекладом.",
+            "pairs": [
+              {
+                "left": "bring back memories",
+                "right": "навіювати спогади"
+              },
+              {
+                "left": "bring up",
+                "right": "виховувати"
+              },
+              {
+                "left": "bring good luck",
+                "right": "приносити удачу"
+              },
+              {
+                "left": "invitation",
+                "right": "запрошення"
+              },
+              {
+                "left": "to-do list",
+                "right": "список справ"
+              },
+              {
+                "left": "bring your own",
+                "right": "приносити своє"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "— Come to dinner! — Great! What shall I ___?",
+                "answers": [
+                  "bring"
+                ]
+              },
+              {
+                "text": "You don't need anything. Just bring ___!",
+                "answers": [
+                  "yourself"
+                ]
+              },
+              {
+                "text": "It's raining? Never ___, we'll go tomorrow.",
+                "answers": [
+                  "mind"
+                ]
+              },
+              {
+                "text": "Is the party ___ on? — Yes!",
+                "answers": [
+                  "still"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Що мені принести?",
+                "answers": [
+                  "What shall I bring?",
+                  "What should I bring?"
+                ]
+              },
+              {
+                "ua": "Ця пісня навіває спогади.",
+                "answers": [
+                  "This song brings back memories."
+                ]
+              },
+              {
+                "ua": "Її виховувала бабуся.",
+                "answers": [
+                  "She was brought up by her grandmother.",
+                  "Her grandmother brought her up."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Свято",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про свято чи вечірку: хто що приносить, що вже готово, чого ще не зроблено.",
+            "target": "bring/take; still/yet/already.",
+            "count": 4,
+            "examples": [
+              "My friends always bring something to eat.",
+              "I've already sent the invitations."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Плани: що вже зроблено, що ще ні",
+          "task": "Ти готуєшся до важливої події (переїзд, поїздка, свято). Розкажи: що вже зроблено (already), чого ще не зроблено (yet), що досі (still).",
+          "duration": "1–2 хв",
+          "questions": [
+            "What are you preparing for at the moment?",
+            "What have you already done?",
+            "What haven't you done yet?",
+            "Is there anything you still need?",
+            "What do you usually bring to a party?"
+          ],
+          "useGrammar": [
+            "still / yet / already",
+            "present perfect"
+          ],
+          "useWords": [
+            "bring",
+            "invitation",
+            "to-do list",
+            "Never mind"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: preparing for an event: what's done and what isn't yet.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What are you preparing for at the moment? What have you already done? What haven't you done yet? Is there anything you still need? What do you usually bring to a party?\n- Encourage me to use: still / yet / already, present perfect, and the words: bring, invitation, to-do list, Never mind.\n- Also try to make me use these phrases: What shall I bring? | Just bring yourself! | Never mind. | It's still on.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (still / yet / already, present perfect)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Лист Ніни",
+          "mode": "read",
+          "task": "Прочитай лист. Що вже зроблено, а що ні?",
+          "textId": "todo",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What has Nina already done?",
+                "options": [
+                  "booked the room and sent invitations",
+                  "ordered the cake",
+                  "made a playlist"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How many people have said yes?",
+                "options": [
+                  "11",
+                  "25",
+                  "70"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What does Nina ask Mark to bring?",
+                "options": [
+                  "the cake",
+                  "ideas for the cake",
+                  "music"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why can't they use the garden?",
+                "options": [
+                  "It's going to rain.",
+                  "It's too small.",
+                  "It's closed."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Who doesn't know about the party?",
+                "options": [
+                  "Olya",
+                  "Mark",
+                  "Dad"
+                ],
+                "answer": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "still / yet / already у тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "I've ___ booked the room",
+                "answers": [
+                  "already"
+                ]
+              },
+              {
+                "text": "I haven't ordered the cake ___",
+                "answers": [
+                  "yet"
+                ]
+              },
+              {
+                "text": "we ___ don't have a playlist",
+                "answers": [
+                  "still"
+                ]
+              },
+              {
+                "text": "Dad ___ doesn't know",
+                "answers": [
+                  "still"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "bring (сюди) чи take (туди)"
+          ]
+        }
+      ]
+    }
+  ]
+}

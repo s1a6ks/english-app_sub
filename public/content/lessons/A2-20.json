@@ -1,0 +1,641 @@
+{
+  "id": "A2-20",
+  "schemaVersion": 1,
+  "title": "У готелі",
+  "goal": "Тема слів: У готелі.",
+  "minutes": 35,
+  "texts": {
+    "booking": [
+      {
+        "speaker": "Email",
+        "voice": "airy",
+        "text": "Dear Ms Koval,\n\nThank you for your booking at the Harbour View Hotel. Here are the details:\n\nCheck-in: Friday 14 June, from 3 p.m.\nCheck-out: Sunday 16 June, by 11 a.m.\nRoom: a double room with a sea view\nBreakfast: included (7–10 a.m. in the restaurant on the ground floor)\n\nThe hotel has a small swimming pool and a gym. The pool is on the roof and is open from 8 a.m. to 8 p.m. There is free Wi-Fi in all rooms. The password is on the key card.\n\nThe nearest bus stop is opposite the hotel. A taxi from the airport costs about €30.\n\nWe look forward to seeing you!\n\nBest regards,\nTom Lind, Reception"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай незлічувані й онлайн-покупки.",
+            "items": [
+              {
+                "q": "Can I give you some ___?",
+                "options": [
+                  "advice",
+                  "advices"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "The news ___ good.",
+                "options": [
+                  "is",
+                  "are"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'd like a ___ for the trainers.",
+                "options": [
+                  "refund",
+                  "return money"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Sorry, it's out of ___.",
+                "options": [
+                  "stock",
+                  "order"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: у готелі",
+          "source": "English Vocabulary in Use: Elementary — Unit 21 In a hotel",
+          "groups": [
+            {
+              "title": "Бронювання",
+              "words": [
+                {
+                  "en": "book a room",
+                  "ua": "забронювати номер",
+                  "example": "I'd like to book a room for two nights.",
+                  "exampleUa": "Хочу забронювати номер на дві ночі."
+                },
+                {
+                  "en": "a reservation / a booking",
+                  "ua": "бронювання",
+                  "collocation": "I have a reservation",
+                  "example": "I have a reservation for Friday.",
+                  "exampleUa": "У мене бронювання на п'ятницю.",
+                  "core": true
+                },
+                {
+                  "en": "single / double / twin room",
+                  "ua": "одномісний / двомісний (одне ліжко) / з двома ліжками",
+                  "example": "A double room, please.",
+                  "exampleUa": "Двомісний номер, будь ласка.",
+                  "core": true
+                },
+                {
+                  "en": "a night",
+                  "ua": "ніч (доба в готелі)",
+                  "collocation": "for three nights",
+                  "example": "How much is it per night?",
+                  "exampleUa": "Скільки коштує за ніч?"
+                },
+                {
+                  "en": "breakfast included",
+                  "ua": "сніданок включено",
+                  "example": "Is breakfast included?",
+                  "exampleUa": "Сніданок включено?"
+                },
+                {
+                  "en": "full / no vacancies",
+                  "ua": "немає вільних місць",
+                  "example": "Sorry, we're full tonight.",
+                  "exampleUa": "Вибачте, сьогодні немає місць.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Заселення й виїзд",
+              "words": [
+                {
+                  "en": "reception / receptionist",
+                  "ua": "рецепція / адміністратор",
+                  "example": "Leave your key at reception.",
+                  "exampleUa": "Залиште ключ на рецепції.",
+                  "core": true
+                },
+                {
+                  "en": "check in / check out",
+                  "ua": "заселитися / виїхати",
+                  "example": "We checked in at three.",
+                  "exampleUa": "Ми заселилися о третій.",
+                  "core": true
+                },
+                {
+                  "en": "a key card",
+                  "ua": "ключ-картка",
+                  "example": "My key card doesn't work.",
+                  "exampleUa": "Моя ключ-картка не працює.",
+                  "core": true
+                },
+                {
+                  "en": "a guest",
+                  "ua": "гість",
+                  "example": "The hotel has 80 guests.",
+                  "exampleUa": "У готелі 80 гостей."
+                },
+                {
+                  "en": "luggage",
+                  "ua": "багаж",
+                  "example": "Can we leave our luggage here?",
+                  "exampleUa": "Можна залишити тут багаж?"
+                }
+              ]
+            },
+            {
+              "title": "Номер і готель",
+              "words": [
+                {
+                  "en": "floor / lift",
+                  "ua": "поверх / ліфт",
+                  "collocation": "on the third floor",
+                  "example": "Our room is on the fifth floor.",
+                  "exampleUa": "Наш номер на п'ятому поверсі.",
+                  "core": true
+                },
+                {
+                  "en": "ground floor",
+                  "ua": "перший (нульовий) поверх",
+                  "example": "The restaurant is on the ground floor.",
+                  "exampleUa": "Ресторан на першому поверсі."
+                },
+                {
+                  "en": "a sea view",
+                  "ua": "вид на море",
+                  "collocation": "a room with a view",
+                  "example": "We had a room with a sea view.",
+                  "exampleUa": "У нас був номер з видом на море.",
+                  "core": true
+                },
+                {
+                  "en": "air conditioning / heating",
+                  "ua": "кондиціонер / опалення",
+                  "example": "The air conditioning doesn't work.",
+                  "exampleUa": "Кондиціонер не працює.",
+                  "core": true
+                },
+                {
+                  "en": "towels / sheets",
+                  "ua": "рушники / постіль",
+                  "example": "Could we have some clean towels?",
+                  "exampleUa": "Можна чисті рушники?"
+                },
+                {
+                  "en": "room service",
+                  "ua": "обслуговування в номері",
+                  "example": "We ordered room service.",
+                  "exampleUa": "Ми замовили їжу в номер.",
+                  "core": true
+                },
+                {
+                  "en": "swimming pool / gym",
+                  "ua": "басейн / спортзал",
+                  "example": "The pool is on the roof.",
+                  "exampleUa": "Басейн на даху."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "I have a reservation for…",
+                  "ua": "У мене бронювання на…",
+                  "example": "Hi, I have a reservation for Koval.",
+                  "exampleUa": "Добрий день, бронювання на прізвище Коваль."
+                },
+                {
+                  "en": "Is breakfast included?",
+                  "ua": "Сніданок включено?",
+                  "example": "Is breakfast included in the price?",
+                  "exampleUa": "Сніданок входить у ціну?",
+                  "core": true
+                },
+                {
+                  "en": "What time is check-out?",
+                  "ua": "О котрій виїзд?",
+                  "example": "What time is check-out?",
+                  "exampleUa": "О котрій треба виїхати?",
+                  "core": true
+                },
+                {
+                  "en": "Could I have a wake-up call?",
+                  "ua": "Можна дзвінок-побудку?",
+                  "example": "Could I have a wake-up call at six?",
+                  "exampleUa": "Розбудіть мене, будь ласка, о шостій."
+                },
+                {
+                  "en": "… doesn't work.",
+                  "ua": "… не працює.",
+                  "example": "The shower doesn't work.",
+                  "exampleUa": "Душ не працює.",
+                  "core": true
+                },
+                {
+                  "en": "Could you call a taxi for me?",
+                  "ua": "Викличте мені таксі?",
+                  "example": "Could you call a taxi for me, please?",
+                  "exampleUa": "Викличте мені таксі, будь ласка."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "We can't stay here. The sign says “No ___”.",
+                "answers": [
+                  "vacancies"
+                ]
+              },
+              {
+                "text": "The ___ is broken, so we had to walk up to the sixth floor.",
+                "answers": [
+                  "lift"
+                ]
+              },
+              {
+                "text": "I left my key ___ in the room and now I can't get in.",
+                "answers": [
+                  "card"
+                ]
+              },
+              {
+                "text": "— Is breakfast ___? — No, it's €12 extra.",
+                "answers": [
+                  "included"
+                ]
+              },
+              {
+                "text": "It was 35 degrees and the air ___ didn't work.",
+                "answers": [
+                  "conditioning"
+                ]
+              },
+              {
+                "text": "We ___ out at eleven and left our bags at reception. (виписалися)",
+                "answers": [
+                  "checked"
+                ]
+              },
+              {
+                "text": "Good evening. I have a ___ for two nights. The name's Koval.",
+                "answers": [
+                  "reservation",
+                  "booking"
+                ]
+              },
+              {
+                "text": "We paid more for a room with a sea ___.",
+                "answers": [
+                  "view"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Бронювання",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "A room for one person is a ___ room.",
+                "options": [
+                  "single",
+                  "double",
+                  "twin"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A room with two separate beds is a ___ room.",
+                "options": [
+                  "twin",
+                  "double",
+                  "single"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How much is it ___ night?",
+                "options": [
+                  "per",
+                  "for a",
+                  "in"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Готель",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "check in",
+                "right": "заселитися"
+              },
+              {
+                "left": "check out",
+                "right": "виїхати"
+              },
+              {
+                "left": "key card",
+                "right": "ключ-картка"
+              },
+              {
+                "left": "lift",
+                "right": "ліфт"
+              },
+              {
+                "left": "room service",
+                "right": "обслуговування в номері"
+              },
+              {
+                "left": "reception",
+                "right": "рецепція"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "I have a ___ for two nights.",
+                "answers": [
+                  "reservation",
+                  "booking"
+                ]
+              },
+              {
+                "text": "Is breakfast ___?",
+                "answers": [
+                  "included"
+                ]
+              },
+              {
+                "text": "What time is check-___?",
+                "answers": [
+                  "out"
+                ]
+              },
+              {
+                "text": "The air conditioning doesn't ___.",
+                "answers": [
+                  "work"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Сніданок включено?",
+                "answers": [
+                  "Is breakfast included?"
+                ]
+              },
+              {
+                "ua": "Наш номер на третьому поверсі.",
+                "answers": [
+                  "Our room is on the third floor."
+                ]
+              },
+              {
+                "ua": "Душ не працює.",
+                "answers": [
+                  "The shower doesn't work.",
+                  "The shower does not work.",
+                  "The shower isn't working."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Твій готель",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення про готель, у якому ти зупинявся: номер, поверх, що там було, що не працювало.",
+            "target": "Hotel vocabulary; a/an/the; past simple.",
+            "count": 4,
+            "examples": [
+              "We had a double room on the fourth floor.",
+              "Breakfast was included."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Бронювання й заселення",
+          "task": "Рольова гра: ти телефонуєш у готель, бронюєш номер, а потім заселяєшся на рецепції й маєш проблему в номері.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What kind of room would you like?",
+            "For how many nights?",
+            "Do you have a reservation?",
+            "Is everything OK with your room?",
+            "Have you ever had a problem in a hotel?"
+          ],
+          "useGrammar": [
+            "a / an vs the"
+          ],
+          "useWords": [
+            "book a room",
+            "check in",
+            "reception",
+            "breakfast included"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: booking a hotel room and checking in (roleplay).\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What kind of room would you like? For how many nights? Do you have a reservation? Is everything OK with your room? Have you ever had a problem in a hotel?\n- Encourage me to use: a / an vs the, and the words: book a room, check in, reception, breakfast included.\n- Play a hotel receptionist. First a phone booking, then check-in, then I report a problem with the room.\n- Also try to make me use these phrases: I have a reservation for… | Is breakfast included? | What time is check-out? | Could I have a wake-up call? | … doesn't work. | Could you call a taxi for me?\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (a / an vs the)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Підтвердження бронювання",
+          "mode": "read",
+          "task": "Прочитай лист. Які деталі бронювання?",
+          "textId": "booking",
+          "showTranscript": true,
+          "before": "Яку інформацію зазвичай містить підтвердження бронювання?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "How many nights is the booking?",
+                "options": [
+                  "one",
+                  "two",
+                  "three"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What kind of room is it?",
+                "options": [
+                  "a single room",
+                  "a double room with a sea view",
+                  "a twin room"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where is the pool?",
+                "options": [
+                  "on the ground floor",
+                  "on the roof",
+                  "next to the gym"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where is the Wi-Fi password?",
+                "options": [
+                  "at reception",
+                  "on the key card",
+                  "in the email"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Where is the nearest bus stop?",
+                "options": [
+                  "opposite the hotel",
+                  "at the airport",
+                  "next to the pool"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Артиклі в тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши a або the, як у тексті.",
+            "items": [
+              {
+                "text": "___ double room with a sea view",
+                "answers": [
+                  "a"
+                ]
+              },
+              {
+                "text": "The hotel has ___ small swimming pool",
+                "answers": [
+                  "a"
+                ]
+              },
+              {
+                "text": "___ pool is on the roof",
+                "answers": [
+                  "The"
+                ]
+              },
+              {
+                "text": "___ nearest bus stop",
+                "answers": [
+                  "The"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "забронювати номер і заселитися в готель",
+            "повідомити про проблему: … doesn't work"
+          ]
+        }
+      ]
+    }
+  ]
+}

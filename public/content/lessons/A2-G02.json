@@ -1,0 +1,1818 @@
+{
+  "id": "A2-G02",
+  "schemaVersion": 1,
+  "title": "go, get, do, make, have",
+  "goal": "Розрізняти значення поширених дієслів і вживати їх у природних словосполученнях.",
+  "minutes": 55,
+  "texts": {},
+  "steps": [
+    {
+      "id": "u06",
+      "kind": "grammar",
+      "title": "go",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "go to + місце, go home",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**go** поєднується з різними словами, і кожне поєднання треба запам'ятати як **готовий вираз**. Українською ми часто кажемо однаково («піти в…», «піти на…»), а англійською — по-різному."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Вираз",
+                "Коли",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "**go to** + місце",
+                  "куди йдемо",
+                  "go **to** work, go **to** school, go **to** the cinema, go **to** a party, go **to** bed, go **to** Kyiv"
+                ],
+                [
+                  "**go home**",
+                  "додому — **без to**",
+                  "It's late. I'm going **home**."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I **go to** work by bus.",
+                  "ua": "Я їжджу на роботу автобусом."
+                },
+                {
+                  "en": "We **went to** a concert last night.",
+                  "ua": "Учора ввечері ми ходили на концерт."
+                },
+                {
+                  "en": "She **went to** bed at midnight.",
+                  "ua": "Вона лягла спати опівночі."
+                },
+                {
+                  "en": "What time do you usually **go home**?",
+                  "ua": "О котрій ти зазвичай ідеш додому?"
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 55"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "go on і go for",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Вираз",
+                "Значення",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "**go on** + поїздка",
+                  "поїхати у відпустку, подорож, тур",
+                  "go **on** holiday, go **on** a trip, go **on** a tour, go **on** a cruise"
+                ],
+                [
+                  "**go for** + дія-іменник",
+                  "ненадовго піти щось зробити",
+                  "go **for** a walk, go **for** a run, go **for** a coffee, go **for** a drink, go **for** dinner, go **for** a swim"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "We're **going on holiday** to Spain.",
+                  "ua": "Ми їдемо у відпустку до Іспанії."
+                },
+                {
+                  "en": "Let's **go for a coffee** after work.",
+                  "ua": "Ходімо на каву після роботи."
+                },
+                {
+                  "en": "I **went for a walk** in the park.",
+                  "ua": "Я пішов погуляти в парк."
+                },
+                {
+                  "en": "They **went on a trip** to Norway.",
+                  "ua": "Вони поїхали в подорож до Норвегії."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Підказка: **for** — коротка дія (прогулянка, кава, пробіжка). **on** — поїздка, мандрівка."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "go + -ing: спорт і хобі",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Для активностей — особливо спорту, шопінгу й хобі — **go + -ing** без жодного прийменника."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "go + -ing",
+                "Переклад"
+              ],
+              "rows": [
+                [
+                  "go **shopping**",
+                  "піти по магазинах"
+                ],
+                [
+                  "go **swimming**",
+                  "піти поплавати"
+                ],
+                [
+                  "go **running / jogging**",
+                  "піти побігати"
+                ],
+                [
+                  "go **skiing / skating**",
+                  "покататися на лижах / ковзанах"
+                ],
+                [
+                  "go **fishing**",
+                  "піти на рибалку"
+                ],
+                [
+                  "go **sightseeing**",
+                  "оглядати визначні місця"
+                ],
+                [
+                  "go **dancing**, go **camping**, go **cycling**",
+                  "піти на танці, в похід, кататися на велосипеді"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I usually **go swimming** on Fridays.",
+                  "ua": "Зазвичай я ходжу плавати по п'ятницях."
+                },
+                {
+                  "en": "Let's **go shopping** on Saturday.",
+                  "ua": "Ходімо по магазинах у суботу."
+                },
+                {
+                  "en": "We **went skiing** in the Carpathians.",
+                  "ua": "Ми каталися на лижах у Карпатах."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I went to home early.",
+                  "right": "I went **home** early.",
+                  "why": "go home — без to."
+                },
+                {
+                  "wrong": "Let's go to shopping.",
+                  "right": "Let's go **shopping**.",
+                  "why": "go + -ing — без to."
+                },
+                {
+                  "wrong": "Let's go on a walk.",
+                  "right": "Let's go **for** a walk.",
+                  "why": "Коротка дія — for."
+                },
+                {
+                  "wrong": "We went in holiday.",
+                  "right": "We went **on** holiday.",
+                  "why": "Поїздка — on."
+                },
+                {
+                  "wrong": "I go to swim every day.",
+                  "right": "I go **swimming** every day.",
+                  "why": "Спорт — go + -ing."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**go to** + місце: go to work, go to the cinema, go to bed",
+                "**go home** — без to",
+                "**go on** holiday / a trip / a tour",
+                "**go for** a walk / a coffee / a run / dinner",
+                "**go + -ing**: go shopping / swimming / skiing / fishing"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Обери правильний вираз",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "Let's go ___ a walk.",
+                "options": [
+                  "for",
+                  "on",
+                  "to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We're going ___ holiday next week.",
+                "options": [
+                  "on",
+                  "for",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm tired. I'm going ___.",
+                "options": [
+                  "home",
+                  "to home",
+                  "at home"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Do you want to go ___ tonight?",
+                "options": [
+                  "dancing",
+                  "to dancing",
+                  "for dancing"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She goes ___ work by bike.",
+                "options": [
+                  "to",
+                  "on",
+                  "for"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We went ___ a trip to the mountains.",
+                "options": [
+                  "on",
+                  "for",
+                  "to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Let's go ___ dinner at the new restaurant.",
+                "options": [
+                  "for",
+                  "on",
+                  "to"
+                ],
+                "answer": 0,
+                "explain": "go for dinner / go out for dinner"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Вихідні в горах",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "We've been to this place twice, but we'd never gone ___ there before. (ski)",
+                "answers": [
+                  "skiing"
+                ]
+              },
+              {
+                "text": "On Saturday it was snowing, so we didn't go ___ until lunch. (надвір)",
+                "answers": [
+                  "out",
+                  "outside"
+                ]
+              },
+              {
+                "text": "Then we went ___ a long walk by the lake.",
+                "answers": [
+                  "for"
+                ]
+              },
+              {
+                "text": "On the way back we went ___ the wrong bus and got lost. (сіли не в той)",
+                "answers": [
+                  "on"
+                ]
+              },
+              {
+                "text": "When we got to the hotel, everyone wanted to go ___ bed.",
+                "answers": [
+                  "to"
+                ]
+              },
+              {
+                "text": "It was late, and we were too tired to go ___ for dinner. (кудись вийти)",
+                "answers": [
+                  "out"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Let's go to swimming before it gets dark.",
+                "answers": [
+                  "Let's go swimming before it gets dark."
+                ],
+                "explain": "go + -ing без to"
+              },
+              {
+                "wrong": "He has gone to home because he wasn't feeling well.",
+                "answers": [
+                  "He has gone home because he wasn't feeling well."
+                ],
+                "explain": "home без to"
+              },
+              {
+                "wrong": "Are we going to holiday in June or July?",
+                "answers": [
+                  "Are we going on holiday in June or July?"
+                ],
+                "explain": "go on holiday"
+              },
+              {
+                "wrong": "We were going for fishing when it started to rain.",
+                "answers": [
+                  "We were going fishing when it started to rain."
+                ],
+                "explain": "go fishing"
+              },
+              {
+                "wrong": "I haven't gone in a trip since last summer.",
+                "answers": [
+                  "I haven't been on a trip since last summer.",
+                  "I haven't gone on a trip since last summer."
+                ],
+                "explain": "on a trip"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Якщо завтра не буде дощу, ми підемо в похід.",
+                "answers": [
+                  "If it doesn't rain tomorrow, we'll go hiking.",
+                  "If it doesn't rain tomorrow, we will go hiking.",
+                  "If it doesn't rain tomorrow, we'll go for a hike."
+                ]
+              },
+              {
+                "ua": "Вона пішла за покупками, щойно магазин відчинився.",
+                "answers": [
+                  "She went shopping as soon as the shop opened.",
+                  "She went shopping when the shop opened."
+                ]
+              },
+              {
+                "ua": "Ти колись ходив на каток? (кататися на ковзанах)",
+                "answers": [
+                  "Have you ever gone skating?",
+                  "Have you ever been skating?",
+                  "Have you ever been ice skating?"
+                ]
+              },
+              {
+                "ua": "Діти вже пішли спати, тож говори тихіше.",
+                "answers": [
+                  "The children have already gone to bed, so speak more quietly.",
+                  "The kids have already gone to bed, so be quiet.",
+                  "The children have already gone to bed, so speak quietly."
+                ]
+              },
+              {
+                "ua": "Я збирався поїхати до Осло, але захворів.",
+                "answers": [
+                  "I was going to go to Oslo, but I got ill.",
+                  "I was going to go to Oslo, but I got sick."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши про себе.",
+            "task": "Напиши 4 речення: куди ти ходиш у вільний час (go to / go for / go + -ing) і куди поїдеш у відпустку (go on holiday).",
+            "target": "go to + place, go home, go on holiday/a trip, go for a walk/coffee, go + -ing.",
+            "count": 4,
+            "examples": [
+              "On Sundays I go for a long walk.",
+              "I go swimming twice a week."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u07",
+      "kind": "grammar",
+      "title": "get",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "get + річ: отримати, купити, взяти",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**get** — одне з найуживаніших дієслів у розмовній англійській. Самостійного значення в нього майже немає: воно бере його від слова, що стоїть після нього.\n\nФорми: **get – got – got**."
+            },
+            {
+              "kind": "text",
+              "text": "**get + річ** = отримати, купити, взяти, дістати."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I **got** a letter from the bank.",
+                  "ua": "Я отримав лист з банку."
+                },
+                {
+                  "en": "Can I **get** a coffee, please?",
+                  "ua": "Можна мені каву? (купити)"
+                },
+                {
+                  "en": "She **got** a new job.",
+                  "ua": "Вона отримала нову роботу."
+                },
+                {
+                  "en": "Where can I **get** a ticket?",
+                  "ua": "Де можна купити квиток?"
+                },
+                {
+                  "en": "I'll **get** some bread on my way home.",
+                  "ua": "Куплю хліба дорогою додому."
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 56"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "get + прикметник: ставати",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**get + прикметник** = **ставати** якимось, зміна стану. Дуже часто з **-ing**: is getting = поступово стає."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I'm **getting hungry**.",
+                  "ua": "Я починаю хотіти їсти."
+                },
+                {
+                  "en": "It's **getting dark**.",
+                  "ua": "Темніє."
+                },
+                {
+                  "en": "It's **getting cold**. Put on your jacket.",
+                  "ua": "Холоднішає. Вдягни куртку."
+                },
+                {
+                  "en": "Don't **get angry**!",
+                  "ua": "Не злись!"
+                },
+                {
+                  "en": "He's **getting better**.",
+                  "ua": "Йому краще (одужує)."
+                }
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Сталий вираз",
+                "Значення"
+              ],
+              "rows": [
+                [
+                  "get **married**",
+                  "одружитися"
+                ],
+                [
+                  "get **divorced**",
+                  "розлучитися"
+                ],
+                [
+                  "get **dressed / undressed**",
+                  "одягтися / роздягтися"
+                ],
+                [
+                  "get **lost**",
+                  "заблукати"
+                ],
+                [
+                  "get **ready**",
+                  "підготуватися, зібратися"
+                ],
+                [
+                  "get **up**",
+                  "встати (з ліжка)"
+                ]
+              ],
+              "title": "Сталі вирази"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "get = дістатися, сісти, вийти",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Вираз",
+                "Значення",
+                "Приклади"
+              ],
+              "rows": [
+                [
+                  "**get to** + місце",
+                  "дістатися, прибути",
+                  "How do you **get to** work? We **got to** the airport at six."
+                ],
+                [
+                  "**get home**",
+                  "дістатися додому — **без to**",
+                  "I **got home** at nine."
+                ],
+                [
+                  "**get in / get out of**",
+                  "сісти / вийти — **машина, таксі**",
+                  "**Get in** the car! She **got out of** the taxi."
+                ],
+                [
+                  "**get on / get off**",
+                  "сісти / вийти — **автобус, потяг, літак, велосипед**",
+                  "**Get on** the bus here. **Get off** at the next stop."
+                ]
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Логіка: у машину ми **залазимо** (in), а в автобус / потяг **заходимо на** платформу транспорту (on). Те, де можна стояти й ходити, — **on**."
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I got to home at midnight.",
+                  "right": "I got **home** at midnight.",
+                  "why": "get home — без to."
+                },
+                {
+                  "wrong": "Get in the bus here.",
+                  "right": "Get **on** the bus here.",
+                  "why": "Автобус — on."
+                },
+                {
+                  "wrong": "It's get cold.",
+                  "right": "It's **getting** cold.",
+                  "why": "is + -ing."
+                },
+                {
+                  "wrong": "They married last year. (одружились)",
+                  "right": "They **got married** last year.",
+                  "why": "Розмовне «одружилися» — got married."
+                },
+                {
+                  "wrong": "I got out the bus.",
+                  "right": "I got **off** the bus.",
+                  "why": "Автобус — off."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "get + річ = **отримати / купити / взяти**",
+                "get + прикметник = **ставати**: getting dark, getting cold",
+                "get married / dressed / lost / ready",
+                "**get to** + місце, **get home**",
+                "машина: get **in / out of**; автобус, потяг: get **on / off**"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "Що означає get?",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "It's ___ dark. Let's go home.",
+                "options": [
+                  "getting",
+                  "gets",
+                  "get to"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "How do you get ___ work?",
+                "options": [
+                  "to",
+                  "at",
+                  "in"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What time did you get ___ last night?",
+                "options": [
+                  "home",
+                  "to home",
+                  "at home"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Quick! Get ___ the car!",
+                "options": [
+                  "in",
+                  "on",
+                  "off"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We need to get ___ the bus at the next stop.",
+                "options": [
+                  "off",
+                  "out",
+                  "out of"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "They got ___ last summer.",
+                "options": [
+                  "married",
+                  "marry",
+                  "to marry"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ a new phone for my birthday.",
+                "options": [
+                  "got",
+                  "get to",
+                  "getting"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Дорога додому",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "It was ___ dark when I left work. (ставало)",
+                "answers": [
+                  "getting"
+                ]
+              },
+              {
+                "text": "I ___ on the bus and found a seat by the window. (сів)",
+                "answers": [
+                  "got"
+                ]
+              },
+              {
+                "text": "Then I ___ a message from my wife: “Can you buy bread?” (отримав)",
+                "answers": [
+                  "got"
+                ]
+              },
+              {
+                "text": "I had to get ___ two stops early. (вийти)",
+                "answers": [
+                  "off"
+                ]
+              },
+              {
+                "text": "By the time I got ___ the shop, it was closed.",
+                "answers": [
+                  "to"
+                ]
+              },
+              {
+                "text": "When I finally got ___, everyone was asleep. (додому)",
+                "answers": [
+                  "home"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "We got to home at midnight because the train was late.",
+                "answers": [
+                  "We got home at midnight because the train was late."
+                ],
+                "explain": "get home без to"
+              },
+              {
+                "wrong": "It's getting more cold every day, so I've bought a coat.",
+                "answers": [
+                  "It's getting colder every day, so I've bought a coat."
+                ],
+                "explain": "cold → colder"
+              },
+              {
+                "wrong": "He got in the bus without a ticket.",
+                "answers": [
+                  "He got on the bus without a ticket."
+                ],
+                "explain": "on the bus"
+              },
+              {
+                "wrong": "How did you got here so fast? Did you take a taxi?",
+                "answers": [
+                  "How did you get here so fast? Did you take a taxi?"
+                ],
+                "explain": "після did — get"
+              },
+              {
+                "wrong": "They're getting marry next month.",
+                "answers": [
+                  "They're getting married next month."
+                ],
+                "explain": "get married"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Коли ми дісталися аеропорту, літак уже полетів.",
+                "answers": [
+                  "When we got to the airport, the plane had already left.",
+                  "When we got to the airport, the plane had already gone.",
+                  "When we got to the airport, the plane already left."
+                ]
+              },
+              {
+                "ua": "Я втомлююся, коли працюю вночі.",
+                "answers": [
+                  "I get tired when I work at night.",
+                  "I get tired when I work nights."
+                ]
+              },
+              {
+                "ua": "Ціни зростають, але зарплата не стає вищою.",
+                "answers": [
+                  "Prices are going up, but my salary isn't getting higher.",
+                  "Prices are going up, but salaries aren't getting higher.",
+                  "Prices are rising, but salaries aren't getting any higher."
+                ]
+              },
+              {
+                "ua": "Одягни щось тепле, бо змерзнеш.",
+                "answers": [
+                  "Put on something warm or you'll get cold.",
+                  "Wear something warm or you'll get cold."
+                ]
+              },
+              {
+                "ua": "Як дістатися звідси до центру?",
+                "answers": [
+                  "How do I get to the centre from here?",
+                  "How can I get to the centre from here?",
+                  "How do you get to the city centre from here?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши про свій день.",
+            "task": "Напиши 4 речення з get: як ти добираєшся на роботу (get to / get on), о котрій приходиш додому (get home), коли стаєш голодним чи втомленим (get hungry/tired).",
+            "target": "get + noun/adjective, get to/home, get on/off, get in/out of.",
+            "count": 4,
+            "examples": [
+              "I get to work by bus.",
+              "I usually get home at six."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u08",
+      "kind": "grammar",
+      "title": "do / make",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "Головна різниця",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Українською і **do**, і **make** — «робити». Але різниця є.\n\n**make** — **створювати**, з'являється щось нове, чого не було: торт, кава, шум, помилка, план.\n\n**do** — **виконувати** дію, роботу, обов'язок; а також «робити» загалом, без уточнення."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I **made** a cake.",
+                  "ua": "Я спік торт. (з'явився торт)"
+                },
+                {
+                  "en": "I **did** the cleaning.",
+                  "ua": "Я прибрав. (виконав роботу)"
+                },
+                {
+                  "en": "What are you **doing**?",
+                  "ua": "Що ти робиш? (загалом)"
+                },
+                {
+                  "en": "She **made** a mistake.",
+                  "ua": "Вона помилилася. (з'явилася помилка)"
+                }
+              ]
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 57"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "Вирази з make",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Група",
+                "Вирази"
+              ],
+              "rows": [
+                [
+                  "їжа й напої",
+                  "make **a cake**, make **coffee / tea**, make **dinner / breakfast**, make **a sandwich**"
+                ],
+                [
+                  "звуки й помилки",
+                  "make **a mistake**, make **a noise**"
+                ],
+                [
+                  "рішення й плани",
+                  "make **a decision**, make **a plan**, make **an appointment**"
+                ],
+                [
+                  "розмова",
+                  "make **a phone call**, make **a complaint**, make **a joke**"
+                ],
+                [
+                  "інше",
+                  "make **friends**, make **money**, make **the bed**, make **progress**"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "Can you **make** some tea?",
+                  "ua": "Можеш зробити чаю?"
+                },
+                {
+                  "en": "I need to **make** a decision.",
+                  "ua": "Мені треба прийняти рішення."
+                },
+                {
+                  "en": "It's easy to **make friends** here.",
+                  "ua": "Тут легко знайти друзів."
+                },
+                {
+                  "en": "Please don't **make** a noise.",
+                  "ua": "Будь ласка, не шуми."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "Вирази з do",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Група",
+                "Вирази"
+              ],
+              "rows": [
+                [
+                  "хатня робота",
+                  "do **the shopping**, do **the cleaning**, do **the washing-up**, do **the washing**, do **housework**"
+                ],
+                [
+                  "навчання й робота",
+                  "do **homework**, do **a course**, do **an exam**, do **a job**, do **business**"
+                ],
+                [
+                  "спорт",
+                  "do **exercise**, do **yoga**, do **sport**, do **karate**"
+                ],
+                [
+                  "загальне",
+                  "do **your best**, do **nothing**, do **something**, do **a favour**"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I **do** yoga twice a week.",
+                  "ua": "Я займаюся йогою двічі на тиждень."
+                },
+                {
+                  "en": "I haven't **done** my homework yet.",
+                  "ua": "Я ще не зробив домашнє завдання."
+                },
+                {
+                  "en": "Can you **do** me a favour?",
+                  "ua": "Можеш зробити мені послугу?"
+                }
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Запитання",
+                "Значення"
+              ],
+              "rows": [
+                [
+                  "**What do you do?**",
+                  "Ким ти працюєш?"
+                ],
+                [
+                  "**What are you doing?**",
+                  "Що ти зараз робиш?"
+                ]
+              ],
+              "title": "Не плутай"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I did a mistake.",
+                  "right": "I **made** a mistake.",
+                  "why": "make a mistake."
+                },
+                {
+                  "wrong": "Have you made your homework?",
+                  "right": "Have you **done** your homework?",
+                  "why": "do homework."
+                },
+                {
+                  "wrong": "We make shopping on Saturday.",
+                  "right": "We **do the shopping** on Saturday.",
+                  "why": "do the shopping."
+                },
+                {
+                  "wrong": "Can I do a photo?",
+                  "right": "Can I **take** a photo?",
+                  "why": "Фото — take."
+                },
+                {
+                  "wrong": "I need to do a decision.",
+                  "right": "I need to **make** a decision.",
+                  "why": "make a decision."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**make** = створити: cake, coffee, dinner, mistake, noise, decision, plan, phone call, friends, money, the bed",
+                "**do** = виконати: the shopping, the cleaning, homework, a course, exercise, yoga, your best",
+                "What do you do? = професія",
+                "Фото — **take** a photo"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "do чи make",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне дієслово.",
+            "items": [
+              {
+                "q": "I always ___ the bed in the morning.",
+                "options": [
+                  "make",
+                  "do"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Can you ___ the shopping today?",
+                "options": [
+                  "do",
+                  "make"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Sorry, I ___ a mistake.",
+                "options": [
+                  "made",
+                  "did"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She ___ yoga every morning.",
+                "options": [
+                  "does",
+                  "makes"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Don't ___ so much noise!",
+                "options": [
+                  "make",
+                  "do"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I need to ___ a phone call.",
+                "options": [
+                  "make",
+                  "do"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "He's ___ an English course.",
+                "options": [
+                  "doing",
+                  "making"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Після вечірки",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "We had a great party, but the guests ___ a terrible mess.",
+                "answers": [
+                  "made"
+                ]
+              },
+              {
+                "text": "Nobody offered to ___ the dishes.",
+                "answers": [
+                  "do"
+                ]
+              },
+              {
+                "text": "My flatmate was tired, so I ___ him a cup of tea.",
+                "answers": [
+                  "made"
+                ]
+              },
+              {
+                "text": "While he was drinking it, I ___ the washing-up. (робив)",
+                "answers": [
+                  "was doing",
+                  "did"
+                ]
+              },
+              {
+                "text": "Then the neighbour came and said we'd been ___ too much noise.",
+                "answers": [
+                  "making"
+                ]
+              },
+              {
+                "text": "I promised we would ___ our best to be quieter next time.",
+                "answers": [
+                  "do"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "I've already done three mistakes in this test.",
+                "answers": [
+                  "I've already made three mistakes in this test."
+                ],
+                "explain": "make a mistake"
+              },
+              {
+                "wrong": "Who is making the shopping this week?",
+                "answers": [
+                  "Who is doing the shopping this week?"
+                ],
+                "explain": "do the shopping"
+              },
+              {
+                "wrong": "She was doing a phone call when I came in.",
+                "answers": [
+                  "She was making a phone call when I came in."
+                ],
+                "explain": "make a phone call"
+              },
+              {
+                "wrong": "You'll have to do a decision before Friday.",
+                "answers": [
+                  "You'll have to make a decision before Friday."
+                ],
+                "explain": "make a decision"
+              },
+              {
+                "wrong": "Could you make me a favour and close the door?",
+                "answers": [
+                  "Could you do me a favour and close the door?"
+                ],
+                "explain": "do a favour"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Ти зробив домашнє чи знову грав у ігри?",
+                "answers": [
+                  "Have you done your homework or were you playing games again?",
+                  "Did you do your homework or were you playing games again?",
+                  "Did you do your homework or did you play games again?"
+                ]
+              },
+              {
+                "ua": "Поки я робив каву, вона приготувала сніданок.",
+                "answers": [
+                  "While I was making coffee, she made breakfast.",
+                  "While I was making the coffee, she made breakfast."
+                ]
+              },
+              {
+                "ua": "Якщо ти зробиш салат, я помию посуд.",
+                "answers": [
+                  "If you make the salad, I'll do the washing-up.",
+                  "If you make a salad, I'll do the dishes.",
+                  "If you make the salad, I'll wash the dishes."
+                ]
+              },
+              {
+                "ua": "Ця сорочка зроблена в Італії.",
+                "answers": [
+                  "This shirt is made in Italy.",
+                  "This shirt was made in Italy."
+                ]
+              },
+              {
+                "ua": "Він робить усе можливе, але нічого не змінюється.",
+                "answers": [
+                  "He's doing his best, but nothing changes.",
+                  "He's doing his best, but nothing is changing.",
+                  "He is doing everything he can, but nothing changes."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши про свої справи.",
+            "task": "Напиши 4 речення: які домашні справи ти робиш (do), що ти вмієш готувати (make) і яку помилку ти часто робиш в англійській.",
+            "target": "do vs make collocations.",
+            "count": 4,
+            "examples": [
+              "I do the washing-up every evening.",
+              "I can make really good pancakes."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u09",
+      "kind": "grammar",
+      "title": "have",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "t1",
+          "title": "have = мати",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**have** має два головні значення. Перше — **мати, володіти**. У британській англійській тут часто кажуть **have got** — значення те саме."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "have",
+                "have got"
+              ],
+              "rows": [
+                [
+                  "I **have** a car.",
+                  "I'**ve got** a car."
+                ],
+                [
+                  "She **has** two children.",
+                  "She'**s got** two children."
+                ],
+                [
+                  "**Do** you **have** a pen?",
+                  "**Have** you **got** a pen?"
+                ],
+                [
+                  "I **don't have** time.",
+                  "I **haven't got** time."
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I **have** a headache.",
+                  "ua": "У мене болить голова."
+                },
+                {
+                  "en": "**Do** you **have** any brothers?",
+                  "ua": "У тебе є брати?"
+                },
+                {
+                  "en": "We **don't have** a dog.",
+                  "ua": "У нас немає собаки."
+                }
+              ]
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "У минулому — тільки **had**: I **had** a bike when I was a child. ~~I had got~~ ✗. Питання: **Did** you **have**…?"
+            }
+          ],
+          "source": "Essential Grammar in Use, 4th ed. — Unit 58"
+        },
+        {
+          "type": "theory",
+          "id": "t2",
+          "title": "have = робити щось",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Друге значення — **have** у сталих виразах, де воно означає «робити, проводити, їсти». Тут **have got не можна**."
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Група",
+                "Вирази"
+              ],
+              "rows": [
+                [
+                  "їжа й напої",
+                  "have **breakfast / lunch / dinner**, have **a coffee**, have **something to eat**"
+                ],
+                [
+                  "відпочинок і догляд",
+                  "have **a shower / a bath**, have **a rest**, have **a break**, have **a holiday**"
+                ],
+                [
+                  "події й розмови",
+                  "have **a party**, have **a chat**, have **a meeting**, have **a good time**"
+                ],
+                [
+                  "інше",
+                  "have **a look**, have **a baby**, have **a try**, have **a problem**"
+                ]
+              ]
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "I **have a shower** every morning.",
+                  "ua": "Я щоранку приймаю душ."
+                },
+                {
+                  "en": "Let's **have a break**.",
+                  "ua": "Зробімо перерву."
+                },
+                {
+                  "en": "We'**re having lunch** now.",
+                  "ua": "Ми зараз обідаємо."
+                },
+                {
+                  "en": "**Did** you **have a good time**?",
+                  "ua": "Добре провів час?"
+                },
+                {
+                  "en": "Can I **have a look**?",
+                  "ua": "Можна глянути?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t3",
+          "title": "have як звичайне дієслово",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "У значенні «робити» **have** поводиться як будь-яке звичайне дієслово:\n\n• може бути в **-ing** (робимо зараз): I'**m having** breakfast.\n\n• питання й заперечення — через **do / does / did**: **Did** you **have** a nice weekend? I **don't have** breakfast."
+            },
+            {
+              "kind": "examples",
+              "items": [
+                {
+                  "en": "— Where's Tom? — He'**s having** a shower.",
+                  "ua": "— Де Том? — Він у душі."
+                },
+                {
+                  "en": "I **didn't have** lunch today.",
+                  "ua": "Я сьогодні не обідав."
+                },
+                {
+                  "en": "What time **do** you **have** dinner?",
+                  "ua": "О котрій ти вечеряєш?"
+                }
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Побажання",
+                "Переклад"
+              ],
+              "rows": [
+                [
+                  "Have a nice day!",
+                  "Гарного дня!"
+                ],
+                [
+                  "Have a good weekend!",
+                  "Гарних вихідних!"
+                ],
+                [
+                  "Have fun!",
+                  "Розважайся!"
+                ],
+                [
+                  "Have a good trip!",
+                  "Гарної поїздки!"
+                ]
+              ],
+              "title": "Корисні побажання"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "id": "t4",
+          "title": "Пастки й шпаргалка",
+          "blocks": [
+            {
+              "kind": "mistakes",
+              "items": [
+                {
+                  "wrong": "I've got a shower every morning.",
+                  "right": "I **have** a shower every morning.",
+                  "why": "У значенні «робити» — без got."
+                },
+                {
+                  "wrong": "I'm having a car.",
+                  "right": "I **have** a car.",
+                  "why": "«Мати» — не в -ing."
+                },
+                {
+                  "wrong": "Have you a pen?",
+                  "right": "**Do you have** / **Have you got** a pen?",
+                  "why": "Питання — через do або have got."
+                },
+                {
+                  "wrong": "I didn't had lunch.",
+                  "right": "I didn't **have** lunch.",
+                  "why": "Після didn't — have."
+                },
+                {
+                  "wrong": "We had got a party.",
+                  "right": "We **had** a party.",
+                  "why": "have a party."
+                }
+              ]
+            },
+            {
+              "kind": "recap",
+              "items": [
+                "**мати**: have = have got; минуле — had",
+                "**робити**: have breakfast / a shower / a break / a party / a good time / a look",
+                "«робити»-have: **can be -ing**, питання з **do / did**, **без got**",
+                "Have a nice day! Have fun!"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "g2",
+          "title": "have у різних формах",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильний варіант.",
+            "items": [
+              {
+                "q": "I usually ___ a shower in the morning.",
+                "options": [
+                  "have",
+                  "have got",
+                  "am having"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Sorry, I can't talk. We ___ dinner.",
+                "options": [
+                  "are having",
+                  "have got",
+                  "has"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ you have a nice weekend?",
+                "options": [
+                  "Did",
+                  "Had",
+                  "Have"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She ___ two brothers.",
+                "options": [
+                  "has got",
+                  "is having",
+                  "have"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "We ___ a party last Saturday.",
+                "options": [
+                  "had",
+                  "have got",
+                  "were having got"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ breakfast this morning — I wasn't hungry.",
+                "options": [
+                  "didn't have",
+                  "haven't got",
+                  "hadn't"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c3",
+          "title": "У контексті: Після відпустки",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Це одна історія. Впиши пропущене: дивись на зміст і на час.",
+            "items": [
+              {
+                "text": "Did you ___ a good time in Spain?",
+                "answers": [
+                  "have"
+                ]
+              },
+              {
+                "text": "Yes! We ___ dinner outside every evening.",
+                "answers": [
+                  "had"
+                ]
+              },
+              {
+                "text": "We didn't ___ to cook at all.",
+                "answers": [
+                  "have"
+                ]
+              },
+              {
+                "text": "When you called, we ___ a swim. (саме плавали)",
+                "answers": [
+                  "were having"
+                ]
+              },
+              {
+                "text": "I've never ___ such a good rest.",
+                "answers": [
+                  "had"
+                ]
+              },
+              {
+                "text": "And now I ___ a terrible cold. (маю)",
+                "answers": [
+                  "have",
+                  "'ve got",
+                  "have got"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c4",
+          "title": "Знайди помилку",
+          "exercise": {
+            "kind": "fix",
+            "instruction": "У кожному реченні одна помилка. Часи й ситуації різні.",
+            "items": [
+              {
+                "wrong": "Had you a good flight?",
+                "answers": [
+                  "Did you have a good flight?"
+                ],
+                "explain": "питання в минулому — did"
+              },
+              {
+                "wrong": "She can't talk, she has a shower right now.",
+                "answers": [
+                  "She can't talk, she's having a shower right now."
+                ],
+                "explain": "дія — можна -ing"
+              },
+              {
+                "wrong": "I'm having two brothers and a sister.",
+                "answers": [
+                  "I have two brothers and a sister.",
+                  "I've got two brothers and a sister."
+                ],
+                "explain": "мати — без -ing"
+              },
+              {
+                "wrong": "We hadn't lunch because we were too busy.",
+                "answers": [
+                  "We didn't have lunch because we were too busy."
+                ],
+                "explain": "заперечення — didn't have"
+              },
+              {
+                "wrong": "He's got a rest after lunch every day.",
+                "answers": [
+                  "He has a rest after lunch every day."
+                ],
+                "explain": "дія — без got"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "c5",
+          "title": "Переклад",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською. Можна сказати по-різному: зразок лише для порівняння.",
+            "items": [
+              {
+                "ua": "Ми саме обідали, коли хтось постукав у двері.",
+                "answers": [
+                  "We were having lunch when somebody knocked on the door.",
+                  "We were having lunch when someone knocked at the door."
+                ]
+              },
+              {
+                "ua": "Ти вже поснідав?",
+                "answers": [
+                  "Have you had breakfast yet?",
+                  "Have you already had breakfast?",
+                  "Did you have breakfast?"
+                ]
+              },
+              {
+                "ua": "Раніше в мене була машина, а тепер я їжджу велосипедом.",
+                "answers": [
+                  "I used to have a car, but now I ride a bike.",
+                  "I used to have a car, but now I cycle.",
+                  "I had a car before, but now I ride a bike."
+                ]
+              },
+              {
+                "ua": "Якщо в тебе буде час, поглянь на мій лист.",
+                "answers": [
+                  "If you have time, have a look at my email.",
+                  "If you have time, have a look at my letter.",
+                  "If you have time, take a look at my email."
+                ]
+              },
+              {
+                "ua": "У нас не було дощу з серпня.",
+                "answers": [
+                  "We haven't had rain since August.",
+                  "We haven't had any rain since August."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "g6",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши про свої звички.",
+            "task": "Напиши 4 речення з have: що ти маєш (have/have got), і що зазвичай робиш у вихідні (have a lie-in, have breakfast, have friends round…).",
+            "target": "have (possession) vs have in expressions; have got only for possession.",
+            "count": 4,
+            "examples": [
+              "I've got a small flat in the city centre.",
+              "On Sundays I have a big breakfast."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "вживати go to, go home, go on holiday, go for a walk, go shopping",
+            "розрізняти значення get: отримати, ставати, дістатися, сісти/вийти",
+            "казати get home (без to), get on the bus, get in the car",
+            "розрізняти do і make та знати головні сталі вирази",
+            "не казати do a mistake / make homework",
+            "вживати have у сталих виразах (have breakfast, have a rest) без got"
+          ]
+        }
+      ]
+    }
+  ]
+}

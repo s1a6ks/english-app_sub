@@ -1,0 +1,635 @@
+{
+  "id": "A2-38",
+  "schemaVersion": 1,
+  "title": "Глобальні проблеми",
+  "goal": "Тема слів: Глобальні проблеми.",
+  "minutes": 35,
+  "texts": {
+    "thennow": [
+      {
+        "text": "Life in 2010 and today: what has changed?"
+      },
+      {
+        "text": "Phones. In 2010 most people had simple phones. Today smartphones are faster, bigger and much more expensive. We use them for everything — but we also spend more time looking at screens."
+      },
+      {
+        "text": "Shopping. Online shopping is easier and more popular now. Fewer people go to shops, and many small shops have closed."
+      },
+      {
+        "text": "The planet. Summers are hotter than before, and there are more storms and floods. But people are more interested in the environment now: more people recycle, and electric cars are cheaper than they were."
+      },
+      {
+        "text": "Work. A lot of people can work from home now. For some, life is better — no traffic! For others, it's lonelier."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай enough і make.",
+            "items": [
+              {
+                "q": "The room isn't ___.",
+                "options": [
+                  "big enough",
+                  "enough big"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I don't have ___.",
+                "options": [
+                  "enough money",
+                  "money enough"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Make ___ you lock the door.",
+                "options": [
+                  "sure",
+                  "safe"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "It makes ___.",
+                "options": [
+                  "sense",
+                  "logic"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: глобальні проблеми",
+          "source": "English Vocabulary in Use: Elementary — Unit 37 Global problems",
+          "groups": [
+            {
+              "title": "Довкілля",
+              "words": [
+                {
+                  "en": "the environment",
+                  "ua": "довкілля",
+                  "example": "We must protect the environment.",
+                  "exampleUa": "Ми мусимо захищати довкілля.",
+                  "core": true
+                },
+                {
+                  "en": "climate change / global warming",
+                  "ua": "зміна клімату / глобальне потепління",
+                  "example": "Climate change is a serious problem.",
+                  "exampleUa": "Зміна клімату — серйозна проблема.",
+                  "core": true
+                },
+                {
+                  "en": "pollution",
+                  "ua": "забруднення",
+                  "example": "Air pollution is worse in big cities.",
+                  "exampleUa": "У великих містах забруднення повітря гірше.",
+                  "core": true
+                },
+                {
+                  "en": "flood / drought",
+                  "ua": "повінь / посуха",
+                  "example": "There were floods in the south.",
+                  "exampleUa": "На півдні були повені.",
+                  "core": true
+                },
+                {
+                  "en": "storm / wildfire",
+                  "ua": "буря / лісова пожежа",
+                  "example": "Wildfires are more common now.",
+                  "exampleUa": "Лісові пожежі тепер частіші."
+                },
+                {
+                  "en": "recycle / waste",
+                  "ua": "переробляти / відходи",
+                  "example": "We recycle plastic and paper.",
+                  "exampleUa": "Ми сортуємо пластик і папір.",
+                  "core": true
+                },
+                {
+                  "en": "plastic",
+                  "ua": "пластик",
+                  "example": "There's too much plastic in the sea.",
+                  "exampleUa": "У морі забагато пластику.",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Суспільство",
+              "words": [
+                {
+                  "en": "poverty / poor",
+                  "ua": "бідність / бідний",
+                  "example": "Poverty is a big problem in many countries.",
+                  "exampleUa": "Бідність — велика проблема в багатьох країнах.",
+                  "core": true
+                },
+                {
+                  "en": "hunger",
+                  "ua": "голод",
+                  "example": "Millions of people suffer from hunger.",
+                  "exampleUa": "Мільйони людей страждають від голоду."
+                },
+                {
+                  "en": "unemployment / unemployed",
+                  "ua": "безробіття / безробітний",
+                  "example": "Unemployment is lower this year.",
+                  "exampleUa": "Цього року безробіття нижче.",
+                  "core": true
+                },
+                {
+                  "en": "war / peace",
+                  "ua": "війна / мир",
+                  "example": "Everybody wants peace.",
+                  "exampleUa": "Усі хочуть миру.",
+                  "core": true
+                },
+                {
+                  "en": "refugee",
+                  "ua": "біженець",
+                  "example": "Many refugees came to Poland.",
+                  "exampleUa": "Багато біженців приїхало до Польщі."
+                },
+                {
+                  "en": "disease",
+                  "ua": "хвороба",
+                  "example": "Clean water prevents many diseases.",
+                  "exampleUa": "Чиста вода запобігає багатьом хворобам."
+                }
+              ]
+            },
+            {
+              "title": "Дії",
+              "words": [
+                {
+                  "en": "protect",
+                  "ua": "захищати",
+                  "example": "We need to protect forests.",
+                  "exampleUa": "Треба захищати ліси.",
+                  "core": true
+                },
+                {
+                  "en": "save energy / water",
+                  "ua": "економити енергію / воду",
+                  "example": "Turn off the lights to save energy.",
+                  "exampleUa": "Вимикай світло, щоб економити енергію.",
+                  "core": true
+                },
+                {
+                  "en": "reduce",
+                  "ua": "скорочувати",
+                  "example": "We must reduce plastic waste.",
+                  "exampleUa": "Ми мусимо скоротити пластикові відходи.",
+                  "core": true
+                },
+                {
+                  "en": "help / support",
+                  "ua": "допомагати / підтримувати",
+                  "example": "Many people support charities.",
+                  "exampleUa": "Багато людей підтримують благодійні організації."
+                },
+                {
+                  "en": "charity",
+                  "ua": "благодійна організація",
+                  "example": "She works for a charity.",
+                  "exampleUa": "Вона працює в благодійній організації."
+                }
+              ]
+            },
+            {
+              "title": "Зміни",
+              "words": [
+                {
+                  "en": "get better / get worse",
+                  "ua": "покращуватися / погіршуватися",
+                  "example": "Things are getting better.",
+                  "exampleUa": "Усе покращується."
+                },
+                {
+                  "en": "increase / decrease",
+                  "ua": "зростати / зменшуватися",
+                  "example": "Prices increased last year.",
+                  "exampleUa": "Минулого року ціни зросли.",
+                  "core": true
+                },
+                {
+                  "en": "than before / than ten years ago",
+                  "ua": "ніж раніше / ніж десять років тому",
+                  "example": "Food is more expensive than before.",
+                  "exampleUa": "Їжа дорожча, ніж раніше."
+                }
+              ]
+            },
+            {
+              "title": "Фрази",
+              "words": [
+                {
+                  "en": "In my opinion,…",
+                  "ua": "На мою думку,…",
+                  "example": "In my opinion, pollution is the biggest problem.",
+                  "exampleUa": "На мою думку, забруднення — найбільша проблема.",
+                  "core": true
+                },
+                {
+                  "en": "It's getting worse.",
+                  "ua": "Стає гірше.",
+                  "example": "The traffic in my city is getting worse.",
+                  "exampleUa": "Затори в моєму місті стають гіршими."
+                },
+                {
+                  "en": "We should…",
+                  "ua": "Нам варто…",
+                  "example": "We should use less plastic.",
+                  "exampleUa": "Нам варто використовувати менше пластику."
+                },
+                {
+                  "en": "Things were different then.",
+                  "ua": "Тоді все було інакше.",
+                  "example": "I didn't have a phone at school. Things were different then.",
+                  "exampleUa": "У школі в мене не було телефона. Тоді все було інакше."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "After three days of rain there was a ___ in the south of the country.",
+                "answers": [
+                  "flood"
+                ]
+              },
+              {
+                "text": "Don't throw that bottle away. You can ___ it.",
+                "answers": [
+                  "recycle"
+                ]
+              },
+              {
+                "text": "Turn off the lights when you leave. We need to ___ energy.",
+                "answers": [
+                  "save"
+                ]
+              },
+              {
+                "text": "The number of cars in the city has ___ from 100,000 to 150,000. (зросла)",
+                "answers": [
+                  "increased"
+                ]
+              },
+              {
+                "text": "We have to ___ the forests before it's too late. (захищати)",
+                "answers": [
+                  "protect"
+                ]
+              },
+              {
+                "text": "Many people lost their jobs, and ___ is still high. (безробіття)",
+                "answers": [
+                  "unemployment"
+                ]
+              },
+              {
+                "text": "Flying is bad for the ___. (довкілля)",
+                "answers": [
+                  "environment"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Довкілля й суспільство",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "Too much water everywhere after heavy rain is a ___.",
+                "options": [
+                  "flood",
+                  "drought",
+                  "storm"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A long time with no rain is a ___.",
+                "options": [
+                  "drought",
+                  "flood",
+                  "pollution"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "When many people have no job, there is high ___.",
+                "options": [
+                  "unemployment",
+                  "poverty",
+                  "hunger"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Дії й проблеми",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "recycle",
+                "right": "переробляти"
+              },
+              {
+                "left": "reduce",
+                "right": "скорочувати"
+              },
+              {
+                "left": "protect",
+                "right": "захищати"
+              },
+              {
+                "left": "poverty",
+                "right": "бідність"
+              },
+              {
+                "left": "increase",
+                "right": "зростати"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "Фрази",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "In my ___, pollution is the biggest problem.",
+                "answers": [
+                  "opinion"
+                ]
+              },
+              {
+                "text": "The traffic is getting ___.",
+                "answers": [
+                  "worse"
+                ]
+              },
+              {
+                "text": "We ___ use less plastic.",
+                "answers": [
+                  "should"
+                ]
+              },
+              {
+                "text": "Turn off the lights to ___ energy.",
+                "answers": [
+                  "save"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Зміна клімату — серйозна проблема.",
+                "answers": [
+                  "Climate change is a serious problem."
+                ]
+              },
+              {
+                "ua": "Ми сортуємо пластик.",
+                "answers": [
+                  "We recycle plastic."
+                ]
+              },
+              {
+                "ua": "На мою думку, війна — найбільша проблема.",
+                "answers": [
+                  "In my opinion, war is the biggest problem."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Світові проблеми",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: яка проблема світу тебе найбільше турбує, що стає гірше чи краще, що ми можемо зробити.",
+            "target": "Global problems vocabulary; comparatives.",
+            "count": 4,
+            "examples": [
+              "In my opinion, climate change is the biggest problem.",
+              "Summers are hotter than before."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Тоді й тепер",
+          "task": "Порівняй життя тепер і 10 років тому: технології, ціни, твоє життя, світ (better, worse, more expensive, easier). Що стало кращим, а що гіршим?",
+          "duration": "1–2 хв",
+          "questions": [
+            "How was your life different ten years ago?",
+            "Is life easier or more difficult now?",
+            "What is more expensive now?",
+            "Which global problem worries you most?",
+            "What can people do about it?"
+          ],
+          "useGrammar": [
+            "comparatives: -er / more / better / worse"
+          ],
+          "useWords": [
+            "climate change",
+            "pollution",
+            "recycle",
+            "get worse"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: life now and ten years ago, and global problems.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: How was your life different ten years ago? Is life easier or more difficult now? What is more expensive now? Which global problem worries you most? What can people do about it?\n- Encourage me to use: comparatives: -er / more / better / worse, and the words: climate change, pollution, recycle, get worse.\n- Also try to make me use these phrases: In my opinion,… | It's getting worse. | We should… | Things were different then.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (comparatives: -er / more / better / worse)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Тоді й тепер",
+          "mode": "read",
+          "task": "Прочитай текст. Що змінилося на краще, а що — на гірше?",
+          "textId": "thennow",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What does the text say about smartphones?",
+                "options": [
+                  "They're cheaper.",
+                  "They're faster, bigger and more expensive.",
+                  "They're smaller."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What happened to many small shops?",
+                "options": [
+                  "They got bigger.",
+                  "They closed.",
+                  "They went online."
+                ],
+                "answer": 1
+              },
+              {
+                "q": "What is cheaper than before?",
+                "options": [
+                  "food",
+                  "electric cars",
+                  "flats"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why is working from home worse for some people?",
+                "options": [
+                  "It's lonelier.",
+                  "There's more traffic.",
+                  "It's more expensive."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Вищий ступінь у тексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово з тексту.",
+            "items": [
+              {
+                "text": "smartphones are ___, bigger and much more expensive",
+                "answers": [
+                  "faster"
+                ]
+              },
+              {
+                "text": "Online shopping is ___ and more popular",
+                "answers": [
+                  "easier"
+                ]
+              },
+              {
+                "text": "Summers are ___ than before",
+                "answers": [
+                  "hotter"
+                ]
+              },
+              {
+                "text": "For some, life is ___",
+                "answers": [
+                  "better"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "порівнювати тоді й тепер",
+            "говорити про глобальні проблеми"
+          ]
+        }
+      ]
+    }
+  ]
+}

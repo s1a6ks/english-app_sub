@@ -1,0 +1,616 @@
+{
+  "id": "A2-D1",
+  "schemaVersion": 1,
+  "title": "Діагностика 1: Units 1–14",
+  "goal": "Перевірити present і past tenses та пройти лексику Unit 1 (родина).",
+  "minutes": 75,
+  "texts": {
+    "tom": [
+      {
+        "text": "Hi! I'm Tom. I'm 32 and I'm from Manchester, but now I live in Oslo with my wife, Sara, and our two children. Our son is six and our daughter is three."
+      },
+      {
+        "text": "My parents still live in Manchester. My dad is a taxi driver and my mum works in a school. I have one sister. She's married and she has a baby boy, so I'm an uncle now!"
+      },
+      {
+        "text": "Sara's family is very big. She has four brothers, so our children have a lot of cousins. Every summer we visit our relatives in England and Norway. I love big family dinners — they're noisy, but fun."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "grammar",
+      "kind": "test",
+      "title": "Діагностика",
+      "parts": [
+        {
+          "type": "theory",
+          "id": "d0",
+          "title": "Як проходить діагностика",
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Мета діагностики — **не вивчати заново**, а перевірити, що з граматики Units 1–49 вже засвоєно.\n\nСьогодні два тести: T1 (Units 1–9) і T2 (Units 10–14). У кожному — **10 завдань** на розуміння і **5 власних речень**.\n\nПісля тестів побачиш результат по кожному: **добре засвоєно**, **потрібне закріплення** або **потрібне повторне опрацювання**."
+            },
+            {
+              "kind": "tip",
+              "tone": "info",
+              "text": "Не підглядай у книгу й не поспішай. Помилки — це добре: вони показують, до яких юнітів повернутися. Неправильні відповіді можна одразу додати в журнал помилок."
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "t1a",
+          "title": "Тест T1: вибір",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Units 1–9 · to be, present simple і continuous, have got. Обери правильний варіант. Не підглядай у книгу — тест показує, що вже засвоєно.",
+            "items": [
+              {
+                "q": "My sister ___ a nurse.",
+                "options": [
+                  "is",
+                  "are",
+                  "am"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ you tired?",
+                "options": [
+                  "Are",
+                  "Is",
+                  "Do"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Listen! The baby ___.",
+                "options": [
+                  "cries",
+                  "is crying",
+                  "cry"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "She ___ to work by bus every day.",
+                "options": [
+                  "go",
+                  "goes",
+                  "is going"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "___ your brother live in Kyiv?",
+                "options": [
+                  "Does",
+                  "Do",
+                  "Is"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I ___ like coffee.",
+                "options": [
+                  "don't",
+                  "doesn't",
+                  "am not"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What ___ at the moment?",
+                "options": [
+                  "do you do",
+                  "are you doing",
+                  "you are doing"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "He ___ a new car.",
+                "options": [
+                  "has got",
+                  "have got",
+                  "is got"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t1b",
+          "title": "Тест T1: впиши",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Units 1–9. Впиши пропущене слово або форму.",
+            "items": [
+              {
+                "text": "We usually ___ (have) dinner at seven.",
+                "answers": [
+                  "have"
+                ]
+              },
+              {
+                "text": "Where ___ she work?",
+                "answers": [
+                  "does"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t1c",
+          "title": "Тест T1: власні речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши 5 речень самостійно.",
+            "task": "Напиши 5 речень про себе: що ти робиш зазвичай, що робиш цими днями, що в тебе є (have got), і одне питання.",
+            "target": "Present simple vs present continuous, to be, have got, questions with do/does.",
+            "count": 5,
+            "examples": [
+              "I usually get up at seven.",
+              "These days I'm learning English.",
+              "I've got a brother."
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t2a",
+          "title": "Тест T2: вибір",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Units 10–14 · was/were, past simple, past continuous. Обери правильний варіант. Не підглядай у книгу — тест показує, що вже засвоєно.",
+            "items": [
+              {
+                "q": "I ___ at home yesterday.",
+                "options": [
+                  "was",
+                  "were",
+                  "am"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "They ___ in Paris last year.",
+                "options": [
+                  "was",
+                  "were",
+                  "are"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "We ___ a great film last night.",
+                "options": [
+                  "watched",
+                  "watch",
+                  "watching"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "She ___ to the shop an hour ago.",
+                "options": [
+                  "go",
+                  "went",
+                  "goed"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "I ___ see him at the party.",
+                "options": [
+                  "didn't",
+                  "don't",
+                  "wasn't"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "___ you call me yesterday?",
+                "options": [
+                  "Did",
+                  "Do",
+                  "Were"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "At eight o'clock yesterday I ___ dinner.",
+                "options": [
+                  "was having",
+                  "had have",
+                  "am having"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I was walking home when it ___ to rain.",
+                "options": [
+                  "started",
+                  "was starting",
+                  "starts"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t2b",
+          "title": "Тест T2: впиши",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Units 10–14. Впиши пропущене слово або форму.",
+            "items": [
+              {
+                "text": "What ___ you do last weekend?",
+                "answers": [
+                  "did"
+                ]
+              },
+              {
+                "text": "He ___ (buy) a new phone last week.",
+                "answers": [
+                  "bought"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "t2c",
+          "title": "Тест T2: власні речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Напиши 5 речень самостійно.",
+            "task": "Напиши 5 речень про минулі вихідні: що ти робив (past simple), що робив у певний момент (past continuous), чого не робив, і одне питання.",
+            "target": "Past simple (regular/irregular), was/were, didn't, past continuous vs past simple.",
+            "count": 5,
+            "examples": [
+              "Last Saturday I went to the market.",
+              "At ten o'clock I was cleaning the flat."
+            ]
+          }
+        },
+        {
+          "type": "testReport",
+          "id": "rep",
+          "title": "Результат діагностики",
+          "tests": [
+            {
+              "title": "Тест T1",
+              "units": "Units 1–9",
+              "parts": [
+                "grammar.t1a",
+                "grammar.t1b",
+                "grammar.t1c"
+              ]
+            },
+            {
+              "title": "Тест T2",
+              "units": "Units 10–14",
+              "parts": [
+                "grammar.t2a",
+                "grammar.t2b",
+                "grammar.t2c"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: родина",
+          "groups": [
+            {
+              "title": "Родина",
+              "words": [
+                {
+                  "en": "parents",
+                  "ua": "батьки",
+                  "example": "My parents live in Kharkiv.",
+                  "exampleUa": "Мої батьки живуть у Харкові."
+                },
+                {
+                  "en": "husband / wife",
+                  "ua": "чоловік / дружина",
+                  "example": "Her husband is a doctor.",
+                  "exampleUa": "Її чоловік — лікар."
+                },
+                {
+                  "en": "son / daughter",
+                  "ua": "син / донька",
+                  "example": "They have two sons and a daughter.",
+                  "exampleUa": "У них двоє синів і донька."
+                },
+                {
+                  "en": "grandparents",
+                  "ua": "дідусь і бабуся",
+                  "collocation": "grandmother, grandfather",
+                  "example": "I visit my grandparents every summer.",
+                  "exampleUa": "Я щоліта навідую дідуся й бабусю."
+                },
+                {
+                  "en": "grandson / granddaughter",
+                  "ua": "онук / онука",
+                  "example": "Her granddaughter is five.",
+                  "exampleUa": "Її онуці п'ять років."
+                },
+                {
+                  "en": "aunt / uncle",
+                  "ua": "тітка / дядько",
+                  "example": "My uncle lives in Canada.",
+                  "exampleUa": "Мій дядько живе в Канаді."
+                },
+                {
+                  "en": "cousin",
+                  "ua": "двоюрідний брат / сестра",
+                  "collocation": "my cousin Anna",
+                  "example": "My cousin lives in Lviv.",
+                  "exampleUa": "Моя двоюрідна сестра живе у Львові."
+                },
+                {
+                  "en": "nephew / niece",
+                  "ua": "племінник / племінниця",
+                  "example": "My niece is three years old.",
+                  "exampleUa": "Моїй племінниці три роки."
+                },
+                {
+                  "en": "relatives",
+                  "ua": "родичі",
+                  "collocation": "close relatives, visit relatives",
+                  "example": "Most of my relatives live in Ukraine.",
+                  "exampleUa": "Більшість моїх родичів живуть в Україні."
+                },
+                {
+                  "en": "an only child",
+                  "ua": "єдина дитина в сім'ї",
+                  "example": "I'm an only child.",
+                  "exampleUa": "Я єдина дитина в сім'ї."
+                },
+                {
+                  "en": "brother-in-law / sister-in-law",
+                  "ua": "зять, шурин / невістка, зовиця",
+                  "collocation": "my wife's brother = my brother-in-law",
+                  "example": "My sister-in-law is from Poland.",
+                  "exampleUa": "Моя невістка з Польщі."
+                },
+                {
+                  "en": "take after",
+                  "ua": "бути схожим (на родича)",
+                  "collocation": "take after your mum",
+                  "example": "I take after my dad — we're both tall.",
+                  "exampleUa": "Я схожий на тата — ми обидва високі."
+                },
+                {
+                  "en": "look after",
+                  "ua": "доглядати",
+                  "collocation": "look after children / a cat",
+                  "example": "My grandma looked after me when I was small.",
+                  "exampleUa": "Бабуся доглядала мене, коли я був малим."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "v1",
+          "title": "Родина",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне слово.",
+            "items": [
+              {
+                "q": "My mother's mother is my ___.",
+                "options": [
+                  "grandmother",
+                  "aunt",
+                  "niece"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My brother's son is my ___.",
+                "options": [
+                  "nephew",
+                  "cousin",
+                  "uncle"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "My aunt's children are my ___.",
+                "options": [
+                  "cousins",
+                  "nephews",
+                  "parents"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I don't have brothers or sisters. I'm an ___ child.",
+                "options": [
+                  "only",
+                  "one",
+                  "alone"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vf",
+          "title": "Твої речення",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова теми.",
+            "task": "Напиши 3 речення про свою родину: хто є в родині, де живуть, чим займаються.",
+            "target": "Topic vocabulary from the unit; present and past simple.",
+            "count": 3,
+            "examples": [
+              "I have one sister and two cousins.",
+              "My parents live in Kharkiv."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Моя родина",
+          "task": "Розкажи про 3–4 родичів: хто вони, де живуть, чим займаються, що роблять цими днями.",
+          "duration": "1 хв",
+          "questions": [
+            "Tell me about your family.",
+            "Who is your favourite relative? Why?",
+            "What do your parents do?",
+            "Where do your relatives live?",
+            "What is your sister or brother doing these days?"
+          ],
+          "useGrammar": [
+            "present simple",
+            "present continuous",
+            "have got"
+          ],
+          "useWords": [
+            "parents",
+            "cousin",
+            "relatives",
+            "an only child"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: my family — 3–4 relatives, where they live and what they do.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: Tell me about your family. Who is your favourite relative? Why? What do your parents do? Where do your relatives live? What is your sister or brother doing these days?\n- Encourage me to use: present simple, present continuous, have got, and the words: parents, cousin, relatives, an only child.\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (present simple, present continuous, have got)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "kind": "reading",
+      "title": "Reading",
+      "parts": [
+        {
+          "type": "text",
+          "id": "r1",
+          "title": "Профіль: Tom",
+          "mode": "read",
+          "task": "Прочитай текст. Про що він?",
+          "textId": "tom",
+          "showTranscript": true,
+          "before": "Подивись на перше речення. Хто пише текст?"
+        },
+        {
+          "type": "exercise",
+          "id": "r2",
+          "title": "Розуміння",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "Where does Tom live now?",
+                "options": [
+                  "in Manchester",
+                  "in Oslo",
+                  "in England"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How many children does Tom have?",
+                "options": [
+                  "one",
+                  "two",
+                  "four"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Why is Tom an uncle?",
+                "options": [
+                  "His sister has a baby.",
+                  "His wife has four brothers.",
+                  "His son is six."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Why do Tom's children have many cousins?",
+                "options": [
+                  "Sara has four brothers.",
+                  "Tom has many sisters.",
+                  "They live in Norway."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "r3",
+          "title": "Відповіді повними реченнями",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Відповідай повними реченнями.",
+            "task": "1) What do Tom's parents do? 2) What does Tom's family do every summer? 3) Перекажи текст одним реченням.",
+            "target": "Full-sentence answers, present simple.",
+            "count": 3,
+            "examples": [
+              "Tom's dad is a taxi driver."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "з'ясувати свій рівень з T1 (Units 1–9) і T2 (Units 10–14)",
+            "додати помилки тестів у журнал",
+            "розповісти про родину 5–6 реченнями"
+          ]
+        }
+      ]
+    }
+  ]
+}

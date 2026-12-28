@@ -1,0 +1,912 @@
+{
+  "id": "A2-07",
+  "schemaVersion": 1,
+  "title": "Їжа й напої",
+  "goal": "Тема слів: Їжа й напої.",
+  "minutes": 50,
+  "texts": {
+    "cafe": [
+      {
+        "speaker": "Waiter",
+        "voice": "airy",
+        "text": "Hi! What can I get you?"
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "Can I have a large latte, please?"
+      },
+      {
+        "speaker": "Waiter",
+        "voice": "airy",
+        "text": "Sure. Anything to eat?"
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "Yes, I'm getting hungry. What do you recommend?"
+      },
+      {
+        "speaker": "Waiter",
+        "voice": "airy",
+        "text": "The chicken sandwich is very popular. Or we have tomato soup today."
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "Is the soup spicy?"
+      },
+      {
+        "speaker": "Waiter",
+        "voice": "airy",
+        "text": "No, not at all."
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "OK, I'll have the soup and a piece of chocolate cake."
+      },
+      {
+        "speaker": "Waiter",
+        "voice": "airy",
+        "text": "Is that to eat in or take away?"
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "To eat in, please. Oh, and could I get a glass of water too?"
+      },
+      {
+        "speaker": "Waiter",
+        "voice": "airy",
+        "text": "Of course. That's twelve fifty, please."
+      },
+      {
+        "speaker": "Customer",
+        "voice": "rounded",
+        "text": "Here you are. Can I get the Wi-Fi password?"
+      },
+      {
+        "speaker": "Waiter",
+        "voice": "airy",
+        "text": "It's on your receipt. Enjoy your meal!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "warmup",
+      "kind": "warmup",
+      "title": "Розминка",
+      "parts": [
+        {
+          "type": "exercise",
+          "id": "w1",
+          "title": "Повторення",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Згадай go і розмовні фрази.",
+            "items": [
+              {
+                "q": "Let's go ___ a coffee.",
+                "options": [
+                  "for",
+                  "on"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I'm going ___ home.",
+                "options": [
+                  "-",
+                  "to"
+                ],
+                "answer": 0,
+                "explain": "go home"
+              },
+              {
+                "q": "— Thank you! — ___",
+                "options": [
+                  "You're welcome.",
+                  "Excuse me."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— I passed my test! — ___",
+                "options": [
+                  "Congratulations!",
+                  "Bless you!"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "title": "Vocabulary",
+      "parts": [
+        {
+          "type": "topicMap",
+          "id": "vmap",
+          "title": "Карта теми: їжа й напої",
+          "source": "English Vocabulary in Use: Elementary — Unit 10 Food and drink",
+          "groups": [
+            {
+              "title": "Прийоми їжі",
+              "words": [
+                {
+                  "en": "breakfast / lunch / dinner",
+                  "ua": "сніданок / обід / вечеря",
+                  "collocation": "have breakfast",
+                  "example": "I have breakfast at seven.",
+                  "exampleUa": "Я снідаю о сьомій.",
+                  "note": "have breakfast — без артикля."
+                },
+                {
+                  "en": "a snack",
+                  "ua": "перекус",
+                  "collocation": "have a snack",
+                  "example": "I have a snack at eleven.",
+                  "exampleUa": "Об одинадцятій я перекушую.",
+                  "core": true
+                },
+                {
+                  "en": "a meal",
+                  "ua": "прийом їжі, страва",
+                  "collocation": "a big meal, a meal out",
+                  "example": "We had a nice meal at a restaurant.",
+                  "exampleUa": "Ми смачно поїли в ресторані."
+                },
+                {
+                  "en": "hungry / thirsty",
+                  "ua": "голодний / спраглий",
+                  "collocation": "get hungry",
+                  "example": "I'm thirsty. Can I have some water?",
+                  "exampleUa": "Я хочу пити. Можна води?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "Фрукти й овочі",
+              "words": [
+                {
+                  "en": "apple / banana / orange",
+                  "ua": "яблуко / банан / апельсин",
+                  "example": "I eat an apple every day.",
+                  "exampleUa": "Я щодня з'їдаю яблуко."
+                },
+                {
+                  "en": "grapes / strawberries",
+                  "ua": "виноград / полуниця",
+                  "example": "These strawberries are very sweet.",
+                  "exampleUa": "Ця полуниця дуже солодка.",
+                  "note": "grapes — множина: a bunch of grapes."
+                },
+                {
+                  "en": "potatoes / carrots / onions",
+                  "ua": "картопля / морква / цибуля",
+                  "example": "Peel the potatoes and the carrots.",
+                  "exampleUa": "Почисть картоплю й моркву.",
+                  "core": true
+                },
+                {
+                  "en": "tomatoes / cucumbers / peppers",
+                  "ua": "помідори / огірки / перець",
+                  "example": "I make a salad with tomatoes and cucumbers.",
+                  "exampleUa": "Я роблю салат з помідорів і огірків."
+                },
+                {
+                  "en": "mushrooms / beans / lettuce",
+                  "ua": "гриби / квасоля / салат-латук",
+                  "example": "Do you like mushrooms?",
+                  "exampleUa": "Ти любиш гриби?",
+                  "core": true
+                }
+              ]
+            },
+            {
+              "title": "М'ясо, риба, основне",
+              "words": [
+                {
+                  "en": "chicken / beef / pork",
+                  "ua": "курятина / яловичина / свинина",
+                  "example": "I don't eat pork.",
+                  "exampleUa": "Я не їм свинину."
+                },
+                {
+                  "en": "fish / salmon / prawns",
+                  "ua": "риба / лосось / креветки",
+                  "example": "Salmon is my favourite fish.",
+                  "exampleUa": "Лосось — моя улюблена риба.",
+                  "core": true
+                },
+                {
+                  "en": "bread / rice / pasta",
+                  "ua": "хліб / рис / макарони",
+                  "example": "We usually have pasta on Fridays.",
+                  "exampleUa": "По п'ятницях у нас зазвичай макарони.",
+                  "note": "bread, rice, pasta — незлічувані: some bread."
+                },
+                {
+                  "en": "eggs / cheese / butter",
+                  "ua": "яйця / сир / масло",
+                  "example": "I'd like two eggs and some cheese.",
+                  "exampleUa": "Мені два яйця й трохи сиру."
+                },
+                {
+                  "en": "soup / salad / sandwich",
+                  "ua": "суп / салат / бутерброд",
+                  "example": "I'll have the tomato soup.",
+                  "exampleUa": "Я візьму томатний суп."
+                },
+                {
+                  "en": "cereal / yoghurt",
+                  "ua": "пластівці / йогурт",
+                  "example": "My kids eat cereal for breakfast.",
+                  "exampleUa": "Мої діти їдять на сніданок пластівці."
+                }
+              ]
+            },
+            {
+              "title": "Напої",
+              "words": [
+                {
+                  "en": "tea / coffee",
+                  "ua": "чай / кава",
+                  "collocation": "a cup of tea",
+                  "example": "Would you like a cup of tea?",
+                  "exampleUa": "Хочеш чашку чаю?"
+                },
+                {
+                  "en": "juice / milk / water",
+                  "ua": "сік / молоко / вода",
+                  "collocation": "a glass of juice",
+                  "example": "A glass of orange juice, please.",
+                  "exampleUa": "Склянку апельсинового соку, будь ласка."
+                },
+                {
+                  "en": "still / sparkling water",
+                  "ua": "негазована / газована вода",
+                  "example": "Still or sparkling?",
+                  "exampleUa": "Негазовану чи газовану?",
+                  "core": true
+                },
+                {
+                  "en": "a fizzy drink",
+                  "ua": "газований напій",
+                  "example": "I try not to drink fizzy drinks.",
+                  "exampleUa": "Я намагаюся не пити газованого."
+                },
+                {
+                  "en": "wine / beer",
+                  "ua": "вино / пиво",
+                  "collocation": "a glass of wine",
+                  "example": "A glass of red wine, please.",
+                  "exampleUa": "Келих червоного вина, будь ласка."
+                }
+              ]
+            },
+            {
+              "title": "Смак і якість",
+              "words": [
+                {
+                  "en": "sweet / salty / spicy",
+                  "ua": "солодкий / солоний / гострий",
+                  "example": "This soup is too salty.",
+                  "exampleUa": "Цей суп пересолений.",
+                  "core": true
+                },
+                {
+                  "en": "delicious / tasty",
+                  "ua": "дуже смачний / смачний",
+                  "example": "Your cake is delicious!",
+                  "exampleUa": "Твій торт дуже смачний!",
+                  "core": true
+                },
+                {
+                  "en": "fresh",
+                  "ua": "свіжий",
+                  "example": "I buy fresh bread every morning.",
+                  "exampleUa": "Я щоранку купую свіжий хліб.",
+                  "core": true
+                },
+                {
+                  "en": "healthy / unhealthy",
+                  "ua": "корисний / шкідливий",
+                  "example": "Fast food is unhealthy.",
+                  "exampleUa": "Фастфуд шкідливий."
+                },
+                {
+                  "en": "a vegetarian",
+                  "ua": "вегетаріанець",
+                  "example": "I'm a vegetarian — I don't eat meat.",
+                  "exampleUa": "Я вегетаріанець — не їм м'яса."
+                }
+              ]
+            },
+            {
+              "title": "Фрази в кафе",
+              "words": [
+                {
+                  "en": "What can I get you?",
+                  "ua": "Що вам принести?",
+                  "example": "Hi! What can I get you?",
+                  "exampleUa": "Привіт! Що вам принести?",
+                  "core": true
+                },
+                {
+                  "en": "Can I have…, please?",
+                  "ua": "Можна мені…?",
+                  "example": "Can I have a large latte, please?",
+                  "exampleUa": "Можна мені велике лате?"
+                },
+                {
+                  "en": "I'll have…",
+                  "ua": "Я візьму…",
+                  "example": "I'll have the soup, please.",
+                  "exampleUa": "Я візьму суп.",
+                  "core": true
+                },
+                {
+                  "en": "What do you recommend?",
+                  "ua": "Що порадите?",
+                  "example": "What do you recommend?",
+                  "exampleUa": "Що порадите?",
+                  "core": true
+                },
+                {
+                  "en": "To eat in or take away?",
+                  "ua": "Тут чи з собою?",
+                  "example": "— Take away, please.",
+                  "exampleUa": "— З собою, будь ласка.",
+                  "core": true
+                },
+                {
+                  "en": "Could I get the bill, please?",
+                  "ua": "Можна рахунок?",
+                  "example": "Excuse me, could I get the bill, please?",
+                  "exampleUa": "Перепрошую, можна рахунок?",
+                  "core": true
+                },
+                {
+                  "en": "Enjoy your meal!",
+                  "ua": "Смачного!",
+                  "example": "Here's your soup. Enjoy your meal!",
+                  "exampleUa": "Ось ваш суп. Смачного!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "cw",
+          "title": "Головні слова в контексті",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши головне слово теми в потрібній формі.",
+            "items": [
+              {
+                "text": "I'm not very ___. I had a big lunch.",
+                "answers": [
+                  "hungry"
+                ]
+              },
+              {
+                "text": "This curry is too ___ for me. I need some water! (гостре)",
+                "answers": [
+                  "spicy"
+                ]
+              },
+              {
+                "text": "— To eat in or take ___? — Take away, please.",
+                "answers": [
+                  "away"
+                ]
+              },
+              {
+                "text": "Would you like still or ___ water?",
+                "answers": [
+                  "sparkling"
+                ]
+              },
+              {
+                "text": "Did you put salt in the soup twice? It's really ___.",
+                "answers": [
+                  "salty"
+                ]
+              },
+              {
+                "text": "I'm not sure what to order. What do you ___?",
+                "answers": [
+                  "recommend"
+                ]
+              },
+              {
+                "text": "I didn't have lunch, just a quick ___ on the train. (перекус)",
+                "answers": [
+                  "snack"
+                ]
+              },
+              {
+                "text": "Who made this cake? It's ___! (дуже смачно)",
+                "answers": [
+                  "delicious",
+                  "tasty"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx1",
+          "title": "Прийоми їжі й смак",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери слово.",
+            "items": [
+              {
+                "q": "I'm ___. Can I have a glass of water?",
+                "options": [
+                  "thirsty",
+                  "hungry",
+                  "salty"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "This curry is very ___. I need some water!",
+                "options": [
+                  "spicy",
+                  "sweet",
+                  "fresh"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "I don't eat meat. I'm a ___.",
+                "options": [
+                  "vegetarian",
+                  "vegetable",
+                  "veggie meal"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Between lunch and dinner I have a ___.",
+                "options": [
+                  "snack",
+                  "meal",
+                  "breakfast"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx2",
+          "title": "Фрукти й овочі",
+          "exercise": {
+            "kind": "match",
+            "instruction": "З'єднай слово з перекладом.",
+            "pairs": [
+              {
+                "left": "onions",
+                "right": "цибуля"
+              },
+              {
+                "left": "mushrooms",
+                "right": "гриби"
+              },
+              {
+                "left": "peppers",
+                "right": "перець"
+              },
+              {
+                "left": "strawberries",
+                "right": "полуниця"
+              },
+              {
+                "left": "beans",
+                "right": "квасоля"
+              },
+              {
+                "left": "cucumbers",
+                "right": "огірки"
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx3",
+          "title": "М'ясо, риба, основне",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "I'd like a ham and cheese ___, please.",
+                "answers": [
+                  "sandwich"
+                ]
+              },
+              {
+                "text": "Salmon is a kind of ___.",
+                "answers": [
+                  "fish"
+                ]
+              },
+              {
+                "text": "We eat ___ with chopsticks in Chinese restaurants.",
+                "answers": [
+                  "rice"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx4",
+          "title": "Напої",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильне.",
+            "items": [
+              {
+                "q": "Would you like a ___ of tea?",
+                "options": [
+                  "cup",
+                  "glass",
+                  "bottle"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— Water? — Yes, ___, please. No bubbles.",
+                "options": [
+                  "still",
+                  "sparkling",
+                  "fizzy"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A ___ of orange juice, please.",
+                "options": [
+                  "glass",
+                  "cup",
+                  "piece"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx5",
+          "title": "Фрази в кафе",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери, що сказати.",
+            "items": [
+              {
+                "q": "Waiter: ___ — Customer: A tea, please.",
+                "options": [
+                  "What can I get you?",
+                  "Enjoy your meal!",
+                  "Take away?"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "You want to pay. You say: ___",
+                "options": [
+                  "Could I get the bill, please?",
+                  "What do you recommend?",
+                  "I'll have the bill."
+                ],
+                "answer": 0
+              },
+              {
+                "q": "— To eat in or take away? — ___",
+                "options": [
+                  "Take away, please.",
+                  "Yes, please.",
+                  "I'm thirsty."
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx6",
+          "title": "Переклад фраз",
+          "exercise": {
+            "kind": "translate",
+            "instruction": "Переклади англійською.",
+            "items": [
+              {
+                "ua": "Я візьму суп і салат.",
+                "answers": [
+                  "I'll have the soup and a salad.",
+                  "I'll have soup and a salad.",
+                  "I'll have the soup and the salad.",
+                  "I will have the soup and a salad."
+                ]
+              },
+              {
+                "ua": "Можна рахунок, будь ласка?",
+                "answers": [
+                  "Could I get the bill, please?",
+                  "Can I have the bill, please?",
+                  "Could I have the bill, please?",
+                  "Can I get the bill, please?"
+                ]
+              },
+              {
+                "ua": "Цей суп занадто солоний.",
+                "answers": [
+                  "This soup is too salty."
+                ]
+              },
+              {
+                "ua": "Я не їм м'яса.",
+                "answers": [
+                  "I don't eat meat.",
+                  "I do not eat meat."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "vx7",
+          "title": "Що ти їси",
+          "exercise": {
+            "kind": "free",
+            "instruction": "Використай слова з карти теми.",
+            "task": "Напиши 4 речення: що ти зазвичай їси на сніданок, обід і вечерю, що п'єш і яку їжу не любиш.",
+            "target": "Food and drink vocabulary + present simple; countable/uncountable: some bread, an apple.",
+            "count": 4,
+            "examples": [
+              "For breakfast I usually have eggs and coffee.",
+              "I don't like spicy food."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "kind": "speaking",
+      "title": "Speaking",
+      "parts": [
+        {
+          "type": "speaking",
+          "id": "s1",
+          "title": "Що я їм і п'ю",
+          "task": "Розкажи, що ти їси й п'єш протягом дня, коли стаєш голодним і де береш каву. Потім зіграй замовлення в кафе.",
+          "duration": "1–2 хв",
+          "questions": [
+            "What do you usually have for breakfast?",
+            "When do you get hungry during the day?",
+            "Where do you get your coffee?",
+            "What's your favourite meal?",
+            "Is there any food you don't like?"
+          ],
+          "useGrammar": [
+            "get hungry / get a coffee",
+            "have breakfast / lunch / dinner"
+          ],
+          "useWords": [
+            "snack",
+            "delicious",
+            "spicy",
+            "healthy"
+          ],
+          "prompt": "You are my English speaking partner. My level is A2. I am Ukrainian.\nTopic: food and drink during my day; then roleplay ordering in a café.\n\nRules:\n- Ask me ONE short question at a time and wait for my answer.\n- Speak slowly and use simple A2 English.\n- Do NOT correct me during the conversation. Just react naturally and ask the next question.\n- Ask 5–6 questions in total, for example: What do you usually have for breakfast? When do you get hungry during the day? Where do you get your coffee? What's your favourite meal? Is there any food you don't like?\n- Encourage me to use: get hungry / get a coffee, have breakfast / lunch / dinner, and the words: snack, delicious, spicy, healthy.\n- In the second half, play a waiter in a café and let me order.\n- Also try to make me use these phrases: What can I get you? | Can I have…, please? | I'll have… | What do you recommend? | To eat in or take away? | Could I get the bill, please? | Enjoy your meal!\n\nWhen I say \"Finish\", give me feedback in Ukrainian:\n1) A list of my mistakes in this format: ❌ what I said → ✅ correct version — short explanation.\n2) Did I use the target grammar correctly (get hungry / get a coffee, have breakfast / lunch / dinner)?\n3) Three short tips for next time.\n\nStart with a short greeting and your first question."
+        },
+        {
+          "type": "speakingReview",
+          "id": "s1r",
+          "title": "Розбір розмови",
+          "reviewPrompt": "Встав розбір від ChatGPT"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "kind": "listening",
+      "title": "Listening",
+      "parts": [
+        {
+          "type": "text",
+          "id": "l1",
+          "title": "У кафе: прослухування 1",
+          "mode": "listen",
+          "task": "Послухай, не читаючи. Що замовляє клієнт?",
+          "textId": "cafe",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l2",
+          "title": "Головне",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Дай відповідь.",
+            "items": [
+              {
+                "q": "Where does the customer eat?",
+                "options": [
+                  "in the café",
+                  "takes the food away"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l3",
+          "title": "Прослухування 2: деталі",
+          "mode": "listen",
+          "task": "Послухай ще раз. Зверни увагу на страви, напої й ціну.",
+          "textId": "cafe",
+          "showTranscript": false
+        },
+        {
+          "type": "exercise",
+          "id": "l4",
+          "title": "Деталі",
+          "exercise": {
+            "kind": "choice",
+            "instruction": "Обери правильну відповідь.",
+            "items": [
+              {
+                "q": "What drink does the customer order first?",
+                "options": [
+                  "a large latte",
+                  "a cappuccino",
+                  "tea"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "What does the customer eat?",
+                "options": [
+                  "a chicken sandwich",
+                  "tomato soup and chocolate cake",
+                  "only cake"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Is the soup spicy?",
+                "options": [
+                  "yes, very",
+                  "no, not at all",
+                  "a little"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "How much does it cost?",
+                "options": [
+                  "€12.50",
+                  "€15.20",
+                  "€20.50"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Where is the Wi-Fi password?",
+                "options": [
+                  "on the wall",
+                  "on the receipt",
+                  "the waiter doesn't know"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "l5",
+          "title": "Прослухування 3: з текстом",
+          "mode": "read",
+          "task": "Слухай і читай. Знайди всі фрази з get і have.",
+          "textId": "cafe",
+          "showTranscript": true
+        },
+        {
+          "type": "exercise",
+          "id": "l6",
+          "title": "Перекажи замовлення",
+          "exercise": {
+            "kind": "gap",
+            "instruction": "Впиши слово.",
+            "items": [
+              {
+                "text": "The customer was getting ___, so she ordered some food.",
+                "answers": [
+                  "hungry"
+                ]
+              },
+              {
+                "text": "She asked the waiter what he ___.",
+                "answers": [
+                  "recommended"
+                ]
+              },
+              {
+                "text": "She decided to have the soup and a ___ of chocolate cake.",
+                "answers": [
+                  "piece"
+                ]
+              },
+              {
+                "text": "She wanted to eat ___, not take away.",
+                "answers": [
+                  "in"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "shadowing",
+          "id": "l7",
+          "title": "Shadowing",
+          "lines": [
+            {
+              "text": "Can I have a large latte, please?"
+            },
+            {
+              "text": "What do you recommend?"
+            },
+            {
+              "text": "I'll have the soup and a piece of chocolate cake."
+            },
+            {
+              "text": "Could I get a glass of water too?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "title": "Підсумок",
+      "parts": [
+        {
+          "type": "summary",
+          "id": "sum",
+          "title": "Підсумок",
+          "checklist": [
+            "назвати основні продукти, напої й смаки",
+            "замовити їжу й напої в кафе"
+          ]
+        }
+      ]
+    }
+  ]
+}
