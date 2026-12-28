@@ -261,16 +261,13 @@ export function WordRow({ w, label, onStatus }) {
     <li className="flex items-start gap-3 p-4">
       <SpeakButton text={w.en} small />
       <div className="min-w-0 flex-1">
-        <div>
-          <b className="text-[17px]">{w.en}</b>{" "}
-          <span className="text-muted">
-            {"— "}
-            {w.ua}
-          </span>
+        <div className="flex flex-wrap items-baseline gap-x-2">
+          <b className="text-[18px] leading-snug">{w.en}</b>
+          {(w.ipa || w.level) && <span className="text-xs text-muted">{[w.level, w.ipa].filter(Boolean).join(", ")}</span>}
         </div>
-        {(w.ipa || w.level) && <div className="text-sm text-muted">{[w.level, w.ipa].filter(Boolean).join(", ")}</div>}
-        {w.collocation && <div className="text-sm text-level">{w.collocation}</div>}
-        {w.example && <div className="text-[15px] italic">{w.example}</div>}
+        <div className="text-[17px] font-semibold leading-snug text-level">{w.ua}</div>
+        {w.collocation && <div className="mt-1.5 text-sm">{w.collocation}</div>}
+        {w.example && <div className="mt-1.5 text-[15px] italic text-muted">{w.example}</div>}
         {w.exampleUa && <div className="text-sm text-muted">{w.exampleUa}</div>}
         {label && <div className="mt-1 text-xs text-muted">{label}</div>}
       </div>
