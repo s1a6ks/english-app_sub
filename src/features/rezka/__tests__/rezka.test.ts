@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { DictionaryWord } from "@/entities/progress/model";
-import { findSeries, groupBySeries, mergeImport, parseEntries, parseText, splitSource, syncPlan } from "../rezka";
+import { applyCheck, needsCheck, findSeries, groupBySeries, mergeImport, parseEntries, parseText, splitSource, syncPlan } from "../rezka";
 
 const entry = (word: string, translation: string, title: string, episode: string, o = {}) =>
   ({ key: word, word, translation, ipa: "", level: "B1", meaning: "", contexts: [{ sentence: `I ${word} it.`, sentenceUk: "…", title, episode, time: 5, url: "x" }], addedAt: 5, ...o });
@@ -19,6 +19,18 @@ describe("rezka", () => {
   it("splits source", () => {
     expect(splitSource("Дюна")).toEqual({ title: "Дюна", episode: "" });
     expect(splitSource("Люди, Х, 2 сезон, 3 серія")).toEqual({ title: "Люди, Х", episode: "2 сезон, 3 серія" });
+  });
+  it("applies checked translations and ignores broken answers", () => {
+    const app = mergeImport([], parseEntries([entry("tails", "хвости", "Во все тяжкие", ""), entry("sake", "саке", "Во все тяжкие", ""), entry("odd", "дивний", "Во все тяжкие", "")]).words).changed;
+    const ok = { base: "throw a tail", ua: "відірватися від хвоста", sentenceUa: "Він уже й не намагається.", level: "c1", ipa: "/x/", note: "Сленг." };
+    const r = applyCheck(app, [{ id: 1, ...ok }, { id: "2", ...ok, base: "sake", ua: "саке́ ради", level: "?" }, { id: 3, ...ok, ua: "вырваться" }, { id: 9, ...ok }, null], 7);
+    expect(r).toHaveLength(2);
+    expect(r[0]).toMatchObject({ key: "tails", en: "throw a tail", heard: "tails", level: "C1", checkedAt: 7, status: "new" });
+    expect(r[1]).toMatchObject({ en: "sake", level: "B1" });
+    expect(r[1].heard).toBeUndefined();
+    expect(needsCheck(app[0])).toBe(true); expect(needsCheck(r[0])).toBe(false);
+    // повторна синхронізація не повертає старий переклад
+    expect(mergeImport(r, parseEntries([entry("tails", "хвости", "Во все тяжкие", "")]).words).changed).toEqual([]);
   });
   it("syncs deletions both ways", () => {
     const inc = (...n: string[]) => parseEntries(n.map((x) => entry(x, `${x}-ua`, "Друзі", ""))).words;

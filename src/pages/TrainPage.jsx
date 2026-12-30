@@ -189,7 +189,7 @@ function WordFull({ word, big }) {
       <div className="flex items-start gap-3">
         <div className="min-w-0 flex-1">
           <div className={big ? "font-display text-[34px] font-extrabold leading-[1.1] tracking-[-0.02em]" : "text-[19px] font-bold"}>{word.en}</div>
-          {word.ipa && <div className="text-sm text-muted">{word.ipa}</div>}
+          {(word.level || word.ipa) && <div className="text-sm text-muted">{[word.level, word.ipa].filter(Boolean).join(", ")}</div>}
           <div className={big ? "mt-2 text-[20px]" : "text-[16px]"}>{word.ua}</div>
         </div>
         <SpeakButton text={writable(word.en) ?? word.en} small />

@@ -263,9 +263,11 @@ export function WordRow({ w, label, onStatus }) {
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-baseline gap-x-2">
           <b className="text-[18px] leading-snug">{w.en}</b>
-          {(w.ipa || w.level) && <span className="text-xs text-muted">{[w.level, w.ipa].filter(Boolean).join(", ")}</span>}
+          {w.level && <span className="rounded-md bg-level-soft px-1.5 py-0.5 text-xs font-bold text-level">{w.level}</span>}
+          {w.ipa && <span className="text-xs text-muted">{w.ipa}</span>}
         </div>
         <div className="text-[17px] font-semibold leading-snug text-level">{w.ua}</div>
+        {w.heard && <div className="text-xs text-muted">у фільмі: {w.heard}</div>}
         {w.collocation && <div className="mt-1.5 text-sm">{w.collocation}</div>}
         {w.example && <div className="mt-1.5 text-[15px] italic text-muted">{w.example}</div>}
         {w.exampleUa && <div className="text-sm text-muted">{w.exampleUa}</div>}

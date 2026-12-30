@@ -112,6 +112,37 @@ export function syncPlan(current: DictionaryWord[], incoming: ImportWord[], seen
   };
 }
 
+/* ---------- Перевірка через Claude ---------- */
+
+export const CHECK_BATCH = 8;
+export const needsCheck = (w: DictionaryWord) => w.sessionId === REZKA && !w.checkedAt;
+
+const Checked = z.object({
+  id: z.coerce.number(),
+  base: z.string().trim().min(1).max(60).regex(/^[A-Za-z][A-Za-z0-9 '’\-.,!?]*$/),
+  ua: z.string().trim().min(1).max(90).regex(/[а-яіїєґ]/i).refine((s) => !/[ыэъё]/i.test(s)),
+  sentenceUa: str,
+  level: z.string().transform((s) => /[ABC][12]/.exec(s.toUpperCase())?.[0] ?? ""),
+  ipa: str,
+  note: str,
+});
+
+/** Зіставляє відповідь Claude зі словами; неповні чи дивні пункти пропускає — слово лишається як було. */
+export function applyCheck(batch: DictionaryWord[], answer: unknown[], now = Date.now()): DictionaryWord[] {
+  return answer.flatMap((raw) => {
+    const r = Checked.safeParse(raw);
+    const w = r.success ? batch[r.data.id - 1] : undefined;
+    if (!r.success || !w) return [];
+    const a = r.data, base = a.base.replace(/’/g, "'");
+    const same = base.toLowerCase() === w.en.toLowerCase();
+    return [{
+      ...w, en: same ? w.en : base, heard: same ? w.heard : w.heard ?? w.en, ua: a.ua,
+      exampleUa: w.example ? a.sentenceUa || w.exampleUa : w.exampleUa,
+      level: a.level || w.level, ipa: a.ipa || (same ? w.ipa : undefined), meaning: a.note || w.meaning, checkedAt: now,
+    }];
+  });
+}
+
 /* ---------- Групи: серіал → серії ---------- */
 
 function hash(s: string) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }

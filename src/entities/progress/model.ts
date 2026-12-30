@@ -23,4 +23,8 @@ export type DictionaryWord = {
   ipa?: string;
   level?: string;
   meaning?: string;
+  /** Коли Claude перевірив переклад, форму й рівень слова з фільму. */
+  checkedAt?: number;
+  /** Як слово звучало в субтитрах, якщо словникова форма інша. */
+  heard?: string;
 };

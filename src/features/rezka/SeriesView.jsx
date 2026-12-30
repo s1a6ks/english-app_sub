@@ -81,7 +81,7 @@ export function SeriesView({ words, total, row, searching }) {
 }
 
 function Connection() {
-  const { connected, total } = useRezka();
+  const { connected, total, check, pending, recheck } = useRezka();
   const { importWords } = useProgress();
   const [text, setText] = useState("");
   const [note, setNote] = useState("");
@@ -101,6 +101,12 @@ function Connection() {
           ? <><b className="text-ok">Розширення підключено.</b> У ньому слів: {total}. Нові з'являтимуться тут самі.</>
           : "Слова, які ти зберіг у розширенні для субтитрів, групуються тут за серіалами й серіями. Якщо відкрити додаток у Chrome з оновленим розширенням, вони додадуться самі."}
       </p>
+      {pending > 0 && (check === "off" || check === "failed" ? (
+        <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
+          <span>{check === "off" ? "Щоб Claude перевірив переклад і рівень слів, дозволь додатку звертатися до нього." : `Не вдалося перевірити переклад. Чекають слів: ${pending}.`}</span>
+          <Button size="sm" variant="soft" className="min-h-[44px]" onClick={recheck}>{check === "off" ? "Перевірити переклад" : "Спробувати ще"}</Button>
+        </div>
+      ) : <p className="mt-2 text-sm text-muted" role="status">Claude перевіряє переклад і рівень. Лишилося слів: {pending}.</p>)}
       <details className="mt-2">
         <summary className="min-h-[36px] cursor-pointer py-1 text-sm font-semibold text-level">Додати слова вручну</summary>
         <p className="mt-1 text-sm text-muted">У розширенні натисни «CSV» і вибери збережений файл або «Копіювати» і встав текст сюди.</p>
